@@ -1,0 +1,33 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [20, 26], "name": "inet::visualizer::NetworkNodeCanvasVisualization::Annotation::Annotation(omnetpp::cFigure*, omnetpp::cFigure::Point const&, inet::visualizer::Placement, double)"},
+{"constructor_or_destructor": true, "lines": [29, 35], "name": "inet::visualizer::NetworkNodeCanvasVisualization::Annotation::Annotation(omnetpp::cFigure*, omnetpp::cFigure::Rectangle const&, inet::visualizer::Placement, double)"},
+{"constructor_or_destructor": true, "lines": [38, 59], "name": "inet::visualizer::NetworkNodeCanvasVisualization::NetworkNodeCanvasVisualization(omnetpp::cModule*, double, double)"},
+{"lines": [62, 67], "name": "inet::visualizer::NetworkNodeCanvasVisualization::refreshDisplay()"},
+{"lines": [70, 74], "name": "inet::visualizer::NetworkNodeCanvasVisualization::addAnnotation(omnetpp::cFigure*, omnetpp::cFigure::Rectangle, inet::visualizer::Placement, double)"},
+{"lines": [77, 87], "name": "inet::visualizer::NetworkNodeCanvasVisualization::removeAnnotation(omnetpp::cFigure*)"},
+{"lines": [90, 96], "name": "inet::visualizer::NetworkNodeCanvasVisualization::removeAnnotation(int)"},
+{"lines": [99, 109], "name": "inet::visualizer::NetworkNodeCanvasVisualization::setAnnotationSize(omnetpp::cFigure*, omnetpp::cFigure::Point)"},
+{"lines": [112, 115], "name": "inet::visualizer::NetworkNodeCanvasVisualization::setAnnotationVisible(omnetpp::cFigure*, bool)"},
+{"lines": [118, 120], "name": "inet::visualizer::getTopLeft(omnetpp::cFigure::Rectangle const&)"},
+{"lines": [123, 125], "name": "inet::visualizer::getTopCenter(omnetpp::cFigure::Rectangle const&)"},
+{"lines": [128, 130], "name": "inet::visualizer::getTopRight(omnetpp::cFigure::Rectangle const&)"},
+{"lines": [133, 135], "name": "inet::visualizer::getCenterLeft(omnetpp::cFigure::Rectangle const&)"},
+{"lines": [138, 140], "name": "inet::visualizer::getCenterCenter(omnetpp::cFigure::Rectangle const&)"},
+{"lines": [143, 145], "name": "inet::visualizer::getCenterRight(omnetpp::cFigure::Rectangle const&)"},
+{"lines": [148, 150], "name": "inet::visualizer::getBottomLeft(omnetpp::cFigure::Rectangle const&)"},
+{"lines": [153, 155], "name": "inet::visualizer::getBottomCenter(omnetpp::cFigure::Rectangle const&)"},
+{"lines": [158, 160], "name": "inet::visualizer::getBottomRight(omnetpp::cFigure::Rectangle const&)"},
+{"lines": [163, 165], "name": "inet::visualizer::containsPoint(omnetpp::cFigure::Rectangle const&, omnetpp::cFigure::Point const&)"},
+{"lines": [168, 171], "name": "inet::visualizer::intersectsRectangle(omnetpp::cFigure::Rectangle const&, omnetpp::cFigure::Rectangle const&)"},
+{"lines": [174, 176], "name": "inet::visualizer::createRectangle(omnetpp::cFigure::Point const&, omnetpp::cFigure::Point const&)"},
+{"lines": [179, 185], "name": "inet::visualizer::pushUnlessContains(std::vector<omnetpp::cFigure::Point, std::allocator<omnetpp::cFigure::Point>>&, std::vector<omnetpp::cFigure::Rectangle, std::allocator<omnetpp::cFigure::Rectangle"},
+{"lines": [188, 207], "name": "inet::visualizer::getDistance(omnetpp::cFigure::Rectangle const&, omnetpp::cFigure::Point const&)"},
+{"lines": [210, 230], "name": "inet::visualizer::getClosestPlacementDistance(omnetpp::cFigure::Rectangle const&, inet::visualizer::Placement, omnetpp::cFigure::Point const&)"},
+{"lines": [233, 235], "name": "inet::visualizer::NetworkNodeCanvasVisualization::Annotation::comparePlacementPriority(inet::visualizer::NetworkNodeCanvasVisualization::Annotation const&, inet::visualizer::NetworkNodeCanvasVisualiza"},
+{"lines": [238, 377], "name": "inet::visualizer::NetworkNodeCanvasVisualization::layout()"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

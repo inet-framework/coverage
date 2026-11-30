@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config BadChannel": ["49432f7282", "c7b549e4f0", "d1feb018e4"],
+"Config GoodChannel": ["6b68a0a4ca", "d138dae9a3", "fbf25e1d86"],
+"Config PeriodicChannel": ["083642f105", "3e296a1c88", "eb1af7526b"],
+"General": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]
+},
+"data": {
+"read": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]
+}
+}

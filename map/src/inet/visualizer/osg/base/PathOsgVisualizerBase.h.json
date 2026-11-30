@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/visualizer/osg/base/PathOsgVisualizerBase.cc", "src/inet/visualizer/osg/flow/PacketFlowOsgVisualizer.cc", "src/inet/visualizer/osg/networklayer/NetworkRouteOsgVisualizer.cc", "src/inet/visualizer/osg/transportlayer/TransportRouteOsgVisualizer.cc"]
+}

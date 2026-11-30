@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [25, 25], "name": "inet::physicallayer::Ieee80211OfdmDemodulatorModule::numInitStages() const", "runs": ["4a2223e9c0", "887b57ec14", "d369a1cd06", "d516b225de"], "tus": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmDemodulatorModule.cc"]},
+{"lines": [27, 27], "name": "inet::physicallayer::Ieee80211OfdmDemodulatorModule::handleMessage(omnetpp::cMessage*)", "tus": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmDemodulatorModule.cc"]},
+{"lines": [32, 32], "name": "inet::physicallayer::Ieee80211OfdmDemodulatorModule::printToStream(std::ostream&, int, int) const", "tus": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmDemodulatorModule.cc"]},
+{"lines": [33, 33], "name": "inet::physicallayer::Ieee80211OfdmDemodulatorModule::getModulation() const", "runs": ["4a2223e9c0", "d369a1cd06", "d516b225de"], "tus": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmReceiver.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmReceiver.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmDemodulatorModule.cc"]
+}

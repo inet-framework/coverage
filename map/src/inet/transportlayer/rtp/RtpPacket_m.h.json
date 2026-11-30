@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [124, 124], "name": "inet::rtp::RtpHeader::dup() const", "tus": ["src/inet/transportlayer/rtp/RtpPacket_m.cc"]},
+{"lines": [157, 157], "name": "inet::rtp::RtpHeader::insertCsrc(unsigned int)"},
+{"lines": [174, 174], "name": "inet::rtp::doParsimPacking(omnetpp::cCommBuffer*, inet::rtp::RtpHeader const&)"},
+{"lines": [175, 175], "name": "inet::rtp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::rtp::RtpHeader&)"},
+{"lines": [184, 184], "name": "inet::rtp::RtpHeader* omnetpp::fromAnyPtr<inet::rtp::RtpHeader>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/rtp/RtpPacket_m.cc"]}
+],
+"included_by": ["src/inet/transportlayer/rtp/Rtcp.cc", "src/inet/transportlayer/rtp/Rtp.cc", "src/inet/transportlayer/rtp/RtpInnerPacket.cc", "src/inet/transportlayer/rtp/RtpInnerPacket_m.cc", "src/inet/transportlayer/rtp/RtpPacket.cc", "src/inet/transportlayer/rtp/RtpPacketSerializer.cc", "src/inet/transportlayer/rtp/RtpPacket_m.cc", "src/inet/transportlayer/rtp/RtpParticipantInfo.cc", "src/inet/transportlayer/rtp/RtpPayloadReceiver.cc", "src/inet/transportlayer/rtp/RtpPayloadSender.cc", "src/inet/transportlayer/rtp/RtpProfile.cc", "src/inet/transportlayer/rtp/RtpProtocolDissector.cc", "src/inet/transportlayer/rtp/RtpReceiverInfo.cc", "src/inet/transportlayer/rtp/RtpSenderInfo.cc", "src/inet/transportlayer/rtp/profiles/avprofile/RtpAvProfilePayload32Receiver.cc", "src/inet/transportlayer/rtp/profiles/avprofile/RtpAvProfilePayload32Sender.cc"]
+}

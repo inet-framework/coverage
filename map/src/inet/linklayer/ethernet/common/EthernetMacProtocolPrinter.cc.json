@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [20, 28], "name": "inet::EthernetMacProtocolPrinter::print(inet::IntrusivePtr<inet::Chunk const> const&, inet::Protocol const*, omnetpp::cMessagePrinter::Options const*, inet::ProtocolPrinter::Context&) const", "runs": ["baf816ae35", "ea869f75e7"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

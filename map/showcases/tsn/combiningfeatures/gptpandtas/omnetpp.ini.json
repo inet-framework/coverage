@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config Failover": ["48a9dd394c", "79a3c0b310", "7fd54376af", "8a7a21ade5"],
+"Config LinkFailure": ["09990f10a6", "2154ce644b", "48a9dd394c", "79a3c0b310", "7fd54376af", "81e27b90c2", "8a7a21ade5", "c55295f411"],
+"Config NormalOperation": ["09990f10a6", "11f42cb420", "2154ce644b", "4627d0cb57", "48a9dd394c", "70eb09abec", "79a3c0b310", "7fd54376af", "81e27b90c2", "8a7a21ade5", "c55295f411", "efc1c4c3ee"],
+"General": ["09990f10a6", "11f42cb420", "2154ce644b", "4627d0cb57", "48a9dd394c", "70eb09abec", "79a3c0b310", "7fd54376af", "81e27b90c2", "8a7a21ade5", "c55295f411", "efc1c4c3ee"]
+},
+"data": {
+"read": ["09990f10a6", "11f42cb420", "2154ce644b", "32dc30378a", "4627d0cb57", "48a9dd394c", "70eb09abec", "725fe08d0f", "79a3c0b310", "7fd54376af", "81e27b90c2", "8a7a21ade5", "9017c7f9e9", "c55295f411", "d6510b5288", "efc1c4c3ee"]
+}
+}

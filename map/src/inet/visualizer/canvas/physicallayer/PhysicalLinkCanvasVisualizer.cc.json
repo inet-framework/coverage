@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [19, 21], "name": "inet::visualizer::PhysicalLinkCanvasVisualizer::isLinkStart(omnetpp::cModule*) const"},
+{"lines": [24, 26], "name": "inet::visualizer::PhysicalLinkCanvasVisualizer::isLinkEnd(omnetpp::cModule*) const"},
+{"lines": [29, 35], "name": "inet::visualizer::PhysicalLinkCanvasVisualizer::createLinkVisualization(omnetpp::cModule*, omnetpp::cModule*, omnetpp::cPacket*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

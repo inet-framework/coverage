@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [24, 34], "name": "inet::bgp::writeIpv6Bytes(inet::MemoryOutputStream&, inet::Ipv6Address const&, int)", "runs": ["0543170fac", "5fb458873c", "7dd29c200d", "7e347d1524", "d25a26dc4a"]},
+{"lines": [38, 46], "name": "inet::bgp::readIpv6Bytes(inet::MemoryInputStream&, int)"},
+{"lines": [49, 246], "name": "inet::bgp::BgpHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["0543170fac", "073cdd952f", "077980d431", "0a166a7f72", "0ac9a447c2", "0d6815d289", "15bcfe956a", "18d9279b5f", "1d8d598604", "1dd223dbf8", "1e6ac5404e", "23637a9b85", "3ab1f49797", "3e6745e439", "427f93fb98", "46fe8a3ba2", "4765f1efd8", "48f98e1065", "4bfbcb146d", "4ecabc9ea3", "554fe78868", "559cc4d78f", "5678cce27f", "5823c22492", "5fb458873c", "5fb795ad67", "61bfcc3d7b", "696f30cb93", "70adffde11", "7bcf625a95", "7cfc49a861", "7dd29c200d", "7e347d1524", "8121bf19be", "81a6e6bd7e", "821c12f110", "871dfdf2ad", "8776f116d1", "8b5693ed06", "8eeb5f7fbe", "917ae5a2ed", "93a0d426f2", "96edbe2950", "991b97e19e", "9a581cf1cf", "a4b62c935e", "af2b809323", "c5d06f5daf", "d253d9d5bd", "d25a26dc4a", "e26e271f68", "e34b1ece4b", "e35abd333c", "ea43c191cd", "ea50f53ede", "f540dd14de", "f5d54f962f", "ff546c3d42"]},
+{"lines": [249, 628], "name": "inet::bgp::BgpHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

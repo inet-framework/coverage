@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [28, 28], "name": "inet::LabeledLineFigure::getLineFigure() const", "tus": ["src/inet/visualizer/canvas/base/LinkCanvasVisualizerBase.cc", "src/inet/visualizer/canvas/networklayer/RoutingTableCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/ChannelCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/TracingObstacleLossCanvasVisualizer.cc"]},
+{"lines": [29, 29], "name": "inet::LabeledLineFigure::getLabelFigure() const", "tus": ["src/inet/visualizer/canvas/base/LinkCanvasVisualizerBase.cc", "src/inet/visualizer/canvas/networklayer/RoutingTableCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/ChannelCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/TracingObstacleLossCanvasVisualizer.cc"]}
+],
+"included_by": ["src/inet/common/figures/LabeledLineFigure.cc", "src/inet/visualizer/canvas/base/LinkCanvasVisualizerBase.cc", "src/inet/visualizer/canvas/linklayer/DataLinkCanvasVisualizer.cc", "src/inet/visualizer/canvas/networklayer/RoutingTableCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/ChannelCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/PhysicalLinkCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/TracingObstacleLossCanvasVisualizer.cc"]
+}

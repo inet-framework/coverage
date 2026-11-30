@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [58, 58], "name": "inet::SimplifiedRadioMedium::areInRange(int, int) const", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f"], "tus": ["src/inet/protocolelement/medium/SimplifiedRadioMedium.cc"]},
+{"lines": [63, 63], "name": "inet::SimplifiedRadioMedium::updateTxInfo(inet::SimplifiedRadioMedium::TxInfo*, omnetpp::SimTime)", "tus": ["src/inet/protocolelement/medium/SimplifiedRadioMedium.cc"]}
+],
+"included_by": ["src/inet/protocolelement/medium/SimplifiedRadioMedium.cc"]
+}

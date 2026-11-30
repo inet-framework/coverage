@@ -1,0 +1,11 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [24, 26], "name": "inet::physicallayer::ApskDemodulator::ApskDemodulator()", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [29, 32], "name": "inet::physicallayer::ApskDemodulator::initialize(int)", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [35, 40], "name": "inet::physicallayer::ApskDemodulator::printToStream(std::ostream&, int, int) const"},
+{"lines": [43, 53], "name": "inet::physicallayer::ApskDemodulator::demodulate(inet::physicallayer::IReceptionSymbolModel const*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

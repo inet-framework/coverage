@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [14, 20], "name": "inet::physicallayer::SignalSampleModel::SignalSampleModel(int, double, int, double, std::vector<inet::units::value<double, inet::units::compose<inet::units::compose<inet::units::compose<inet::units::u"},
+{"constructor_or_destructor": true, "lines": [23, 25], "name": "inet::physicallayer::SignalSampleModel::~SignalSampleModel()"},
+{"lines": [28, 36], "name": "inet::physicallayer::SignalSampleModel::printToStream(std::ostream&, int, int) const"},
+{"constructor_or_destructor": true, "instances": 2, "lines": [39, 41], "name": "inet::physicallayer::TransmissionSampleModel::TransmissionSampleModel(int, double, int, double, std::vector<inet::units::value<double, inet::units::compose<inet::units::compose<inet::units::compose<in"},
+{"constructor_or_destructor": true, "instances": 2, "lines": [44, 46], "name": "inet::physicallayer::ReceptionSampleModel::ReceptionSampleModel(int, double, int, double, std::vector<inet::units::value<double, inet::units::compose<inet::units::compose<inet::units::compose<inet::un"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

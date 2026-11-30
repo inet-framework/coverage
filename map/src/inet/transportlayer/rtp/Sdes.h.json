@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [104, 104], "name": "inet::rtp::SdesItem::clean()", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"], "tus": ["src/inet/transportlayer/rtp/Sdes.cc"]}
+],
+"included_by": ["src/inet/transportlayer/rtp/Rtcp.cc", "src/inet/transportlayer/rtp/RtcpPacket.cc", "src/inet/transportlayer/rtp/RtcpPacketSerializer.cc", "src/inet/transportlayer/rtp/RtcpPacket_m.cc", "src/inet/transportlayer/rtp/RtcpProtocolDissector.cc", "src/inet/transportlayer/rtp/RtpParticipantInfo.cc", "src/inet/transportlayer/rtp/RtpReceiverInfo.cc", "src/inet/transportlayer/rtp/RtpSenderInfo.cc", "src/inet/transportlayer/rtp/Sdes.cc"]
+}

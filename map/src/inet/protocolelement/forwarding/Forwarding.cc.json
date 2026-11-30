@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [24, 36], "name": "inet::Forwarding::initialize(int)", "runs": ["3536cde2a9", "6a809d0cf4", "6da5f93da9", "70ac89f617", "9ecb35e621", "ac48930b06", "d69c6fdd9f", "d9d9d65730"]},
+{"lines": [42, 56], "name": "inet::Forwarding::parseRoutes(char const*)", "runs": ["3536cde2a9", "6a809d0cf4", "6da5f93da9", "70ac89f617", "9ecb35e621", "ac48930b06", "d69c6fdd9f", "d9d9d65730"]},
+{"lines": [59, 64], "name": "inet::Forwarding::findNextHop(inet::L3Address const&) const", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "9ecb35e621", "ac48930b06", "d69c6fdd9f", "d9d9d65730"]},
+{"lines": [67, 73], "name": "inet::Forwarding::resolveInterfaceId(int) const", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f", "d9d9d65730"]},
+{"lines": [76, 108], "name": "inet::Forwarding::pushPacket(inet::Packet*, omnetpp::cGate const*)", "runs": ["3536cde2a9", "6a809d0cf4", "6da5f93da9", "70ac89f617", "9ecb35e621", "ac48930b06", "d69c6fdd9f", "d9d9d65730"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

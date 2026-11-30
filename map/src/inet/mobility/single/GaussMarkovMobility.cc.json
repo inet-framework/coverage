@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [17, 18], "name": "inet::GaussMarkovMobility::GaussMarkovMobility()", "runs": ["0b6638a7a3", "2866a0fdba", "2e543da61e", "8d6a9a3e21", "9c66eeccc8", "af17ad969d", "b3b13474df", "b4136950df", "e354df7ad3"]},
+{"lines": [21, 39], "name": "inet::GaussMarkovMobility::initialize(int)", "runs": ["0b6638a7a3", "2866a0fdba", "2e543da61e", "8d6a9a3e21", "9c66eeccc8", "af17ad969d", "b3b13474df", "b4136950df", "e354df7ad3"]},
+{"lines": [42, 58], "name": "inet::GaussMarkovMobility::preventBorderHugging()", "runs": ["0b6638a7a3", "2866a0fdba", "2e543da61e", "8d6a9a3e21", "9c66eeccc8", "af17ad969d", "b3b13474df", "b4136950df", "e354df7ad3"]},
+{"lines": [61, 65], "name": "inet::GaussMarkovMobility::move()", "runs": ["0b6638a7a3", "2866a0fdba", "2e543da61e", "8d6a9a3e21", "9c66eeccc8", "af17ad969d", "b3b13474df", "b4136950df", "e354df7ad3"]},
+{"lines": [68, 84], "name": "inet::GaussMarkovMobility::setTargetPosition()", "runs": ["0b6638a7a3", "2866a0fdba", "2e543da61e", "8d6a9a3e21", "9c66eeccc8", "af17ad969d", "b3b13474df", "b4136950df", "e354df7ad3"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

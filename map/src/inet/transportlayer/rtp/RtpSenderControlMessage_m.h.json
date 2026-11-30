@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [87, 87], "name": "inet::rtp::doParsimPacking(omnetpp::cCommBuffer*, inet::rtp::RtpSenderControlMessageCommands const&)", "tus": ["src/inet/transportlayer/rtp/RtpInterfacePacket_m.cc", "src/inet/transportlayer/rtp/RtpSenderControlMessage_m.cc"]},
+{"lines": [88, 88], "name": "inet::rtp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::rtp::RtpSenderControlMessageCommands&)", "tus": ["src/inet/transportlayer/rtp/RtpInterfacePacket_m.cc", "src/inet/transportlayer/rtp/RtpSenderControlMessage_m.cc"]},
+{"lines": [119, 119], "name": "inet::rtp::RtpSenderControlMessage::dup() const", "tus": ["src/inet/transportlayer/rtp/RtpSenderControlMessage_m.cc"]},
+{"lines": [133, 133], "name": "inet::rtp::doParsimPacking(omnetpp::cCommBuffer*, inet::rtp::RtpSenderControlMessage const&)"},
+{"lines": [134, 134], "name": "inet::rtp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::rtp::RtpSenderControlMessage&)"},
+{"lines": [143, 143], "name": "inet::rtp::RtpSenderControlMessage* omnetpp::fromAnyPtr<inet::rtp::RtpSenderControlMessage>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/rtp/RtpSenderControlMessage_m.cc"]}
+],
+"included_by": ["src/inet/applications/rtpapp/RtpApplication.cc", "src/inet/transportlayer/rtp/Rtcp.cc", "src/inet/transportlayer/rtp/Rtp.cc", "src/inet/transportlayer/rtp/RtpInnerPacket.cc", "src/inet/transportlayer/rtp/RtpInnerPacket_m.cc", "src/inet/transportlayer/rtp/RtpInterfacePacket_m.cc", "src/inet/transportlayer/rtp/RtpPayloadReceiver.cc", "src/inet/transportlayer/rtp/RtpPayloadSender.cc", "src/inet/transportlayer/rtp/RtpProfile.cc", "src/inet/transportlayer/rtp/RtpSenderControlMessage_m.cc", "src/inet/transportlayer/rtp/profiles/avprofile/RtpAvProfilePayload32Sender.cc"]
+}

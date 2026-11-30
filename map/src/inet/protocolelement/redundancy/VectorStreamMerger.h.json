@@ -1,0 +1,8 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [28, 28], "name": "inet::VectorStreamMerger::RecoveryState::RecoveryState(int)", "runs": ["22d95950fc", "351159f45b", "6127399761", "61a56b0a7c", "67e21d2774", "698d87b769", "69e0af0258", "70151e3a94", "8bdb50b606", "93df7296a3", "a8c7776b22", "ac12be89de", "af593ff445", "baa9033ee5", "c528a91aab", "c7cc8845cc", "cef1017413", "ddf47077ab", "e8bc7c501b"], "tus": ["src/inet/protocolelement/redundancy/VectorStreamMerger.cc"]},
+{"lines": [62, 62], "name": "inet::VectorStreamMerger::supportsPacketStreaming(omnetpp::cGate const*) const", "runs": ["22d95950fc", "351159f45b", "6127399761", "61a56b0a7c", "67e21d2774", "698d87b769", "69e0af0258", "70151e3a94", "8bdb50b606", "93df7296a3", "a8c7776b22", "ac12be89de", "baa9033ee5", "c528a91aab", "c7cc8845cc", "cef1017413", "ddf47077ab", "e8bc7c501b"], "tus": ["src/inet/protocolelement/redundancy/VectorStreamMerger.cc"]}
+],
+"included_by": ["src/inet/protocolelement/redundancy/VectorStreamMerger.cc"],
+"test_runs": ["a8c7776b22", "af593ff445", "ddf47077ab"]
+}

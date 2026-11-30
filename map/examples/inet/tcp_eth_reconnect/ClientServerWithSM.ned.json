@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.inet.tcp_eth_reconnect.ClientServerWithSM": ["146a03db25", "17b512149f", "1fc1f7b9b4", "3e7c58dbdd", "584fc31d70", "654920b46d", "7443d1e449", "99d6f0bf80", "a11794ff20", "a27e9567e2", "aed48bb873", "e7aa1aec0e"],
+"inet.examples.inet.tcp_eth_reconnect.ClientServerWithSM.C": ["146a03db25", "17b512149f", "1fc1f7b9b4", "3e7c58dbdd", "584fc31d70", "654920b46d", "7443d1e449", "99d6f0bf80", "a11794ff20", "a27e9567e2", "aed48bb873", "e7aa1aec0e"]
+}
+}

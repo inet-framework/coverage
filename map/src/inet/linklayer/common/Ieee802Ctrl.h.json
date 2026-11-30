@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/applications/ethernet/EtherAppClient.cc", "src/inet/applications/ethernet/EtherAppServer.cc", "src/inet/applications/ethernet/EtherTrafGen.cc", "src/inet/linklayer/ethernet/basic/EthernetCsmaMacPhy.cc", "src/inet/linklayer/ethernet/basic/EthernetEncapsulation.cc", "src/inet/linklayer/xmac/XMac.cc"]
+}

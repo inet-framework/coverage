@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [35, 35], "name": "inet::QuicZeroRttClient::socketConnectionAvailable(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicZeroRttClient.cc"]},
+{"lines": [36, 36], "name": "inet::QuicZeroRttClient::socketDataAvailable(inet::QuicSocket*, inet::QuicDataInfo*)", "tus": ["src/inet/applications/quicapp/QuicZeroRttClient.cc"]},
+{"lines": [39, 39], "name": "inet::QuicZeroRttClient::socketDestroyed(inet::QuicSocket*)", "runs": ["0bd22e0bd7", "20dd759586", "57c5006903", "65b8e9f736", "8861687e5c", "a6ca6dd3d1", "ac469690c1", "d54f5581bd", "d779edaed5", "f07e6a5043"], "tus": ["src/inet/applications/quicapp/QuicZeroRttClient.cc"]},
+{"lines": [41, 41], "name": "inet::QuicZeroRttClient::socketSendQueueFull(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicZeroRttClient.cc"]},
+{"lines": [42, 42], "name": "inet::QuicZeroRttClient::socketSendQueueDrain(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicZeroRttClient.cc"]},
+{"lines": [43, 43], "name": "inet::QuicZeroRttClient::socketMsgRejected(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicZeroRttClient.cc"]}
+],
+"included_by": ["src/inet/applications/quicapp/QuicZeroRttClient.cc"]
+}

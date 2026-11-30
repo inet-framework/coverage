@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [29, 29], "name": "inet::queueing::LabelScheduler::getMaxNumPackets() const", "tus": ["src/inet/queueing/scheduler/LabelScheduler.cc"]},
+{"lines": [32, 32], "name": "inet::queueing::LabelScheduler::getMaxTotalLength() const", "tus": ["src/inet/queueing/scheduler/LabelScheduler.cc"]},
+{"lines": [35, 35], "name": "inet::queueing::LabelScheduler::isEmpty() const", "tus": ["src/inet/queueing/scheduler/LabelScheduler.cc"]}
+],
+"included_by": ["src/inet/queueing/scheduler/LabelScheduler.cc"]
+}

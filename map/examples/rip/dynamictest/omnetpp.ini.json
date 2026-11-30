@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config dynamic1": ["2c5d95e3dc", "9c20354179", "ed312e8ec1"],
+"Config dynamic2": ["415ae1ebc1", "762004e2ac", "a8ba756882"],
+"Config stable": ["00b5a686e4", "35c0ded615", "90f750c94d"],
+"General": ["00b5a686e4", "2c5d95e3dc", "35c0ded615", "415ae1ebc1", "762004e2ac", "90f750c94d", "9c20354179", "a8ba756882", "ed312e8ec1"]
+},
+"data": {
+"read": ["00b5a686e4", "2c5d95e3dc", "35c0ded615", "415ae1ebc1", "762004e2ac", "90f750c94d", "9c20354179", "a8ba756882", "ed312e8ec1"]
+}
+}

@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [74, 74], "name": "inet::SatelliteMobility::getMaxSpeed() const", "tus": ["src/inet/mobility/single/SatelliteMobility.cc"]},
+{"lines": [77, 77], "name": "inet::SatelliteMobility::getGeographicPosition() const", "tus": ["src/inet/mobility/single/SatelliteMobility.cc"]}
+],
+"included_by": ["src/inet/mobility/single/SatelliteMobility.cc"]
+}

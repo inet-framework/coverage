@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [33, 33], "name": "inet::queueing::IPacketBuffer::~IPacketBuffer()", "runs": ["2f946ce691", "33ba09c508", "3c869ccb84", "61719b1f5f", "6d31b55946", "886abcf6f5", "96012fb57c", "d8188e5884"], "tus": ["src/inet/queueing/buffer/PacketBuffer.cc"]}
+],
+"included_by": ["src/inet/queueing/buffer/PacketBuffer.cc", "src/inet/queueing/queue/InProgressQueue.cc", "src/inet/queueing/queue/PacketQueue.cc", "src/inet/visualizer/canvas/common/QueueCanvasVisualizer.cc"],
+"test_runs": ["2f5f8f19dc", "37fae7e1f1", "49a805b0b2", "62146a5b0b", "a8c7776b22"]
+}

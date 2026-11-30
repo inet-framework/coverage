@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [32, 32], "name": "inet::queueing::TokenBasedServer::getNumTokens() const", "runs": ["3904bb2f30", "4d918af69f", "71b7a4dd4c"], "tus": ["src/inet/queueing/server/TokenBasedServer.cc"]},
+{"lines": [34, 34], "name": "inet::queueing::TokenBasedServer::removeTokens(double)", "tus": ["src/inet/queueing/server/TokenBasedServer.cc"]},
+{"lines": [35, 35], "name": "inet::queueing::TokenBasedServer::addTokenProductionRate(double)", "tus": ["src/inet/queueing/server/TokenBasedServer.cc"]},
+{"lines": [36, 36], "name": "inet::queueing::TokenBasedServer::removeTokenProductionRate(double)", "tus": ["src/inet/queueing/server/TokenBasedServer.cc"]}
+],
+"included_by": ["src/inet/queueing/server/TokenBasedServer.cc"]
+}

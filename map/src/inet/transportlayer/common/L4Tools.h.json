@@ -1,0 +1,6 @@
+{
+"functions": [
+{"instances": 2, "lines": [30, 33], "name": "inet::IntrusivePtr<inet::UdpHeader> const inet::removeTransportProtocolHeader<inet::UdpHeader>(inet::Packet*)", "runs": ["cc67eeda3b"], "tus": ["src/inet/networklayer/ipv4/Ipv4NatTable.cc", "src/inet/transportlayer/common/L4Tools.cc"]}
+],
+"included_by": ["src/inet/applications/tunapp/TunLoopbackApp.cc", "src/inet/networklayer/diffserv/MultiFieldClassifier.cc", "src/inet/networklayer/ipv4/Ipv4NatTable.cc", "src/inet/transportlayer/common/L4Tools.cc", "src/inet/transportlayer/sctp/Sctp.cc", "src/inet/transportlayer/sctp/SctpAssociationUtil.cc", "src/inet/transportlayer/sctp/SctpNatHook.cc", "src/inet/transportlayer/sctp/SctpUdpHook.cc", "src/inet/transportlayer/tcp/TcpConnectionUtil.cc", "src/inet/transportlayer/tcp_common/TcpSpoof.cc", "src/inet/transportlayer/tcp_lwip/TcpLwip.cc", "src/inet/transportlayer/udp/Udp.cc"]
+}

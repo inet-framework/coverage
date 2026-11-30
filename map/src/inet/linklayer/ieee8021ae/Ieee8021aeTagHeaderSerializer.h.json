@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [22, 22], "name": "inet::Ieee8021aeTagTpidHeaderSerializer::Ieee8021aeTagTpidHeaderSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ieee8021ae/Ieee8021aeTagHeaderSerializer.cc"]},
+{"constructor_or_destructor": true, "lines": [32, 32], "name": "inet::Ieee8021aeTagEpdHeaderSerializer::Ieee8021aeTagEpdHeaderSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ieee8021ae/Ieee8021aeTagHeaderSerializer.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee8021ae/Ieee8021aeTagHeaderSerializer.cc"]
+}

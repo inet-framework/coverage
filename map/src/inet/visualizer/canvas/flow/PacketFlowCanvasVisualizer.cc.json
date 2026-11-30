@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [31, 33], "name": "inet::visualizer::PacketFlowCanvasVisualizer::isPathStart(omnetpp::cModule*) const"},
+{"lines": [36, 38], "name": "inet::visualizer::PacketFlowCanvasVisualizer::isPathEnd(omnetpp::cModule*) const"},
+{"lines": [41, 58], "name": "inet::visualizer::PacketFlowCanvasVisualizer::isPathElement(omnetpp::cModule*) const"},
+{"lines": [61, 67], "name": "inet::visualizer::PacketFlowCanvasVisualizer::createPathVisualization(char const*, std::vector<int, std::allocator<int>> const&, omnetpp::cPacket*) const"},
+{"lines": [70, 82], "name": "inet::visualizer::PacketFlowCanvasVisualizer::processPathElement(omnetpp::cModule*, char const*, inet::Packet*)"},
+{"lines": [71, 81], "name": "inet::visualizer::PacketFlowCanvasVisualizer::processPathElement(omnetpp::cModule*, char const*, inet::Packet*)::$_0::operator()(inet::units::value<long, inet::units::units::b>, inet::units::value<lon"},
+{"lines": [74, 79], "name": "inet::visualizer::PacketFlowCanvasVisualizer::processPathElement(omnetpp::cModule*, char const*, inet::Packet*)::$_0::operator()(inet::units::value<long, inet::units::units::b>, inet::units::value<lon"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

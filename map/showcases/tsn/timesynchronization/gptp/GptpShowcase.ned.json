@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.showcases.tsn.timesynchronization.gptp.OneMasterClockGptpShowcase": ["5cf67df6eb", "b970a9f1bb", "be2da7ff9a", "eaa2ba60d5"],
+"inet.showcases.tsn.timesynchronization.gptp.TwoMasterClocksRingGptpShowcase": ["2b1e7c48f0", "33fb59f446", "bb32df4c3f", "d3e02fabbf"],
+"inet.showcases.tsn.timesynchronization.gptp.TwoMasterClocksTreeGptpShowcase": ["2a3495705e", "a6ce4768f5", "dc475917c8", "f0fdcf5776"]
+}
+}

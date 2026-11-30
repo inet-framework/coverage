@@ -1,0 +1,20 @@
+{
+"functions": [
+{"lines": [93, 93], "name": "inet::ProbabilisticBroadcastHeader::dup() const", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"], "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc"]},
+{"lines": [98, 98], "name": "inet::ProbabilisticBroadcastHeader::getSrcAddrForUpdate()", "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc"]},
+{"lines": [102, 102], "name": "inet::ProbabilisticBroadcastHeader::getDestAddrForUpdate()", "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc"]},
+{"lines": [118, 118], "name": "inet::ProbabilisticBroadcastHeader::getInitialSrcAddrForUpdate()", "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc"]},
+{"lines": [122, 122], "name": "inet::ProbabilisticBroadcastHeader::getFinalDestAddrForUpdate()", "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc"]},
+{"lines": [130, 130], "name": "inet::ProbabilisticBroadcastHeader::getSourceAddress() const", "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc"]},
+{"lines": [131, 131], "name": "inet::ProbabilisticBroadcastHeader::setSourceAddress(inet::L3Address const&)", "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc"]},
+{"lines": [132, 132], "name": "inet::ProbabilisticBroadcastHeader::getDestinationAddress() const", "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc"]},
+{"lines": [133, 133], "name": "inet::ProbabilisticBroadcastHeader::setDestinationAddress(inet::L3Address const&)", "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc"]},
+{"lines": [134, 134], "name": "inet::ProbabilisticBroadcastHeader::getProtocol() const", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"], "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc"]},
+{"lines": [135, 135], "name": "inet::ProbabilisticBroadcastHeader::setProtocol(inet::Protocol const*)", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"], "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc"]},
+{"lines": [136, 136], "name": "inet::ProbabilisticBroadcastHeader::isFragment() const", "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc"]},
+{"lines": [139, 139], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::ProbabilisticBroadcastHeader const&)"},
+{"lines": [140, 140], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::ProbabilisticBroadcastHeader&)"},
+{"lines": [148, 148], "name": "inet::ProbabilisticBroadcastHeader* omnetpp::fromAnyPtr<inet::ProbabilisticBroadcastHeader>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc"]}
+],
+"included_by": ["src/inet/networklayer/probabilistic/AdaptiveProbabilisticBroadcast.cc", "src/inet/networklayer/probabilistic/ProbabilisticBroadcast.cc", "src/inet/networklayer/probabilistic/ProbabilisticBroadcastHeader_m.cc", "src/inet/networklayer/probabilistic/ProbabilisticProtocolDissector.cc", "src/inet/networklayer/probabilistic/ProbabilisticProtocolPrinter.cc"]
+}

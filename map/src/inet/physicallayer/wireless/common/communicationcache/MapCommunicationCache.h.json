@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [51, 51], "name": "inet::physicallayer::MapCommunicationCache::printToStream(std::ostream&, int, int) const", "tus": ["src/inet/physicallayer/wireless/common/communicationcache/MapCommunicationCache.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/communicationcache/MapCommunicationCache.cc"]
+}

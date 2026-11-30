@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ieee8021as.NetworkDaisyChain": ["327f13341d", "9d5f213e9f", "ad331b8719"],
+"inet.examples.ieee8021as.NetworkDaisyChain.Ethernet100": ["327f13341d", "9d5f213e9f", "ad331b8719"]
+}
+}

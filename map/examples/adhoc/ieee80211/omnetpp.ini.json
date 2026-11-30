@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config Ping1": ["25e563b3da", "26e6d79af8", "7d198f2beb"],
+"Config Ping2": ["7037948596", "9b83a2bcbb"],
+"General": ["25e563b3da", "26e6d79af8", "7037948596", "7d198f2beb", "9b83a2bcbb"]
+},
+"data": {
+"read": ["25e563b3da", "26e6d79af8", "7037948596", "7d198f2beb", "9b83a2bcbb"]
+}
+}

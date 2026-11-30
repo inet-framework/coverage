@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [32, 32], "name": "inet::IndexedImageFigure::~IndexedImageFigure()", "runs": ["d3309ad18c", "e30e70fcba", "fa687ec4e7"], "tus": ["src/inet/common/figures/IndexedImageFigure.cc"]}
+],
+"included_by": ["src/inet/common/figures/IndexedImageFigure.cc", "src/inet/visualizer/canvas/physicallayer/RadioCanvasVisualizer.cc"]
+}

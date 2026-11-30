@@ -1,0 +1,11 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [23, 31], "name": "inet::physicallayer::SuiPathLoss::SuiPathLoss()"},
+{"lines": [34, 73], "name": "inet::physicallayer::SuiPathLoss::initialize(int)"},
+{"lines": [76, 82], "name": "inet::physicallayer::SuiPathLoss::printToStream(std::ostream&, int, int) const"},
+{"lines": [85, 104], "name": "inet::physicallayer::SuiPathLoss::computeDistancePathLoss(inet::units::value<double, inet::units::compose<inet::units::units::m, inet::units::pow<inet::units::units::s, -1, 1>>>, inet::units::value<do"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

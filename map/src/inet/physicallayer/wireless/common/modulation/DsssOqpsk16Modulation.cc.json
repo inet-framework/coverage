@@ -1,0 +1,11 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [18, 23], "name": "inet::physicallayer::DsssOqpsk16Modulation::DsssOqpsk16Modulation()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}},
+{"constructor_or_destructor": true, "lines": [26, 28], "name": "inet::physicallayer::DsssOqpsk16Modulation::~DsssOqpsk16Modulation()"},
+{"lines": [31, 76], "name": "inet::physicallayer::DsssOqpsk16Modulation::calculateBER(double, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::compose<inet::units", "runs": ["0b99832ddb", "150dca022b", "1ba3ec4d8b", "22c86361e1", "2c55e82be0", "34a3f78da0", "35d9a2b384", "369ac2ca18", "3944cf7b78", "39a892b4bf", "45cfffe597", "5175d3701a", "6d4115f39a", "74d87b7e85", "7696581882", "7a6dd08cd0", "7a7cc31314", "7e2db87054", "8210efa3af", "834e2a7817", "8bb585664f", "9159ef67f3", "91f8b05e12", "968b0f13f2", "a7ee120f08", "a9c5d22a1e", "accaf87813", "b9ac03ee1a", "b9bdb05786", "ba3234d19b", "c47fb2b95b", "c57e382721", "ce6e9d7fbe", "d211c421ff", "d466f7e88d", "d8c2a9683a", "e998c15d60", "f18dbf86c9", "f2252bee15", "fba256a326"]},
+{"lines": [79, 81], "name": "inet::physicallayer::DsssOqpsk16Modulation::calculateSER(double, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::compose<inet::units", "runs": ["0b99832ddb", "150dca022b", "1ba3ec4d8b", "22c86361e1", "2c55e82be0", "34a3f78da0", "35d9a2b384", "369ac2ca18", "3944cf7b78", "39a892b4bf", "45cfffe597", "5175d3701a", "6d4115f39a", "74d87b7e85", "7696581882", "7a6dd08cd0", "7a7cc31314", "7e2db87054", "8210efa3af", "834e2a7817", "8bb585664f", "9159ef67f3", "91f8b05e12", "968b0f13f2", "a7ee120f08", "a9c5d22a1e", "accaf87813", "b9ac03ee1a", "b9bdb05786", "ba3234d19b", "c47fb2b95b", "c57e382721", "ce6e9d7fbe", "d211c421ff", "d466f7e88d", "d8c2a9683a", "e998c15d60", "f18dbf86c9", "f2252bee15", "fba256a326"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

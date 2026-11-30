@@ -1,0 +1,18 @@
+{
+"sections": {
+"Config Base1": ["18ef2089a7", "248e8b5e11", "3234777de4", "35c74673cf", "35f0d51999", "366c8c1407", "36ad5d5bce", "377b01e99b", "4824fd8a04", "518a7cf6cb", "53f50728fb", "570621d4c1", "5cc2e3554d", "611da85de1", "7c723a8574", "7d263bcfe6", "9f21f44fb0", "c36c5debf0", "c9292aae28", "e33a929bd4", "f76a7df92b"],
+"Config Base2": ["248e8b5e11", "3234777de4", "35c74673cf", "35f0d51999", "366c8c1407", "36ad5d5bce", "377b01e99b", "4824fd8a04", "518a7cf6cb", "53f50728fb", "5cc2e3554d", "611da85de1", "7c723a8574", "9f21f44fb0", "c36c5debf0", "c9292aae28", "e33a929bd4", "f76a7df92b"],
+"Config Base3": ["35f0d51999", "366c8c1407", "36ad5d5bce", "377b01e99b", "518a7cf6cb", "5cc2e3554d", "611da85de1", "e33a929bd4", "f76a7df92b"],
+"Config Base4": ["35f0d51999", "36ad5d5bce", "377b01e99b", "518a7cf6cb", "5cc2e3554d", "e33a929bd4"],
+"Config Network1": ["18ef2089a7", "570621d4c1", "7d263bcfe6"],
+"Config Network2": ["35c74673cf", "53f50728fb", "9f21f44fb0"],
+"Config Network3": ["4824fd8a04", "c36c5debf0", "c9292aae28"],
+"Config Network4": ["248e8b5e11", "3234777de4", "7c723a8574"],
+"Config Network5": ["366c8c1407", "611da85de1", "f76a7df92b"],
+"Config Network6": ["35f0d51999", "36ad5d5bce", "e33a929bd4"],
+"Config Network7": ["377b01e99b", "518a7cf6cb", "5cc2e3554d"]
+},
+"data": {
+"read": ["18ef2089a7", "248e8b5e11", "3234777de4", "35c74673cf", "35f0d51999", "366c8c1407", "36ad5d5bce", "377b01e99b", "4824fd8a04", "518a7cf6cb", "53f50728fb", "570621d4c1", "5cc2e3554d", "611da85de1", "7c723a8574", "7d263bcfe6", "9f21f44fb0", "c36c5debf0", "c9292aae28", "e33a929bd4", "f76a7df92b"]
+}
+}

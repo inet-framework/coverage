@@ -1,0 +1,16 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [22, 30], "name": "inet::ShortcutMac::~ShortcutMac()", "runs": ["418b4dbc7b", "50e7a8b0e2", "cc087420a7"]},
+{"lines": [35, 44], "name": "inet::ShortcutMac::initialize(int)", "runs": ["418b4dbc7b", "50e7a8b0e2", "cc087420a7"]},
+{"lines": [47, 56], "name": "inet::ShortcutMac::configureNetworkInterface()", "runs": ["418b4dbc7b", "50e7a8b0e2", "cc087420a7"]},
+{"lines": [59, 64], "name": "inet::ShortcutMac::handleMessageWhenUp(omnetpp::cMessage*)", "runs": ["418b4dbc7b", "50e7a8b0e2", "cc087420a7"]},
+{"lines": [67, 82], "name": "inet::ShortcutMac::handleUpperPacket(inet::Packet*)", "runs": ["418b4dbc7b", "50e7a8b0e2", "cc087420a7"]},
+{"lines": [85, 87], "name": "inet::ShortcutMac::handleLowerPacket(inet::Packet*)"},
+{"lines": [90, 93], "name": "inet::ShortcutMac::findPeer(inet::MacAddress)", "runs": ["418b4dbc7b", "50e7a8b0e2", "cc087420a7"]},
+{"lines": [96, 118], "name": "inet::ShortcutMac::sendToPeer(inet::Packet*, inet::ShortcutMac*)", "runs": ["418b4dbc7b", "50e7a8b0e2", "cc087420a7"]},
+{"lines": [121, 132], "name": "inet::ShortcutMac::receiveFromPeer(inet::Packet*)", "runs": ["418b4dbc7b", "50e7a8b0e2", "cc087420a7"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

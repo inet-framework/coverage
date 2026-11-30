@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [55, 55], "name": "omnetpp::toAnyPtr(inet::NetworkInterface const*)", "tus": ["src/inet/visualizer/base/PacketDrop_m.cc"]},
+{"lines": [56, 56], "name": "inet::NetworkInterface* omnetpp::fromAnyPtr<inet::NetworkInterface>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/common/NetworkInterface_m.cc"]}
+],
+"included_by": ["src/inet/networklayer/common/NetworkInterface_m.cc", "src/inet/visualizer/base/PacketDrop_m.cc"]
+}

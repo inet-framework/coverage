@@ -1,0 +1,8 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [13, 24], "name": "inet::LabeledLineFigure::LabeledLineFigure(char const*)"},
+{"lines": [27, 30], "name": "inet::LabeledLineFigure::setStart(omnetpp::cFigure::Point)"},
+{"lines": [33, 36], "name": "inet::LabeledLineFigure::setEnd(omnetpp::cFigure::Point)"},
+{"lines": [39, 48], "name": "inet::LabeledLineFigure::updateLabelPosition()"}
+]
+}

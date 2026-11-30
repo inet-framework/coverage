@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [61, 61], "name": "inet::PcapReader::isOpen()", "tus": ["src/inet/common/packet/recorder/PcapReader.cc", "src/inet/queueing/source/PcapFilePacketProducer.cc"]}
+],
+"included_by": ["src/inet/common/packet/recorder/PcapReader.cc", "src/inet/queueing/source/PcapFilePacketProducer.cc"],
+"test_runs": ["51a3dcd183"]
+}

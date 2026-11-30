@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [68, 68], "name": "inet::quic::ProbeTimerMessage::dup() const", "tus": ["src/inet/transportlayer/quic/dplpmtud/ProbeTimerMessage_m.cc"]},
+{"lines": [76, 76], "name": "inet::quic::doParsimPacking(omnetpp::cCommBuffer*, inet::quic::ProbeTimerMessage const&)"},
+{"lines": [77, 77], "name": "inet::quic::doParsimUnpacking(omnetpp::cCommBuffer*, inet::quic::ProbeTimerMessage&)"},
+{"lines": [86, 86], "name": "inet::quic::ProbeTimerMessage* omnetpp::fromAnyPtr<inet::quic::ProbeTimerMessage>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/quic/dplpmtud/ProbeTimerMessage_m.cc"]}
+],
+"included_by": ["src/inet/transportlayer/quic/dplpmtud/DplpmtudStateSearch.cc", "src/inet/transportlayer/quic/dplpmtud/ProbeTimerMessage_m.cc"]
+}

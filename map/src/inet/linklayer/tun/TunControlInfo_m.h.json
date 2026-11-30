@@ -1,0 +1,29 @@
+{
+"functions": [
+{"lines": [65, 65], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TunCommandCode const&)"},
+{"lines": [66, 66], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TunCommandCode&)"},
+{"lines": [83, 83], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TunSocketIndication const&)"},
+{"lines": [84, 84], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TunSocketIndication&)"},
+{"lines": [109, 109], "name": "inet::TunControlInfo::dup() const", "tus": ["src/inet/linklayer/tun/TunControlInfo_m.cc"]},
+{"lines": [114, 114], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TunControlInfo const&)"},
+{"lines": [115, 115], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TunControlInfo&)"},
+{"lines": [140, 140], "name": "inet::TunOpenCommand::dup() const", "tus": ["src/inet/linklayer/tun/TunControlInfo_m.cc"]},
+{"lines": [145, 145], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TunOpenCommand const&)"},
+{"lines": [146, 146], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TunOpenCommand&)"},
+{"lines": [171, 171], "name": "inet::TunCloseCommand::dup() const", "tus": ["src/inet/linklayer/tun/TunControlInfo_m.cc"]},
+{"lines": [176, 176], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TunCloseCommand const&)"},
+{"lines": [177, 177], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TunCloseCommand&)"},
+{"lines": [202, 202], "name": "inet::TunDestroyCommand::dup() const", "tus": ["src/inet/linklayer/tun/TunControlInfo_m.cc"]},
+{"lines": [207, 207], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TunDestroyCommand const&)"},
+{"lines": [208, 208], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TunDestroyCommand&)"},
+{"lines": [233, 233], "name": "inet::TunSocketClosedIndication::dup() const", "tus": ["src/inet/linklayer/tun/TunControlInfo_m.cc"]},
+{"lines": [238, 238], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TunSocketClosedIndication const&)"},
+{"lines": [239, 239], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TunSocketClosedIndication&)"},
+{"lines": [247, 247], "name": "inet::TunControlInfo* omnetpp::fromAnyPtr<inet::TunControlInfo>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/tun/TunControlInfo_m.cc"]},
+{"lines": [248, 248], "name": "inet::TunOpenCommand* omnetpp::fromAnyPtr<inet::TunOpenCommand>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/tun/TunControlInfo_m.cc"]},
+{"lines": [249, 249], "name": "inet::TunCloseCommand* omnetpp::fromAnyPtr<inet::TunCloseCommand>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/tun/TunControlInfo_m.cc"]},
+{"lines": [250, 250], "name": "inet::TunDestroyCommand* omnetpp::fromAnyPtr<inet::TunDestroyCommand>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/tun/TunControlInfo_m.cc"]},
+{"lines": [251, 251], "name": "inet::TunSocketClosedIndication* omnetpp::fromAnyPtr<inet::TunSocketClosedIndication>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/tun/TunControlInfo_m.cc"]}
+],
+"included_by": ["src/inet/applications/tunapp/TunnelApp.cc", "src/inet/linklayer/tun/Tun.cc", "src/inet/linklayer/tun/TunControlInfo_m.cc", "src/inet/linklayer/tun/TunSocket.cc"]
+}

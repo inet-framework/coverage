@@ -1,0 +1,25 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [37, 38], "name": "inet::Pmipv6::~Pmipv6()", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [41, 76], "name": "inet::Pmipv6::initialize(int)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [79, 97], "name": "inet::Pmipv6::handleMessageWhenUp(omnetpp::cMessage*)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [100, 124], "name": "inet::Pmipv6::processMobilityMessage(inet::Packet*)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [131, 138], "name": "inet::Pmipv6::sendMobilityMessage(inet::Packet*, inet::Ipv6Address const&, inet::Ipv6Address const&)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [141, 159], "name": "inet::Pmipv6::getEgressAddressFor(inet::Ipv6Address const&)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [162, 172], "name": "inet::Pmipv6::getOrCreateTunnel(inet::Ipv6Address const&, inet::Ipv6Address const&, std::map<inet::Ipv6Address, int, std::less<inet::Ipv6Address>, std::allocator<std::pair<inet::Ipv6Address const, int", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [179, 252], "name": "inet::Pmipv6::processProxyBindingUpdate(inet::Packet*, inet::BindingUpdate const*)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [259, 277], "name": "inet::Pmipv6::parseMobileNodeProfiles()", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [280, 290], "name": "inet::Pmipv6::findProfileForInterface(inet::NetworkInterface*) const", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [293, 306], "name": "inet::Pmipv6::receiveSignal(omnetpp::cComponent*, int, omnetpp::cObject*, omnetpp::cObject*)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [309, 327], "name": "inet::Pmipv6::handleMobileNodeAttached(inet::NetworkInterface*)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [330, 355], "name": "inet::Pmipv6::handleMobileNodeDetached(inet::NetworkInterface*)"},
+{"lines": [358, 383], "name": "inet::Pmipv6::sendProxyBindingUpdate(inet::Pmipv6::MagBinding&, omnetpp::SimTime)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [386, 400], "name": "inet::Pmipv6::ensureMagTunnel()", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [403, 469], "name": "inet::Pmipv6::processProxyBindingAcknowledgement(inet::Packet*, inet::BindingAcknowledgement const*)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [476, 477], "name": "inet::Pmipv6::handleStopOperation(inet::LifecycleOperation*)"},
+{"lines": [480, 481], "name": "inet::Pmipv6::handleCrashOperation(inet::LifecycleOperation*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

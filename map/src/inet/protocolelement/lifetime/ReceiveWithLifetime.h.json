@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [34, 34], "name": "inet::ReceiveWithLifetime::supportsPacketPulling(omnetpp::cGate const*) const", "runs": ["ba1135d4da", "eebddf4c25"], "tus": ["src/inet/protocolelement/lifetime/ReceiveWithLifetime.cc"]}
+],
+"included_by": ["src/inet/protocolelement/lifetime/ReceiveWithLifetime.cc"]
+}

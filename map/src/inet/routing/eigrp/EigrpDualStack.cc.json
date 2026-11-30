@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [23, 25], "name": "inet::getNetmaskLength(inet::Ipv4Address const&)", "runs": ["4d0fa1aaf3", "59eaf9c974", "61ba9adbc9", "8714700856", "ad3ac9d23c", "f3b9855e6b"]},
+{"lines": [31, 41], "name": "inet::getNetmaskLength(inet::Ipv6Address const&)", "runs": ["1263c0f40e", "45d9b2c6ac", "51085f14e2", "51c46eddc5", "6191574dff", "64601f4bb1", "67246a52f0", "728b2c7cfe", "77b8e3ce04", "7a2317d5e2", "87f8821ab2", "8c0f76ebc0", "8ff04bbf2d", "9538e5a91c", "96d228e647", "9d5bb5886d", "a303930d87", "b5905a8ed1", "c81d3f8863", "c9ed9bd103", "d6649e3386", "daa04d9acc", "ee53d86971", "ee8c2bcbe9", "f0b1512099", "f4febf905f", "f6d00d74f3"]},
+{"lines": [44, 47], "name": "inet::maskedAddrAreEqual(inet::Ipv4Address const&, inet::Ipv4Address const&, inet::Ipv4Address const&)", "runs": ["4d0fa1aaf3", "59eaf9c974", "61ba9adbc9", "8714700856", "ad3ac9d23c", "f3b9855e6b"]},
+{"lines": [50, 62], "name": "inet::maskedAddrAreEqual(inet::Ipv6Address const&, inet::Ipv6Address const&, inet::Ipv6Address const&)"},
+{"lines": [65, 70], "name": "inet::getPrefix(inet::Ipv6Address const&, inet::Ipv6Address const&)"},
+{"lines": [73, 88], "name": "inet::makeNetmask(int)", "runs": ["1263c0f40e", "45d9b2c6ac", "51085f14e2", "51c46eddc5", "6191574dff", "64601f4bb1", "67246a52f0", "728b2c7cfe", "77b8e3ce04", "7a2317d5e2", "87f8821ab2", "8c0f76ebc0", "8ff04bbf2d", "9538e5a91c", "96d228e647", "9d5bb5886d", "a303930d87", "b5905a8ed1", "c81d3f8863", "c9ed9bd103", "d6649e3386", "daa04d9acc", "ee53d86971", "ee8c2bcbe9", "f0b1512099", "f4febf905f", "f6d00d74f3"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

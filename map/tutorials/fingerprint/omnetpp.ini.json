@@ -1,0 +1,12 @@
+{
+"sections": {
+"Config Ethernet": ["491c0bbc02", "52fc55cf91", "6cb040cf72", "745869f536", "ac29c38fa5", "d8425c26bf"],
+"Config EthernetShortPacket": ["52fc55cf91", "745869f536", "d8425c26bf"],
+"Config Wifi": ["085786ca44", "096681c49b", "33c1319bd3", "3c51b98564", "9b894cb499", "bda3092b64"],
+"Config WifiShortPacket": ["096681c49b", "33c1319bd3", "3c51b98564"],
+"General": ["085786ca44", "096681c49b", "33c1319bd3", "3c51b98564", "491c0bbc02", "52fc55cf91", "6cb040cf72", "745869f536", "9b894cb499", "ac29c38fa5", "bda3092b64", "d8425c26bf"]
+},
+"data": {
+"read": ["085786ca44", "096681c49b", "33c1319bd3", "3c51b98564", "491c0bbc02", "52fc55cf91", "6cb040cf72", "745869f536", "9b894cb499", "ac29c38fa5", "bda3092b64", "d8425c26bf"]
+}
+}

@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [34, 34], "name": "inet::sctp::SctpNatHook::datagramPostRoutingHook(inet::Packet*)", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc"]},
+{"lines": [35, 35], "name": "inet::sctp::SctpNatHook::datagramLocalInHook(inet::Packet*)", "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc"]},
+{"lines": [36, 36], "name": "inet::sctp::SctpNatHook::datagramLocalOutHook(inet::Packet*)", "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc"]}
+],
+"included_by": ["src/inet/transportlayer/sctp/SctpNatHook.cc"]
+}

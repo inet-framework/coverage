@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [25, 25], "name": "inet::Icmpv6HeaderSerializer::Icmpv6HeaderSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/networklayer/icmpv6/Icmpv6HeaderSerializer.cc"]}
+],
+"included_by": ["src/inet/networklayer/icmpv6/Icmpv6HeaderSerializer.cc"]
+}

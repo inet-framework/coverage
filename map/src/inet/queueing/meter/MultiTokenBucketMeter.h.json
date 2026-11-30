@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [30, 30], "name": "inet::queueing::MultiTokenBucketMeter::getTokenBucketName[abi:cxx11](int)", "runs": ["afa13f1009"], "tus": ["src/inet/queueing/meter/MultiTokenBucketMeter.cc"]}
+],
+"included_by": ["src/inet/queueing/meter/MultiTokenBucketMeter.cc"]
+}

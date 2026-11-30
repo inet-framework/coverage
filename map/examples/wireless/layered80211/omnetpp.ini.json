@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config LayeredCompliant80211Ping": ["6af946abb9", "8420ce5ad8", "f41f48ec85"],
+"Config LayeredNonCompliant80211Ping": ["4a2223e9c0", "d369a1cd06", "d516b225de"],
+"General": ["4a2223e9c0", "6af946abb9", "8420ce5ad8", "d369a1cd06", "d516b225de", "f41f48ec85"]
+},
+"data": {
+"read": ["4a2223e9c0", "6af946abb9", "8420ce5ad8", "d369a1cd06", "d516b225de", "f41f48ec85"]
+}
+}

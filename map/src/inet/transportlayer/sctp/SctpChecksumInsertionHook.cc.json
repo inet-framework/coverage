@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [26, 45], "name": "inet::sctp::SctpChecksumInsertion::datagramPostRoutingHook(inet::Packet*)", "runs": ["000f56d8b6", "1700bd8505", "1eabea02a7", "1f0bd36277", "3184a546c8", "428b10b724", "42f06d3e39", "520cd075ff", "68436f7b59", "74c75646dd", "7b1f4c1a9c", "8cb97f906a", "993736a3ce", "a82a669c25", "aa77ee9421", "b4a49f162e", "de6a1b4d92", "e41a37b34f", "e88c88becc", "e8d4132b27", "ebd2253bc8", "efadb9651f", "f7751fd300"]},
+{"lines": [48, 78], "name": "inet::sctp::SctpChecksumInsertion::insertChecksum(inet::Protocol const*, inet::L3Address const&, inet::L3Address const&, inet::IntrusivePtr<inet::sctp::SctpHeader> const&, inet::Packet*)", "runs": ["000f56d8b6", "1700bd8505", "1eabea02a7", "1f0bd36277", "3184a546c8", "42f06d3e39", "520cd075ff", "74c75646dd", "7b1f4c1a9c", "993736a3ce", "a82a669c25", "aa77ee9421", "b4a49f162e", "e41a37b34f", "e88c88becc", "e8d4132b27", "ebd2253bc8"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

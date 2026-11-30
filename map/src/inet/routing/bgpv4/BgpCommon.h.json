@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/routing/bgpv4/Bgp.cc", "src/inet/routing/bgpv4/BgpConfigReader.cc", "src/inet/routing/bgpv4/BgpFsm.cc", "src/inet/routing/bgpv4/BgpRouter.cc", "src/inet/routing/bgpv4/BgpSession.cc"]
+}

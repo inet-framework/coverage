@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [35, 38], "name": "inet::physicallayer::Ieee80211OfdmModulator::Ieee80211OfdmModulator(inet::physicallayer::Ieee80211OfdmModulation const*, unsigned int)", "runs": ["28ca26c824", "3a313259cc", "4a2223e9c0", "4d93ad0a10", "5eb09dfa04", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d371921d1e", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"lines": [41, 46], "name": "inet::physicallayer::Ieee80211OfdmModulator::printToStream(std::ostream&, int, int) const"},
+{"lines": [49, 66], "name": "inet::physicallayer::Ieee80211OfdmModulator::getSubcarrierIndex(int) const", "runs": ["28ca26c824", "3a313259cc", "4a2223e9c0", "4d93ad0a10", "5eb09dfa04", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d371921d1e", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"lines": [69, 74], "name": "inet::physicallayer::Ieee80211OfdmModulator::insertPilotSubcarriers(inet::physicallayer::Ieee80211OfdmSymbol*, int) const", "runs": ["28ca26c824", "3a313259cc", "4a2223e9c0", "4d93ad0a10", "5eb09dfa04", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d371921d1e", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"lines": [77, 110], "name": "inet::physicallayer::Ieee80211OfdmModulator::modulate(inet::physicallayer::ITransmissionBitModel const*) const", "runs": ["28ca26c824", "3a313259cc", "4a2223e9c0", "4d93ad0a10", "5eb09dfa04", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d371921d1e", "d516b225de", "d5f66b78a6", "f41f48ec85"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

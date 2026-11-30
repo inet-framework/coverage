@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [18, 26], "name": "inet::queueing::FullPacketSink::initialize(int)", "runs": ["76f9841402", "7f4fb0ccad", "9c8f5aea89"]},
+{"lines": [29, 31], "name": "inet::queueing::FullPacketSink::handleCanPullPacketChanged(omnetpp::cGate const*)", "runs": ["7f4fb0ccad"]},
+{"lines": [34, 36], "name": "inet::queueing::FullPacketSink::handlePullPacketProcessed(inet::Packet*, omnetpp::cGate const*, bool)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

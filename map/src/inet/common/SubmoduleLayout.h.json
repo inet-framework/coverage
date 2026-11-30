@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/common/OmittedModule.cc", "src/inet/common/SubmoduleLayout.cc", "src/inet/networklayer/common/NetworkInterface.cc", "src/inet/networks/base/NetworkBase.cc", "src/inet/node/base/NodeBase.cc"]
+}

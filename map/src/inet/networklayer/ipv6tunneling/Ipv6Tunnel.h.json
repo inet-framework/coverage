@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [41, 41], "name": "inet::Ipv6Tunnel::numInitStages() const", "runs": ["0697f72682", "0c393cd944", "28e42761cd", "336c7eaca9", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "73f77f1fde", "75ef8573c3", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "8ef6f32c8d", "919307054a", "97d0280f2a", "998d5dfee5", "9d84207d02", "a18f784d74", "a19e7c80e4", "b209cfcabc", "b36d7bea00", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b", "f3591f3e97"], "tus": ["src/inet/networklayer/ipv6tunneling/Ipv6Tunnel.cc"]},
+{"lines": [47, 47], "name": "inet::Ipv6Tunnel::isUpperMessage(omnetpp::cMessage*) const", "runs": ["0697f72682", "0c393cd944", "28e42761cd", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "73f77f1fde", "75ef8573c3", "7f5fcfc9cb", "8ef6f32c8d", "919307054a", "97d0280f2a", "998d5dfee5", "9d84207d02", "a18f784d74", "b209cfcabc", "b36d7bea00", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b"], "tus": ["src/inet/networklayer/ipv6tunneling/Ipv6Tunnel.cc"]},
+{"lines": [48, 48], "name": "inet::Ipv6Tunnel::isLowerMessage(omnetpp::cMessage*) const", "tus": ["src/inet/networklayer/ipv6tunneling/Ipv6Tunnel.cc"]},
+{"lines": [51, 51], "name": "inet::Ipv6Tunnel::isInitializeStage(int) const", "runs": ["0697f72682", "0c393cd944", "28e42761cd", "336c7eaca9", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "73f77f1fde", "75ef8573c3", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "8ef6f32c8d", "919307054a", "97d0280f2a", "998d5dfee5", "9d84207d02", "a18f784d74", "a19e7c80e4", "b209cfcabc", "b36d7bea00", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b", "f3591f3e97"], "tus": ["src/inet/networklayer/ipv6tunneling/Ipv6Tunnel.cc"]},
+{"lines": [52, 52], "name": "inet::Ipv6Tunnel::isModuleStartStage(int) const", "tus": ["src/inet/networklayer/ipv6tunneling/Ipv6Tunnel.cc"]},
+{"lines": [53, 53], "name": "inet::Ipv6Tunnel::isModuleStopStage(int) const", "tus": ["src/inet/networklayer/ipv6tunneling/Ipv6Tunnel.cc"]},
+{"lines": [54, 54], "name": "inet::Ipv6Tunnel::handleStartOperation(inet::LifecycleOperation*)", "runs": ["0697f72682", "0c393cd944", "28e42761cd", "336c7eaca9", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "73f77f1fde", "75ef8573c3", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "8ef6f32c8d", "919307054a", "97d0280f2a", "998d5dfee5", "9d84207d02", "a18f784d74", "a19e7c80e4", "b209cfcabc", "b36d7bea00", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b", "f3591f3e97"], "tus": ["src/inet/networklayer/ipv6tunneling/Ipv6Tunnel.cc"]},
+{"lines": [55, 55], "name": "inet::Ipv6Tunnel::handleStopOperation(inet::LifecycleOperation*)", "tus": ["src/inet/networklayer/ipv6tunneling/Ipv6Tunnel.cc"]},
+{"lines": [56, 56], "name": "inet::Ipv6Tunnel::handleCrashOperation(inet::LifecycleOperation*)", "tus": ["src/inet/networklayer/ipv6tunneling/Ipv6Tunnel.cc"]}
+],
+"included_by": ["src/inet/networklayer/ipv6tunneling/Ipv6Tunnel.cc"]
+}

@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config IndependentWlans": ["0538a6056c", "38013717d6", "87df786bb9"],
+"Config RoutedWlans": ["0ffe1d56b3", "23568330dd", "24d536b1e0"],
+"Config SwitchedWlans": ["1b21aa1670", "66ccbeed03", "a1d6a9f631"],
+"General": ["0538a6056c", "0ffe1d56b3", "1b21aa1670", "23568330dd", "24d536b1e0", "38013717d6", "66ccbeed03", "87df786bb9", "a1d6a9f631"]
+},
+"data": {
+"read": ["0538a6056c", "0ffe1d56b3", "1b21aa1670", "23568330dd", "24d536b1e0", "38013717d6", "66ccbeed03", "87df786bb9", "a1d6a9f631"]
+}
+}

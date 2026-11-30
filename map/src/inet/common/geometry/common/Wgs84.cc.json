@@ -1,0 +1,18 @@
+{
+"functions": [
+{"lines": [17, 28], "name": "inet::wgs84::geodeticToEcef(inet::GeoCoord const&)", "runs": ["5ae8ca2b38", "6153bb220b", "6f0ac980bf", "73307f2810", "8b48b06629", "fa3105b132"]},
+{"lines": [31, 53], "name": "inet::wgs84::ecefToGeodetic(inet::Coord const&)", "runs": ["5ae8ca2b38", "6153bb220b", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [56, 63], "name": "inet::wgs84::julianDateFromUtc(int, int, int, int, int, double)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [66, 78], "name": "inet::wgs84::gmst(double)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [81, 88], "name": "inet::wgs84::eciTemeToEcef(inet::Coord const&, double)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [91, 95], "name": "inet::wgs84::eciTemeToEcefRotation(double)"},
+{"lines": [98, 108], "name": "inet::wgs84::enuVectorToEcef(inet::GeoCoord const&, inet::Coord const&)", "runs": ["6153bb220b"]},
+{"lines": [111, 123], "name": "inet::wgs84::enuToEcefRotation(inet::GeoCoord const&)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [126, 143], "name": "inet::wgs84::computeLookAngles(inet::GeoCoord const&, inet::Coord const&)"},
+{"lines": [146, 156], "name": "inet::wgs84::greatCircleDistance(inet::GeoCoord const&, inet::GeoCoord const&)", "runs": ["d970a07631", "fa3105b132"]},
+{"lines": [159, 194], "name": "inet::wgs84::interpolateGreatCircle(inet::GeoCoord const&, inet::GeoCoord const&, double)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629", "d970a07631", "fa3105b132"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

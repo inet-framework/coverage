@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [44, 44], "name": "inet::QuicOrderedReceiver::socketSendQueueFull(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicOrderedReceiver.cc"]},
+{"lines": [45, 45], "name": "inet::QuicOrderedReceiver::socketSendQueueDrain(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicOrderedReceiver.cc"]},
+{"lines": [46, 46], "name": "inet::QuicOrderedReceiver::socketMsgRejected(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicOrderedReceiver.cc"]}
+],
+"included_by": ["src/inet/applications/quicapp/QuicOrderedReceiver.cc"],
+"test_runs": ["a655451fdd"]
+}

@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [34, 34], "name": "inet::ExtEthernetTapDevice::numInitStages() const", "tus": ["src/inet/emulation/linklayer/ethernet/ExtEthernetTapDevice.cc"]}
+],
+"included_by": ["src/inet/emulation/linklayer/ethernet/ExtEthernetTapDevice.cc"]
+}

@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [18, 31], "name": "inet::queueing::PacketCloner::initialize(int)", "runs": ["0d280e466a", "12fa49e3a1", "1ce175681b", "7c147aeb19", "d08b123203", "f81477dd28"]},
+{"lines": [34, 37], "name": "inet::queueing::PacketCloner::handleMessage(omnetpp::cMessage*)"},
+{"lines": [40, 49], "name": "inet::queueing::PacketCloner::pushPacket(inet::Packet*, omnetpp::cGate const*)", "runs": ["0d280e466a", "12fa49e3a1", "1ce175681b", "7c147aeb19", "d08b123203", "f81477dd28"]},
+{"lines": [52, 56], "name": "inet::queueing::PacketCloner::handleCanPushPacketChanged(omnetpp::cGate const*)", "runs": ["0d280e466a", "12fa49e3a1", "1ce175681b", "7c147aeb19", "d08b123203", "f81477dd28"]},
+{"lines": [59, 62], "name": "inet::queueing::PacketCloner::handlePushPacketProcessed(inet::Packet*, omnetpp::cGate const*, bool)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/routing/ospfv3/Ospfv3Checksum.cc", "src/inet/routing/ospfv3/interface/Ospfv3Interface.cc", "src/inet/routing/ospfv3/process/Ospfv3Area.cc", "src/inet/routing/ospfv3/process/Ospfv3Process.cc"]
+}

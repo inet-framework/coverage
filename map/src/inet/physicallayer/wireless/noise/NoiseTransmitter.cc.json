@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [31, 39], "name": "inet::physicallayer::NoiseTransmitter::initialize(int)", "runs": ["155085613c", "295350b8a7", "a987be8a46", "fe5de23a6b"]},
+{"lines": [42, 45], "name": "inet::physicallayer::NoiseTransmitter::printToStream(std::ostream&, int, int) const"},
+{"lines": [48, 61], "name": "inet::physicallayer::NoiseTransmitter::createTransmission(inet::physicallayer::IRadio const*, inet::Packet const*, omnetpp::SimTime) const", "runs": ["155085613c", "295350b8a7", "fe5de23a6b"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,35 @@
+{
+"functions": [
+{"lines": [54, 64], "name": "inet::pareto(omnetpp::cComponent*, omnetpp::cValue*, int)"},
+{"constructor_or_destructor": true, "lines": [70, 74], "name": "inet::NetPerfMeter::NetPerfMeter()", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"constructor_or_destructor": true, "lines": [78, 111], "name": "inet::NetPerfMeter::~NetPerfMeter()", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [117, 126], "name": "inet::NetPerfMeter::parseExpressionVector(std::vector<omnetpp::cDynamicExpression, std::allocator<omnetpp::cDynamicExpression>>&, char const*, char const*)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [130, 263], "name": "inet::NetPerfMeter::initialize(int)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [267, 287], "name": "inet::NetPerfMeter::finish()", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [291, 371], "name": "inet::NetPerfMeter::handleTimer(omnetpp::cMessage*)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [375, 535], "name": "inet::NetPerfMeter::handleMessage(omnetpp::cMessage*)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [539, 575], "name": "inet::NetPerfMeter::establishConnection()", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [580, 649], "name": "inet::NetPerfMeter::successfullyEstablishedConnection(omnetpp::cMessage*, unsigned int)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [653, 670], "name": "inet::NetPerfMeter::startSending()", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [674, 690], "name": "inet::NetPerfMeter::stopSending()"},
+{"lines": [694, 730], "name": "inet::NetPerfMeter::createAndBindSocket()", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [734, 783], "name": "inet::NetPerfMeter::teardownConnection(bool)", "runs": ["000f56d8b6", "68436f7b59", "8cb97f906a"]},
+{"lines": [787, 797], "name": "inet::NetPerfMeter::resetStatistics()", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [801, 884], "name": "inet::NetPerfMeter::writeStatistics()", "runs": ["000f56d8b6", "68436f7b59", "8cb97f906a"]},
+{"lines": [889, 988], "name": "inet::NetPerfMeter::transmitFrame(unsigned int, unsigned int)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [992, 1004], "name": "inet::NetPerfMeter::getFrameRate(unsigned int)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [1008, 1018], "name": "inet::NetPerfMeter::getFrameSize(unsigned int)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [1023, 1078], "name": "inet::NetPerfMeter::sendDataOfSaturatedStreams(unsigned long long, inet::IntrusivePtr<inet::SctpSendQueueAbatedReq const> const&)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [1083, 1126], "name": "inet::NetPerfMeter::sendDataOfNonSaturatedStreams(unsigned long long, unsigned int)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [1130, 1160], "name": "inet::NetPerfMeter::sendDataOfTraceFile(unsigned long long)", "runs": ["000f56d8b6", "1700bd8505", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "de6a1b4d92", "efadb9651f", "f7751fd300"]},
+{"lines": [1164, 1181], "name": "inet::NetPerfMeter::receiveMessage(omnetpp::cMessage*)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [1185, 1203], "name": "inet::NetPerfMeter::sendSCTPQueueRequest(unsigned int)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "74c75646dd", "a82a669c25", "e41a37b34f"]},
+{"lines": [1207, 1226], "name": "inet::NetPerfMeter::sendTCPQueueRequest(unsigned int)", "runs": ["428b10b724", "8cb97f906a", "de6a1b4d92"]},
+{"lines": [1230, 1237], "name": "inet::NetPerfMeter::format(char const*, ...)", "runs": ["000f56d8b6", "68436f7b59", "8cb97f906a"]},
+{"lines": [1240, 1245], "name": "inet::NetPerfMeter::getTotalSentBytes() const", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]},
+{"lines": [1248, 1253], "name": "inet::NetPerfMeter::getTotalReceivedBytes() const", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

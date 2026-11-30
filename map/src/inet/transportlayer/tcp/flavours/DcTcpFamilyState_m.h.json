@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [71, 71], "name": "inet::tcp::doParsimPacking(omnetpp::cCommBuffer*, inet::tcp::DcTcpFamilyStateVariables const&)"},
+{"lines": [72, 72], "name": "inet::tcp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::tcp::DcTcpFamilyStateVariables&)"}
+],
+"included_by": ["src/inet/transportlayer/tcp/flavours/DcTcp.cc", "src/inet/transportlayer/tcp/flavours/DcTcpFamilyState_m.cc"]
+}

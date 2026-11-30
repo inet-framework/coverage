@@ -1,0 +1,12 @@
+{
+"sections": {
+"Config CompletelyOverlappingFrequencyBands": ["37581390c3", "383418ae85", "875ace2cb8"],
+"Config IndependentFrequencyBandsOneRadioMediumModule": ["2c08241368", "6231ed350c", "b2fb88f3fa"],
+"Config IndependentFrequencyBandsTwoRadioMediumModules": ["b7e66a6677", "f45a21a1ce", "fb41889993"],
+"Config PartiallyOverlappingFrequencyBands": ["37965ae570", "5421d8b6cf", "67c7a6df66"],
+"General": ["2c08241368", "37581390c3", "37965ae570", "383418ae85", "5421d8b6cf", "6231ed350c", "67c7a6df66", "875ace2cb8", "b2fb88f3fa", "b7e66a6677", "f45a21a1ce", "fb41889993"]
+},
+"data": {
+"read": ["2c08241368", "37581390c3", "37965ae570", "383418ae85", "5421d8b6cf", "6231ed350c", "67c7a6df66", "875ace2cb8", "b2fb88f3fa", "b7e66a6677", "f45a21a1ce", "fb41889993"]
+}
+}

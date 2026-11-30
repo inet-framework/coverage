@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [23, 38], "name": "inet::VehicleMobility::initialize(int)", "runs": ["8442a4b724", "a61b277227", "cad5c4af93"]},
+{"lines": [41, 51], "name": "inet::VehicleMobility::setInitialPosition()", "runs": ["8442a4b724", "a61b277227", "cad5c4af93"]},
+{"lines": [54, 84], "name": "inet::VehicleMobility::readWaypointsFromFile(char const*)", "runs": ["8442a4b724", "a61b277227", "cad5c4af93"]},
+{"lines": [87, 111], "name": "inet::VehicleMobility::move()", "runs": ["8442a4b724", "a61b277227", "cad5c4af93"]},
+{"lines": [114, 146], "name": "inet::VehicleMobility::orient()", "runs": ["8442a4b724", "a61b277227", "cad5c4af93"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

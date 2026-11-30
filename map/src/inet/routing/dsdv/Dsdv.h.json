@@ -1,0 +1,15 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [49, 49], "name": "inet::Dsdv::ForwardEntry::ForwardEntry()", "tus": ["src/inet/routing/dsdv/Dsdv.cc"]},
+{"lines": [76, 76], "name": "inet::Dsdv::numInitStages() const", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"], "tus": ["src/inet/routing/dsdv/Dsdv.cc"]},
+{"lines": [86, 86], "name": "inet::Dsdv::handleStartOperation(inet::LifecycleOperation*)", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"], "tus": ["src/inet/routing/dsdv/Dsdv.cc"]},
+{"lines": [87, 87], "name": "inet::Dsdv::handleStopOperation(inet::LifecycleOperation*)", "runs": ["096ebef1f4", "9ce39d35d7"], "tus": ["src/inet/routing/dsdv/Dsdv.cc"]},
+{"lines": [88, 88], "name": "inet::Dsdv::handleCrashOperation(inet::LifecycleOperation*)", "tus": ["src/inet/routing/dsdv/Dsdv.cc"]},
+{"lines": [104, 104], "name": "inet::DsdvIpv4Route::isExpired() const", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"], "tus": ["src/inet/routing/dsdv/Dsdv.cc"]},
+{"lines": [106, 106], "name": "inet::DsdvIpv4Route::getExpiryTime() const", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"], "tus": ["src/inet/routing/dsdv/Dsdv.cc"]},
+{"lines": [107, 107], "name": "inet::DsdvIpv4Route::setExpiryTime(omnetpp::SimTime)", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"], "tus": ["src/inet/routing/dsdv/Dsdv.cc"]},
+{"lines": [108, 108], "name": "inet::DsdvIpv4Route::setSequencenumber(int)", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"], "tus": ["src/inet/routing/dsdv/Dsdv.cc"]},
+{"lines": [109, 109], "name": "inet::DsdvIpv4Route::getSequencenumber() const", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"], "tus": ["src/inet/routing/dsdv/Dsdv.cc"]}
+],
+"included_by": ["src/inet/routing/dsdv/Dsdv.cc"]
+}

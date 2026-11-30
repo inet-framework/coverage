@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [25, 25], "name": "inet::physicallayer::CosineAntenna::AntennaGain::getMinGain() const", "runs": ["261169f3c6", "57a0321951", "b53e8b2e37", "f9ec8dbfbd"], "tus": ["src/inet/physicallayer/wireless/common/antenna/CosineAntenna.cc"]},
+{"lines": [26, 26], "name": "inet::physicallayer::CosineAntenna::AntennaGain::getMaxGain() const", "runs": ["261169f3c6", "57a0321951", "b53e8b2e37", "f9ec8dbfbd"], "tus": ["src/inet/physicallayer/wireless/common/antenna/CosineAntenna.cc"]},
+{"lines": [27, 27], "name": "inet::physicallayer::CosineAntenna::AntennaGain::getBeamWidth() const", "tus": ["src/inet/physicallayer/wireless/common/antenna/CosineAntenna.cc"]},
+{"lines": [41, 41], "name": "inet::physicallayer::CosineAntenna::getGain() const", "runs": ["261169f3c6", "57a0321951", "b53e8b2e37", "f9ec8dbfbd"], "tus": ["src/inet/physicallayer/wireless/common/antenna/CosineAntenna.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/antenna/CosineAntenna.cc"]
+}

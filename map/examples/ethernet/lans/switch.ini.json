@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config SwitchedLAN1": ["07be0ecedc", "0d33441fa0", "2edd45e9a6", "4deefdde7d", "c14c206d8c", "fcbfaf2543"],
+"Config SwitchedLanPreconf": ["0d33441fa0", "2edd45e9a6", "fcbfaf2543"],
+"General": ["07be0ecedc", "0d33441fa0", "2edd45e9a6", "4deefdde7d", "c14c206d8c", "fcbfaf2543"]
+},
+"data": {
+"read": ["07be0ecedc", "0d33441fa0", "2edd45e9a6", "4deefdde7d", "c14c206d8c", "fcbfaf2543"]
+}
+}

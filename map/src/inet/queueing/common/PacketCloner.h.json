@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [34, 34], "name": "inet::queueing::PacketCloner::supportsPacketPushing(omnetpp::cGate const*) const", "runs": ["0d280e466a", "12fa49e3a1", "1ce175681b", "7c147aeb19", "d08b123203", "f81477dd28"], "tus": ["src/inet/queueing/common/PacketCloner.cc"]},
+{"lines": [35, 35], "name": "inet::queueing::PacketCloner::supportsPacketPulling(omnetpp::cGate const*) const", "runs": ["0d280e466a", "12fa49e3a1", "1ce175681b", "7c147aeb19", "d08b123203", "f81477dd28"], "tus": ["src/inet/queueing/common/PacketCloner.cc"]},
+{"lines": [37, 37], "name": "inet::queueing::PacketCloner::getConsumer(omnetpp::cGate const*)", "tus": ["src/inet/queueing/common/PacketCloner.cc"]},
+{"lines": [39, 39], "name": "inet::queueing::PacketCloner::canPushSomePacket(omnetpp::cGate const*) const", "runs": ["1ce175681b", "7c147aeb19", "d08b123203"], "tus": ["src/inet/queueing/common/PacketCloner.cc"]},
+{"lines": [40, 40], "name": "inet::queueing::PacketCloner::canPushPacket(inet::Packet*, omnetpp::cGate const*) const", "tus": ["src/inet/queueing/common/PacketCloner.cc"]},
+{"lines": [44, 44], "name": "inet::queueing::PacketCloner::pushPacketStart(inet::Packet*, omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1", "tus": ["src/inet/queueing/common/PacketCloner.cc"]},
+{"lines": [45, 45], "name": "inet::queueing::PacketCloner::pushPacketEnd(inet::Packet*, omnetpp::cGate const*)", "tus": ["src/inet/queueing/common/PacketCloner.cc"]},
+{"lines": [46, 46], "name": "inet::queueing::PacketCloner::pushPacketProgress(inet::Packet*, omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1", "tus": ["src/inet/queueing/common/PacketCloner.cc"]}
+],
+"included_by": ["src/inet/queueing/common/PacketCloner.cc"]
+}

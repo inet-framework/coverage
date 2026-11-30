@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [18, 25], "name": "inet::queueing::StatisticalRateLimiter::initialize(int)", "runs": ["102fd129d1", "169c590272", "2d87c6cbf6", "2dfeb8dae7", "2fbd00e390", "330b7594c7", "3ef6de6cca", "4b52670f57", "b3c12a06e2", "e2b62f6d76"]},
+{"lines": [28, 35], "name": "inet::queueing::StatisticalRateLimiter::getRegistrationForwardingGate(omnetpp::cGate*)", "runs": ["2d87c6cbf6", "3ef6de6cca", "4b52670f57", "e2b62f6d76"]},
+{"lines": [38, 40], "name": "inet::queueing::StatisticalRateLimiter::canPushPacket(inet::Packet*, omnetpp::cGate const*) const", "runs": ["2d87c6cbf6", "3ef6de6cca", "4b52670f57", "e2b62f6d76"]},
+{"lines": [43, 51], "name": "inet::queueing::StatisticalRateLimiter::getDropProbability(inet::Packet const*) const", "runs": ["102fd129d1", "169c590272", "2d87c6cbf6", "2dfeb8dae7", "2fbd00e390", "330b7594c7", "3ef6de6cca", "4b52670f57", "b3c12a06e2", "e2b62f6d76"]},
+{"lines": [54, 57], "name": "inet::queueing::StatisticalRateLimiter::matchesPacket(inet::Packet const*) const", "runs": ["102fd129d1", "169c590272", "2d87c6cbf6", "2dfeb8dae7", "2fbd00e390", "330b7594c7", "3ef6de6cca", "4b52670f57", "b3c12a06e2", "e2b62f6d76"]},
+{"lines": [60, 64], "name": "inet::queueing::StatisticalRateLimiter::handlePacketFiltered(inet::Packet*, bool)", "runs": ["102fd129d1", "169c590272", "2d87c6cbf6", "2dfeb8dae7", "2fbd00e390", "330b7594c7", "3ef6de6cca", "4b52670f57", "b3c12a06e2", "e2b62f6d76"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

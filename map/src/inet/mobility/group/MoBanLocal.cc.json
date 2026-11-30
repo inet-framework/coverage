@@ -1,0 +1,16 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [48, 54], "name": "inet::MoBanLocal::MoBanLocal()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [57, 72], "name": "inet::MoBanLocal::initialize(int)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [75, 77], "name": "inet::MoBanLocal::setInitialPosition()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [80, 101], "name": "inet::MoBanLocal::setTargetPosition()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [104, 110], "name": "inet::MoBanLocal::refreshDisplay() const"},
+{"lines": [113, 115], "name": "inet::MoBanLocal::computeMaxSpeed()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [118, 126], "name": "inet::MoBanLocal::setMoBANParameters(inet::Coord, double, double)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [129, 132], "name": "inet::MoBanLocal::getCurrentPosition()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [135, 138], "name": "inet::MoBanLocal::getCurrentVelocity()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

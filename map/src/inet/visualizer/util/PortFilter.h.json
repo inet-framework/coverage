@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/visualizer/base/TransportConnectionVisualizerBase.cc", "src/inet/visualizer/canvas/transportlayer/TransportConnectionCanvasVisualizer.cc", "src/inet/visualizer/osg/transportlayer/TransportConnectionOsgVisualizer.cc", "src/inet/visualizer/util/PortFilter.cc"]
+}

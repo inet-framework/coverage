@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.mobility.single.TurtleMobility": ["0661f86757", "0697f72682", "09ac34478b", "0c393cd944", "28795095bd", "28e42761cd", "376f324fef", "4483d8b47d", "47bf22d632", "496a920d23", "4aada252bc", "4d23b1da20", "5a05efa18a", "5b02a4dc2f", "5f13df598b", "6551f85c89", "67f0f51feb", "73f77f1fde", "80858d9207", "87358b4bec", "89d86d635d", "915bed3388", "919307054a", "9800bc818b", "998d5dfee5", "9d84207d02", "af36b9c765", "b36d7bea00", "b7f2007381", "bf3f24aa83", "c521c5b8d3", "d641d846f0", "d8be44a639", "dc69120e0e", "deeda9d649", "e170cb70ff", "e36ecec245", "e3f99ea73b", "e5820c09f7", "e6cdd8d543", "ef473f017a", "f13f37c31c", "f404ba36a0"]
+}
+}

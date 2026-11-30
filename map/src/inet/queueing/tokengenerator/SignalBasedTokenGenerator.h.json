@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [28, 28], "name": "inet::queueing::SignalBasedTokenGenerator::supportsPacketPushing(omnetpp::cGate const*) const", "tus": ["src/inet/queueing/tokengenerator/SignalBasedTokenGenerator.cc"]},
+{"lines": [29, 29], "name": "inet::queueing::SignalBasedTokenGenerator::supportsPacketPulling(omnetpp::cGate const*) const", "tus": ["src/inet/queueing/tokengenerator/SignalBasedTokenGenerator.cc"]}
+],
+"included_by": ["src/inet/queueing/tokengenerator/SignalBasedTokenGenerator.cc"]
+}

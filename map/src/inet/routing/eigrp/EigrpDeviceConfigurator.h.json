@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/routing/eigrp/EigrpDeviceConfigurator.cc", "src/inet/routing/eigrp/pdms/EigrpIpv4Pdm.cc", "src/inet/routing/eigrp/pdms/EigrpIpv6Pdm.cc"]
+}

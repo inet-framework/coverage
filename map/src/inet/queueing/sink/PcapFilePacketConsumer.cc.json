@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [20, 48], "name": "inet::queueing::PcapFilePacketConsumer::initialize(int)"},
+{"lines": [51, 53], "name": "inet::queueing::PcapFilePacketConsumer::finish()"},
+{"lines": [56, 64], "name": "inet::queueing::PcapFilePacketConsumer::pushPacket(inet::Packet*, omnetpp::cGate const*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

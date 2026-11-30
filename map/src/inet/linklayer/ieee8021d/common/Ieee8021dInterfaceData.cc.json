@@ -1,0 +1,15 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [13, 37], "name": "inet::Ieee8021dInterfaceData::PortInfo::PortInfo()", "runs": ["0094da98d6", "00a8c69e3b", "01e6a89288", "0b745c05f0", "0c8d48fc92", "0cc55e66cc", "1086c27216", "1c04dff212", "1d25df8dd1", "1e0eb07a38", "27c3809eb0", "2924dfc4e3", "30c4ed81fb", "3cbdd999ff", "3ea81d1248", "4008454319", "47a9d804a8", "4b044d8519", "53c984312a", "5eb7cf7b31", "642ccedb46", "64ab8bfad2", "670b8cb76a", "6861d7459c", "6be9c85ba3", "80fb788b66", "866eef4097", "8729b5db19", "87a74a8896", "938f41c5bc", "9a490bd948", "9eb4f1abeb", "a254afcc3b", "aa7904d7ff", "ac2362e2e6", "add6b0073d", "adf5d7e4ec", "b0244f92c1", "b0ca77dde9", "b58d5051b6", "b91de30693", "bce1a930c9", "caba749ac4", "cccda91db1", "d7c07c4869", "df21ef4f59", "e66542bb6f", "e78168936d", "ea8b7ca3a9", "ece292361d", "f1939b994f", "f2ba8a6f09", "f3c56bd7b1", "fb073378bb"]},
+{"constructor_or_destructor": true, "lines": [40, 42], "name": "inet::Ieee8021dInterfaceData::Ieee8021dInterfaceData()", "runs": ["0094da98d6", "00a8c69e3b", "01e6a89288", "0b745c05f0", "0c8d48fc92", "0cc55e66cc", "1086c27216", "1c04dff212", "1d25df8dd1", "1e0eb07a38", "27c3809eb0", "2924dfc4e3", "30c4ed81fb", "3cbdd999ff", "3ea81d1248", "4008454319", "47a9d804a8", "4b044d8519", "53c984312a", "5eb7cf7b31", "642ccedb46", "64ab8bfad2", "670b8cb76a", "6861d7459c", "6be9c85ba3", "80fb788b66", "866eef4097", "8729b5db19", "87a74a8896", "938f41c5bc", "9a490bd948", "9eb4f1abeb", "a254afcc3b", "aa7904d7ff", "ac2362e2e6", "add6b0073d", "adf5d7e4ec", "b0244f92c1", "b0ca77dde9", "b58d5051b6", "b91de30693", "bce1a930c9", "caba749ac4", "cccda91db1", "d7c07c4869", "df21ef4f59", "e66542bb6f", "e78168936d", "ea8b7ca3a9", "ece292361d", "f1939b994f", "f2ba8a6f09", "f3c56bd7b1", "fb073378bb"]},
+{"lines": [45, 49], "name": "inet::Ieee8021dInterfaceData::str[abi:cxx11]() const", "runs": ["670b8cb76a"]},
+{"lines": [52, 59], "name": "inet::Ieee8021dInterfaceData::detailedInfo[abi:cxx11]() const"},
+{"lines": [62, 79], "name": "inet::Ieee8021dInterfaceData::getRoleName(inet::Ieee8021dInterfaceData::PortRole)", "runs": ["670b8cb76a"]},
+{"lines": [82, 97], "name": "inet::Ieee8021dInterfaceData::getStateName(inet::Ieee8021dInterfaceData::PortState)", "runs": ["670b8cb76a"]},
+{"lines": [100, 117], "name": "inet::Ieee8021dInterfaceData::getRoleShortName(inet::Ieee8021dInterfaceData::PortRole)"},
+{"lines": [120, 135], "name": "inet::Ieee8021dInterfaceData::getStateShortName(inet::Ieee8021dInterfaceData::PortState)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

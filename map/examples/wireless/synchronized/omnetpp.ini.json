@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config NonSynchronized": ["5aca8bf2a4", "c93545334d", "e666ae3c71"],
+"Config Synchronized": ["7eb25bbabf", "c9663ed694", "d2edbe53d4"],
+"General": ["5aca8bf2a4", "7eb25bbabf", "c93545334d", "c9663ed694", "d2edbe53d4", "e666ae3c71"]
+},
+"data": {
+"read": ["5aca8bf2a4", "7eb25bbabf", "c93545334d", "c9663ed694", "d2edbe53d4", "e666ae3c71"]
+}
+}

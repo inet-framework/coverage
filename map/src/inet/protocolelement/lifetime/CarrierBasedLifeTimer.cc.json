@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [20, 28], "name": "inet::CarrierBasedLifeTimer::initialize(int)", "runs": ["0094da98d6", "1086c27216", "1c04dff212", "64ab8bfad2", "ac2362e2e6", "adf5d7e4ec", "b0ca77dde9", "df21ef4f59", "fb073378bb"]},
+{"lines": [31, 41], "name": "inet::CarrierBasedLifeTimer::clearCollection()"},
+{"lines": [44, 58], "name": "inet::CarrierBasedLifeTimer::receiveSignal(omnetpp::cComponent*, int, omnetpp::cObject*, omnetpp::cObject*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

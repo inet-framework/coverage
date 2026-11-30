@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.bgpv4.BgpDiamondFailover.BgpDiamondFailover": ["077980d431", "176572dd30", "38c28e9f83"],
+"inet.examples.bgpv4.BgpDiamondFailover.BgpDiamondFailover.FastLink": ["077980d431", "176572dd30", "38c28e9f83"],
+"inet.examples.bgpv4.BgpDiamondFailover.BgpDiamondFailover.SlowLink": ["077980d431", "176572dd30", "38c28e9f83"]
+}
+}

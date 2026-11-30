@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [18, 29], "name": "inet::queueing::LabelClassifier::initialize(int)", "runs": ["0ddb38b2e1", "53ae95a73d", "85115fc2fa", "ba399ad4c8"]},
+{"lines": [32, 41], "name": "inet::queueing::LabelClassifier::classifyPacket(inet::Packet*) const", "runs": ["0ddb38b2e1", "53ae95a73d", "85115fc2fa", "ba399ad4c8"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

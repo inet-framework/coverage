@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [21, 44], "name": "inet::TokenBucketMeter::initialize(int)", "runs": ["0b256e60c1", "0cc2f59239", "0f3937b1b0", "1208f8af5f", "15b53441d8", "1752e81bd8", "1c033011a6", "310b461272", "31c5544d72", "3eb24bb194", "4d28a346ee", "6324fd18a5", "908d3e94e8", "9982cfb252", "ad26d51988", "ae9612d54f", "c1610297de", "c391f0871e", "c3a549b293", "d2fee92907", "e27fe238eb", "e6063bd9c2", "e795edc28a", "efba9f46ff", "fbe565c8d8"]},
+{"lines": [47, 60], "name": "inet::TokenBucketMeter::pushPacket(inet::Packet*, omnetpp::cGate const*)", "runs": ["0b256e60c1", "0f3937b1b0", "1208f8af5f", "15b53441d8", "1752e81bd8", "1c033011a6", "31c5544d72", "3eb24bb194", "6324fd18a5", "9982cfb252", "ad26d51988", "ae9612d54f", "c391f0871e", "c3a549b293", "d2fee92907", "e27fe238eb", "e6063bd9c2", "e795edc28a", "fbe565c8d8"]},
+{"lines": [63, 86], "name": "inet::TokenBucketMeter::meterPacket(inet::Packet*)", "runs": ["0b256e60c1", "0f3937b1b0", "1208f8af5f", "15b53441d8", "1752e81bd8", "1c033011a6", "31c5544d72", "3eb24bb194", "6324fd18a5", "9982cfb252", "ad26d51988", "ae9612d54f", "c391f0871e", "c3a549b293", "d2fee92907", "e27fe238eb", "e6063bd9c2", "e795edc28a", "fbe565c8d8"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

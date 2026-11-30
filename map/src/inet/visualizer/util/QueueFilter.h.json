@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/visualizer/base/QueueVisualizerBase.cc", "src/inet/visualizer/canvas/common/QueueCanvasVisualizer.cc", "src/inet/visualizer/osg/common/QueueOsgVisualizer.cc", "src/inet/visualizer/util/QueueFilter.cc"]
+}

@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/mobility/base/LineSegmentsMobilityBase.cc", "src/inet/mobility/group/MoBanCoordinator.cc", "src/inet/mobility/group/MoBanLocal.cc", "src/inet/mobility/single/AnsimMobility.cc", "src/inet/mobility/single/BonnMotionMobility.cc", "src/inet/mobility/single/ChiangMobility.cc", "src/inet/mobility/single/GaussMarkovMobility.cc", "src/inet/mobility/single/MassMobility.cc", "src/inet/mobility/single/Ns2MotionMobility.cc", "src/inet/mobility/single/RandomWaypointMobility.cc", "src/inet/mobility/single/TractorMobility.cc", "src/inet/mobility/single/TurtleMobility.cc"]
+}

@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.physicallayer.wireless.common.antenna.DipoleAntenna": ["05b3255ef6", "05bfbd9080", "0942f8d715", "132bf15205", "25124270c7", "29dd42f5b9", "34e1b139e4", "397eefe477", "3a712b8cbc", "41356c3d33", "4a6b02ceaf", "5185ac92ee", "54f554268b", "5548539468", "6e74edf2cc", "85cf57565a", "8cb5baea49", "8d053add76", "8e2bbdb85b", "9950e10b94", "a21840a93b", "a42b5d0a47", "a9b01f4255", "b3aafed81c", "bde9abba6f", "bfb6c386fe", "c159592d6b", "c4e76b03b3", "c784c97134", "d70800294c", "e21a191d58", "e2fffeaef6", "e8558bbfed", "eae0e675d0"]
+}
+}

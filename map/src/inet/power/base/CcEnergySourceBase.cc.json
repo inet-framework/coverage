@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [15, 20], "name": "inet::power::CcEnergySourceBase::computeTotalCurrentConsumption() const", "runs": ["0f0c84db1e"]},
+{"lines": [23, 25], "name": "inet::power::CcEnergySourceBase::updateTotalCurrentConsumption()", "runs": ["0f0c84db1e"]},
+{"lines": [28, 33], "name": "inet::power::CcEnergySourceBase::addEnergyConsumer(inet::power::IEnergyConsumer const*)", "runs": ["0f0c84db1e"]},
+{"lines": [36, 41], "name": "inet::power::CcEnergySourceBase::removeEnergyConsumer(inet::power::IEnergyConsumer const*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

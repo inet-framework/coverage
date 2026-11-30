@@ -1,0 +1,11 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [20, 22], "name": "inet::physicallayer::DimensionalBackgroundNoise::DimensionalBackgroundNoise()"},
+{"lines": [25, 30], "name": "inet::physicallayer::DimensionalBackgroundNoise::initialize(int)"},
+{"lines": [33, 36], "name": "inet::physicallayer::DimensionalBackgroundNoise::printToStream(std::ostream&, int, int) const"},
+{"lines": [39, 47], "name": "inet::physicallayer::DimensionalBackgroundNoise::computeNoise(inet::physicallayer::IListening const*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

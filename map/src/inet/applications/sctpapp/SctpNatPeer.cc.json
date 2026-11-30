@@ -1,0 +1,32 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [37, 63], "name": "inet::SctpNatPeer::SctpNatPeer()", "runs": ["e8d4132b27"]},
+{"constructor_or_destructor": true, "lines": [66, 69], "name": "inet::SctpNatPeer::~SctpNatPeer()", "runs": ["e8d4132b27"]},
+{"lines": [72, 123], "name": "inet::SctpNatPeer::initialize(int)", "runs": ["e8d4132b27"]},
+{"lines": [126, 133], "name": "inet::SctpNatPeer::sendOrSchedule(omnetpp::cMessage*)"},
+{"lines": [136, 161], "name": "inet::SctpNatPeer::generateAndSend()"},
+{"lines": [164, 191], "name": "inet::SctpNatPeer::connectx(std::vector<inet::L3Address, std::allocator<inet::L3Address>>, int)"},
+{"lines": [194, 219], "name": "inet::SctpNatPeer::connect(inet::L3Address, int)", "runs": ["e8d4132b27"]},
+{"lines": [222, 486], "name": "inet::SctpNatPeer::handleMessage(omnetpp::cMessage*)", "runs": ["e8d4132b27"]},
+{"lines": [489, 538], "name": "inet::SctpNatPeer::handleTimer(omnetpp::cMessage*)", "runs": ["e8d4132b27"]},
+{"lines": [541, 551], "name": "inet::SctpNatPeer::socketDataNotificationArrived(inet::SctpSocket*, inet::Message*)"},
+{"lines": [554, 583], "name": "inet::SctpNatPeer::socketPeerClosed(inet::SctpSocket*)"},
+{"lines": [586, 614], "name": "inet::SctpNatPeer::socketClosed(inet::SctpSocket*)"},
+{"lines": [617, 627], "name": "inet::SctpNatPeer::socketFailure(inet::SctpSocket*, int)"},
+{"lines": [630, 643], "name": "inet::SctpNatPeer::socketStatusArrived(inet::SctpSocket*, inet::SctpStatusReq*)"},
+{"lines": [646, 648], "name": "inet::SctpNatPeer::setStatusString(char const*)", "runs": ["e8d4132b27"]},
+{"lines": [651, 674], "name": "inet::SctpNatPeer::sendRequest(bool)", "runs": ["e8d4132b27"]},
+{"lines": [677, 768], "name": "inet::SctpNatPeer::socketEstablished(inet::SctpSocket*, unsigned long)", "runs": ["e8d4132b27"]},
+{"lines": [771, 777], "name": "inet::SctpNatPeer::sendQueueRequest()"},
+{"lines": [780, 796], "name": "inet::SctpNatPeer::sendRequestArrived(inet::SctpSocket*)"},
+{"lines": [799, 830], "name": "inet::SctpNatPeer::socketDataArrived(inet::SctpSocket*, inet::Packet*, bool)"},
+{"lines": [833, 840], "name": "inet::SctpNatPeer::shutdownReceivedArrived(inet::SctpSocket*)"},
+{"lines": [843, 845], "name": "inet::SctpNatPeer::msgAbandonedArrived(inet::SctpSocket*)"},
+{"lines": [848, 850], "name": "inet::SctpNatPeer::sendqueueFullArrived(inet::SctpSocket*)"},
+{"lines": [853, 891], "name": "inet::SctpNatPeer::addressAddedArrived(inet::SctpSocket*, inet::L3Address, inet::L3Address)"},
+{"lines": [894, 917], "name": "inet::SctpNatPeer::finish()", "runs": ["e8d4132b27"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [96, 96], "name": "inet::GenericAppMsgReq::dup() const", "tus": ["src/inet/applications/tcpapp/GenericAppMsg_m.cc"]},
+{"lines": [113, 113], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::GenericAppMsgReq const&)"},
+{"lines": [114, 114], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::GenericAppMsgReq&)"},
+{"lines": [122, 122], "name": "inet::GenericAppMsgReq* omnetpp::fromAnyPtr<inet::GenericAppMsgReq>(omnetpp::any_ptr)", "tus": ["src/inet/applications/tcpapp/GenericAppMsg_m.cc"]}
+],
+"included_by": ["src/inet/applications/tcpapp/GenericAppMsg_m.cc", "src/inet/applications/tcpapp/TcpBasicClientApp.cc", "src/inet/applications/tcpapp/TcpGenericServerApp.cc", "src/inet/applications/tcpapp/TcpGenericServerThread.cc", "src/inet/applications/tcpapp/TelnetApp.cc"]
+}

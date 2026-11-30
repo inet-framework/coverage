@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [37, 37], "name": "inet::physicallayer::Ieee80211OfdmEncoder::getCode() const", "tus": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmEncoder.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmTransmitter.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmEncoder.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmEncoderModule.cc"]
+}

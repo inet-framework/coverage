@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [42, 42], "name": "inet::ProbabilisticBroadcast::ProbabilisticBroadcast()", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"], "tus": ["src/inet/networklayer/probabilistic/AdaptiveProbabilisticBroadcast.cc", "src/inet/networklayer/probabilistic/ProbabilisticBroadcast.cc"]},
+{"lines": [45, 45], "name": "inet::ProbabilisticBroadcast::numInitStages() const", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"], "tus": ["src/inet/networklayer/probabilistic/AdaptiveProbabilisticBroadcast.cc", "src/inet/networklayer/probabilistic/ProbabilisticBroadcast.cc"]},
+{"lines": [51, 51], "name": "inet::ProbabilisticBroadcast::getProtocol() const", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"], "tus": ["src/inet/networklayer/probabilistic/AdaptiveProbabilisticBroadcast.cc", "src/inet/networklayer/probabilistic/ProbabilisticBroadcast.cc"]},
+{"lines": [144, 144], "name": "inet::ProbabilisticBroadcast::handleStartOperation(inet::LifecycleOperation*)", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"], "tus": ["src/inet/networklayer/probabilistic/AdaptiveProbabilisticBroadcast.cc", "src/inet/networklayer/probabilistic/ProbabilisticBroadcast.cc"]},
+{"lines": [145, 145], "name": "inet::ProbabilisticBroadcast::handleStopOperation(inet::LifecycleOperation*)", "tus": ["src/inet/networklayer/probabilistic/AdaptiveProbabilisticBroadcast.cc", "src/inet/networklayer/probabilistic/ProbabilisticBroadcast.cc"]},
+{"lines": [146, 146], "name": "inet::ProbabilisticBroadcast::handleCrashOperation(inet::LifecycleOperation*)", "tus": ["src/inet/networklayer/probabilistic/AdaptiveProbabilisticBroadcast.cc", "src/inet/networklayer/probabilistic/ProbabilisticBroadcast.cc"]},
+{"lines": [167, 167], "name": "inet::ProbabilisticBroadcast::getNextID()", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"], "tus": ["src/inet/networklayer/probabilistic/ProbabilisticBroadcast.cc"]}
+],
+"included_by": ["src/inet/networklayer/probabilistic/AdaptiveProbabilisticBroadcast.cc", "src/inet/networklayer/probabilistic/ProbabilisticBroadcast.cc"]
+}

@@ -1,0 +1,20 @@
+{
+"functions": [
+{"lines": [28, 66], "name": "inet::ProbabilisticBroadcast::initialize(int)", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"]},
+{"lines": [69, 77], "name": "inet::ProbabilisticBroadcast::handleUpperPacket(inet::Packet*)", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"]},
+{"lines": [80, 126], "name": "inet::ProbabilisticBroadcast::handleLowerPacket(inet::Packet*)", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"]},
+{"lines": [129, 212], "name": "inet::ProbabilisticBroadcast::handleSelfMessage(omnetpp::cMessage*)", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"]},
+{"lines": [215, 235], "name": "inet::ProbabilisticBroadcast::finish()", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"]},
+{"lines": [238, 240], "name": "inet::ProbabilisticBroadcast::messageKnown(unsigned int)", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"]},
+{"lines": [243, 245], "name": "inet::ProbabilisticBroadcast::debugMessageKnown(unsigned int)", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"]},
+{"lines": [248, 268], "name": "inet::ProbabilisticBroadcast::insertMessage(omnetpp::SimTime const&, inet::ProbabilisticBroadcast::tMsgDesc*)", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"]},
+{"lines": [271, 289], "name": "inet::ProbabilisticBroadcast::popFirstMessageUpdateQueue()", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"]},
+{"lines": [292, 313], "name": "inet::ProbabilisticBroadcast::encapsulate(inet::Packet*)", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"]},
+{"lines": [316, 349], "name": "inet::ProbabilisticBroadcast::insertNewMessage(inet::Packet*, bool)", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"]},
+{"lines": [352, 366], "name": "inet::ProbabilisticBroadcast::decapsulate(inet::Packet*)", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"]},
+{"lines": [372, 376], "name": "inet::ProbabilisticBroadcast::setDownControlInfo(inet::Packet*, inet::MacAddress const&)", "runs": ["2ff4a909fb", "56cc3bd0a4", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [17, 19], "name": "inet::physicallayer::CosineAntenna::CosineAntenna()", "runs": ["261169f3c6", "57a0321951", "b53e8b2e37", "f9ec8dbfbd"]},
+{"lines": [22, 29], "name": "inet::physicallayer::CosineAntenna::initialize(int)", "runs": ["261169f3c6", "57a0321951", "b53e8b2e37", "f9ec8dbfbd"]},
+{"lines": [32, 38], "name": "inet::physicallayer::CosineAntenna::printToStream(std::ostream&, int, int) const"},
+{"constructor_or_destructor": true, "instances": 2, "lines": [41, 43], "name": "inet::physicallayer::CosineAntenna::AntennaGain::AntennaGain(double, inet::units::value<double, inet::units::fscale<inet::units::units::rad, &inet::units::units::rad2degScale()>>)", "runs": ["261169f3c6", "57a0321951", "b53e8b2e37", "f9ec8dbfbd"]},
+{"lines": [46, 51], "name": "inet::physicallayer::CosineAntenna::AntennaGain::computeGain(inet::Quaternion const&) const", "runs": ["261169f3c6", "57a0321951", "b53e8b2e37", "f9ec8dbfbd"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

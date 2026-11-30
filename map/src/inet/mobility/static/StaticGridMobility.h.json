@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [29, 29], "name": "inet::StaticGridMobility::StaticGridMobility()", "runs": ["0a93e21aa5", "198842fb27", "1e59438174", "4aa269ec8e", "7f49e73c70", "963092672b", "9707dc75ff", "9a329aca70", "cd97f15590", "d83d29b5df", "ee2e26a3c6", "fb1f7837b0"], "tus": ["src/inet/mobility/static/StaticGridMobility.cc"]}
+],
+"included_by": ["src/inet/mobility/static/StaticGridMobility.cc"]
+}

@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [62, 62], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ieee802MessageKind const&)"},
+{"lines": [63, 63], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ieee802MessageKind&)"},
+{"lines": [93, 93], "name": "inet::Ieee802PauseCommand::dup() const", "tus": ["src/inet/linklayer/common/Ieee802Ctrl_m.cc"]},
+{"lines": [98, 98], "name": "inet::Ieee802PauseCommand::getDestinationAddressForUpdate()", "tus": ["src/inet/linklayer/common/Ieee802Ctrl_m.cc"]},
+{"lines": [105, 105], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ieee802PauseCommand const&)"},
+{"lines": [106, 106], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ieee802PauseCommand&)"},
+{"lines": [114, 114], "name": "inet::Ieee802PauseCommand* omnetpp::fromAnyPtr<inet::Ieee802PauseCommand>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/common/Ieee802Ctrl_m.cc"]}
+],
+"included_by": ["src/inet/applications/ethernet/EtherAppClient.cc", "src/inet/applications/ethernet/EtherAppServer.cc", "src/inet/applications/ethernet/EtherTrafGen.cc", "src/inet/linklayer/common/Ieee802Ctrl_m.cc", "src/inet/linklayer/ethernet/basic/EthernetCsmaMacPhy.cc", "src/inet/linklayer/ethernet/basic/EthernetEncapsulation.cc", "src/inet/linklayer/ethernet/modular/EthernetPauseCommandProcessor.cc", "src/inet/linklayer/xmac/XMac.cc"]
+}

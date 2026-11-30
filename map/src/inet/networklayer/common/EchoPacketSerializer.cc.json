@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [18, 23], "name": "inet::EchoPacketSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const"},
+{"lines": [26, 32], "name": "inet::EchoPacketSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

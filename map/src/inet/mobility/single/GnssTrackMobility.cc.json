@@ -1,0 +1,29 @@
+{
+"functions": [
+{"lines": [24, 26], "name": "inet::asMap(omnetpp::cValue const&)"},
+{"lines": [29, 31], "name": "inet::asArray(omnetpp::cValue const&)"},
+{"lines": [34, 36], "name": "inet::childMap(omnetpp::cValueMap*, char const*)"},
+{"lines": [39, 41], "name": "inet::childArray(omnetpp::cValueMap*, char const*)"},
+{"lines": [44, 49], "name": "inet::coordinateNumber(omnetpp::cValueArray*, int)"},
+{"lines": [52, 56], "name": "inet::childString(omnetpp::cValueMap*, char const*, char const*)"},
+{"lines": [60, 66], "name": "inet::parseIsoToSeconds(char const*)"},
+{"lines": [69, 99], "name": "inet::GnssTrackMobility::initialize(int)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [102, 119], "name": "inet::GnssTrackMobility::readTrack()", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [122, 151], "name": "inet::GnssTrackMobility::readCsv(char const*)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [154, 182], "name": "inet::GnssTrackMobility::readGpx(char const*)"},
+{"lines": [185, 244], "name": "inet::GnssTrackMobility::readGeoJson(omnetpp::cObject*)"},
+{"lines": [247, 249], "name": "inet::GnssTrackMobility::setInitialPosition()", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [252, 254], "name": "inet::GnssTrackMobility::move()", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [257, 276], "name": "inet::GnssTrackMobility::updateState(omnetpp::SimTime)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [281, 287], "name": "inet::GnssTrackMobility::Track::normalizeTimes()", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629", "fa3105b132"]},
+{"lines": [290, 301], "name": "inet::GnssTrackMobility::Track::computeTimesFromSpeed(double)", "runs": ["fa3105b132"]},
+{"lines": [304, 317], "name": "inet::GnssTrackMobility::Track::getMaxSpeed() const", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629", "fa3105b132"]},
+{"lines": [320, 336], "name": "inet::GnssTrackMobility::Track::mapPhase(double) const", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629", "fa3105b132"]},
+{"lines": [339, 345], "name": "inet::GnssTrackMobility::Track::phaseAdvancesForward(double, double) const", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [348, 357], "name": "inet::GnssTrackMobility::Track::isMoving(double) const", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629", "fa3105b132"]},
+{"lines": [360, 378], "name": "inet::GnssTrackMobility::Track::positionAt(double) const", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629", "fa3105b132"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

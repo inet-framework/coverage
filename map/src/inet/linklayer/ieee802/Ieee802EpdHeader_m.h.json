@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [76, 76], "name": "inet::Ieee802EpdHeader::dup() const", "tus": ["src/inet/linklayer/ieee802/Ieee802EpdHeader_m.cc"]},
+{"lines": [84, 84], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ieee802EpdHeader const&)"},
+{"lines": [85, 85], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ieee802EpdHeader&)"},
+{"lines": [93, 93], "name": "inet::Ieee802EpdHeader* omnetpp::fromAnyPtr<inet::Ieee802EpdHeader>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee802/Ieee802EpdHeader_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee802/Ieee802EpdHeaderSerializer.cc", "src/inet/linklayer/ieee802/Ieee802EpdHeader_m.cc", "src/inet/linklayer/ieee802/Ieee802EpdProtocolDissector.cc", "src/inet/linklayer/ieee802/Ieee802EpdProtocolPrinter.cc", "src/inet/linklayer/ieee80211/llc/Ieee80211LlcEpd.cc", "src/inet/linklayer/ieee80211/mac/Ieee80211MacProtocolDissector.cc"]
+}

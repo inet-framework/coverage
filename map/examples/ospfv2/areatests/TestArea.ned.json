@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ospfv2.areatests.TestArea": ["029a8300ff", "476cf42675", "8cf2496acc", "9ad134b2dd", "acc706e59d", "ae77518c8b", "cbe69d0ca3", "e1a01a6f36", "fd853bd7f2"],
+"inet.examples.ospfv2.areatests.TestArea.C": ["029a8300ff", "476cf42675", "8cf2496acc", "9ad134b2dd", "acc706e59d", "ae77518c8b", "cbe69d0ca3", "e1a01a6f36", "fd853bd7f2"]
+}
+}

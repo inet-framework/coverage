@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.showcases.wireless.crosstalk.CrosstalkShowcaseBaseNetwork": ["2c08241368", "37581390c3", "37965ae570", "383418ae85", "5421d8b6cf", "6231ed350c", "67c7a6df66", "875ace2cb8", "b2fb88f3fa", "b7e66a6677", "f45a21a1ce", "fb41889993"],
+"inet.showcases.wireless.crosstalk.CrosstalkShowcaseOneRadioMediumModule": ["2c08241368", "37581390c3", "37965ae570", "383418ae85", "5421d8b6cf", "6231ed350c", "67c7a6df66", "875ace2cb8", "b2fb88f3fa"],
+"inet.showcases.wireless.crosstalk.CrosstalkShowcaseTwoRadioMediumModules": ["b7e66a6677", "f45a21a1ce", "fb41889993"]
+}
+}

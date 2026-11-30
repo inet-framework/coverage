@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [20, 22], "name": "inet::simtimeModulo(omnetpp::SimTime, omnetpp::SimTime)", "runs": ["3012da930b", "7b524d7ce8", "7ed5086841", "7f20f0ce76", "8a10b03da8", "be17e5d1e0", "d8c763bd9e", "f74868c644", "fb06b88a99"]},
+{"lines": [25, 82], "name": "inet::EagerGateScheduleConfigurator::computeGateScheduling(inet::GateScheduleConfiguratorBase::Input const&) const", "runs": ["3012da930b", "7b524d7ce8", "7ed5086841", "7f20f0ce76", "8a10b03da8", "be17e5d1e0", "d8c763bd9e", "f74868c644", "fb06b88a99"]},
+{"lines": [74, 76], "name": "inet::EagerGateScheduleConfigurator::computeGateScheduling(inet::GateScheduleConfiguratorBase::Input const&) const::$_0::operator()(inet::GateScheduleConfiguratorBase::Output::Slot const&, inet::GateS", "runs": ["3012da930b", "7b524d7ce8", "7ed5086841", "7f20f0ce76", "8a10b03da8", "be17e5d1e0", "d8c763bd9e", "f74868c644", "fb06b88a99"]},
+{"lines": [85, 102], "name": "inet::EagerGateScheduleConfigurator::computeStreamStartOffset(inet::GateScheduleConfiguratorBase::Input::Flow&, std::map<inet::NetworkInterface*, std::vector<inet::EagerGateScheduleConfigurator::Slot,", "runs": ["3012da930b", "7b524d7ce8", "7ed5086841", "7f20f0ce76", "8a10b03da8", "be17e5d1e0", "d8c763bd9e", "f74868c644", "fb06b88a99"]},
+{"lines": [105, 160], "name": "inet::EagerGateScheduleConfigurator::computeStartOffsetForPathFragments(inet::GateScheduleConfiguratorBase::Input::Flow&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>", "runs": ["3012da930b", "7b524d7ce8", "7ed5086841", "7f20f0ce76", "8a10b03da8", "be17e5d1e0", "d8c763bd9e", "f74868c644", "fb06b88a99"]},
+{"lines": [163, 174], "name": "inet::EagerGateScheduleConfigurator::addGateScheduling(inet::GateScheduleConfiguratorBase::Input::Flow&, int, int, omnetpp::SimTime, std::map<inet::NetworkInterface*, std::vector<inet::EagerGateSchedu", "runs": ["3012da930b", "7b524d7ce8", "7ed5086841", "7f20f0ce76", "8a10b03da8", "be17e5d1e0", "d8c763bd9e", "f74868c644", "fb06b88a99"]},
+{"lines": [177, 235], "name": "inet::EagerGateScheduleConfigurator::addGateSchedulingForPathFragments(inet::GateScheduleConfiguratorBase::Input::Flow&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>,", "runs": ["3012da930b", "7b524d7ce8", "7ed5086841", "7f20f0ce76", "8a10b03da8", "be17e5d1e0", "d8c763bd9e", "f74868c644", "fb06b88a99"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [31, 31], "name": "inet::physicallayer::SignalSampleModel::getHeaderSampleLength() const", "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/SignalSampleModel.cc"]},
+{"lines": [32, 32], "name": "inet::physicallayer::SignalSampleModel::getHeaderSampleRate() const", "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/SignalSampleModel.cc"]},
+{"lines": [33, 33], "name": "inet::physicallayer::SignalSampleModel::getDataSampleLength() const", "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/SignalSampleModel.cc"]},
+{"lines": [34, 34], "name": "inet::physicallayer::SignalSampleModel::getDataSampleRate() const", "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/SignalSampleModel.cc"]},
+{"lines": [35, 35], "name": "inet::physicallayer::SignalSampleModel::getSamples() const", "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/SignalSampleModel.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredReceiver.cc", "src/inet/physicallayer/wireless/apsk/bitlevel/errormodel/ApskLayeredErrorModel.cc", "src/inet/physicallayer/wireless/common/base/bitlevel/LayeredErrorModelBase.cc", "src/inet/physicallayer/wireless/common/errormodel/bitlevel/StochasticLayeredErrorModel.cc", "src/inet/physicallayer/wireless/common/radio/bitlevel/AnalogDigitalConverter.cc", "src/inet/physicallayer/wireless/common/radio/bitlevel/DigitalAnalogConverter.cc", "src/inet/physicallayer/wireless/common/radio/bitlevel/PulseFilter.cc", "src/inet/physicallayer/wireless/common/radio/bitlevel/PulseShaper.cc", "src/inet/physicallayer/wireless/common/radio/bitlevel/SignalSampleModel.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmReceiver.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/errormodel/Ieee80211OfdmErrorModel.cc"]
+}

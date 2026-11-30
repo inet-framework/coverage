@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [25, 25], "name": "inet::Cuboid::isInsideX(inet::Coord const&) const"},
+{"lines": [26, 26], "name": "inet::Cuboid::isInsideY(inet::Coord const&) const"},
+{"lines": [27, 27], "name": "inet::Cuboid::isInsideZ(inet::Coord const&) const"},
+{"lines": [31, 31], "name": "inet::Cuboid::getSize() const", "tus": ["src/inet/visualizer/osg/environment/PhysicalEnvironmentOsgVisualizer.cc"]},
+{"lines": [32, 32], "name": "inet::Cuboid::setSize(inet::Coord const&)"},
+{"lines": [33, 33], "name": "inet::Cuboid::computeBoundingBoxSize() const", "runs": ["04186befc3", "0c4a912cc4", "267b3ff539", "4510d2a7c4", "4ec0307d99", "5ea2231923", "83f264f203", "eaa88ae623", "ff7a57b25d"], "tus": ["src/inet/common/geometry/shape/Cuboid.cc"]}
+],
+"included_by": ["src/inet/common/geometry/container/BvhTree.cc", "src/inet/common/geometry/shape/Cuboid.cc", "src/inet/environment/common/PhysicalEnvironment.cc", "src/inet/visualizer/base/VisualizerBase.cc", "src/inet/visualizer/canvas/base/LinkCanvasVisualizerBase.cc", "src/inet/visualizer/canvas/environment/PhysicalEnvironmentCanvasVisualizer.cc", "src/inet/visualizer/osg/environment/PhysicalEnvironmentOsgVisualizer.cc"]
+}

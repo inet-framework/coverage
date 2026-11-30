@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/common/base/packetlevel/ApskModulationBase.cc", "src/inet/physicallayer/wireless/common/modulation/MqamModulation.cc"]
+}

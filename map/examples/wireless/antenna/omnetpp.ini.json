@@ -1,0 +1,16 @@
+{
+"sections": {
+"Config Orbit": ["3a712b8cbc", "54f554268b", "8cb5baea49", "8e2bbdb85b", "a21840a93b", "b3aafed81c", "bfb6c386fe", "c784c97134", "eae0e675d0"],
+"Config OrbitX": ["8e2bbdb85b", "c784c97134", "eae0e675d0"],
+"Config OrbitY": ["a21840a93b", "b3aafed81c", "bfb6c386fe"],
+"Config OrbitZ": ["3a712b8cbc", "54f554268b", "8cb5baea49"],
+"Config Rotation": ["05b3255ef6", "05bfbd9080", "0942f8d715", "5185ac92ee", "85cf57565a", "9950e10b94", "bde9abba6f", "e2fffeaef6", "e8558bbfed"],
+"Config RotationX": ["05b3255ef6", "e2fffeaef6", "e8558bbfed"],
+"Config RotationY": ["05bfbd9080", "85cf57565a", "bde9abba6f"],
+"Config RotationZ": ["0942f8d715", "5185ac92ee", "9950e10b94"],
+"General": ["05b3255ef6", "05bfbd9080", "0942f8d715", "3a712b8cbc", "5185ac92ee", "54f554268b", "85cf57565a", "8cb5baea49", "8e2bbdb85b", "9950e10b94", "a21840a93b", "b3aafed81c", "bde9abba6f", "bfb6c386fe", "c784c97134", "e2fffeaef6", "e8558bbfed", "eae0e675d0"]
+},
+"data": {
+"read": ["05b3255ef6", "05bfbd9080", "0942f8d715", "3a712b8cbc", "5185ac92ee", "54f554268b", "85cf57565a", "8cb5baea49", "8e2bbdb85b", "9950e10b94", "a21840a93b", "b3aafed81c", "bde9abba6f", "bfb6c386fe", "c784c97134", "e2fffeaef6", "e8558bbfed", "eae0e675d0"]
+}
+}

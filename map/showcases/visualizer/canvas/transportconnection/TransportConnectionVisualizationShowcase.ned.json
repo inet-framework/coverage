@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.showcases.visualizer.canvas.transportconnection.TransportConnectionVisualizationEnablingShowcase": ["3ae1814657", "b27bee3e8d", "dea944761b"],
+"inet.showcases.visualizer.canvas.transportconnection.TransportConnectionVisualizationMultipleConnectionsShowcase": ["5c1d4bd302", "95b6b29542", "f07825587b"]
+}
+}

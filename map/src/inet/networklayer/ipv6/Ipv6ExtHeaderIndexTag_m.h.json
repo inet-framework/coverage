@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [74, 74], "name": "inet::Ipv6ExtHeaderIndexTag::dup() const", "tus": ["src/inet/networklayer/ipv6/Ipv6ExtHeaderIndexTag_m.cc"]},
+{"lines": [82, 82], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ipv6ExtHeaderIndexTag const&)"},
+{"lines": [83, 83], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ipv6ExtHeaderIndexTag&)"},
+{"lines": [91, 91], "name": "inet::Ipv6ExtHeaderIndexTag* omnetpp::fromAnyPtr<inet::Ipv6ExtHeaderIndexTag>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/ipv6/Ipv6ExtHeaderIndexTag_m.cc"]}
+],
+"included_by": ["src/inet/networklayer/ipv6/Ipv6.cc", "src/inet/networklayer/ipv6/Ipv6ExtHeaderIndexTag_m.cc", "src/inet/networklayer/mipv6/Mipv6.cc"]
+}

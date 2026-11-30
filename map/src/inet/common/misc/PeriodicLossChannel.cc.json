@@ -1,0 +1,8 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [22, 24], "name": "inet::PeriodicLossChannel::PeriodicLossChannel(char const*)", "runs": ["2047663033", "209608acdf", "22e3707337", "3bfc079e74", "55a46d9a2e", "5a0098319a", "a8686ba02e", "c93ff9f942", "ca864440b5", "d232ed10b0", "f200d018a6"]},
+{"constructor_or_destructor": true, "lines": [27, 28], "name": "inet::PeriodicLossChannel::~PeriodicLossChannel()", "runs": ["2047663033", "209608acdf", "22e3707337", "3bfc079e74", "55a46d9a2e", "5a0098319a", "a8686ba02e", "c93ff9f942", "ca864440b5", "d232ed10b0", "f200d018a6"]},
+{"lines": [31, 43], "name": "inet::PeriodicLossChannel::processPacket(omnetpp::cPacket*, omnetpp::SendOptions const&, omnetpp::SimTime, omnetpp::ChannelResult&)", "runs": ["2047663033", "209608acdf", "22e3707337", "3bfc079e74", "55a46d9a2e", "5a0098319a", "a8686ba02e", "c93ff9f942", "ca864440b5", "d232ed10b0", "f200d018a6"]}
+],
+"tu_runs": ["2047663033", "209608acdf", "22e3707337", "3bfc079e74", "55a46d9a2e", "5a0098319a", "a8686ba02e", "c93ff9f942", "ca864440b5", "d232ed10b0", "f200d018a6"]
+}

@@ -1,0 +1,29 @@
+{
+"functions": [
+{"lines": [67, 67], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::SocketCommandCode const&)"},
+{"lines": [68, 68], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::SocketCommandCode&)"},
+{"lines": [85, 85], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::SocketStatusInd const&)"},
+{"lines": [86, 86], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::SocketStatusInd&)"},
+{"lines": [111, 111], "name": "inet::SocketCommandBase::dup() const", "tus": ["src/inet/common/socket/SocketCommand_m.cc"]},
+{"lines": [116, 116], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::SocketCommandBase const&)"},
+{"lines": [117, 117], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::SocketCommandBase&)"},
+{"lines": [144, 144], "name": "inet::SocketBindCommand::dup() const", "tus": ["src/inet/common/socket/SocketCommand_m.cc"]},
+{"lines": [152, 152], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::SocketBindCommand const&)"},
+{"lines": [153, 153], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::SocketBindCommand&)"},
+{"lines": [178, 178], "name": "inet::SocketCloseCommand::dup() const", "tus": ["src/inet/common/socket/SocketCommand_m.cc"]},
+{"lines": [183, 183], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::SocketCloseCommand const&)"},
+{"lines": [184, 184], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::SocketCloseCommand&)"},
+{"lines": [209, 209], "name": "inet::SocketDestroyCommand::dup() const", "tus": ["src/inet/common/socket/SocketCommand_m.cc"]},
+{"lines": [214, 214], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::SocketDestroyCommand const&)"},
+{"lines": [215, 215], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::SocketDestroyCommand&)"},
+{"lines": [240, 240], "name": "inet::SocketClosedIndication::dup() const", "tus": ["src/inet/common/socket/SocketCommand_m.cc"]},
+{"lines": [245, 245], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::SocketClosedIndication const&)"},
+{"lines": [246, 246], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::SocketClosedIndication&)"},
+{"lines": [254, 254], "name": "inet::SocketCommandBase* omnetpp::fromAnyPtr<inet::SocketCommandBase>(omnetpp::any_ptr)", "tus": ["src/inet/common/socket/SocketCommand_m.cc"]},
+{"lines": [255, 255], "name": "inet::SocketBindCommand* omnetpp::fromAnyPtr<inet::SocketBindCommand>(omnetpp::any_ptr)", "tus": ["src/inet/common/socket/SocketCommand_m.cc"]},
+{"lines": [256, 256], "name": "inet::SocketCloseCommand* omnetpp::fromAnyPtr<inet::SocketCloseCommand>(omnetpp::any_ptr)", "tus": ["src/inet/common/socket/SocketCommand_m.cc"]},
+{"lines": [257, 257], "name": "inet::SocketDestroyCommand* omnetpp::fromAnyPtr<inet::SocketDestroyCommand>(omnetpp::any_ptr)", "tus": ["src/inet/common/socket/SocketCommand_m.cc"]},
+{"lines": [258, 258], "name": "inet::SocketClosedIndication* omnetpp::fromAnyPtr<inet::SocketClosedIndication>(omnetpp::any_ptr)", "tus": ["src/inet/common/socket/SocketCommand_m.cc"]}
+],
+"included_by": ["src/inet/applications/ethernet/EtherAppClient.cc", "src/inet/applications/ethernet/EtherAppServer.cc", "src/inet/applications/ethernet/EtherTrafGen.cc", "src/inet/common/socket/SocketBase.cc", "src/inet/common/socket/SocketCommand_m.cc", "src/inet/linklayer/ethernet/basic/EthernetEncapsulation.cc", "src/inet/linklayer/ethernet/common/EthernetCommand_m.cc", "src/inet/linklayer/ethernet/common/EthernetSocket.cc", "src/inet/linklayer/ethernet/modular/EthernetSocketCommandProcessor.cc", "src/inet/linklayer/ethernet/modular/EthernetSocketPacketProcessor.cc", "src/inet/linklayer/ieee8021q/Ieee8021qCommand_m.cc", "src/inet/linklayer/ieee8021q/Ieee8021qSocket.cc", "src/inet/linklayer/ieee8021q/Ieee8021qSocketCommandProcessor.cc", "src/inet/linklayer/ieee8021q/Ieee8021qSocketPacketProcessor.cc", "src/inet/linklayer/ieee8022/Ieee8022Llc.cc", "src/inet/linklayer/ieee8022/Ieee8022LlcSocket.cc", "src/inet/linklayer/ieee8022/Ieee8022LlcSocketCommandProcessor.cc", "src/inet/linklayer/ieee8022/Ieee8022LlcSocketCommand_m.cc", "src/inet/linklayer/ieee8022/Ieee8022LlcSocketPacketProcessor.cc"]
+}

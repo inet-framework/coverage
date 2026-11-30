@@ -1,0 +1,16 @@
+{
+"functions": [
+{"lines": [33, 42], "name": "inet::physicallayer::Ieee80211OfdmErrorModel::initialize(int)", "runs": ["28ca26c824", "3a313259cc", "4a2223e9c0", "4d93ad0a10", "5eb09dfa04", "6af946abb9", "78cb9e834f", "8420ce5ad8", "a55917242f", "d369a1cd06", "d371921d1e", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"lines": [45, 53], "name": "inet::physicallayer::Ieee80211OfdmErrorModel::printToStream(std::ostream&, int, int) const"},
+{"lines": [56, 68], "name": "inet::physicallayer::Ieee80211OfdmErrorModel::computePacketModel(inet::physicallayer::ISnir const*) const", "runs": ["5eb09dfa04"]},
+{"lines": [71, 97], "name": "inet::physicallayer::Ieee80211OfdmErrorModel::computeBitModel(inet::physicallayer::ISnir const*) const"},
+{"lines": [100, 219], "name": "inet::physicallayer::Ieee80211OfdmErrorModel::computeSymbolModel(inet::physicallayer::ISnir const*) const", "runs": ["3a313259cc", "4a2223e9c0", "4d93ad0a10", "6af946abb9", "78cb9e834f", "8420ce5ad8", "a55917242f", "d369a1cd06", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"lines": [155, 183], "name": "inet::physicallayer::Ieee80211OfdmErrorModel::computeSymbolModel(inet::physicallayer::ISnir const*) const::$_0::operator()(inet::math::Interval<inet::units::value<omnetpp::SimTime, inet::units::units:", "runs": ["3a313259cc", "4a2223e9c0", "4d93ad0a10", "6af946abb9", "78cb9e834f", "8420ce5ad8", "a55917242f", "d369a1cd06", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"lines": [222, 228], "name": "inet::physicallayer::Ieee80211OfdmErrorModel::corruptBits(inet::BitVector*, double, int, int) const"},
+{"lines": [231, 243], "name": "inet::physicallayer::Ieee80211OfdmErrorModel::computeSampleModel(inet::physicallayer::ISnir const*) const"},
+{"lines": [247, 293], "name": "inet::physicallayer::Ieee80211OfdmErrorModel::computeReceivedSymbol(inet::physicallayer::ApskModulationBase const*, inet::physicallayer::ApskSymbol const*, double, double) const", "runs": ["3a313259cc", "4a2223e9c0", "4d93ad0a10", "6af946abb9", "78cb9e834f", "8420ce5ad8", "a55917242f", "d369a1cd06", "d516b225de", "d5f66b78a6", "f41f48ec85"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

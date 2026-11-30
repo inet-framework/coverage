@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [63, 63], "name": "inet::GnssTrackMobility::Track::getDuration() const", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629", "fa3105b132"], "tus": ["src/inet/mobility/single/GnssTrackMobility.cc"]},
+{"lines": [105, 105], "name": "inet::GnssTrackMobility::getMaxSpeed() const", "tus": ["src/inet/mobility/single/GnssTrackMobility.cc"]}
+],
+"included_by": ["src/inet/mobility/single/GnssTrackMobility.cc"],
+"test_runs": ["fa3105b132"]
+}

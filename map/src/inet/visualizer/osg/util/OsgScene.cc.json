@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [16, 21], "name": "inet::osg::FindNodesVisitor<inet::osg::SimulationScene>::apply(osg::Node&)"},
+{"lines": [24, 33], "name": "inet::osg::TopLevelScene::getSimulationScene()"},
+{"lines": [36, 53], "name": "inet::osg::TopLevelScene::getSimulationScene(omnetpp::cModule*)"}
+]
+}

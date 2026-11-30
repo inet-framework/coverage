@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.inet.bulktransfer.BulkTransfer": ["063d678841", "217ff499a0", "2b1544ac43", "2e3d622414", "468dc7d9be", "541039e6ac", "5f0e81911e", "77bd743bee", "88f01f8667", "89f0b957ec", "8c3adfa8e1", "9d9873d258", "9e844a5839", "bbc6ae499e", "c01836ae1b", "c1a15e5e5f", "e208a83557", "e3f4c849a7"],
+"inet.examples.inet.bulktransfer.BulkTransfer.C": ["063d678841", "217ff499a0", "2b1544ac43", "2e3d622414", "468dc7d9be", "541039e6ac", "5f0e81911e", "77bd743bee", "88f01f8667", "89f0b957ec", "8c3adfa8e1", "9d9873d258", "9e844a5839", "bbc6ae499e", "c01836ae1b", "c1a15e5e5f", "e208a83557", "e3f4c849a7"]
+}
+}

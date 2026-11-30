@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ospfv2.areatests.OSPF_mininet": ["0186c954ad", "18230f21ab", "6b5f3257ab", "88dbb48fec", "d291976a90", "fbc0a5eb31"],
+"inet.examples.ospfv2.areatests.OSPF_mininet.C": ["0186c954ad", "18230f21ab", "6b5f3257ab", "88dbb48fec", "d291976a90", "fbc0a5eb31"]
+}
+}

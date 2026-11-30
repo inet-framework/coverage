@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [84, 84], "name": "inet::Ieee8021rTagTpidHeader::dup() const", "tus": ["src/inet/linklayer/ieee8021r/Ieee8021rTagHeader_m.cc"]},
+{"lines": [92, 92], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ieee8021rTagTpidHeader const&)"},
+{"lines": [93, 93], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ieee8021rTagTpidHeader&)"},
+{"lines": [147, 147], "name": "inet::Ieee8021rTagEpdHeader::dup() const", "tus": ["src/inet/linklayer/ieee8021r/Ieee8021rTagHeader_m.cc"]},
+{"lines": [158, 158], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ieee8021rTagEpdHeader const&)"},
+{"lines": [159, 159], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ieee8021rTagEpdHeader&)"},
+{"lines": [167, 167], "name": "inet::Ieee8021rTagTpidHeader* omnetpp::fromAnyPtr<inet::Ieee8021rTagTpidHeader>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee8021r/Ieee8021rTagHeader_m.cc"]},
+{"lines": [168, 168], "name": "inet::Ieee8021rTagEpdHeader* omnetpp::fromAnyPtr<inet::Ieee8021rTagEpdHeader>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee8021r/Ieee8021rTagHeader_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee8021r/Ieee8021rTagEpdHeaderChecker.cc", "src/inet/linklayer/ieee8021r/Ieee8021rTagEpdHeaderInserter.cc", "src/inet/linklayer/ieee8021r/Ieee8021rTagEpdProtocolDissector.cc", "src/inet/linklayer/ieee8021r/Ieee8021rTagHeaderSerializer.cc", "src/inet/linklayer/ieee8021r/Ieee8021rTagHeader_m.cc"]
+}

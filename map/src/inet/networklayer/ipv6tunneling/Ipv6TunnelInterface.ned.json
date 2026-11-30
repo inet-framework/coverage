@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.networklayer.ipv6tunneling.Ipv6TunnelInterface": ["0697f72682", "0c393cd944", "28e42761cd", "336c7eaca9", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "73f77f1fde", "75ef8573c3", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "8ef6f32c8d", "919307054a", "97d0280f2a", "998d5dfee5", "9d84207d02", "a18f784d74", "a19e7c80e4", "b209cfcabc", "b36d7bea00", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b", "f3591f3e97"]
+}
+}

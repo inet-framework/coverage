@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config Default": ["0cc27b2625", "63a417b91a", "68c5b4e371", "7d0210f97a", "bec336db0a", "ead0e36efb", "ff5b5bd2cc"],
+"Config Layered": ["28ca26c824", "3a313259cc", "4d93ad0a10", "78cb9e834f", "a55917242f", "d371921d1e", "d5f66b78a6"],
+"General": ["0cc27b2625", "28ca26c824", "3a313259cc", "4d93ad0a10", "63a417b91a", "68c5b4e371", "78cb9e834f", "7d0210f97a", "a55917242f", "bec336db0a", "d371921d1e", "d5f66b78a6", "ead0e36efb", "ff5b5bd2cc"]
+},
+"data": {
+"read": ["0cc27b2625", "28ca26c824", "3a313259cc", "4d93ad0a10", "63a417b91a", "68c5b4e371", "78cb9e834f", "7d0210f97a", "a55917242f", "bec336db0a", "d371921d1e", "d5f66b78a6", "ead0e36efb", "ff5b5bd2cc"]
+}
+}

@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.voipstream.VoIPStreamTrafficTest.VoIPStreamTrafficTest": ["28a905ff87", "a24407d36d", "cbf7f1407f"],
+"inet.examples.voipstream.VoIPStreamTrafficTest.VoIPStreamTrafficTest.line1": ["28a905ff87", "a24407d36d", "cbf7f1407f"],
+"inet.examples.voipstream.VoIPStreamTrafficTest.VoIPStreamTrafficTest.line2": ["28a905ff87", "a24407d36d", "cbf7f1407f"]
+}
+}

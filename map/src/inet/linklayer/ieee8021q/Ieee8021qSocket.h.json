@@ -1,0 +1,9 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [24, 24], "name": "inet::Ieee8021qSocket::ICallback::~ICallback()", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"], "tus": ["src/inet/linklayer/virtual/VirtualTunnel.cc"]},
+{"lines": [67, 67], "name": "inet::Ieee8021qSocket::setCallback(inet::Ieee8021qSocket::ICallback*)", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"], "tus": ["src/inet/linklayer/virtual/VirtualTunnel.cc"]},
+{"lines": [68, 68], "name": "inet::Ieee8021qSocket::setNetworkInterface(inet::NetworkInterface*)", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"], "tus": ["src/inet/linklayer/virtual/VirtualTunnel.cc"]},
+{"lines": [69, 69], "name": "inet::Ieee8021qSocket::setProtocol(inet::Protocol const*)", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"], "tus": ["src/inet/linklayer/virtual/VirtualTunnel.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee8021q/Ieee8021qSocket.cc", "src/inet/linklayer/virtual/VirtualTunnel.cc"]
+}

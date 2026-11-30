@@ -1,0 +1,4 @@
+{
+"included_by": ["src/inet/linklayer/ieee80211/mac/aggregation/BasicMsduAggregationPolicy.cc", "src/inet/linklayer/ieee80211/mac/aggregation/MsduAggregation.cc", "src/inet/linklayer/ieee80211/mac/originator/OriginatorQosMacDataService.cc"],
+"test_runs": ["50ef3cbf01", "e4816ad054"]
+}

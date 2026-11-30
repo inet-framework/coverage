@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [38, 38], "name": "inet::visualizer::QueueVisualizerBase::QueueVisualization::~QueueVisualization()", "tus": ["src/inet/visualizer/base/QueueVisualizerBase.cc", "src/inet/visualizer/canvas/common/QueueCanvasVisualizer.cc", "src/inet/visualizer/osg/common/QueueOsgVisualizer.cc"]}
+],
+"included_by": ["src/inet/visualizer/base/QueueVisualizerBase.cc", "src/inet/visualizer/canvas/common/QueueCanvasVisualizer.cc", "src/inet/visualizer/osg/common/QueueOsgVisualizer.cc"]
+}

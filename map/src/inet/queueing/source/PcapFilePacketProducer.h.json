@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [31, 31], "name": "inet::queueing::PcapFilePacketProducer::handlePushPacketProcessed(inet::Packet*, omnetpp::cGate const*, bool)", "tus": ["src/inet/queueing/source/PcapFilePacketProducer.cc"]}
+],
+"included_by": ["src/inet/queueing/source/PcapFilePacketProducer.cc"]
+}

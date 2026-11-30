@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [19, 49], "name": "inet::Ieee802154MacHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["5eebf0d1d6", "70238705ce", "817adce56c"]},
+{"lines": [52, 81], "name": "inet::Ieee802154MacHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [32, 32], "name": "inet::IpvxTrafSink::numInitStages() const", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"], "tus": ["src/inet/applications/generic/IpvxTrafSink.cc"]},
+{"lines": [35, 35], "name": "inet::IpvxTrafSink::handleStartOperation(inet::LifecycleOperation*)", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"], "tus": ["src/inet/applications/generic/IpvxTrafSink.cc"]},
+{"lines": [36, 36], "name": "inet::IpvxTrafSink::handleStopOperation(inet::LifecycleOperation*)", "runs": ["b0b28e91e5"], "tus": ["src/inet/applications/generic/IpvxTrafSink.cc"]},
+{"lines": [37, 37], "name": "inet::IpvxTrafSink::handleCrashOperation(inet::LifecycleOperation*)", "tus": ["src/inet/applications/generic/IpvxTrafSink.cc"]}
+],
+"included_by": ["src/inet/applications/generic/IpvxTrafGen.cc", "src/inet/applications/generic/IpvxTrafSink.cc"]
+}

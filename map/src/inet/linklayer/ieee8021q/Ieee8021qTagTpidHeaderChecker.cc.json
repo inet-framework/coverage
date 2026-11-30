@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [22, 30], "name": "inet::Ieee8021qTagTpidHeaderChecker::initialize(int)"},
+{"lines": [33, 44], "name": "inet::Ieee8021qTagTpidHeaderChecker::processPacket(inet::Packet*)"},
+{"lines": [47, 50], "name": "inet::Ieee8021qTagTpidHeaderChecker::dropPacket(inet::Packet*)"},
+{"lines": [53, 68], "name": "inet::Ieee8021qTagTpidHeaderChecker::matchesPacket(inet::Packet const*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

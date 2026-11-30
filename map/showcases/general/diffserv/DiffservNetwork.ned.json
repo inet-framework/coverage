@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.showcases.general.diffserv.DiffservNetwork": ["0235dae6c1", "0cc2f59239", "1208f8af5f", "15b53441d8", "310b461272", "424de49ea4", "4d28a346ee", "5efa34bbe6", "6324fd18a5", "908d3e94e8", "ac6e13c165", "c1610297de", "d3776e40f7", "e27fe238eb", "e795edc28a", "efba9f46ff", "f4d75b6f26", "fbe565c8d8"],
+"inet.showcases.general.diffserv.DiffservNetwork.line": ["0235dae6c1", "0cc2f59239", "1208f8af5f", "15b53441d8", "310b461272", "424de49ea4", "4d28a346ee", "5efa34bbe6", "6324fd18a5", "908d3e94e8", "ac6e13c165", "c1610297de", "d3776e40f7", "e27fe238eb", "e795edc28a", "efba9f46ff", "f4d75b6f26", "fbe565c8d8"]
+}
+}

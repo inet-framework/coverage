@@ -1,0 +1,24 @@
+{
+"functions": [
+{"lines": [45, 45], "name": "inet::physicallayer::ShortcutRadio::getRadioGate() const", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [46, 46], "name": "inet::physicallayer::ShortcutRadio::getRadioMode() const", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [47, 47], "name": "inet::physicallayer::ShortcutRadio::setRadioMode(inet::physicallayer::IRadio::RadioMode)", "runs": ["194525f673", "831b5dc042", "befe0fea74"], "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [48, 48], "name": "inet::physicallayer::ShortcutRadio::getReceptionState() const", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [49, 49], "name": "inet::physicallayer::ShortcutRadio::getTransmissionState() const", "runs": ["194525f673", "831b5dc042", "befe0fea74"], "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [50, 50], "name": "inet::physicallayer::ShortcutRadio::getId() const", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [51, 51], "name": "inet::physicallayer::ShortcutRadio::getAntenna() const", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [52, 52], "name": "inet::physicallayer::ShortcutRadio::getTransmitter() const", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [53, 53], "name": "inet::physicallayer::ShortcutRadio::getReceiver() const", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [54, 54], "name": "inet::physicallayer::ShortcutRadio::getMedium() const", "runs": ["194525f673", "831b5dc042", "befe0fea74"], "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [55, 55], "name": "inet::physicallayer::ShortcutRadio::getTransmissionInProgress() const", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [56, 56], "name": "inet::physicallayer::ShortcutRadio::getTransmissionsInProgress() const", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [57, 57], "name": "inet::physicallayer::ShortcutRadio::getReceptionInProgress() const", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [58, 58], "name": "inet::physicallayer::ShortcutRadio::getReceptionsInProgress() const", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [59, 59], "name": "inet::physicallayer::ShortcutRadio::getTransmittedSignalPart() const", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [60, 60], "name": "inet::physicallayer::ShortcutRadio::getReceivedSignalPart() const", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [63, 63], "name": "inet::physicallayer::ShortcutRadio::handleStartOperation(inet::LifecycleOperation*)", "runs": ["194525f673", "831b5dc042", "befe0fea74"], "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [64, 64], "name": "inet::physicallayer::ShortcutRadio::handleStopOperation(inet::LifecycleOperation*)", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]},
+{"lines": [65, 65], "name": "inet::physicallayer::ShortcutRadio::handleCrashOperation(inet::LifecycleOperation*)", "tus": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/shortcut/ShortcutRadio.cc"]
+}

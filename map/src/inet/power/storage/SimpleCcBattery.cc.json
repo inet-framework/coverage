@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [20, 37], "name": "inet::power::SimpleCcBattery::initialize(int)", "runs": ["0f0c84db1e"]},
+{"lines": [40, 49], "name": "inet::power::SimpleCcBattery::resolveDirective[abi:cxx11](char) const"},
+{"lines": [52, 55], "name": "inet::power::SimpleCcBattery::updateTotalCurrentConsumption()", "runs": ["0f0c84db1e"]},
+{"lines": [58, 61], "name": "inet::power::SimpleCcBattery::updateTotalCurrentGeneration()"},
+{"lines": [64, 74], "name": "inet::power::SimpleCcBattery::setResidualCapacity(inet::units::value<double, inet::units::compose<inet::units::units::s, inet::units::units::A>>)", "runs": ["0f0c84db1e"]},
+{"lines": [77, 87], "name": "inet::power::SimpleCcBattery::updateResidualCapacity()", "runs": ["0f0c84db1e"]},
+{"lines": [90, 98], "name": "inet::power::SimpleCcBattery::executeNodeOperation(inet::units::value<double, inet::units::compose<inet::units::units::s, inet::units::units::A>>)", "runs": ["0f0c84db1e"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

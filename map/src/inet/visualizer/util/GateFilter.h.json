@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/visualizer/base/GateScheduleVisualizerBase.cc", "src/inet/visualizer/canvas/common/GateScheduleCanvasVisualizer.cc", "src/inet/visualizer/osg/common/GateScheduleOsgVisualizer.cc", "src/inet/visualizer/util/GateFilter.cc"]
+}

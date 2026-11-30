@@ -1,0 +1,11 @@
+{
+"types": {
+"inet.examples.protocolelement.reliablemesh.ForwardingLayer": ["3536cde2a9", "70ac89f617", "ac48930b06"],
+"inet.examples.protocolelement.reliablemesh.IApp": ["3536cde2a9", "70ac89f617", "ac48930b06"],
+"inet.examples.protocolelement.reliablemesh.LocalReliableWirelessInterface": ["3536cde2a9", "70ac89f617", "ac48930b06"],
+"inet.examples.protocolelement.reliablemesh.ReliableWirelessMesh": ["3536cde2a9", "70ac89f617", "ac48930b06"],
+"inet.examples.protocolelement.reliablemesh.SinkApp": ["3536cde2a9", "70ac89f617", "ac48930b06"],
+"inet.examples.protocolelement.reliablemesh.SourceApp": ["3536cde2a9", "70ac89f617", "ac48930b06"],
+"inet.examples.protocolelement.reliablemesh.WirelessNode": ["3536cde2a9", "70ac89f617", "ac48930b06"]
+}
+}

@@ -1,0 +1,13 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [26, 27], "name": "inet::physicallayer::ApskLayeredErrorModel::ApskLayeredErrorModel()", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [30, 32], "name": "inet::physicallayer::ApskLayeredErrorModel::printToStream(std::ostream&, int, int) const"},
+{"lines": [35, 51], "name": "inet::physicallayer::ApskLayeredErrorModel::computePacketModel(inet::physicallayer::ISnir const*) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [54, 61], "name": "inet::physicallayer::ApskLayeredErrorModel::computeBitModel(inet::physicallayer::ISnir const*) const"},
+{"lines": [64, 71], "name": "inet::physicallayer::ApskLayeredErrorModel::computeSymbolModel(inet::physicallayer::ISnir const*) const"},
+{"lines": [74, 76], "name": "inet::physicallayer::ApskLayeredErrorModel::computeSampleModel(inet::physicallayer::ISnir const*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

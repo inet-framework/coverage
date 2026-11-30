@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [51, 51], "name": "omnetpp::toAnyPtr(inet::ClnsAddress const*)"},
+{"lines": [52, 52], "name": "inet::ClnsAddress* omnetpp::fromAnyPtr<inet::ClnsAddress>(omnetpp::any_ptr)"}
+],
+"included_by": ["src/inet/networklayer/contract/clns/ClnsAddress_m.cc"]
+}

@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [54, 54], "name": "inet::IpvxTrafGen::numInitStages() const", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"], "tus": ["src/inet/applications/generic/IpvxTrafGen.cc"]}
+],
+"included_by": ["src/inet/applications/generic/IpvxTrafGen.cc", "src/inet/applications/generic/IpvxTrafSink.cc"]
+}

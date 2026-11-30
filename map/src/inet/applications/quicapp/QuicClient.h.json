@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [35, 35], "name": "inet::QuicClient::socketConnectionAvailable(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicClient.cc"]},
+{"lines": [36, 36], "name": "inet::QuicClient::socketDataAvailable(inet::QuicSocket*, inet::QuicDataInfo*)", "tus": ["src/inet/applications/quicapp/QuicClient.cc"]},
+{"lines": [39, 39], "name": "inet::QuicClient::socketDestroyed(inet::QuicSocket*)", "runs": ["02e50eab22", "0ef3856ba1", "13bccf6ff3", "337b5bacf1", "360cc7a814", "625b279f90", "70e0f28370", "ab719457f4", "c72cf00dd3", "ddd247d9c7"], "tus": ["src/inet/applications/quicapp/QuicClient.cc"]},
+{"lines": [41, 41], "name": "inet::QuicClient::socketSendQueueFull(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicClient.cc"]},
+{"lines": [42, 42], "name": "inet::QuicClient::socketSendQueueDrain(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicClient.cc"]},
+{"lines": [43, 43], "name": "inet::QuicClient::socketMsgRejected(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicClient.cc"]}
+],
+"included_by": ["src/inet/applications/quicapp/QuicClient.cc"]
+}

@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.tutorials.ospf.RouterLSA": ["1237dc5ee9", "1c71f00676", "29ea9dd2fa", "84e253efd4", "d612c081f6", "dbf51eac3e"],
+"inet.tutorials.ospf.RouterLSA.PppLink100M": ["1237dc5ee9", "1c71f00676", "29ea9dd2fa", "84e253efd4", "d612c081f6", "dbf51eac3e"]
+}
+}

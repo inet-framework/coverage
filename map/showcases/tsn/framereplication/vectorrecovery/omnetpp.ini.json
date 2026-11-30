@@ -1,0 +1,12 @@
+{
+"sections": {
+"Config MinimumHistory": ["70151e3a94", "e8bc7c501b"],
+"Config RepeatedFailures": ["8bdb50b606", "cef1017413"],
+"Config VectorRecovery": ["61a56b0a7c", "67e21d2774", "69e0af0258", "70151e3a94", "8bdb50b606", "c7cc8845cc", "cef1017413", "e8bc7c501b"],
+"Config Wraparound": ["61a56b0a7c", "69e0af0258"],
+"General": ["61a56b0a7c", "67e21d2774", "69e0af0258", "70151e3a94", "8bdb50b606", "c7cc8845cc", "cef1017413", "e8bc7c501b"]
+},
+"data": {
+"read": ["61a56b0a7c", "67e21d2774", "69e0af0258", "70151e3a94", "8bdb50b606", "c7cc8845cc", "cef1017413", "e8bc7c501b"]
+}
+}

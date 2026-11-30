@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [77, 77], "name": "inet::CreditGateTag::dup() const", "tus": ["src/inet/queueing/gate/CreditGateTag_m.cc"]},
+{"lines": [85, 85], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::CreditGateTag const&)"},
+{"lines": [86, 86], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::CreditGateTag&)"},
+{"lines": [94, 94], "name": "inet::CreditGateTag* omnetpp::fromAnyPtr<inet::CreditGateTag>(omnetpp::any_ptr)", "tus": ["src/inet/queueing/gate/CreditGateTag_m.cc"]}
+],
+"included_by": ["src/inet/queueing/gate/CreditBasedGate.cc", "src/inet/queueing/gate/CreditGateTag_m.cc"]
+}

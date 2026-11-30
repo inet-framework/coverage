@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/common/NetworkNamespaceContext.cc", "src/inet/common/UnsharedNamespaceInitializer.cc"]
+}

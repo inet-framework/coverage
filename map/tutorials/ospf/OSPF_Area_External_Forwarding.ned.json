@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.tutorials.ospf.OSPF_Area_External_Forwarding": ["83c9051bfd", "ae191dc55a", "df88783805"],
+"inet.tutorials.ospf.OSPF_Area_External_Forwarding.PppLink100M": ["83c9051bfd", "ae191dc55a", "df88783805"]
+}
+}

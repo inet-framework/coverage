@@ -1,0 +1,18 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [32, 35], "name": "inet::Dsdv::ForwardEntry::~ForwardEntry()"},
+{"constructor_or_destructor": true, "lines": [38, 39], "name": "inet::Dsdv::Dsdv()", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"]},
+{"constructor_or_destructor": true, "lines": [42, 49], "name": "inet::Dsdv::~Dsdv()", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"]},
+{"lines": [52, 78], "name": "inet::Dsdv::initialize(int)", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"]},
+{"lines": [81, 118], "name": "inet::Dsdv::start()", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"]},
+{"lines": [121, 135], "name": "inet::Dsdv::stop()", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"]},
+{"lines": [138, 214], "name": "inet::Dsdv::handleSelfMessage(omnetpp::cMessage*)", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"]},
+{"lines": [217, 349], "name": "inet::Dsdv::handleMessageWhenUp(omnetpp::cMessage*)", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"]},
+{"lines": [352, 362], "name": "inet::Dsdv::reschedulePurgeTimer()", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"]},
+{"lines": [365, 373], "name": "inet::Dsdv::purge()", "runs": ["0458c595d6", "0857fd0d22", "096ebef1f4", "30ab3e821b", "45996c2735", "508410da16", "551566f9e9", "6cc896bbb6", "81399fa790", "9ce39d35d7", "cdad4bb096", "e72b7be43c"]},
+{"lines": [376, 380], "name": "inet::DsdvIpv4Route::str[abi:cxx11]() const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

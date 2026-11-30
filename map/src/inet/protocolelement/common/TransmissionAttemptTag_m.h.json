@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [74, 74], "name": "inet::TransmissionAttemptReq::dup() const", "tus": ["src/inet/protocolelement/common/TransmissionAttemptTag_m.cc"]},
+{"lines": [82, 82], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TransmissionAttemptReq const&)"},
+{"lines": [83, 83], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TransmissionAttemptReq&)"},
+{"lines": [91, 91], "name": "inet::TransmissionAttemptReq* omnetpp::fromAnyPtr<inet::TransmissionAttemptReq>(omnetpp::any_ptr)", "tus": ["src/inet/protocolelement/common/TransmissionAttemptTag_m.cc"]}
+],
+"included_by": ["src/inet/protocolelement/acknowledgement/Resending.cc", "src/inet/protocolelement/backoff/ExponentialBackoff.cc", "src/inet/protocolelement/common/TransmissionAttemptTag_m.cc"],
+"test_runs": ["13366d70ca", "d1e89d9778"]
+}

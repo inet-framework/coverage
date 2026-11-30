@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [27, 27], "name": "inet::queueing::FullPacketSink::getProvider(omnetpp::cGate const*)", "tus": ["src/inet/queueing/sink/FullPacketSink.cc"]},
+{"lines": [29, 29], "name": "inet::queueing::FullPacketSink::supportsPacketPushing(omnetpp::cGate const*) const", "runs": ["76f9841402", "7f4fb0ccad", "9c8f5aea89"], "tus": ["src/inet/queueing/sink/FullPacketSink.cc"]},
+{"lines": [30, 30], "name": "inet::queueing::FullPacketSink::supportsPacketPulling(omnetpp::cGate const*) const", "runs": ["76f9841402", "7f4fb0ccad", "9c8f5aea89"], "tus": ["src/inet/queueing/sink/FullPacketSink.cc"]},
+{"lines": [35, 35], "name": "inet::queueing::FullPacketSink::canPushSomePacket(omnetpp::cGate const*) const", "runs": ["76f9841402", "9c8f5aea89"], "tus": ["src/inet/queueing/sink/FullPacketSink.cc"]},
+{"lines": [36, 36], "name": "inet::queueing::FullPacketSink::canPushPacket(inet::Packet*, omnetpp::cGate const*) const", "tus": ["src/inet/queueing/sink/FullPacketSink.cc"]},
+{"lines": [38, 38], "name": "inet::queueing::FullPacketSink::pushPacket(inet::Packet*, omnetpp::cGate const*)", "tus": ["src/inet/queueing/sink/FullPacketSink.cc"]},
+{"lines": [39, 39], "name": "inet::queueing::FullPacketSink::pushPacketStart(inet::Packet*, omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1,", "tus": ["src/inet/queueing/sink/FullPacketSink.cc"]},
+{"lines": [40, 40], "name": "inet::queueing::FullPacketSink::pushPacketEnd(inet::Packet*, omnetpp::cGate const*)", "tus": ["src/inet/queueing/sink/FullPacketSink.cc"]},
+{"lines": [41, 41], "name": "inet::queueing::FullPacketSink::pushPacketProgress(inet::Packet*, omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, ", "tus": ["src/inet/queueing/sink/FullPacketSink.cc"]}
+],
+"included_by": ["src/inet/queueing/sink/FullPacketSink.cc"]
+}

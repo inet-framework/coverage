@@ -1,0 +1,10 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [13, 23], "name": "inet::LabeledIconFigure::LabeledIconFigure(char const*)"},
+{"lines": [26, 29], "name": "inet::LabeledIconFigure::setTooltip(char const*)"},
+{"lines": [32, 35], "name": "inet::LabeledIconFigure::setAssociatedObject(omnetpp::cObject*)"},
+{"lines": [38, 46], "name": "inet::LabeledIconFigure::getBounds() const"},
+{"lines": [49, 52], "name": "inet::LabeledIconFigure::setOpacity(double)"},
+{"lines": [55, 58], "name": "inet::LabeledIconFigure::setPosition(omnetpp::cFigure::Point)"}
+]
+}

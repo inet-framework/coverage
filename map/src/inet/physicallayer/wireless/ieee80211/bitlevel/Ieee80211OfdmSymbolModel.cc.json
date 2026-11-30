@@ -1,0 +1,9 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [15, 17], "name": "inet::physicallayer::Ieee80211OfdmTransmissionSymbolModel::Ieee80211OfdmTransmissionSymbolModel(int, double, int, double, std::vector<inet::physicallayer::ISymbol const*, std::allocator<inet::physical", "runs": ["28ca26c824", "3a313259cc", "4a2223e9c0", "4d93ad0a10", "5eb09dfa04", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d371921d1e", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"constructor_or_destructor": true, "instances": 2, "lines": [20, 22], "name": "inet::physicallayer::Ieee80211OfdmReceptionSymbolModel::Ieee80211OfdmReceptionSymbolModel(int, double, int, double, std::vector<inet::physicallayer::ISymbol const*, std::allocator<inet::physicallayer:", "runs": ["3a313259cc", "4a2223e9c0", "4d93ad0a10", "6af946abb9", "78cb9e834f", "8420ce5ad8", "a55917242f", "d369a1cd06", "d516b225de", "d5f66b78a6", "f41f48ec85"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

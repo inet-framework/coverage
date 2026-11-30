@@ -1,0 +1,19 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [33, 34], "name": "inet::PolyhedronEdge::PolyhedronEdge(inet::PolyhedronPoint*, inet::PolyhedronPoint*, inet::PolyhedronFace*)", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"], "tus": ["src/inet/common/geometry/shape/polyhedron/Polyhedron.cc", "src/inet/common/geometry/shape/polyhedron/PolyhedronFace.cc"]},
+{"lines": [35, 35], "name": "inet::PolyhedronEdge::getP1()", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"], "tus": ["src/inet/common/geometry/shape/polyhedron/Polyhedron.cc", "src/inet/common/geometry/shape/polyhedron/PolyhedronFace.cc", "src/inet/visualizer/osg/environment/PhysicalEnvironmentOsgVisualizer.cc"]},
+{"lines": [36, 36], "name": "inet::PolyhedronEdge::getP2()", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"], "tus": ["src/inet/common/geometry/shape/polyhedron/Polyhedron.cc"]},
+{"lines": [37, 37], "name": "inet::PolyhedronEdge::getP1() const"},
+{"lines": [38, 38], "name": "inet::PolyhedronEdge::getP2() const"},
+{"lines": [39, 39], "name": "inet::PolyhedronEdge::setNextEdge(inet::PolyhedronEdge*)", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"], "tus": ["src/inet/common/geometry/shape/polyhedron/PolyhedronFace.cc"]},
+{"lines": [40, 40], "name": "inet::PolyhedronEdge::setPrevEdge(inet::PolyhedronEdge*)", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"], "tus": ["src/inet/common/geometry/shape/polyhedron/PolyhedronFace.cc"]},
+{"lines": [41, 41], "name": "inet::PolyhedronEdge::setJointEdge(inet::PolyhedronEdge*)"},
+{"lines": [42, 42], "name": "inet::PolyhedronEdge::getjointEdge()"},
+{"lines": [43, 43], "name": "inet::PolyhedronEdge::getNextEdge()", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"], "tus": ["src/inet/common/geometry/shape/polyhedron/PolyhedronFace.cc"]},
+{"lines": [44, 44], "name": "inet::PolyhedronEdge::getPrevEdge()"},
+{"lines": [45, 45], "name": "inet::PolyhedronEdge::getParentFace()", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc"], "tus": ["src/inet/common/geometry/shape/polyhedron/Polyhedron.cc"]},
+{"lines": [46, 46], "name": "inet::PolyhedronEdge::setJointFace(inet::PolyhedronFace*)", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"], "tus": ["src/inet/common/geometry/shape/polyhedron/Polyhedron.cc"]},
+{"lines": [47, 47], "name": "inet::PolyhedronEdge::getJointFace()", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc"], "tus": ["src/inet/common/geometry/shape/polyhedron/Polyhedron.cc"]}
+],
+"included_by": ["src/inet/common/geometry/shape/polyhedron/Polyhedron.cc", "src/inet/common/geometry/shape/polyhedron/PolyhedronEdge.cc", "src/inet/common/geometry/shape/polyhedron/PolyhedronFace.cc", "src/inet/common/geometry/shape/polyhedron/PolyhedronPoint.cc", "src/inet/environment/common/PhysicalEnvironment.cc", "src/inet/visualizer/canvas/environment/PhysicalEnvironmentCanvasVisualizer.cc", "src/inet/visualizer/osg/environment/PhysicalEnvironmentOsgVisualizer.cc"]
+}

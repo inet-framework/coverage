@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config Drone": ["2d7a14d4a0", "dfa727322e", "fb754b6a1e"],
+"Config Spiral": ["7b6e30ddd9", "c0ef37d200", "f96ca699d8"],
+"General": ["2d7a14d4a0", "7b6e30ddd9", "c0ef37d200", "dfa727322e", "f96ca699d8", "fb754b6a1e"]
+},
+"data": {
+"read": ["2d7a14d4a0", "7b6e30ddd9", "c0ef37d200", "dfa727322e", "f96ca699d8", "fb754b6a1e"]
+}
+}

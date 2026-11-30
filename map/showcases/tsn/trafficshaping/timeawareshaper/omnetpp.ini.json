@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config NoTrafficShaping": ["5133055128", "82c2ff3d9c", "ad2d664f27", "e46d47d7cf"],
+"Config TimeAwareShaping": ["8ea6ef8859", "97c08a869e", "b8c09832c2", "f7b0f10419"],
+"General": ["5133055128", "82c2ff3d9c", "8ea6ef8859", "97c08a869e", "ad2d664f27", "b8c09832c2", "e46d47d7cf", "f7b0f10419"]
+},
+"data": {
+"read": ["5133055128", "82c2ff3d9c", "8ea6ef8859", "97c08a869e", "ad2d664f27", "b8c09832c2", "e46d47d7cf", "f7b0f10419"]
+}
+}

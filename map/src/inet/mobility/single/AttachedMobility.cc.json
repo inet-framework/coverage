@@ -1,0 +1,15 @@
+{
+"functions": [
+{"lines": [17, 39], "name": "inet::AttachedMobility::initialize(int)", "runs": ["10b61810a4", "153185694e", "23127abb87", "311a878f2b", "4abb64be3f", "5689097fed", "5f0e53ccff", "6ed4ec104e", "717bc2a63d", "88d4b609b9", "915bed3388", "9489aafc40", "94d24fa589", "b0ab08a5d3", "bf5ed6cc4e", "cbe4e1c676", "d53bce6c86", "d9e387e883", "de67ec3403", "e5820c09f7", "e6cdd8d543"]},
+{"lines": [42, 47], "name": "inet::AttachedMobility::receiveSignal(omnetpp::cComponent*, int, omnetpp::cObject*, omnetpp::cObject*)", "runs": ["10b61810a4", "153185694e", "23127abb87", "311a878f2b", "4abb64be3f", "5689097fed", "5f0e53ccff", "6ed4ec104e", "717bc2a63d", "88d4b609b9", "915bed3388", "9489aafc40", "94d24fa589", "b0ab08a5d3", "bf5ed6cc4e", "cbe4e1c676", "d53bce6c86", "d9e387e883", "de67ec3403", "e5820c09f7", "e6cdd8d543"]},
+{"lines": [50, 58], "name": "inet::AttachedMobility::getCurrentPosition()", "runs": ["10b61810a4", "153185694e", "23127abb87", "311a878f2b", "4abb64be3f", "5689097fed", "5f0e53ccff", "6ed4ec104e", "717bc2a63d", "88d4b609b9", "915bed3388", "9489aafc40", "94d24fa589", "b0ab08a5d3", "bf5ed6cc4e", "cbe4e1c676", "d53bce6c86", "d9e387e883", "de67ec3403", "e5820c09f7", "e6cdd8d543"]},
+{"lines": [61, 75], "name": "inet::AttachedMobility::getCurrentVelocity()", "runs": ["10b61810a4", "153185694e", "23127abb87", "311a878f2b", "4abb64be3f", "5689097fed", "5f0e53ccff", "6ed4ec104e", "717bc2a63d", "88d4b609b9", "915bed3388", "9489aafc40", "94d24fa589", "b0ab08a5d3", "bf5ed6cc4e", "cbe4e1c676", "d53bce6c86", "d9e387e883", "de67ec3403", "e5820c09f7", "e6cdd8d543"]},
+{"lines": [78, 85], "name": "inet::AttachedMobility::getCurrentAcceleration()"},
+{"lines": [88, 92], "name": "inet::AttachedMobility::getCurrentAngularPosition()", "runs": ["153185694e", "4abb64be3f", "5689097fed", "5f0e53ccff", "6ed4ec104e", "9489aafc40", "94d24fa589", "cbe4e1c676", "de67ec3403"]},
+{"lines": [95, 97], "name": "inet::AttachedMobility::getCurrentAngularVelocity()"},
+{"lines": [100, 102], "name": "inet::AttachedMobility::getCurrentAngularAcceleration()"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

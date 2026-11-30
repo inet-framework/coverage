@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/networklayer/common/L3AddressResolver.cc", "src/inet/networklayer/configurator/nexthop/NextHopNetworkConfigurator.cc"]
+}

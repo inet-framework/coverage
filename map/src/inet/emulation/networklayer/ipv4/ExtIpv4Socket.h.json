@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [33, 33], "name": "inet::ExtIpv4Socket::numInitStages() const", "tus": ["src/inet/emulation/networklayer/ipv4/ExtIpv4Socket.cc"]}
+],
+"included_by": ["src/inet/emulation/networklayer/ipv4/ExtIpv4Socket.cc"]
+}

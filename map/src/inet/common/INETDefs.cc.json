@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [26, 45], "name": "inet::isLogFormattingEnabled()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

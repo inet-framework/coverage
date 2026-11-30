@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.bgpv4.BgpCompleteTest.BgpNetwork": ["559cc4d78f", "6ee87ac357", "f646b9bbf7"],
+"inet.examples.bgpv4.BgpCompleteTest.BgpNetwork.LINK_100": ["559cc4d78f", "6ee87ac357", "f646b9bbf7"]
+}
+}

@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [42, 42], "name": "inet::TwoRateThreeColorMeter::TwoRateThreeColorMeter()", "runs": ["1640854765"], "tus": ["src/inet/networklayer/diffserv/TwoRateThreeColorMeter.cc"]},
+{"lines": [45, 45], "name": "inet::TwoRateThreeColorMeter::numInitStages() const", "runs": ["1640854765"], "tus": ["src/inet/networklayer/diffserv/TwoRateThreeColorMeter.cc"]}
+],
+"included_by": ["src/inet/networklayer/diffserv/TwoRateThreeColorMeter.cc"]
+}

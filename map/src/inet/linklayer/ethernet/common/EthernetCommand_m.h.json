@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [77, 77], "name": "inet::EthernetBindCommand::dup() const", "tus": ["src/inet/linklayer/ethernet/common/EthernetCommand_m.cc"]},
+{"lines": [82, 82], "name": "inet::EthernetBindCommand::getLocalAddressForUpdate()", "tus": ["src/inet/linklayer/ethernet/common/EthernetCommand_m.cc"]},
+{"lines": [86, 86], "name": "inet::EthernetBindCommand::getRemoteAddressForUpdate()", "tus": ["src/inet/linklayer/ethernet/common/EthernetCommand_m.cc"]},
+{"lines": [93, 93], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::EthernetBindCommand const&)"},
+{"lines": [94, 94], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::EthernetBindCommand&)"},
+{"lines": [102, 102], "name": "inet::EthernetBindCommand* omnetpp::fromAnyPtr<inet::EthernetBindCommand>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ethernet/common/EthernetCommand_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ethernet/basic/EthernetEncapsulation.cc", "src/inet/linklayer/ethernet/common/EthernetCommand_m.cc", "src/inet/linklayer/ethernet/common/EthernetSocket.cc", "src/inet/linklayer/ethernet/modular/EthernetSocketCommandProcessor.cc", "src/inet/linklayer/ethernet/modular/EthernetSocketPacketProcessor.cc"]
+}

@@ -1,0 +1,11 @@
+{
+"types": {
+"inet.examples.inet.ipv4largenet.IPv4LargeLAN": ["04f9e8b197", "31883808e4", "6fbb92999d"],
+"inet.examples.inet.ipv4largenet.IPv4LargeLAN.cabletobus": ["04f9e8b197", "31883808e4", "6fbb92999d"],
+"inet.examples.inet.ipv4largenet.IPv4LargeNet": ["04f9e8b197", "31883808e4", "6fbb92999d"],
+"inet.examples.inet.ipv4largenet.IPv4LargeNet.cabletoserver": ["04f9e8b197", "31883808e4", "6fbb92999d"],
+"inet.examples.inet.ipv4largenet.IPv4MediumLAN": ["04f9e8b197", "31883808e4", "6fbb92999d"],
+"inet.examples.inet.ipv4largenet.IPv4SmallLAN": ["04f9e8b197", "31883808e4", "6fbb92999d"],
+"inet.examples.inet.ipv4largenet.cable": ["04f9e8b197", "31883808e4", "6fbb92999d"]
+}
+}

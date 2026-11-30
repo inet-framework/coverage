@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [20, 27], "name": "inet::FragmentNumberHeaderChecker::initialize(int)", "runs": ["ddcbfc319a"]},
+{"lines": [30, 37], "name": "inet::FragmentNumberHeaderChecker::processPacket(inet::Packet*)", "runs": ["ddcbfc319a"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

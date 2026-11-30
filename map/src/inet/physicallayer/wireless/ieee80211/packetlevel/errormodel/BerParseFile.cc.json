@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [22, 32], "name": "inet::physicallayer::BerParseFile::clearBerTable()", "runs": ["970263941d"]},
+{"lines": [35, 42], "name": "inet::physicallayer::BerParseFile::setPhyOpMode(char)", "runs": ["970263941d"]},
+{"lines": [45, 75], "name": "inet::physicallayer::BerParseFile::getTablePosition(double)", "runs": ["970263941d"]},
+{"lines": [78, 198], "name": "inet::physicallayer::BerParseFile::getPer(double, double, int)", "runs": ["970263941d"]},
+{"lines": [201, 343], "name": "inet::physicallayer::BerParseFile::parseFile(char const*)", "runs": ["970263941d"]},
+{"constructor_or_destructor": true, "lines": [346, 348], "name": "inet::physicallayer::BerParseFile::~BerParseFile()", "runs": ["970263941d"]}
+],
+"tu_runs": ["970263941d"]
+}

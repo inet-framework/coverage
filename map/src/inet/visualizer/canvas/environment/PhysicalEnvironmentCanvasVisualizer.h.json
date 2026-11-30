@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [26, 26], "name": "inet::visualizer::PhysicalEnvironmentCanvasVisualizer::ObjectPositionComparator::ObjectPositionComparator(inet::RotationMatrix const&)", "tus": ["src/inet/visualizer/canvas/environment/PhysicalEnvironmentCanvasVisualizer.cc"]},
+{"lines": [29, 31], "name": "inet::visualizer::PhysicalEnvironmentCanvasVisualizer::ObjectPositionComparator::operator()(inet::physicalenvironment::IPhysicalObject const*, inet::physicalenvironment::IPhysicalObject const*) const", "tus": ["src/inet/visualizer/canvas/environment/PhysicalEnvironmentCanvasVisualizer.cc"]}
+],
+"included_by": ["src/inet/visualizer/canvas/environment/PhysicalEnvironmentCanvasVisualizer.cc"]
+}

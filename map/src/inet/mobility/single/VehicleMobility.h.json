@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [24, 24], "name": "inet::VehicleMobility::Waypoint::Waypoint(double, double, double)", "runs": ["8442a4b724", "a61b277227", "cad5c4af93"], "tus": ["src/inet/mobility/single/VehicleMobility.cc"]},
+{"lines": [49, 49], "name": "inet::VehicleMobility::getMaxSpeed() const", "tus": ["src/inet/mobility/single/VehicleMobility.cc"]}
+],
+"included_by": ["src/inet/mobility/single/VehicleMobility.cc"]
+}

@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/protocolelement/fragmentation/FragmentNumberHeaderBasedFragmenter.cc", "src/inet/protocolelement/fragmentation/FragmentTagBasedFragmenter.cc", "src/inet/protocolelement/fragmentation/base/FragmenterBase.cc", "src/inet/protocolelement/fragmentation/policy/LengthBasedFragmenterPolicy.cc"]
+}

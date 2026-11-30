@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [21, 51], "name": "inet::TwoRateThreeColorMeter::initialize(int)", "runs": ["1640854765"]},
+{"lines": [54, 76], "name": "inet::TwoRateThreeColorMeter::pushPacket(inet::Packet*, omnetpp::cGate const*)", "runs": ["1640854765"]},
+{"lines": [79, 114], "name": "inet::TwoRateThreeColorMeter::meterPacket(inet::Packet*)", "runs": ["1640854765"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

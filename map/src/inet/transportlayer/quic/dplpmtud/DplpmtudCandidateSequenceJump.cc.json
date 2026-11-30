@@ -1,0 +1,16 @@
+{
+"functions": [
+{"lines": [21, 27], "name": "inet::quic::print2[abi:cxx11](std::vector<int, std::allocator<int>>)"},
+{"constructor_or_destructor": true, "lines": [29, 62], "name": "inet::quic::DplpmtudCandidateSequenceJump::DplpmtudCandidateSequenceJump(int, int, int)"},
+{"constructor_or_destructor": true, "lines": [63, 63], "name": "inet::quic::DplpmtudCandidateSequenceJump::~DplpmtudCandidateSequenceJump()"},
+{"lines": [66, 73], "name": "inet::quic::DplpmtudCandidateSequenceJump::ptbReceived(int)"},
+{"lines": [76, 83], "name": "inet::quic::DplpmtudCandidateSequenceJump::getIterator(int)"},
+{"lines": [86, 109], "name": "inet::quic::DplpmtudCandidateSequenceJump::addCandidates(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int>>>&)"},
+{"lines": [113, 137], "name": "inet::quic::DplpmtudCandidateSequenceJump::getNextCandidate(int)"},
+{"lines": [140, 152], "name": "inet::quic::DplpmtudCandidateSequenceJump::testSucceeded(int)"},
+{"lines": [156, 164], "name": "inet::quic::DplpmtudCandidateSequenceJump::testFailed(int)"},
+{"lines": [167, 194], "name": "inet::quic::DplpmtudCandidateSequenceJump::repeatOnTimeout(int)"},
+{"lines": [197, 206], "name": "inet::quic::DplpmtudCandidateSequenceJump::smallestProbeTimedOut(int)"}
+],
+"tu_runs": ["019afece25", "110b3753d5", "18acb0c945", "23b8c7c32f", "25dce2a61a", "2feb54a40a", "57101fc945", "5a54b35a8c", "801ebcbbe5", "aa5027f415", "abfe761e97", "b924db2e02", "c07029379c", "c23b5229e0", "ca484bb491", "cb897e7b19", "f43dd6c812", "fff96d8cef"]
+}

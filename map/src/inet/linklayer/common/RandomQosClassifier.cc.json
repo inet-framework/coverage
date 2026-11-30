@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [18, 22], "name": "inet::RandomQosClassifier::handleMessage(omnetpp::cMessage*)"},
+{"lines": [25, 31], "name": "inet::RandomQosClassifier::handleRegisterService(inet::Protocol const&, omnetpp::cGate*, inet::ServicePrimitive)"},
+{"lines": [34, 40], "name": "inet::RandomQosClassifier::handleRegisterProtocol(inet::Protocol const&, omnetpp::cGate*, inet::ServicePrimitive)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

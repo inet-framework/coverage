@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [24, 24], "name": "inet::ExternalEnvironment::numInitStages() const", "tus": ["src/inet/common/ExternalEnvironment.cc"]}
+],
+"included_by": ["src/inet/common/ExternalEnvironment.cc"]
+}

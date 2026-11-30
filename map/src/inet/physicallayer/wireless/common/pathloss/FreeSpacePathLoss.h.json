@@ -1,0 +1,4 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/common/pathloss/FreeSpacePathLoss.cc", "src/inet/physicallayer/wireless/common/pathloss/LogNormalShadowing.cc", "src/inet/physicallayer/wireless/common/pathloss/NakagamiFading.cc", "src/inet/physicallayer/wireless/common/pathloss/RayleighFading.cc", "src/inet/physicallayer/wireless/common/pathloss/RicianFading.cc", "src/inet/physicallayer/wireless/common/pathloss/TwoRayGroundReflection.cc", "src/inet/visualizer/osg/physicallayer/MediumOsgVisualizer.cc"],
+"test_runs": ["0ac186418d"]
+}

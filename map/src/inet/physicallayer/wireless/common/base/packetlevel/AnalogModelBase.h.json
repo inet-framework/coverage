@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredReceiver.cc", "src/inet/physicallayer/wireless/common/analogmodel/dimensional/DimensionalMediumAnalogModel.cc", "src/inet/physicallayer/wireless/common/analogmodel/scalar/ScalarMediumAnalogModel.cc", "src/inet/physicallayer/wireless/common/base/packetlevel/AnalogModelBase.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmReceiver.cc", "src/inet/visualizer/base/MediumVisualizerBase.cc"]
+}

@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/visualizer/canvas/base/PathCanvasVisualizerBase.cc", "src/inet/visualizer/canvas/flow/PacketFlowCanvasVisualizer.cc", "src/inet/visualizer/canvas/networklayer/NetworkRouteCanvasVisualizer.cc", "src/inet/visualizer/canvas/transportlayer/TransportRouteCanvasVisualizer.cc"]
+}

@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [39, 39], "name": "inet::visualizer::LinkVisualizerBase::LinkVisualization::~LinkVisualization()", "tus": ["src/inet/visualizer/base/LinkVisualizerBase.cc", "src/inet/visualizer/canvas/base/LinkCanvasVisualizerBase.cc", "src/inet/visualizer/osg/base/LinkOsgVisualizerBase.cc"]},
+{"constructor_or_destructor": true, "lines": [47, 47], "name": "inet::visualizer::LinkVisualizerBase::DirectiveResolver::DirectiveResolver(omnetpp::cPacket const*)", "tus": ["src/inet/visualizer/base/LinkVisualizerBase.cc"]}
+],
+"included_by": ["src/inet/visualizer/base/LinkVisualizerBase.cc", "src/inet/visualizer/canvas/base/LinkCanvasVisualizerBase.cc", "src/inet/visualizer/canvas/linklayer/DataLinkCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/PhysicalLinkCanvasVisualizer.cc", "src/inet/visualizer/osg/base/LinkOsgVisualizerBase.cc", "src/inet/visualizer/osg/linklayer/DataLinkOsgVisualizer.cc", "src/inet/visualizer/osg/physicallayer/PhysicalLinkOsgVisualizer.cc"]
+}

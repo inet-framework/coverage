@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [17, 25], "name": "inet::PcpTrafficClassClassifier::initialize(int)", "runs": ["01aa649a09", "03d550e2b8", "04a0c2eaca", "061a2c7bda", "0692e6a414", "07ee281a98", "08e65abb86", "0e79965480", "18b33aa72a", "228d5ae30f", "2622ebf2a2", "2b3ac6c003", "2f45b35734", "3012da930b", "366cf93a39", "3d0fd609cd", "3dde3bd959", "40ac33a678", "412f4a00e5", "4d15b2de68", "5332417d3f", "58ae7a8bac", "5ff2c7b6fa", "69a11f2b72", "69f75857e1", "6e55c73b45", "7483b652e7", "74bec16adf", "7b9a8cd79e", "7ed5086841", "82aabcb23b", "88b383122b", "8a10b03da8", "8ea6ef8859", "97c08a869e", "9be6fdcfba", "9d512efdf4", "a3b126bf1d", "a4f2b691a4", "a80e681d40", "b8c09832c2", "bed9ca5b39", "c6bf7001a3", "cd3769faca", "cd9d6513ce", "d8c763bd9e", "e0589d21a0", "e1a5c3cc81", "e21250d4ab", "e7e63ad827", "eb7f41b8cb", "efa85f7167", "f7b0f10419", "f8ca2420f2", "fb06b88a99", "fc0700d5c5", "fe1f37012d", "fec7603391"]},
+{"lines": [28, 62], "name": "inet::PcpTrafficClassClassifier::classifyPacket(inet::Packet*) const", "runs": ["01aa649a09", "03d550e2b8", "04a0c2eaca", "061a2c7bda", "0692e6a414", "07ee281a98", "08e65abb86", "0e79965480", "18b33aa72a", "228d5ae30f", "2622ebf2a2", "2b3ac6c003", "2f45b35734", "3012da930b", "366cf93a39", "3d0fd609cd", "3dde3bd959", "40ac33a678", "412f4a00e5", "4d15b2de68", "5332417d3f", "58ae7a8bac", "5ff2c7b6fa", "69a11f2b72", "69f75857e1", "6e55c73b45", "7483b652e7", "74bec16adf", "7b9a8cd79e", "7ed5086841", "82aabcb23b", "88b383122b", "8a10b03da8", "8ea6ef8859", "97c08a869e", "9be6fdcfba", "9d512efdf4", "a3b126bf1d", "a4f2b691a4", "a80e681d40", "b8c09832c2", "bed9ca5b39", "c6bf7001a3", "cd3769faca", "cd9d6513ce", "d8c763bd9e", "e0589d21a0", "e1a5c3cc81", "e21250d4ab", "e7e63ad827", "eb7f41b8cb", "efa85f7167", "f7b0f10419", "f8ca2420f2", "fb06b88a99", "fc0700d5c5", "fe1f37012d", "fec7603391"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

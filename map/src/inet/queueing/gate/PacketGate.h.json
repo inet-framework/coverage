@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [36, 36], "name": "inet::queueing::PacketGate::~PacketGate()", "runs": ["006bd0e109", "6659869587", "6d4135c890", "7c5f664a40", "906a57062e", "c3ca48e30c", "c8fb676047", "d374c5a65f", "dc1b0e6b37", "fc58b51f19"], "tus": ["src/inet/queueing/gate/PacketGate.cc"]}
+],
+"included_by": ["src/inet/queueing/gate/PacketGate.cc"],
+"test_runs": ["dc1b0e6b37"]
+}

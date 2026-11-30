@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [16, 26], "name": "inet::startPacketFlow(omnetpp::cModule*, inet::Packet*, char const*)", "runs": ["011cc94de8", "296be0bda3", "33f3b57499", "34bb031197", "35824511ae", "387aebb545", "41f53da3f8", "5df7ceef70", "a0fc3c9df8", "a5f9301429", "eb20c180c6"]},
+{"lines": [18, 23], "name": "inet::startPacketFlow(omnetpp::cModule*, inet::Packet*, char const*)::$_0::operator()(inet::units::value<long, inet::units::units::b>, inet::units::value<long, inet::units::units::b>, inet::IntrusiveP", "runs": ["011cc94de8", "296be0bda3", "33f3b57499", "34bb031197", "35824511ae", "387aebb545", "41f53da3f8", "5df7ceef70", "a0fc3c9df8", "a5f9301429", "eb20c180c6"]},
+{"lines": [29, 37], "name": "inet::endPacketFlow(omnetpp::cModule*, inet::Packet*, char const*)", "runs": ["011cc94de8", "296be0bda3", "33f3b57499", "34bb031197", "35824511ae", "387aebb545", "41f53da3f8", "5df7ceef70", "a0fc3c9df8", "a5f9301429", "eb20c180c6"]},
+{"lines": [30, 34], "name": "inet::endPacketFlow(omnetpp::cModule*, inet::Packet*, char const*)::$_0::operator()(inet::units::value<long, inet::units::units::b>, inet::units::value<long, inet::units::units::b>, inet::IntrusivePtr", "runs": ["011cc94de8", "296be0bda3", "33f3b57499", "34bb031197", "35824511ae", "387aebb545", "41f53da3f8", "5df7ceef70", "a0fc3c9df8", "a5f9301429", "eb20c180c6"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

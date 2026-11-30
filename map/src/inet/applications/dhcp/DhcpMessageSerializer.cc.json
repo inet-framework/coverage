@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [18, 225], "name": "inet::DhcpMessageSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["1934fc64a2", "1d648b7b68", "4133f4189e", "81c7912fdb", "9def218f59", "bc2c915321", "d03e9d3796", "d106f2da4a", "ed804a9273", "f7dd369c55"]},
+{"lines": [228, 409], "name": "inet::DhcpMessageSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

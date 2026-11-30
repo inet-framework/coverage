@@ -1,0 +1,8 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [43, 43], "name": "inet::PcapWriter::PcapWriter()", "runs": ["51a3dcd183", "d843f21987"], "tus": ["src/inet/common/packet/recorder/PcapRecorder.cc", "src/inet/queueing/flow/PacketFlowPcapFileRecorder.cc", "src/inet/queueing/sink/PcapFilePacketConsumer.cc"]},
+{"lines": [60, 60], "name": "inet::PcapWriter::isOpen() const", "runs": ["51a3dcd183", "d843f21987"], "tus": ["src/inet/common/packet/recorder/PcapWriter.cc"]},
+{"lines": [76, 76], "name": "inet::PcapWriter::setFlush(bool)", "runs": ["51a3dcd183", "d843f21987"], "tus": ["src/inet/common/packet/recorder/PcapWriter.cc"]}
+],
+"included_by": ["src/inet/common/packet/recorder/PcapRecorder.cc", "src/inet/common/packet/recorder/PcapWriter.cc", "src/inet/queueing/flow/PacketFlowPcapFileRecorder.cc", "src/inet/queueing/sink/PcapFilePacketConsumer.cc"]
+}

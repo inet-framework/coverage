@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [31, 31], "name": "inet::physicallayer::Ieee80211BerTableErrorModel::printToStream(std::ostream&, int, int) const", "runs": ["970263941d"], "tus": ["src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/Ieee80211BerTableErrorModel.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/Ieee80211BerTableErrorModel.cc"]
+}

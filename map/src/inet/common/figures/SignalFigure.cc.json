@@ -1,0 +1,9 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [13, 15], "name": "inet::SignalFigure::SignalFigure(char const*)"},
+{"lines": [18, 23], "name": "inet::SignalFigure::setColor(omnetpp::cFigure::Color const&)"},
+{"lines": [26, 34], "name": "inet::SignalFigure::setRingCount(int)"},
+{"lines": [37, 45], "name": "inet::SignalFigure::setWaveCount(int)"},
+{"lines": [48, 80], "name": "inet::SignalFigure::refresh()"}
+]
+}

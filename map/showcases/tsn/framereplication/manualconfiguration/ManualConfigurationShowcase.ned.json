@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.showcases.tsn.framereplication.manualconfiguration.LocalTsnSwitch": ["1845a20f7d", "61a56b0a7c", "67e21d2774", "69e0af0258", "70151e3a94", "72f0cbc28d", "7a2095aa4b", "8bdb50b606", "c619e39a0a", "c7cc8845cc", "cef1017413", "e8bc7c501b"],
+"inet.showcases.tsn.framereplication.manualconfiguration.ManualConfigurationShowcase": ["1845a20f7d", "61a56b0a7c", "67e21d2774", "69e0af0258", "70151e3a94", "72f0cbc28d", "7a2095aa4b", "8bdb50b606", "c619e39a0a", "c7cc8845cc", "cef1017413", "e8bc7c501b"]
+}
+}

@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/power/base/CcEnergySinkBase.cc", "src/inet/power/base/CcEnergyStorageBase.cc", "src/inet/power/contract/ICcEnergyGenerator.cc", "src/inet/power/storage/SimpleCcBattery.cc"]
+}

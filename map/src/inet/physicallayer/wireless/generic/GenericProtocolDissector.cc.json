@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [19, 27], "name": "inet::GenericProtocolDissector::dissect(inet::Packet*, inet::Protocol const*, inet::ProtocolDissector::ICallback&) const", "runs": ["1eae4b2543", "1fb5f26820", "27945f4bc4", "357d82eba8", "5418a62ffb", "545e4d5079", "5e04aab39e", "5eebf0d1d6", "7b794cb5bb", "834cad3e73", "899764fdcf", "8fb8840f03", "a36af2cce9", "a69771c707", "abaca83c7b", "b677c892c6", "c07fbff086", "d8d6ec80f1", "da7a444d48", "e77031e562", "fa15e2f66d"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

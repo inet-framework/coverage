@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [22, 22], "name": "inet::queueing::IPacketSchedulerFunction::~IPacketSchedulerFunction()", "runs": ["5b8f905222", "6cdc2206e1", "9298d4f694", "f557944d71", "ff2ee6b4f3"], "tus": ["src/inet/queueing/function/PacketSchedulerFunction.cc"]}
+],
+"included_by": ["src/inet/queueing/function/PacketSchedulerFunction.cc", "src/inet/queueing/scheduler/PacketScheduler.cc"],
+"test_runs": ["f557944d71"]
+}

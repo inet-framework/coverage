@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [15, 22], "name": "inet::LengthBasedFragmenterPolicy::initialize(int)", "runs": ["2328d63625", "4bb4c29be1", "617db6de01", "cb01d0e98d", "ddcbfc319a"]},
+{"lines": [25, 41], "name": "inet::LengthBasedFragmenterPolicy::computeFragmentLengths(inet::Packet*) const", "runs": ["2328d63625", "4bb4c29be1", "617db6de01", "cb01d0e98d", "ddcbfc319a"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

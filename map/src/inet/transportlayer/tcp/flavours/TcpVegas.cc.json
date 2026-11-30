@@ -1,0 +1,15 @@
+{
+"functions": [
+{"lines": [20, 25], "name": "inet::tcp::TcpVegasStateVariables::str[abi:cxx11]() const", "runs": ["3587cd146b", "3dc5e40328", "4ee260075d", "780d167057", "7b58909ca1", "8203a5de98", "826d4ac68b", "9387b6d886", "a83aaa5118", "d124aca6c9"]},
+{"lines": [28, 35], "name": "inet::tcp::TcpVegasStateVariables::detailedInfo[abi:cxx11]() const"},
+{"constructor_or_destructor": true, "lines": [38, 40], "name": "inet::tcp::TcpVegas::TcpVegas()", "runs": ["1454916b3e", "1d3f1c0919", "2aba2eb765", "312a60580e", "3587cd146b", "3dc5e40328", "4ee260075d", "75e610e9b1", "7739af27e7", "780d167057", "7b58909ca1", "8203a5de98", "826d4ac68b", "8dcbfd4792", "931e8051b4", "9387b6d886", "a55653bb56", "a83aaa5118", "c3e8f6627a", "d124aca6c9", "d16bf078d7", "d50b241947", "d9c1ab9f90", "efba69b1d1", "f2c17d4e0d", "f3394b3c1e", "f3fe45750b"]},
+{"lines": [43, 54], "name": "inet::tcp::TcpVegas::initializeAlgorithm()", "runs": ["1454916b3e", "1d3f1c0919", "2aba2eb765", "312a60580e", "3587cd146b", "3dc5e40328", "4ee260075d", "75e610e9b1", "7739af27e7", "780d167057", "7b58909ca1", "8203a5de98", "826d4ac68b", "8dcbfd4792", "931e8051b4", "9387b6d886", "a55653bb56", "a83aaa5118", "c3e8f6627a", "d124aca6c9", "d16bf078d7", "d50b241947", "d9c1ab9f90", "efba69b1d1", "f2c17d4e0d", "f3394b3c1e", "f3fe45750b"]},
+{"lines": [58, 76], "name": "inet::tcp::TcpVegas::recalculateSlowStartThreshold()", "runs": ["1454916b3e", "1d3f1c0919", "3587cd146b", "3dc5e40328", "4ee260075d", "75e610e9b1", "7b58909ca1", "8203a5de98", "8dcbfd4792", "931e8051b4", "9387b6d886", "a55653bb56", "c3e8f6627a", "d124aca6c9", "d16bf078d7", "d50b241947", "d9c1ab9f90", "efba69b1d1", "f2c17d4e0d", "f3394b3c1e", "f3fe45750b"]},
+{"lines": [80, 99], "name": "inet::tcp::TcpVegas::processRexmitTimer(inet::tcp::TcpEventCode&)", "runs": ["1454916b3e", "8dcbfd4792", "931e8051b4", "c3e8f6627a", "d124aca6c9", "d50b241947"]},
+{"lines": [102, 280], "name": "inet::tcp::TcpVegas::receivedAckForUnackedData(unsigned int)", "runs": ["1454916b3e", "1d3f1c0919", "3587cd146b", "3dc5e40328", "4ee260075d", "75e610e9b1", "780d167057", "7b58909ca1", "8203a5de98", "826d4ac68b", "8dcbfd4792", "931e8051b4", "9387b6d886", "a55653bb56", "a83aaa5118", "c3e8f6627a", "d124aca6c9", "d16bf078d7", "d50b241947", "d9c1ab9f90", "efba69b1d1", "f2c17d4e0d", "f3394b3c1e", "f3fe45750b"]},
+{"lines": [283, 344], "name": "inet::tcp::TcpVegas::receivedDuplicateAck()", "runs": ["1454916b3e", "3587cd146b", "8dcbfd4792", "931e8051b4", "c3e8f6627a", "d16bf078d7", "d50b241947", "f2c17d4e0d", "f3394b3c1e"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [20, 34], "name": "inet::Ieee802154ProtocolDissector::dissect(inet::Packet*, inet::Protocol const*, inet::ProtocolDissector::ICallback&) const", "runs": ["120d159313", "5238bfc1ce", "5418a62ffb", "5eebf0d1d6", "70238705ce", "746d88dcc6", "817adce56c", "b677c892c6", "ff63405f0f"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [88, 92], "name": "inet::tcp::lwip_log_predicate(unsigned int, unsigned int, int)"},
+{"lines": [95, 97], "name": "inet::tcp::lwip_halt_predicate(unsigned int)"}
+],
+"included_by": ["src/inet/transportlayer/tcp_lwip/LwipTcpLayer.cc", "src/inet/transportlayer/tcp_lwip/TcpLwip.cc", "src/inet/transportlayer/tcp_lwip/TcpLwipConnection.cc", "src/inet/transportlayer/tcp_lwip/lwip/core/memp.cc", "src/inet/transportlayer/tcp_lwip/lwip/core/pbuf.cc", "src/inet/transportlayer/tcp_lwip/lwip/core/tcp.cc", "src/inet/transportlayer/tcp_lwip/lwip/core/tcp_in.cc", "src/inet/transportlayer/tcp_lwip/lwip/core/tcp_out.cc", "src/inet/transportlayer/tcp_lwip/queues/TcpLwipQueues.cc"]
+}

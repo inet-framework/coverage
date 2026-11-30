@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [18, 23], "name": "inet::DhcpProtocolDissector::dissect(inet::Packet*, inet::Protocol const*, inet::ProtocolDissector::ICallback&) const", "runs": ["057b9f06e3", "22e4f361d0", "368dc3d93a", "4ba9119b8a", "77d63e13c0", "92b9277970", "b47088aabe", "bc68b9ecac"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

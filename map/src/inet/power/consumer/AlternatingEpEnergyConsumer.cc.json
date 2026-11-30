@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [17, 19], "name": "inet::power::AlternatingEpEnergyConsumer::~AlternatingEpEnergyConsumer()", "runs": ["2298faa678", "31688158ad", "73629b020d"]},
+{"lines": [22, 36], "name": "inet::power::AlternatingEpEnergyConsumer::initialize(int)", "runs": ["2298faa678", "31688158ad", "73629b020d"]},
+{"lines": [39, 47], "name": "inet::power::AlternatingEpEnergyConsumer::handleMessage(omnetpp::cMessage*)", "runs": ["2298faa678", "31688158ad", "73629b020d"]},
+{"lines": [50, 53], "name": "inet::power::AlternatingEpEnergyConsumer::updatePowerConsumption()", "runs": ["2298faa678", "31688158ad", "73629b020d"]},
+{"lines": [56, 58], "name": "inet::power::AlternatingEpEnergyConsumer::scheduleIntervalTimer()", "runs": ["2298faa678", "31688158ad", "73629b020d"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

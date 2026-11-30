@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [21, 27], "name": "inet::Ipv6AddressType::getLinkLocalAddress(inet::NetworkInterface const*) const", "runs": ["0175b223da", "01c995d7de", "14f2df6b4c", "28eca7e76b", "3b3740b298", "592cc08d4f", "6a0a558a48", "6b9a78de5b", "71ab389696", "7598a883e7", "769a206ff6", "818334677a", "8730cf53da", "91e727f13d", "c57271cd87", "c78e16abd7", "e163a2725d", "ea35881fa0"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

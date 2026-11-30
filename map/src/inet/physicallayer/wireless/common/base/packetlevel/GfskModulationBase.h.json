@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [25, 25], "name": "inet::physicallayer::GfskModulationBase::calculateBER(double, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::compose<inet::units::u", "tus": ["src/inet/physicallayer/wireless/common/base/packetlevel/GfskModulationBase.cc", "src/inet/physicallayer/wireless/common/modulation/2GfskModulation.cc", "src/inet/physicallayer/wireless/common/modulation/4GfskModulation.cc"]},
+{"lines": [26, 26], "name": "inet::physicallayer::GfskModulationBase::calculateSER(double, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::compose<inet::units::u", "tus": ["src/inet/physicallayer/wireless/common/base/packetlevel/GfskModulationBase.cc", "src/inet/physicallayer/wireless/common/modulation/2GfskModulation.cc", "src/inet/physicallayer/wireless/common/modulation/4GfskModulation.cc"]},
+{"lines": [28, 28], "name": "inet::physicallayer::GfskModulationBase::getConstellationSize() const", "tus": ["src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211FhssMode.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/base/packetlevel/GfskModulationBase.cc", "src/inet/physicallayer/wireless/common/modulation/2GfskModulation.cc", "src/inet/physicallayer/wireless/common/modulation/4GfskModulation.cc", "src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211FhssMode.cc", "src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211ModeSet.cc", "src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211Radio.cc"]
+}

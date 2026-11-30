@@ -1,0 +1,8 @@
+{
+"types": {
+"inet.examples.inet.netperfmeter.REDQueue": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"],
+"inet.examples.inet.netperfmeter.accessChannel": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"],
+"inet.examples.inet.netperfmeter.coreChannel": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"],
+"inet.examples.inet.netperfmeter.testNetwork": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"]
+}
+}

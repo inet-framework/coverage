@@ -1,0 +1,16 @@
+{
+"functions": [
+{"lines": [20, 32], "name": "inet::IpSocketIo::initialize(int)"},
+{"lines": [35, 46], "name": "inet::IpSocketIo::handleMessageWhenUp(omnetpp::cMessage*)"},
+{"lines": [49, 53], "name": "inet::IpSocketIo::finish()"},
+{"lines": [56, 58], "name": "inet::IpSocketIo::setSocketOptions()"},
+{"lines": [61, 66], "name": "inet::IpSocketIo::socketDataArrived(inet::Ipv4Socket*, inet::Packet*)"},
+{"lines": [69, 72], "name": "inet::IpSocketIo::socketClosed(inet::Ipv4Socket*)"},
+{"lines": [75, 83], "name": "inet::IpSocketIo::handleStartOperation(inet::LifecycleOperation*)"},
+{"lines": [86, 89], "name": "inet::IpSocketIo::handleStopOperation(inet::LifecycleOperation*)"},
+{"lines": [92, 94], "name": "inet::IpSocketIo::handleCrashOperation(inet::LifecycleOperation*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

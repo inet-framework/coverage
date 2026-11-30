@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [70, 70], "name": "inet::StreamRedundancyConfigurator::Node::Node(omnetpp::cModule*)", "runs": ["07ee281a98", "09dee04497", "18d2c4948f", "2b3ac6c003", "2f45b35734", "2feb47b4b1", "3d16cab722", "3dde3bd959", "40ee228dfa", "5bb1e36113", "5e5d580686", "72a7fad8a6", "7b524d7ce8", "7f20f0ce76", "806b248a71", "8122d5ffc4", "904552a5db", "9c4985622b", "9de39da14e", "a5210991e5", "b6b0a6082e", "bcc152e093", "be17e5d1e0", "eb7f41b8cb", "efa85f7167", "efcd02776d", "f74868c644", "fe1f37012d"], "tus": ["src/inet/linklayer/configurator/common/StreamRedundancyConfigurator.cc"]},
+{"lines": [75, 75], "name": "inet::StreamRedundancyConfigurator::Topology::createNode(omnetpp::cModule*)", "runs": ["07ee281a98", "09dee04497", "18d2c4948f", "2b3ac6c003", "2f45b35734", "2feb47b4b1", "3d16cab722", "3dde3bd959", "40ee228dfa", "5bb1e36113", "5e5d580686", "72a7fad8a6", "7b524d7ce8", "7f20f0ce76", "806b248a71", "8122d5ffc4", "904552a5db", "9c4985622b", "9de39da14e", "a5210991e5", "b6b0a6082e", "bcc152e093", "be17e5d1e0", "eb7f41b8cb", "efa85f7167", "efcd02776d", "f74868c644", "fe1f37012d"], "tus": ["src/inet/linklayer/configurator/common/StreamRedundancyConfigurator.cc"]}
+],
+"included_by": ["src/inet/linklayer/configurator/common/FailureProtectionConfigurator.cc", "src/inet/linklayer/configurator/common/MacForwardingTableConfigurator.cc", "src/inet/linklayer/configurator/common/StreamRedundancyConfigurator.cc", "src/inet/visualizer/canvas/configurator/StreamRedundancyConfigurationCanvasVisualizer.cc"]
+}

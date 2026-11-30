@@ -1,0 +1,31 @@
+{
+"functions": [
+{"lines": [38, 62], "name": "inet::Int128::str[abi:cxx11](int) const"},
+{"lines": [65, 107], "name": "inet::Int128::set(char const*)"},
+{"constructor_or_destructor": true, "lines": [110, 111], "name": "inet::Int128::Int128(float)"},
+{"constructor_or_destructor": true, "lines": [114, 115], "name": "inet::Int128::Int128(double const&)"},
+{"constructor_or_destructor": true, "lines": [118, 119], "name": "inet::Int128::Int128(long double const&)"},
+{"lines": [122, 125], "name": "inet::Int128::toFloat() const"},
+{"lines": [128, 131], "name": "inet::Int128::toDouble() const"},
+{"lines": [134, 138], "name": "inet::Int128::operator=(float const&)"},
+{"lines": [141, 145], "name": "inet::Int128::operator=(double const&)"},
+{"lines": [148, 152], "name": "inet::Int128::operator=(long double const&)"},
+{"lines": [155, 158], "name": "inet::Int128::toLongDouble() const"},
+{"lines": [161, 166], "name": "inet::Int128::operator-() const"},
+{"lines": [169, 175], "name": "inet::Int128::operator++()"},
+{"lines": [178, 184], "name": "inet::Int128::operator--()"},
+{"lines": [187, 192], "name": "inet::Int128::operator++(int)"},
+{"lines": [195, 200], "name": "inet::Int128::operator--(int)"},
+{"lines": [203, 212], "name": "inet::Int128::operator+=(inet::Int128 const&)"},
+{"lines": [215, 235], "name": "inet::Int128::operator*=(inet::Int128 const&)"},
+{"lines": [238, 287], "name": "inet::Int128::div(inet::Int128 const&, inet::Int128&) const"},
+{"lines": [290, 298], "name": "inet::Int128::bit(unsigned int) const"},
+{"lines": [301, 317], "name": "inet::Int128::bit(unsigned int, bool)"},
+{"lines": [320, 348], "name": "inet::Int128::operator>>=(unsigned int)"},
+{"lines": [351, 378], "name": "inet::Int128::operator<<=(unsigned int)"},
+{"lines": [381, 390], "name": "inet::operator<(inet::Int128 const&, inet::Int128 const&)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

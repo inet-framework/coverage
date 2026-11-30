@@ -1,0 +1,10 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [28, 28], "name": "inet::ieee80211::Ieee80211MacHeaderSerializer::Ieee80211MacHeaderSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ieee80211/mac/Ieee80211MacHeaderSerializer.cc"]},
+{"constructor_or_destructor": true, "lines": [38, 38], "name": "inet::ieee80211::Ieee80211MacTrailerSerializer::Ieee80211MacTrailerSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ieee80211/mac/Ieee80211MacHeaderSerializer.cc"]},
+{"constructor_or_destructor": true, "lines": [51, 51], "name": "inet::ieee80211::Ieee80211MsduSubframeHeaderSerializer::Ieee80211MsduSubframeHeaderSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ieee80211/mac/Ieee80211MacHeaderSerializer.cc"]},
+{"constructor_or_destructor": true, "lines": [64, 64], "name": "inet::ieee80211::Ieee80211MpduSubframeHeaderSerializer::Ieee80211MpduSubframeHeaderSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ieee80211/mac/Ieee80211MacHeaderSerializer.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee80211/mac/Ieee80211MacHeaderSerializer.cc"],
+"test_runs": ["2f8c41259c", "dcdf4155e8"]
+}

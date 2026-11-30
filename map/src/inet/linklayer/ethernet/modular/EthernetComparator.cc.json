@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [14, 20], "name": "inet::comparePacketUserPriorityInd(inet::Packet*, inet::Packet*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

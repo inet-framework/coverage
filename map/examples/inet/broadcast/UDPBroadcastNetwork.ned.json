@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.inet.broadcast.UDPBroadcastNetwork": ["6ca6d3eea3", "cb700df8e0", "cf25dbf0ca"],
+"inet.examples.inet.broadcast.UDPBroadcastNetwork.C": ["6ca6d3eea3", "cb700df8e0", "cf25dbf0ca"]
+}
+}

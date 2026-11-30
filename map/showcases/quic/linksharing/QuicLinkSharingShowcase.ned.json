@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.showcases.quic.linksharing.QuicLinkSharingShowcase": ["3e8eebb7af", "67d80abe10", "79f97d5c25", "f89052fd4d"],
+"inet.showcases.quic.linksharing.QuicLinkSharingShowcase.C": ["3e8eebb7af", "67d80abe10", "79f97d5c25", "f89052fd4d"],
+"inet.showcases.quic.linksharing.QuicLinkSharingShowcase.bottleneck": ["3e8eebb7af", "67d80abe10", "79f97d5c25", "f89052fd4d"]
+}
+}

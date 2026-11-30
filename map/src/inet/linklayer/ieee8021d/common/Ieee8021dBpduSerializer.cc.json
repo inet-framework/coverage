@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [20, 54], "name": "inet::Ieee8021dBpduSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["0094da98d6", "01e6a89288", "0b745c05f0", "0cc55e66cc", "27c3809eb0", "30c4ed81fb", "3cbdd999ff", "4008454319", "47a9d804a8", "4b044d8519", "53c984312a", "5eb7cf7b31", "642ccedb46", "64ab8bfad2", "6861d7459c", "938f41c5bc", "9a490bd948", "9eb4f1abeb", "a254afcc3b", "aa7904d7ff", "ac2362e2e6", "adf5d7e4ec", "b58d5051b6", "b91de30693", "bce1a930c9", "caba749ac4", "cccda91db1", "df21ef4f59", "ece292361d", "f1939b994f", "f3c56bd7b1"]},
+{"lines": [57, 96], "name": "inet::Ieee8021dBpduSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

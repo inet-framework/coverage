@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [24, 41], "name": "inet::physicallayer::Ieee8021qTagEpdProtocolDissector::dissect(inet::Packet*, inet::Protocol const*, inet::ProtocolDissector::ICallback&) const", "runs": ["0692e6a414", "07ee281a98", "1229a98ea7", "2b3ac6c003", "2f45b35734", "2feb47b4b1", "366cf93a39", "3d0fd609cd", "3dde3bd959", "412f4a00e5", "48bce6a6a6", "547fc65eed", "5e5d580686", "6082a1e24f", "69a11f2b72", "69f75857e1", "a80e681d40", "baf816ae35", "bf70d5f3e3", "c268381c24", "d4906d24e1", "d8e024e70f", "e0589d21a0", "eb7f41b8cb", "efa85f7167", "efcd02776d", "fc0700d5c5", "fe1f37012d", "fec7603391"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

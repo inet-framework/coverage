@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [26, 26], "name": "inet::Sphere::getRadius() const", "tus": ["src/inet/visualizer/canvas/environment/PhysicalEnvironmentCanvasVisualizer.cc", "src/inet/visualizer/osg/environment/PhysicalEnvironmentOsgVisualizer.cc"]},
+{"lines": [27, 27], "name": "inet::Sphere::setRadius(double)"},
+{"lines": [29, 29], "name": "inet::Sphere::computeBoundingBoxSize() const", "tus": ["src/inet/common/geometry/shape/Sphere.cc"]}
+],
+"included_by": ["src/inet/common/geometry/shape/Sphere.cc", "src/inet/environment/common/PhysicalEnvironment.cc", "src/inet/visualizer/canvas/environment/PhysicalEnvironmentCanvasVisualizer.cc", "src/inet/visualizer/osg/environment/PhysicalEnvironmentOsgVisualizer.cc"]
+}

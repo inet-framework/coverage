@@ -1,0 +1,26 @@
+{
+"functions": [
+{"lines": [240, 353], "name": "SGP4Funcs::dpper(double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double,"},
+{"lines": [445, 621], "name": "SGP4Funcs::dscom(double, double, double, double, double, double, double, double&, double&, double&, double&, double&, double&, double&, double&, double&, double&, double&, double&, double&, double&, d"},
+{"lines": [726, 928], "name": "SGP4Funcs::dsinit(double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double"},
+{"lines": [1015, 1148], "name": "SGP4Funcs::dspace(int, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, d"},
+{"lines": [1215, 1277], "name": "SGP4Funcs::initl(double, double, double, double, double, double, char, char&, double&, double&, double&, double&, double&, double&, double&, double&, double&, double&, double&, double&, double&, doubl", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [1368, 1658], "name": "SGP4Funcs::sgp4init(gravconsttype, char, char const*, double, double, double, double, double, double, double, double, double, double, elsetrec&)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [1752, 2040], "name": "SGP4Funcs::sgp4(elsetrec&, double, double*, double*)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [2088, 2130], "name": "SGP4Funcs::getgravconst(gravconsttype, double&, double&, double&, double&, double&, double&, double&, double&)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [2183, 2446], "name": "SGP4Funcs::twoline2rv(char*, char*, char, char, char, gravconsttype, double&, double&, double&, elsetrec&)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [2480, 2495], "name": "SGP4Funcs::gstime_SGP4(double)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [2501, 2511], "name": "SGP4Funcs::sgn_SGP4(double)"},
+{"lines": [2538, 2540], "name": "SGP4Funcs::mag_SGP4(double*)"},
+{"lines": [2568, 2572], "name": "SGP4Funcs::cross_SGP4(double*, double*, double*)"},
+{"lines": [2601, 2603], "name": "SGP4Funcs::dot_SGP4(double*, double*)"},
+{"lines": [2634, 2651], "name": "SGP4Funcs::angle_SGP4(double*, double*)"},
+{"lines": [2679, 2681], "name": "SGP4Funcs::asinh_SGP4(double)"},
+{"lines": [2724, 2773], "name": "SGP4Funcs::newtonnu_SGP4(double, double, double&, double&)"},
+{"lines": [2839, 3034], "name": "SGP4Funcs::rv2coe_SGP4(double*, double*, double, double&, double&, double&, double&, double&, double&, double&, double&, double&, double&, double&)"},
+{"lines": [3075, 3091], "name": "SGP4Funcs::jday_SGP4(int, int, int, int, int, double, double&, double&)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [3136, 3162], "name": "SGP4Funcs::days2mdhms_SGP4(int, double, int&, int&, int&, int&, double&)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [3211, 3248], "name": "SGP4Funcs::invjday_SGP4(double, double, int&, int&, int&, int&, int&, double&)"}
+],
+"tu_runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]
+}

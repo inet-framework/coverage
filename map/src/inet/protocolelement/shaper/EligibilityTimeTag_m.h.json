@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [79, 79], "name": "inet::EligibilityTimeTag::dup() const", "tus": ["src/inet/protocolelement/shaper/EligibilityTimeTag_m.cc"]},
+{"lines": [87, 87], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::EligibilityTimeTag const&)"},
+{"lines": [88, 88], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::EligibilityTimeTag&)"},
+{"lines": [96, 96], "name": "inet::EligibilityTimeTag* omnetpp::fromAnyPtr<inet::EligibilityTimeTag>(omnetpp::any_ptr)", "tus": ["src/inet/protocolelement/shaper/EligibilityTimeTag_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ethernet/common/PacketDirectionReverser.cc", "src/inet/protocolelement/shaper/EligibilityTimeComparatorFunction.cc", "src/inet/protocolelement/shaper/EligibilityTimeFilter.cc", "src/inet/protocolelement/shaper/EligibilityTimeGate.cc", "src/inet/protocolelement/shaper/EligibilityTimeMeter.cc", "src/inet/protocolelement/shaper/EligibilityTimeTag_m.cc", "src/inet/protocolelement/shaper/GroupEligibilityTimeMeter.cc"]
+}

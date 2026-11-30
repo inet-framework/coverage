@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [30, 109], "name": "inet::IgmpHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["0233812978", "02e27140c3", "03b0075051", "0de30be310", "16172ecc93", "17538934dd", "2023a6b6c5", "28b4ebbff7", "294a36f499", "328536a7c4", "32cba3a9d3", "383f6d00a3", "426e93d188", "427415d53e", "478c963e97", "57e6661767", "5c1af1a1eb", "5ca0daa0cc", "5ca10e6e85", "6182aa160b", "69565aaec6", "6e09cad9ff", "6e510bad47", "73de333a15", "776ff5ff36", "8425f321b7", "8a1f5d92a2", "8cefb5e191", "8d2344d9a9", "8d2489a92b", "98e9fe190c", "9d08544188", "9e960c1cba", "b05cdfbd0c", "b06703715f", "b4038636d3", "b636b2cce8", "b6c7d556ea", "bc2453ce6f", "bc5a13edaa", "c020919dd6", "c28d6ea320", "cd533868a5", "cd77588605", "d664a8340d", "d6d9a84991", "d709229dd3", "d7efd1d5fd", "db6997d298", "e1a2cf8553", "e3d88c485e", "e41b7e2bb8", "f7e714abb3", "f87e182a54", "f982e2e2fe"]},
+{"lines": [112, 221], "name": "inet::IgmpHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [30, 30], "name": "inet::BarFigure::setColor(omnetpp::cFigure::Color const&)", "tus": ["src/inet/visualizer/canvas/power/EnergyStorageCanvasVisualizer.cc"]},
+{"lines": [32, 32], "name": "inet::BarFigure::setSpacing(double)", "tus": ["src/inet/visualizer/canvas/power/EnergyStorageCanvasVisualizer.cc"]},
+{"lines": [33, 33], "name": "inet::BarFigure::setMinValue(double)", "tus": ["src/inet/visualizer/canvas/power/EnergyStorageCanvasVisualizer.cc"]},
+{"lines": [34, 34], "name": "inet::BarFigure::setMaxValue(double)", "tus": ["src/inet/visualizer/canvas/power/EnergyStorageCanvasVisualizer.cc"]}
+],
+"included_by": ["src/inet/common/figures/BarFigure.cc", "src/inet/visualizer/canvas/power/EnergyStorageCanvasVisualizer.cc"]
+}

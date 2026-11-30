@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [71, 71], "name": "omnetpp::toAnyPtr(inet::tcp::TcpSackRexmitQueue const*)", "tus": ["src/inet/transportlayer/tcp/TcpConnection_m.cc"]},
+{"lines": [72, 72], "name": "inet::tcp::TcpSackRexmitQueue* omnetpp::fromAnyPtr<inet::tcp::TcpSackRexmitQueue>(omnetpp::any_ptr)"},
+{"lines": [73, 73], "name": "inet::tcp::TcpAlgorithm* omnetpp::fromAnyPtr<inet::tcp::TcpAlgorithm>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/tcp/TcpConnection_m.cc"]},
+{"lines": [74, 74], "name": "inet::tcp::TcpSendQueue* omnetpp::fromAnyPtr<inet::tcp::TcpSendQueue>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/tcp/TcpConnection_m.cc"]},
+{"lines": [75, 75], "name": "inet::tcp::TcpReceiveQueue* omnetpp::fromAnyPtr<inet::tcp::TcpReceiveQueue>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/tcp/TcpConnection_m.cc"]},
+{"lines": [76, 76], "name": "inet::tcp::TcpConnection* omnetpp::fromAnyPtr<inet::tcp::TcpConnection>(omnetpp::any_ptr)", "runs": ["069c04b1b4", "096b71f5c0", "0d85605245", "106eef30fa", "14eb523ca0", "15580f165a", "15f2aef29e", "27748f2002", "30827cef39", "314aecab2d", "388df95b35", "3e3bbcb19f", "4ee260075d", "525f5d2f07", "5674ba028d", "5c55b540f6", "605ba59618", "633ed71c75", "649cdebb0d", "675af60f02", "70710dc08d", "780d167057", "798912a93d", "8203a5de98", "826d4ac68b", "8b1469ff29", "8dc2ca3e04", "8e7768bc5a", "8f4b54b5c4", "971d36b78f", "98b04952d1", "a8f4708f61", "b25fc267fd", "b53294bab8", "c527976bcf", "c8da6592a4", "ca0a8122dc", "cb75f84611", "d2571582b3", "dd8b9a53d6", "e0d7e5c59d", "ecc85467ee", "fda501f013"], "tus": ["src/inet/transportlayer/tcp/TcpConnection_m.cc"]}
+],
+"included_by": ["src/inet/transportlayer/tcp/TcpConnection_m.cc"]
+}

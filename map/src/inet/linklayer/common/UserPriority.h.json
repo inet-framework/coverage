@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/linklayer/common/ExampleQosClassifier.cc", "src/inet/linklayer/common/QosClassifier.cc", "src/inet/linklayer/common/UserPriorityPacketComparatorFunction.cc", "src/inet/linklayer/csmaca/CsmaCaMac.cc"]
+}

@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [45, 47], "name": "inet::physicallayer::(anonymous namespace)::getPadding(int, int)", "runs": ["51a3dcd183", "5989d7a547", "bb610353ec", "c4a50b2a9b", "c8e5993c51"]},
+{"lines": [52, 63], "name": "inet::physicallayer::computeIeee80211RadiotapHeaderLength(unsigned int)", "runs": ["51a3dcd183", "5989d7a547", "bb610353ec", "c4a50b2a9b", "c8e5993c51"]},
+{"lines": [66, 125], "name": "inet::physicallayer::Ieee80211RadiotapHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["51a3dcd183", "5989d7a547", "bb610353ec", "c4a50b2a9b", "c8e5993c51"]},
+{"lines": [128, 215], "name": "inet::physicallayer::Ieee80211RadiotapHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const", "runs": ["c4a50b2a9b"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.internetcloud.earthcloud.EarthCloud": ["17bc5c56f4", "c53dd3ba04", "fe2fe853b6"],
+"inet.examples.internetcloud.earthcloud.SimpleContinentCloud": ["17bc5c56f4", "c53dd3ba04", "fe2fe853b6"]
+}
+}

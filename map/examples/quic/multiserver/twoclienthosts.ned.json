@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.quic.multiserver.twoclienthosts": ["13bccf6ff3", "337b5bacf1", "c72cf00dd3"],
+"inet.examples.quic.multiserver.twoclienthosts.etherline": ["13bccf6ff3", "337b5bacf1", "c72cf00dd3"]
+}
+}

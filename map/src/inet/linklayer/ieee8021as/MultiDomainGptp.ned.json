@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.linklayer.ieee8021as.MultiDomainGptp": ["09990f10a6", "11f42cb420", "2154ce644b", "2a3495705e", "2b1e7c48f0", "32dc30378a", "33fb59f446", "4627d0cb57", "48a9dd394c", "70eb09abec", "725fe08d0f", "79a3c0b310", "7fd54376af", "81e27b90c2", "8a7a21ade5", "9017c7f9e9", "a6ce4768f5", "bb32df4c3f", "c55295f411", "d3e02fabbf", "d6510b5288", "dc475917c8", "efc1c4c3ee", "f0fdcf5776"]
+}
+}

@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config BurstyTraffic": ["20191ef92f", "3b26b4e3d0", "6f9d949b8e"],
+"Config RequestResponseTraffic": ["2e53f12889", "523f5d0913", "9a8cb2f80e"],
+"General": ["20191ef92f", "2e53f12889", "3b26b4e3d0", "523f5d0913", "6f9d949b8e", "9a8cb2f80e"]
+},
+"data": {
+"read": ["20191ef92f", "2e53f12889", "3b26b4e3d0", "523f5d0913", "6f9d949b8e", "9a8cb2f80e"]
+}
+}

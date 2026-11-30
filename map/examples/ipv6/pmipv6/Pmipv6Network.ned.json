@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ipv6.pmipv6.Pmipv6Network": ["28e42761cd", "73f77f1fde", "9d84207d02"],
+"inet.examples.ipv6.pmipv6.ethernetline": ["28e42761cd", "73f77f1fde", "9d84207d02"]
+}
+}

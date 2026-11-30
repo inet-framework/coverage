@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.sctp.multihomed.multi": ["3184a546c8", "520cd075ff", "ebd2253bc8"],
+"inet.examples.sctp.multihomed.multi.ppp1line": ["3184a546c8", "520cd075ff", "ebd2253bc8"],
+"inet.examples.sctp.multihomed.multi.ppp2line": ["3184a546c8", "520cd075ff", "ebd2253bc8"]
+}
+}

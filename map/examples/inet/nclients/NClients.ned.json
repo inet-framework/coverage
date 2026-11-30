@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.inet.nclients.NClients": ["0c7f473e3f", "1068ae68a6", "10954f6f4d", "11479440e7", "275b3acea5", "343e64b0df", "3a003ed7b9", "4aaefb3984", "5adaf47e17", "5c0c6c4318", "615c16b78d", "634098b71c", "6bbcca6ed5", "7127daec37", "7259434cdb", "7ff079c5e0", "9098bc6d2c", "9433d88c0d", "96b8241c07", "a288ead534", "a34c63a057", "a3a5d809e9", "a5873964b7", "b0befcc401", "be6211f500", "c7affa5bf4", "c9cc163f16", "cd2847e9e1", "d60b5044e5", "d67d68b99d", "ebda5bc29d", "ec23892c2f"],
+"inet.examples.inet.nclients.NClients.ethernetline": ["0c7f473e3f", "1068ae68a6", "10954f6f4d", "11479440e7", "275b3acea5", "343e64b0df", "3a003ed7b9", "4aaefb3984", "5adaf47e17", "5c0c6c4318", "615c16b78d", "634098b71c", "6bbcca6ed5", "7127daec37", "7259434cdb", "7ff079c5e0", "9098bc6d2c", "9433d88c0d", "96b8241c07", "a288ead534", "a34c63a057", "a3a5d809e9", "a5873964b7", "b0befcc401", "be6211f500", "c7affa5bf4", "c9cc163f16", "cd2847e9e1", "d60b5044e5", "d67d68b99d", "ebda5bc29d", "ec23892c2f"]
+}
+}

@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [18, 18], "name": "inet::quic::NoResponseException::NoResponseException(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> const&)", "tus": ["src/inet/transportlayer/quic/ReliabilityManager.cc"]}
+],
+"included_by": ["src/inet/transportlayer/quic/ReliabilityManager.cc"]
+}

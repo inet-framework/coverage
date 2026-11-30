@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.inet.tcpwindowscale.tcpwindowscale": ["07bcc3c30e", "3396e55a57", "45b4ed4994", "593864a005", "b67d907360", "cad75ab28a"],
+"inet.examples.inet.tcpwindowscale.tcpwindowscale.LFNPath": ["07bcc3c30e", "3396e55a57", "45b4ed4994", "593864a005", "b67d907360", "cad75ab28a"]
+}
+}

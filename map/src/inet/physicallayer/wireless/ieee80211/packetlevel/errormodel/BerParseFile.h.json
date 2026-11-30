@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [34, 38], "name": "inet::physicallayer::BerParseFile::SnrBer::operator=(inet::physicallayer::BerParseFile::SnrBer const&)", "runs": ["970263941d"], "tus": ["src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/BerParseFile.cc"]},
+{"lines": [41, 43], "name": "inet::physicallayer::BerParseFile::SnrBer::operator<(inet::physicallayer::BerParseFile::SnrBer const&) const", "runs": ["970263941d"], "tus": ["src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/BerParseFile.cc"]},
+{"lines": [61, 63], "name": "inet::physicallayer::BerParseFile::dB2fraction(double)", "runs": ["970263941d"], "tus": ["src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/BerParseFile.cc"]},
+{"lines": [67, 67], "name": "inet::physicallayer::BerParseFile::isFile()"},
+{"constructor_or_destructor": true, "lines": [70, 70], "name": "inet::physicallayer::BerParseFile::BerParseFile(char)", "runs": ["970263941d"], "tus": ["src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/Ieee80211BerTableErrorModel.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/BerParseFile.cc", "src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/Ieee80211BerTableErrorModel.cc"]
+}

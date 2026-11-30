@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.showcases.visualizer.osg.earth.EarthVisualization2": ["6482974a89", "8a0d433d29", "d129f12d12"],
+"inet.showcases.visualizer.osg.earth.EarthVisualization3": ["56d25ee799", "6b46b8140d", "820ea98a1b"],
+"inet.showcases.visualizer.osg.earth.EarthVisualizationShowcase": ["450a953359", "56d25ee799", "6482974a89", "6b46b8140d", "79eb405cbd", "820ea98a1b", "8a0d433d29", "cfe8964531", "d129f12d12"]
+}
+}

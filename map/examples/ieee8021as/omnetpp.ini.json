@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config Network": ["06f2dbc2d3", "34d0ce3cc0", "39a17ff305", "464f0383fd", "6109d0b165", "e0cc0c0781"],
+"Config Network_daisy_chain": ["327f13341d", "9d5f213e9f", "ad331b8719"],
+"Config Network_with_cross_traffic": ["06f2dbc2d3", "34d0ce3cc0", "6109d0b165"],
+"General": ["06f2dbc2d3", "327f13341d", "34d0ce3cc0", "39a17ff305", "464f0383fd", "6109d0b165", "9d5f213e9f", "ad331b8719", "e0cc0c0781"]
+},
+"data": {
+"read": ["06f2dbc2d3", "327f13341d", "34d0ce3cc0", "39a17ff305", "464f0383fd", "6109d0b165", "9d5f213e9f", "ad331b8719", "e0cc0c0781"]
+}
+}

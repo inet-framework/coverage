@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [21, 28], "name": "inet::visualizer::daysFromCivil(int, int, int)"},
+{"lines": [32, 43], "name": "inet::visualizer::civilFromDays(long, int&, int&, int&)"},
+{"lines": [46, 78], "name": "inet::visualizer::GeoMapCanvasVisualizer::initialize(int)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [81, 86], "name": "inet::visualizer::GeoMapCanvasVisualizer::configureCanvasProjection()"},
+{"lines": [89, 106], "name": "inet::visualizer::GeoMapCanvasVisualizer::createClockFigure()"},
+{"lines": [109, 163], "name": "inet::visualizer::GeoMapCanvasVisualizer::createBackgroundFigure()"},
+{"lines": [166, 182], "name": "inet::visualizer::GeoMapCanvasVisualizer::refreshDisplay() const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

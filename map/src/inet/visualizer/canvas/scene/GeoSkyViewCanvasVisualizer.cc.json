@@ -1,0 +1,26 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [26, 30], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::ObserverPlot::~ObserverPlot()"},
+{"lines": [33, 68], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::initialize(int)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [71, 77], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::handleParameterChange(char const*)"},
+{"lines": [80, 90], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::preDelete(omnetpp::cComponent*)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [93, 96], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::subscribe()"},
+{"lines": [99, 106], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::unsubscribe()"},
+{"lines": [109, 134], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::receiveSignal(omnetpp::cComponent*, int, omnetpp::cObject*, omnetpp::cObject*)"},
+{"lines": [137, 151], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::addObserver(inet::IMobility*)"},
+{"lines": [154, 160], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::addTarget(inet::IMobility*)"},
+{"lines": [163, 170], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::removeObserver(int)"},
+{"lines": [173, 186], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::removeTarget(int)"},
+{"lines": [189, 221], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::createTargetMark(inet::visualizer::GeoSkyViewCanvasVisualizer::ObserverPlot*, inet::IMobility*)"},
+{"lines": [224, 230], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::removeTargetMark(inet::visualizer::GeoSkyViewCanvasVisualizer::ObserverPlot*, inet::visualizer::GeoSkyViewCanvasVisualizer::TargetMark*)"},
+{"lines": [233, 321], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::buildPlotDecorations(inet::visualizer::GeoSkyViewCanvasVisualizer::ObserverPlot*)"},
+{"lines": [237, 247], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::buildPlotDecorations(inet::visualizer::GeoSkyViewCanvasVisualizer::ObserverPlot*)::$_0::operator()(char const*, omnetpp::cFigure::Point, omnetpp::cFigure:"},
+{"lines": [324, 348], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::getViewportBounds() const"},
+{"lines": [351, 356], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::elevationAzimuthToCanvas(double, double) const"},
+{"lines": [359, 368], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::getTargetLabel[abi:cxx11](inet::IMobility const*) const"},
+{"lines": [371, 464], "name": "inet::visualizer::GeoSkyViewCanvasVisualizer::refreshDisplay() const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

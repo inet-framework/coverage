@@ -1,0 +1,16 @@
+{
+"functions": [
+{"lines": [26, 26], "name": "inet::NetfilterInfoHook::numInitStages() const", "runs": ["898f25bb7d", "c94119129d", "e708993bf7"]},
+{"lines": [60, 67], "name": "inet::NetfilterInfoHook::initialize(int)", "runs": ["898f25bb7d", "c94119129d", "e708993bf7"]},
+{"lines": [70, 72], "name": "inet::NetfilterInfoHook::handleMessage(omnetpp::cMessage*)"},
+{"lines": [75, 83], "name": "inet::NetfilterInfoHook::datagramPreRoutingHook(inet::Packet*)", "runs": ["898f25bb7d", "c94119129d", "e708993bf7"]},
+{"lines": [86, 95], "name": "inet::NetfilterInfoHook::datagramForwardHook(inet::Packet*)", "runs": ["898f25bb7d", "c94119129d", "e708993bf7"]},
+{"lines": [98, 108], "name": "inet::NetfilterInfoHook::datagramPostRoutingHook(inet::Packet*)", "runs": ["898f25bb7d", "c94119129d", "e708993bf7"]},
+{"lines": [111, 118], "name": "inet::NetfilterInfoHook::datagramLocalInHook(inet::Packet*)", "runs": ["898f25bb7d", "c94119129d", "e708993bf7"]},
+{"lines": [121, 129], "name": "inet::NetfilterInfoHook::datagramLocalOutHook(inet::Packet*)", "runs": ["898f25bb7d", "c94119129d", "e708993bf7"]},
+{"lines": [132, 135], "name": "inet::NetfilterInfoHook::finish()", "runs": ["898f25bb7d", "c94119129d", "e708993bf7"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [71, 71], "name": "inet::NextHopAddressReq::dup() const", "runs": ["00d411986e", "03178d3eca", "052d93fefb", "06009e3e6f", "0de30be310", "1741895018", "1f3989b95e", "2403083758", "2edb256c70", "30874fdc87", "33ea30d66a", "46c71679c2", "47c082c46e", "4956963489", "4d90e237b0", "5193f343d5", "53d340f763", "56959a1918", "6b13317152", "770fa0c041", "7a00f3d421", "895354095f", "898f25bb7d", "8eefba07fd", "988225c0fb", "ac1016647b", "af7132a527", "b4bd25feb1", "b9d1e982ee", "be6211f500", "c39973c7b2", "c94119129d", "c9b67fdb88", "cb392c5db5", "ccea6587fc", "cdc37022b7", "ce4f60e818", "cf94388138", "d4f8b76fe2", "da88139b58", "de359b9cbb", "e708993bf7", "e804dbeab2", "eb27571386", "ec0caffd2f", "f0b484dfd2", "f25482939e", "f564d95e72", "fb89a0eeb3", "fdc186fc53"], "tus": ["src/inet/networklayer/common/NextHopAddressTag_m.cc"]},
+{"lines": [76, 76], "name": "inet::NextHopAddressReq::getNextHopAddressForUpdate()", "tus": ["src/inet/networklayer/common/NextHopAddressTag_m.cc"]},
+{"lines": [80, 80], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::NextHopAddressReq const&)"},
+{"lines": [81, 81], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::NextHopAddressReq&)"},
+{"lines": [89, 89], "name": "inet::NextHopAddressReq* omnetpp::fromAnyPtr<inet::NextHopAddressReq>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/common/NextHopAddressTag_m.cc"]}
+],
+"included_by": ["src/inet/networklayer/common/NetfilterInfoHook.cc", "src/inet/networklayer/common/NextHopAddressTag_m.cc", "src/inet/networklayer/ipv4/Ipv4.cc", "src/inet/networklayer/ipv6/Ipv6.cc", "src/inet/networklayer/nexthop/NextHopForwarding.cc", "src/inet/protocolelement/forwarding/Forwarding.cc", "src/inet/protocolelement/selectivity/NextHopMacResolver.cc", "src/inet/routing/gpsr/Gpsr.cc", "src/inet/transportlayer/sctp/SctpNatHook.cc"],
+"test_runs": ["d9d9d65730"]
+}

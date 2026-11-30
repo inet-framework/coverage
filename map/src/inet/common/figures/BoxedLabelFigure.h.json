@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [25, 25], "name": "inet::BoxedLabelFigure::getLabelFigure() const"},
+{"lines": [26, 26], "name": "inet::BoxedLabelFigure::getRectangleFigure() const", "tus": ["src/inet/visualizer/canvas/linklayer/InterfaceTableCanvasVisualizer.cc"]},
+{"lines": [28, 28], "name": "inet::BoxedLabelFigure::getInset() const"}
+],
+"included_by": ["src/inet/common/figures/BoxedLabelFigure.cc", "src/inet/visualizer/canvas/common/InfoCanvasVisualizer.cc", "src/inet/visualizer/canvas/common/StatisticCanvasVisualizer.cc", "src/inet/visualizer/canvas/linklayer/InterfaceTableCanvasVisualizer.cc", "src/inet/visualizer/canvas/scene/NetworkNodeCanvasVisualization.cc"]
+}

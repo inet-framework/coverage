@@ -1,0 +1,8 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [25, 25], "name": "inet::physicallayer::NeighborListNeighborCache::RadioEntry::RadioEntry(inet::physicallayer::IRadio const*)", "runs": ["6a517ceafa", "6eba390a2d", "7eec4d0ad6"], "tus": ["src/inet/physicallayer/wireless/common/neighborcache/NeighborListNeighborCache.cc"]},
+{"lines": [29, 31], "name": "inet::physicallayer::NeighborListNeighborCache::RadioEntry::operator==(inet::physicallayer::NeighborListNeighborCache::RadioEntry*) const"},
+{"lines": [47, 47], "name": "inet::physicallayer::NeighborListNeighborCache::numInitStages() const", "runs": ["6a517ceafa", "6eba390a2d", "7eec4d0ad6"], "tus": ["src/inet/physicallayer/wireless/common/neighborcache/NeighborListNeighborCache.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/neighborcache/NeighborListNeighborCache.cc"]
+}

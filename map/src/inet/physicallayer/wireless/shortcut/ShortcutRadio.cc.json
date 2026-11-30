@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [25, 44], "name": "inet::physicallayer::ShortcutRadio::initialize(int)", "runs": ["194525f673", "831b5dc042", "befe0fea74"]},
+{"lines": [47, 52], "name": "inet::physicallayer::ShortcutRadio::handleMessageWhenUp(omnetpp::cMessage*)", "runs": ["194525f673", "831b5dc042", "befe0fea74"]},
+{"lines": [55, 74], "name": "inet::physicallayer::ShortcutRadio::handleUpperPacket(inet::Packet*)", "runs": ["194525f673", "831b5dc042", "befe0fea74"]},
+{"lines": [77, 80], "name": "inet::physicallayer::ShortcutRadio::findPeer(inet::MacAddress)", "runs": ["194525f673", "831b5dc042", "befe0fea74"]},
+{"lines": [83, 104], "name": "inet::physicallayer::ShortcutRadio::sendToPeer(inet::Packet*, inet::physicallayer::ShortcutRadio*)", "runs": ["194525f673", "831b5dc042", "befe0fea74"]},
+{"lines": [107, 115], "name": "inet::physicallayer::ShortcutRadio::receiveFromPeer(inet::Packet*)", "runs": ["194525f673", "831b5dc042", "befe0fea74"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

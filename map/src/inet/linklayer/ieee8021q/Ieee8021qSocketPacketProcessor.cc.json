@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [21, 27], "name": "inet::Ieee8021qSocketPacketProcessor::initialize(int)", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"]},
+{"lines": [30, 37], "name": "inet::Ieee8021qSocketPacketProcessor::getRegistrationForwardingGate(omnetpp::cGate*)", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"]},
+{"lines": [40, 62], "name": "inet::Ieee8021qSocketPacketProcessor::pushPacket(inet::Packet*, omnetpp::cGate const*)", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

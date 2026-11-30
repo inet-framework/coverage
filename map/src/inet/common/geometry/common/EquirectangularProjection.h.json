@@ -1,0 +1,14 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [42, 42], "name": "inet::EquirectangularProjection::EquirectangularProjection()", "runs": ["6153bb220b", "6f0ac980bf", "73307f2810", "8b48b06629"], "tus": ["src/inet/visualizer/canvas/scene/GeoHorizonCanvasVisualizer.cc", "src/inet/visualizer/canvas/scene/GeoMapCanvasVisualizer.cc"]},
+{"lines": [47, 47], "name": "inet::EquirectangularProjection::getMapWidth() const", "tus": ["src/inet/visualizer/canvas/scene/GeoMapCanvasVisualizer.cc"]},
+{"lines": [48, 48], "name": "inet::EquirectangularProjection::getMapHeight() const", "tus": ["src/inet/visualizer/canvas/scene/GeoMapCanvasVisualizer.cc"]},
+{"lines": [49, 49], "name": "inet::EquirectangularProjection::getLongitudeSpan() const", "runs": ["6153bb220b"], "tus": ["src/inet/visualizer/canvas/scene/GeoMapCanvasVisualizer.cc"]},
+{"lines": [50, 50], "name": "inet::EquirectangularProjection::getWrapsGlobe() const"},
+{"lines": [51, 51], "name": "inet::EquirectangularProjection::getMinLatitude() const", "tus": ["src/inet/visualizer/canvas/scene/GeoMapCanvasVisualizer.cc"]},
+{"lines": [52, 52], "name": "inet::EquirectangularProjection::getMaxLatitude() const", "tus": ["src/inet/visualizer/canvas/scene/GeoMapCanvasVisualizer.cc"]},
+{"lines": [53, 53], "name": "inet::EquirectangularProjection::getMinLongitude() const", "tus": ["src/inet/visualizer/canvas/scene/GeoMapCanvasVisualizer.cc"]}
+],
+"included_by": ["src/inet/common/geometry/common/EquirectangularProjection.cc", "src/inet/visualizer/canvas/scene/GeoHorizonCanvasVisualizer.cc", "src/inet/visualizer/canvas/scene/GeoMapCanvasVisualizer.cc"],
+"test_runs": ["6153bb220b", "904eec2814"]
+}

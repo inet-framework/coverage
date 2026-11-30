@@ -1,0 +1,19 @@
+{
+"functions": [
+{"lines": [19, 21], "name": "inet::ieee80211::Ieee80211MgmtApSimplified::handleTimer(omnetpp::cMessage*)"},
+{"lines": [24, 26], "name": "inet::ieee80211::Ieee80211MgmtApSimplified::handleCommand(int, omnetpp::cObject*)"},
+{"lines": [29, 31], "name": "inet::ieee80211::Ieee80211MgmtApSimplified::handleAuthenticationFrame(inet::Packet*, inet::IntrusivePtr<inet::ieee80211::Ieee80211MgmtHeader const> const&)"},
+{"lines": [34, 36], "name": "inet::ieee80211::Ieee80211MgmtApSimplified::handleDeauthenticationFrame(inet::Packet*, inet::IntrusivePtr<inet::ieee80211::Ieee80211MgmtHeader const> const&)"},
+{"lines": [39, 41], "name": "inet::ieee80211::Ieee80211MgmtApSimplified::handleAssociationRequestFrame(inet::Packet*, inet::IntrusivePtr<inet::ieee80211::Ieee80211MgmtHeader const> const&)"},
+{"lines": [44, 46], "name": "inet::ieee80211::Ieee80211MgmtApSimplified::handleAssociationResponseFrame(inet::Packet*, inet::IntrusivePtr<inet::ieee80211::Ieee80211MgmtHeader const> const&)"},
+{"lines": [49, 51], "name": "inet::ieee80211::Ieee80211MgmtApSimplified::handleReassociationRequestFrame(inet::Packet*, inet::IntrusivePtr<inet::ieee80211::Ieee80211MgmtHeader const> const&)"},
+{"lines": [54, 56], "name": "inet::ieee80211::Ieee80211MgmtApSimplified::handleReassociationResponseFrame(inet::Packet*, inet::IntrusivePtr<inet::ieee80211::Ieee80211MgmtHeader const> const&)"},
+{"lines": [59, 61], "name": "inet::ieee80211::Ieee80211MgmtApSimplified::handleDisassociationFrame(inet::Packet*, inet::IntrusivePtr<inet::ieee80211::Ieee80211MgmtHeader const> const&)"},
+{"lines": [64, 66], "name": "inet::ieee80211::Ieee80211MgmtApSimplified::handleBeaconFrame(inet::Packet*, inet::IntrusivePtr<inet::ieee80211::Ieee80211MgmtHeader const> const&)", "runs": ["0d4ffc9969", "8568fe7b82"]},
+{"lines": [69, 71], "name": "inet::ieee80211::Ieee80211MgmtApSimplified::handleProbeRequestFrame(inet::Packet*, inet::IntrusivePtr<inet::ieee80211::Ieee80211MgmtHeader const> const&)", "runs": ["0d4ffc9969", "8568fe7b82"]},
+{"lines": [74, 76], "name": "inet::ieee80211::Ieee80211MgmtApSimplified::handleProbeResponseFrame(inet::Packet*, inet::IntrusivePtr<inet::ieee80211::Ieee80211MgmtHeader const> const&)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

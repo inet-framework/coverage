@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [55, 55], "name": "inet::physicallayer::StateBasedCcEnergyConsumer::numInitStages() const", "runs": ["0f0c84db1e"], "tus": ["src/inet/physicallayer/wireless/common/energyconsumer/StateBasedCcEnergyConsumer.cc"]},
+{"lines": [60, 60], "name": "inet::physicallayer::StateBasedCcEnergyConsumer::getEnergySource() const", "tus": ["src/inet/physicallayer/wireless/common/energyconsumer/StateBasedCcEnergyConsumer.cc"]},
+{"lines": [61, 61], "name": "inet::physicallayer::StateBasedCcEnergyConsumer::getCurrentConsumption() const", "runs": ["0f0c84db1e"], "tus": ["src/inet/physicallayer/wireless/common/energyconsumer/StateBasedCcEnergyConsumer.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/energyconsumer/StateBasedCcEnergyConsumer.cc"]
+}

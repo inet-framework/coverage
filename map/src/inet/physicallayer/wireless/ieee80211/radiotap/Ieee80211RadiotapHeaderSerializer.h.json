@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [37, 37], "name": "inet::physicallayer::Ieee80211RadiotapHeaderSerializer::Ieee80211RadiotapHeaderSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/physicallayer/wireless/ieee80211/radiotap/Ieee80211RadiotapHeaderSerializer.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/ieee80211/radiotap/Ieee80211RadiotapHeaderSerializer.cc", "src/inet/physicallayer/wireless/ieee80211/radiotap/Ieee80211RadiotapPcapRecorderHelper.cc"],
+"test_runs": ["c4a50b2a9b"]
+}

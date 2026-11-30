@@ -1,0 +1,9 @@
+{
+"types": {
+"inet.examples.voipstream.VoIPStreamLargeNet.VoIPStreamLargeLAN": ["0fd9d042b6", "e85ae910eb", "f83c515b42"],
+"inet.examples.voipstream.VoIPStreamLargeNet.VoIPStreamLargeNet": ["0fd9d042b6", "e85ae910eb", "f83c515b42"],
+"inet.examples.voipstream.VoIPStreamLargeNet.VoIPStreamMediumLAN": ["0fd9d042b6", "e85ae910eb", "f83c515b42"],
+"inet.examples.voipstream.VoIPStreamLargeNet.VoIPStreamSmallLAN": ["0fd9d042b6", "e85ae910eb", "f83c515b42"],
+"inet.examples.voipstream.VoIPStreamLargeNet.cable": ["0fd9d042b6", "e85ae910eb", "f83c515b42"]
+}
+}

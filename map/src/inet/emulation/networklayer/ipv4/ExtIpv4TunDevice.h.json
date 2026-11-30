@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [34, 34], "name": "inet::ExtIpv4TunDevice::numInitStages() const", "tus": ["src/inet/emulation/networklayer/ipv4/ExtIpv4TunDevice.cc"]}
+],
+"included_by": ["src/inet/emulation/networklayer/ipv4/ExtIpv4TunDevice.cc"]
+}

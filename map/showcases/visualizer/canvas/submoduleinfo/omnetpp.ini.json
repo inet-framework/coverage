@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config MACStates": ["68b89d0b4a", "74d8814904", "b6efa0b004"],
+"Config PacketCounts": ["0aef5099af", "1ba6787533", "e5bf6099bd"],
+"General": ["0aef5099af", "1ba6787533", "68b89d0b4a", "74d8814904", "b6efa0b004", "e5bf6099bd"]
+},
+"data": {
+"read": ["0aef5099af", "1ba6787533", "68b89d0b4a", "74d8814904", "b6efa0b004", "e5bf6099bd"]
+}
+}

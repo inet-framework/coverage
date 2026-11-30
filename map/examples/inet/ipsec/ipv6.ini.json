@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config Multicast6": ["4133134e61", "d8cc80cf10", "f4d1321b38"],
+"Config TCPTraffic6": ["10b7366b97", "218b8de02b", "35ea2d1788"],
+"Config UDPTraffic6": ["1b9e83b9e9", "384fb617d8", "4133134e61", "6f18dee06c", "d8cc80cf10", "f4d1321b38"],
+"General": ["10b7366b97", "1b9e83b9e9", "218b8de02b", "35ea2d1788", "384fb617d8", "4133134e61", "6f18dee06c", "d8cc80cf10", "f4d1321b38"]
+},
+"data": {
+"read": ["10b7366b97", "1b9e83b9e9", "218b8de02b", "35ea2d1788", "384fb617d8", "4133134e61", "6f18dee06c", "d8cc80cf10", "f4d1321b38"]
+}
+}

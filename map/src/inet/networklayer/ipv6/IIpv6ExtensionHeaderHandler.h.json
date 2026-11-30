@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [27, 27], "name": "inet::IIpv6ExtensionHeaderHandler::~IIpv6ExtensionHeaderHandler()", "runs": ["0697f72682", "0c393cd944", "336c7eaca9", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "919307054a", "97d0280f2a", "998d5dfee5", "a18f784d74", "a19e7c80e4", "b209cfcabc", "b36d7bea00", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b", "f3591f3e97"], "tus": ["src/inet/networklayer/mipv6/Mipv6.cc"]},
+{"constructor_or_destructor": true, "lines": [49, 49], "name": "inet::IIpv6TlvOptionHandler::~IIpv6TlvOptionHandler()", "runs": ["0697f72682", "0c393cd944", "336c7eaca9", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "919307054a", "97d0280f2a", "998d5dfee5", "a18f784d74", "a19e7c80e4", "b209cfcabc", "b36d7bea00", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b", "f3591f3e97"], "tus": ["src/inet/networklayer/mipv6/Mipv6.cc"]}
+],
+"included_by": ["src/inet/networklayer/icmpv6/Ipv6NeighbourDiscovery.cc", "src/inet/networklayer/ipv6/Ipv6.cc", "src/inet/networklayer/ipv6/Ipv6ProtocolDissector.cc", "src/inet/networklayer/mipv6/Mipv6.cc", "src/inet/visualizer/canvas/networklayer/NetworkRouteCanvasVisualizer.cc"]
+}

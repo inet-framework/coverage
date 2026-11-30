@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [27, 35], "name": "inet::visualizer::TracingObstacleLossOsgVisualizer::initialize(int)", "runs": ["00fea0c157", "04b4f942a6", "13de27c3ee", "17dda684f7", "25e563b3da", "26e6d79af8", "2d7a14d4a0", "3e5751135e", "450a953359", "496a920d23", "4d23b1da20", "56be1f477b", "56d25ee799", "577841c4af", "6482974a89", "6551f85c89", "6b46b8140d", "70c125e2ef", "75e5985236", "79eb405cbd", "7b6e30ddd9", "7d198f2beb", "820ea98a1b", "82b3929cb2", "881ec3b917", "8a0d433d29", "91486e250a", "9382e3b2f6", "a19dedb162", "afbe9ba7d4", "bb18175ee4", "bdf5d8a7ae", "c0ef37d200", "cc775f869f", "cd63dae6c9", "cdc663347c", "cfe8964531", "d129f12d12", "d20b2cc36f", "d30bcfa1b7", "d793095189", "d8a82b3733", "dfa727322e", "e56a8ef73d", "ea35eecce9", "f2167e79e5", "f96ca699d8", "fb754b6a1e"]},
+{"lines": [38, 42], "name": "inet::visualizer::TracingObstacleLossOsgVisualizer::refreshDisplay() const"},
+{"lines": [45, 77], "name": "inet::visualizer::TracingObstacleLossOsgVisualizer::createObstacleLossVisualization(inet::physicallayer::ITracingObstacleLoss::ObstaclePenetratedEvent const*) const"},
+{"lines": [80, 85], "name": "inet::visualizer::TracingObstacleLossOsgVisualizer::addObstacleLossVisualization(inet::visualizer::TracingObstacleLossVisualizerBase::ObstacleLossVisualization const*)"},
+{"lines": [88, 93], "name": "inet::visualizer::TracingObstacleLossOsgVisualizer::removeObstacleLossVisualization(inet::visualizer::TracingObstacleLossVisualizerBase::ObstacleLossVisualization const*)"},
+{"lines": [96, 103], "name": "inet::visualizer::TracingObstacleLossOsgVisualizer::setAlpha(inet::visualizer::TracingObstacleLossVisualizerBase::ObstacleLossVisualization const*, double) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

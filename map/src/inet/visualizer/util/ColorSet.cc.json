@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [15, 31], "name": "inet::visualizer::ColorSet::parseColors(char const*)"},
+{"lines": [34, 36], "name": "inet::visualizer::ColorSet::getColor(int) const"}
+]
+}

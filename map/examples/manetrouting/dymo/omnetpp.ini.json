@@ -1,0 +1,22 @@
+{
+"sections": {
+"Config DynamicGeneric": ["578272db7e", "b0c5de41cc", "c51a6473b3"],
+"Config DynamicIPv4": ["6c3ba5e21a", "c551f4dfa6", "c68421a342"],
+"Config DynamicIPv6": ["36769510f2", "4dd4765503", "52e081a85d"],
+"Config Generic": ["2189497f8e", "91598134d4", "958cdcc9dd"],
+"Config IPv4": ["5dd8ca81b3", "8e793abed4", "c8d3bfe5e3"],
+"Config IPv6": ["8d3f22858e", "bad03a1c8f", "ca1446501d"],
+"Config MultiGeneric": ["26b0b2d5a7", "bce8207719", "c67c229626"],
+"Config MultiIPv4": ["72271e1e50", "a2e59b9e12", "dff4c2a81f"],
+"Config MultiIPv6": ["33aa8e2047", "64cbc8613f", "9732bb28d7"],
+"Config _Dynamic": ["36769510f2", "4dd4765503", "52e081a85d", "578272db7e", "6c3ba5e21a", "b0c5de41cc", "c51a6473b3", "c551f4dfa6", "c68421a342"],
+"Config _Generic": ["2189497f8e", "26b0b2d5a7", "578272db7e", "91598134d4", "958cdcc9dd", "b0c5de41cc", "bce8207719", "c51a6473b3", "c67c229626"],
+"Config _IPv4": ["5dd8ca81b3", "6c3ba5e21a", "72271e1e50", "8e793abed4", "a2e59b9e12", "c551f4dfa6", "c68421a342", "c8d3bfe5e3", "dff4c2a81f"],
+"Config _IPv6": ["33aa8e2047", "36769510f2", "4dd4765503", "52e081a85d", "64cbc8613f", "8d3f22858e", "9732bb28d7", "bad03a1c8f", "ca1446501d"],
+"Config _Multi": ["26b0b2d5a7", "33aa8e2047", "64cbc8613f", "72271e1e50", "9732bb28d7", "a2e59b9e12", "bce8207719", "c67c229626", "dff4c2a81f"],
+"General": ["2189497f8e", "26b0b2d5a7", "33aa8e2047", "36769510f2", "4dd4765503", "52e081a85d", "578272db7e", "5dd8ca81b3", "64cbc8613f", "6c3ba5e21a", "72271e1e50", "8d3f22858e", "8e793abed4", "91598134d4", "958cdcc9dd", "9732bb28d7", "a2e59b9e12", "b0c5de41cc", "bad03a1c8f", "bce8207719", "c51a6473b3", "c551f4dfa6", "c67c229626", "c68421a342", "c8d3bfe5e3", "ca1446501d", "dff4c2a81f"]
+},
+"data": {
+"read": ["2189497f8e", "26b0b2d5a7", "33aa8e2047", "36769510f2", "4dd4765503", "52e081a85d", "578272db7e", "5dd8ca81b3", "64cbc8613f", "6c3ba5e21a", "72271e1e50", "8d3f22858e", "8e793abed4", "91598134d4", "958cdcc9dd", "9732bb28d7", "a2e59b9e12", "b0c5de41cc", "bad03a1c8f", "bce8207719", "c51a6473b3", "c551f4dfa6", "c67c229626", "c68421a342", "c8d3bfe5e3", "ca1446501d", "dff4c2a81f"]
+}
+}

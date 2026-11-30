@@ -1,0 +1,22 @@
+{
+"functions": [
+{"lines": [35, 53], "name": "inet::sctp::SctpAssociation::initStreams(unsigned int, unsigned int)", "runs": ["000f56d8b6", "1700bd8505", "1eabea02a7", "1f0bd36277", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "74c75646dd", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "a82a669c25", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b4a49f162e", "b621c5859d", "d273420165", "e41a37b34f", "e88c88becc", "e8d4132b27", "ebd2253bc8", "f5cf481de6"]},
+{"lines": [56, 65], "name": "inet::sctp::SctpAssociation::addInStreams(unsigned int)"},
+{"lines": [68, 76], "name": "inet::sctp::SctpAssociation::addOutStreams(unsigned int)"},
+{"lines": [79, 86], "name": "inet::sctp::SctpAssociation::deleteStreams()", "runs": ["000f56d8b6", "1700bd8505", "1eabea02a7", "1f0bd36277", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "74c75646dd", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "a82a669c25", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b4a49f162e", "b621c5859d", "d273420165", "e41a37b34f", "e88c88becc", "e8d4132b27", "ebd2253bc8", "f5cf481de6"]},
+{"lines": [89, 134], "name": "inet::sctp::SctpAssociation::streamScheduler(inet::sctp::SctpPathVariables*, bool)", "runs": ["000f56d8b6", "1700bd8505", "1eabea02a7", "1f0bd36277", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "74c75646dd", "7b1f4c1a9c", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "a82a669c25", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b4a49f162e", "b621c5859d", "d273420165", "e41a37b34f", "e88c88becc", "e8d4132b27", "ebd2253bc8", "f5cf481de6"]},
+{"lines": [137, 145], "name": "inet::sctp::SctpAssociation::numUsableStreams()"},
+{"lines": [148, 191], "name": "inet::sctp::SctpAssociation::streamSchedulerRoundRobinPacket(inet::sctp::SctpPathVariables*, bool)"},
+{"lines": [194, 198], "name": "inet::sctp::SctpAssociation::streamSchedulerRandom(inet::sctp::SctpPathVariables*, bool)"},
+{"lines": [201, 241], "name": "inet::sctp::SctpAssociation::streamSchedulerRandomPacket(inet::sctp::SctpPathVariables*, bool)"},
+{"lines": [244, 289], "name": "inet::sctp::SctpAssociation::streamSchedulerPriority(inet::sctp::SctpPathVariables*, bool)"},
+{"lines": [292, 296], "name": "inet::sctp::SctpAssociation::streamSchedulerFairBandwidth(inet::sctp::SctpPathVariables*, bool)", "runs": ["93d16b4618"]},
+{"lines": [299, 399], "name": "inet::sctp::SctpAssociation::streamSchedulerFairBandwidthPacket(inet::sctp::SctpPathVariables*, bool)", "runs": ["93d16b4618"]},
+{"lines": [402, 443], "name": "inet::sctp::SctpAssociation::streamSchedulerFCFS(inet::sctp::SctpPathVariables*, bool)"},
+{"lines": [446, 493], "name": "inet::sctp::SctpAssociation::pathStreamSchedulerManual(inet::sctp::SctpPathVariables*, bool)"},
+{"lines": [496, 534], "name": "inet::sctp::SctpAssociation::pathStreamSchedulerMapToPath(inet::sctp::SctpPathVariables*, bool)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

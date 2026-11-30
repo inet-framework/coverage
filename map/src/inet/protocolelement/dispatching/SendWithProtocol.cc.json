@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [18, 23], "name": "inet::SendWithProtocol::processPacket(inet::Packet*)", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "9062d4c8c9", "ac48930b06", "d69c6fdd9f"]},
+{"lines": [26, 29], "name": "inet::SendWithProtocol::handleRegisterService(inet::Protocol const&, omnetpp::cGate*, inet::ServicePrimitive)"},
+{"lines": [32, 35], "name": "inet::SendWithProtocol::handleRegisterProtocol(inet::Protocol const&, omnetpp::cGate*, inet::ServicePrimitive)", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

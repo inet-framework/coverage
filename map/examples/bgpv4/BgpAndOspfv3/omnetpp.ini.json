@@ -1,0 +1,9 @@
+{
+"sections": {
+"Config OspfOnly": ["3865125f95", "9bd858397e", "c429a68b4d"],
+"General": ["3865125f95", "570e3a0dab", "9bd858397e", "a7e81118b9", "c429a68b4d", "d25a26dc4a"]
+},
+"data": {
+"read": ["3865125f95", "570e3a0dab", "9bd858397e", "a7e81118b9", "c429a68b4d", "d25a26dc4a"]
+}
+}

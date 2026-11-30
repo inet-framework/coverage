@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.wireless.throughput.Throughput": ["15aeba6d47", "282f50b5ac", "7475551890", "a02d6a15dc", "d8647620f1", "e553ebe6cd"],
+"inet.examples.wireless.throughput.ThroughputClient": ["15aeba6d47", "282f50b5ac", "7475551890", "a02d6a15dc", "d8647620f1", "e553ebe6cd"]
+}
+}

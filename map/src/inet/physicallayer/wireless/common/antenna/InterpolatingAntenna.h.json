@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [38, 38], "name": "inet::physicallayer::InterpolatingAntenna::AntennaGain::getMinGain() const", "tus": ["src/inet/physicallayer/wireless/common/antenna/InterpolatingAntenna.cc"]},
+{"lines": [39, 39], "name": "inet::physicallayer::InterpolatingAntenna::AntennaGain::getMaxGain() const", "runs": ["a321fef60e"], "tus": ["src/inet/physicallayer/wireless/common/antenna/InterpolatingAntenna.cc"]},
+{"lines": [52, 52], "name": "inet::physicallayer::InterpolatingAntenna::getGain() const", "runs": ["a321fef60e"], "tus": ["src/inet/physicallayer/wireless/common/antenna/InterpolatingAntenna.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/antenna/InterpolatingAntenna.cc"]
+}

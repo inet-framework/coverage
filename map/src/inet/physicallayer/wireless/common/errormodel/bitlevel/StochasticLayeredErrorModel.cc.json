@@ -1,0 +1,14 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [26, 27], "name": "inet::physicallayer::StochasticLayeredErrorModel::StochasticLayeredErrorModel()"},
+{"lines": [30, 37], "name": "inet::physicallayer::StochasticLayeredErrorModel::initialize(int)"},
+{"lines": [40, 47], "name": "inet::physicallayer::StochasticLayeredErrorModel::printToStream(std::ostream&, int, int) const"},
+{"lines": [50, 52], "name": "inet::physicallayer::StochasticLayeredErrorModel::computePacketModel(inet::physicallayer::ISnir const*) const"},
+{"lines": [55, 57], "name": "inet::physicallayer::StochasticLayeredErrorModel::computeBitModel(inet::physicallayer::ISnir const*) const"},
+{"lines": [60, 62], "name": "inet::physicallayer::StochasticLayeredErrorModel::computeSymbolModel(inet::physicallayer::ISnir const*) const"},
+{"lines": [65, 67], "name": "inet::physicallayer::StochasticLayeredErrorModel::computeSampleModel(inet::physicallayer::ISnir const*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

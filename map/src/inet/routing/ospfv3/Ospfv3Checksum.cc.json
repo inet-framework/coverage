@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [20, 50], "name": "inet::ospfv3::setOspfChecksum(inet::IntrusivePtr<inet::ospfv3::Ospfv3Packet> const&, inet::ChecksumMode, inet::Ipv6Address const&, inet::Ipv6Address const&)", "runs": ["03b77962c5", "07f36bfb92", "17d790480e", "26e98a8f95", "2f167bcc15", "3865125f95", "3f20513b0e", "42544bd89e", "4929b38df7", "4b182a8b79", "52388a179e", "570e3a0dab", "5cd1a13c39", "659825c4bf", "8e849f7783", "9bd858397e", "a04e20195e", "a079ac7954", "a096c2c962", "a164669ce9", "a3b44e2cf0", "a647805884", "a7e81118b9", "a905e0057d", "b1d7f1e4ee", "b725da0e73", "ba6d8070e0", "baa14475b7", "c22f1f5d9b", "c429a68b4d", "d25a26dc4a", "d5ccd41992", "e9f2392f7a", "eafb9ba3a2", "ebabddcdb9", "f49fd0e5d1", "fa4fedf6c6", "feda60ea53"]},
+{"lines": [53, 78], "name": "inet::ospfv3::setLsaChecksum(inet::ospfv3::Ospfv3Lsa&, inet::ChecksumMode)", "runs": ["03b77962c5", "07f36bfb92", "17d790480e", "26e98a8f95", "2f167bcc15", "3865125f95", "3f20513b0e", "42544bd89e", "4929b38df7", "4b182a8b79", "52388a179e", "570e3a0dab", "5cd1a13c39", "659825c4bf", "8e849f7783", "9bd858397e", "a04e20195e", "a079ac7954", "a096c2c962", "a164669ce9", "a3b44e2cf0", "a647805884", "a7e81118b9", "a905e0057d", "b1d7f1e4ee", "b725da0e73", "ba6d8070e0", "baa14475b7", "c22f1f5d9b", "c429a68b4d", "d25a26dc4a", "d5ccd41992", "e9f2392f7a", "eafb9ba3a2", "ebabddcdb9", "f49fd0e5d1", "fa4fedf6c6", "feda60ea53"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

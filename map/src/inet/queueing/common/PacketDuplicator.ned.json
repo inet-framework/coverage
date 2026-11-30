@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.queueing.common.PacketDuplicator": ["24513b7415", "2b7aa49cec", "50c37d1f19", "8a9cf1e0fa", "ceff41d816"]
+}
+}

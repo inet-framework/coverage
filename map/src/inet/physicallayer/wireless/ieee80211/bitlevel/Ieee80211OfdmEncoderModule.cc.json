@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [16, 29], "name": "inet::physicallayer::Ieee80211OfdmEncoderModule::initialize(int)", "runs": ["4a2223e9c0", "887b57ec14", "d369a1cd06", "d516b225de"]},
+{"lines": [32, 34], "name": "inet::physicallayer::Ieee80211OfdmEncoderModule::encode(inet::physicallayer::ITransmissionPacketModel const*) const", "runs": ["4a2223e9c0", "887b57ec14", "d369a1cd06", "d516b225de"]},
+{"constructor_or_destructor": true, "lines": [37, 40], "name": "inet::physicallayer::Ieee80211OfdmEncoderModule::~Ieee80211OfdmEncoderModule()", "runs": ["4a2223e9c0", "887b57ec14", "d369a1cd06", "d516b225de"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

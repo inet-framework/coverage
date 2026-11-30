@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [24, 24], "name": "inet::ieee80211::RateControlBase::numInitStages() const", "runs": ["3781c4809b"], "tus": ["src/inet/linklayer/ieee80211/mac/ratecontrol/RateControlBase.cc"]},
+{"lines": [38, 38], "name": "inet::ieee80211::RateControlBase::resetRateControl()", "runs": ["3781c4809b"], "tus": ["src/inet/linklayer/ieee80211/mac/ratecontrol/RateControlBase.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee80211/mac/ratecontrol/AarfRateControl.cc", "src/inet/linklayer/ieee80211/mac/ratecontrol/OnoeRateControl.cc", "src/inet/linklayer/ieee80211/mac/ratecontrol/RateControlBase.cc"],
+"test_runs": ["0d4ffc9969", "3781c4809b", "5f746ef6b7"]
+}

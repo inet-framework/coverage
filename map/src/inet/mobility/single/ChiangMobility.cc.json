@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [23, 28], "name": "inet::ChiangMobility::ChiangMobility()", "runs": ["52c4effd0b", "7dd214d804", "933f508f10"]},
+{"lines": [31, 44], "name": "inet::ChiangMobility::initialize(int)", "runs": ["52c4effd0b", "7dd214d804", "933f508f10"]},
+{"lines": [47, 58], "name": "inet::ChiangMobility::getNextStateIndex(int)", "runs": ["52c4effd0b", "7dd214d804", "933f508f10"]},
+{"lines": [61, 72], "name": "inet::ChiangMobility::setTargetPosition()", "runs": ["52c4effd0b", "7dd214d804", "933f508f10"]},
+{"lines": [75, 79], "name": "inet::ChiangMobility::move()", "runs": ["52c4effd0b", "7dd214d804", "933f508f10"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

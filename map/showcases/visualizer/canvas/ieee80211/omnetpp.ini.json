@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config MultipleNetworks": ["2986ed9cea", "3caf4a3464", "ec356d1dc2"],
+"Config OneNetwork": ["65d2e54269", "6e53dad013", "9346bc7eb9"],
+"Config SignalLevels": ["1a9fb65908", "5565407073", "a4000d2327"],
+"Config VisualizingHandover": ["12a9653d0e", "17aac4c53a", "d75353bd49"]
+},
+"data": {
+"read": ["12a9653d0e", "17aac4c53a", "1a9fb65908", "2986ed9cea", "3caf4a3464", "5565407073", "65d2e54269", "6e53dad013", "9346bc7eb9", "a4000d2327", "d75353bd49", "ec356d1dc2"]
+}
+}

@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [18, 24], "name": "inet::Ieee8021qSocket::sendOut(omnetpp::cMessage*)", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"]},
+{"lines": [27, 36], "name": "inet::Ieee8021qSocket::bind(inet::Protocol const*, int, bool)", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"]},
+{"lines": [39, 58], "name": "inet::Ieee8021qSocket::processMessage(omnetpp::cMessage*)", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [16, 25], "name": "inet::queueing::TimeBasedTokenGenerator::initialize(int)", "runs": ["03123ed3be", "08c2c7d236", "0d174a8113", "397496cb91", "3af379898f", "5451b217f8", "bb5a595b01", "c88812eead", "ff73c9b214"]},
+{"lines": [28, 30], "name": "inet::queueing::TimeBasedTokenGenerator::scheduleGenerationTimer()", "runs": ["03123ed3be", "08c2c7d236", "0d174a8113", "397496cb91", "3af379898f", "5451b217f8", "bb5a595b01", "c88812eead", "ff73c9b214"]},
+{"lines": [33, 43], "name": "inet::queueing::TimeBasedTokenGenerator::handleMessage(omnetpp::cMessage*)", "runs": ["03123ed3be", "08c2c7d236", "0d174a8113", "397496cb91", "3af379898f", "5451b217f8", "bb5a595b01", "c88812eead", "ff73c9b214"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

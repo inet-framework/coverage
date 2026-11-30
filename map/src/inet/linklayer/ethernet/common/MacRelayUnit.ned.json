@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.linklayer.ethernet.common.MacRelayUnit": ["0104834ccc", "03d935b7e2", "04f9e8b197", "0697f72682", "07be0ecedc", "091d6817dc", "0b11d1f07a", "0c393cd944", "0cf126848e", "0d33441fa0", "0fd9d042b6", "21a1128532", "26445be012", "28a905ff87", "297198c660", "2edd45e9a6", "307d52e5f5", "311c7d9bab", "31883808e4", "318f20d860", "3216688a18", "33a2c0c807", "3706252684", "3893afa0f5", "3a5aceabe6", "3b4f6a3020", "4bed50455d", "4deefdde7d", "51059996e9", "510f78ca69", "52d6fd47a8", "530e8ce6ca", "53ace2bc97", "5757f9ab5d", "5a05efa18a", "5a3f898a09", "60e9604f94", "61d6f7dc68", "6c148a84ec", "6e5bde7cb2", "6fbb92999d", "75d19be994", "77db230bec", "810d6d9f4f", "84ffc62c41", "8738d26623", "89121fdf9c", "903ca60bc9", "998d5dfee5", "9a953f0cfd", "9b8093ac85", "9d7cf55121", "9f179eb7a6", "a066ded557", "a24407d36d", "a4fa12153a", "abc6f3b998", "ad81704323", "aed6db9866", "b36d7bea00", "c14c206d8c", "c9ed067735", "ca1a8cd262", "cb9bb1ab0f", "cbf7f1407f", "d41d720c9b", "e3325cfadf", "e3f99ea73b", "e4121f1708", "e6455846dd", "e85ae910eb", "ed6db16647", "ee9738db40", "eebafb9f48", "f054965c17", "f83c515b42", "fae57c71ea", "fcbfaf2543"]
+}
+}

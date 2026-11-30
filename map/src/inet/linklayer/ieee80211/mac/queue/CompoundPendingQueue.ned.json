@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.linklayer.ieee80211.mac.queue.CompoundPendingQueue": ["0f87ef16e0", "70e6de9e15"]
+}
+}

@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [64, 64], "name": "inet::physicallayer::ApskLayeredReceiver::getDecoder() const", "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredReceiver.cc"]},
+{"lines": [65, 65], "name": "inet::physicallayer::ApskLayeredReceiver::getModulator() const", "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredReceiver.cc"]},
+{"lines": [66, 66], "name": "inet::physicallayer::ApskLayeredReceiver::getPulseFilter() const", "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredReceiver.cc"]},
+{"lines": [67, 67], "name": "inet::physicallayer::ApskLayeredReceiver::getAnalogDigitalConverter() const", "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredReceiver.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredReceiver.cc"]
+}

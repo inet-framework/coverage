@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [40, 40], "name": "inet::visualizer::GateScheduleVisualizerBase::GateVisualization::~GateVisualization()", "tus": ["src/inet/visualizer/base/GateScheduleVisualizerBase.cc", "src/inet/visualizer/canvas/common/GateScheduleCanvasVisualizer.cc", "src/inet/visualizer/osg/common/GateScheduleOsgVisualizer.cc"]},
+{"constructor_or_destructor": true, "lines": [48, 48], "name": "inet::visualizer::GateScheduleVisualizerBase::DirectiveResolver::DirectiveResolver(omnetpp::cModule const*)", "tus": ["src/inet/visualizer/base/GateScheduleVisualizerBase.cc"]}
+],
+"included_by": ["src/inet/visualizer/base/GateScheduleVisualizerBase.cc", "src/inet/visualizer/canvas/common/GateScheduleCanvasVisualizer.cc", "src/inet/visualizer/osg/common/GateScheduleOsgVisualizer.cc"]
+}

@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [17, 17], "name": "inet::quic::InvalidTokenException::InvalidTokenException(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> const&)", "runs": ["0bd22e0bd7", "8861687e5c", "ac469690c1", "d779edaed5"], "tus": ["src/inet/transportlayer/quic/Connection.cc"]}
+],
+"included_by": ["src/inet/transportlayer/quic/Connection.cc", "src/inet/transportlayer/quic/connectionstate/InitialConnectionState.cc"]
+}

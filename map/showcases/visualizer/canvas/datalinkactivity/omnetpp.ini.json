@@ -1,0 +1,12 @@
+{
+"sections": {
+"Config ActivityLevel": ["50bb676032", "8f37e2ddfa", "c4f4b218c3"],
+"Config Dynamic": ["7e94ad2c9e", "843af3a418", "b5ce138902"],
+"Config EnablingVisualizationWired": ["3366759029", "e265b0c693", "f5c841b857"],
+"Config EnablingVisualizationWireless": ["109714f439", "2476a99cac", "697f4f8a89"],
+"Config Filtering": ["0ebeb467c4", "35248920a9", "987d4a3332"]
+},
+"data": {
+"read": ["0ebeb467c4", "109714f439", "2476a99cac", "3366759029", "35248920a9", "50bb676032", "697f4f8a89", "7e94ad2c9e", "843af3a418", "8f37e2ddfa", "987d4a3332", "b5ce138902", "c4f4b218c3", "e265b0c693", "f5c841b857"]
+}
+}

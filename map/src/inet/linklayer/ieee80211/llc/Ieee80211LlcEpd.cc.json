@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [21, 22], "name": "inet::ieee80211::Ieee80211LlcEpd::initialize(int)", "runs": ["0b3d38ea37", "13eb8fbc43", "6291ec7e38"]},
+{"lines": [25, 46], "name": "inet::ieee80211::Ieee80211LlcEpd::handleMessage(omnetpp::cMessage*)", "runs": ["0b3d38ea37", "13eb8fbc43", "6291ec7e38"]},
+{"lines": [49, 58], "name": "inet::ieee80211::Ieee80211LlcEpd::encapsulate(inet::Packet*)", "runs": ["0b3d38ea37", "13eb8fbc43", "6291ec7e38"]},
+{"lines": [61, 66], "name": "inet::ieee80211::Ieee80211LlcEpd::decapsulate(inet::Packet*)", "runs": ["0b3d38ea37", "13eb8fbc43", "6291ec7e38"]},
+{"lines": [69, 71], "name": "inet::ieee80211::Ieee80211LlcEpd::getProtocol() const", "runs": ["0b3d38ea37", "13eb8fbc43", "6291ec7e38"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

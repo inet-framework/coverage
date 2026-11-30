@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [17, 29], "name": "inet::queueing::PacketBufferBase::initialize(int)", "runs": ["2f946ce691", "33ba09c508", "3c869ccb84", "61719b1f5f", "6d31b55946", "886abcf6f5", "96012fb57c", "d8188e5884"]},
+{"lines": [32, 40], "name": "inet::queueing::PacketBufferBase::emit(int, omnetpp::cObject*, omnetpp::cObject*)", "runs": ["2f946ce691", "33ba09c508", "3c869ccb84", "61719b1f5f", "6d31b55946", "886abcf6f5", "96012fb57c", "d8188e5884"]},
+{"lines": [43, 58], "name": "inet::queueing::PacketBufferBase::resolveDirective[abi:cxx11](char) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

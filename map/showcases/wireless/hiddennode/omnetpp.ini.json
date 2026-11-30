@@ -1,0 +1,12 @@
+{
+"sections": {
+"Config WallOffRtsOff": ["16fd8fa312", "3c4534ca19", "d6921b26da"],
+"Config WallOffRtsOn": ["6b39d402dd", "792a8e7896", "8e6ee90e32"],
+"Config WallOnRtsOff": ["0c4bf2e9af", "2d5b786722", "61b86243b5"],
+"Config WallOnRtsOn": ["0e9956adcd", "496e3263c7", "c729727d33"],
+"General": ["0c4bf2e9af", "0e9956adcd", "16fd8fa312", "2d5b786722", "3c4534ca19", "496e3263c7", "61b86243b5", "6b39d402dd", "792a8e7896", "8e6ee90e32", "c729727d33", "d6921b26da"]
+},
+"data": {
+"read": ["0c4bf2e9af", "0e9956adcd", "16fd8fa312", "2d5b786722", "3c4534ca19", "496e3263c7", "61b86243b5", "6b39d402dd", "792a8e7896", "8e6ee90e32", "c729727d33", "d6921b26da"]
+}
+}

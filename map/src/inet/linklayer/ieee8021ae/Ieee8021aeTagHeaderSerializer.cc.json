@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [19, 26], "name": "inet::Ieee8021aeTagTpidHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const"},
+{"lines": [29, 39], "name": "inet::Ieee8021aeTagTpidHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"},
+{"lines": [42, 49], "name": "inet::Ieee8021aeTagEpdHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const"},
+{"lines": [52, 60], "name": "inet::Ieee8021aeTagEpdHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

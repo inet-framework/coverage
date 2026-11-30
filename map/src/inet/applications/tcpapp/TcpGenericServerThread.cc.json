@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [19, 22], "name": "inet::TcpGenericServerThread::established()"},
+{"lines": [25, 65], "name": "inet::TcpGenericServerThread::dataArrived(inet::Packet*, bool)"},
+{"lines": [68, 72], "name": "inet::TcpGenericServerThread::timerExpired(omnetpp::cMessage*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

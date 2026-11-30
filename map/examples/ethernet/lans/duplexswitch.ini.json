@@ -1,0 +1,9 @@
+{
+"sections": {
+"Config SwitchedDuplexLAN": ["0b11d1f07a", "3216688a18", "e6455846dd"],
+"General": ["0b11d1f07a", "3216688a18", "e6455846dd"]
+},
+"data": {
+"read": ["0b11d1f07a", "3216688a18", "e6455846dd"]
+}
+}

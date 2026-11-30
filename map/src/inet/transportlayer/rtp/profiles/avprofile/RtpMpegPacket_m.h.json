@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [116, 116], "name": "inet::rtp::RtpMpegHeader::dup() const", "tus": ["src/inet/transportlayer/rtp/profiles/avprofile/RtpMpegPacket_m.cc"]},
+{"lines": [166, 166], "name": "inet::rtp::doParsimPacking(omnetpp::cCommBuffer*, inet::rtp::RtpMpegHeader const&)"},
+{"lines": [167, 167], "name": "inet::rtp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::rtp::RtpMpegHeader&)"},
+{"lines": [176, 176], "name": "inet::rtp::RtpMpegHeader* omnetpp::fromAnyPtr<inet::rtp::RtpMpegHeader>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/rtp/profiles/avprofile/RtpMpegPacket_m.cc"]}
+],
+"included_by": ["src/inet/transportlayer/rtp/profiles/avprofile/RtpAvProfilePayload32Receiver.cc", "src/inet/transportlayer/rtp/profiles/avprofile/RtpAvProfilePayload32Sender.cc", "src/inet/transportlayer/rtp/profiles/avprofile/RtpMpegPacketSerializer.cc", "src/inet/transportlayer/rtp/profiles/avprofile/RtpMpegPacket_m.cc"]
+}

@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [13, 24], "name": "inet::LabeledPolylineFigure::LabeledPolylineFigure(char const*)"},
+{"lines": [27, 30], "name": "inet::LabeledPolylineFigure::setPoints(std::vector<omnetpp::cFigure::Point, std::allocator<omnetpp::cFigure::Point>> const&)"},
+{"lines": [33, 44], "name": "inet::LabeledPolylineFigure::updateLabelPosition()"}
+]
+}

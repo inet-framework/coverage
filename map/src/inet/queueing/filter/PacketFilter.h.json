@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [28, 28], "name": "inet::queueing::PacketFilter::~PacketFilter()", "runs": ["180c7dc9ca", "20a1f95f5d", "420b5bfcda", "f3a00a2b9b"], "tus": ["src/inet/queueing/filter/PacketFilter.cc"]}
+],
+"included_by": ["src/inet/queueing/filter/PacketFilter.cc"]
+}

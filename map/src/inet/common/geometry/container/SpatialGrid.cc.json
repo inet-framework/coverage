@@ -1,0 +1,25 @@
+{
+"functions": [
+{"lines": [15, 28], "name": "inet::SpatialGrid::insertObject(omnetpp::cObject const*, inet::Coord const&, inet::Coord const&)", "runs": ["0c4a912cc4", "4ec0307d99", "eaa88ae623"]},
+{"lines": [31, 45], "name": "inet::SpatialGrid::computeBoundingVoxels(inet::Coord const&, inet::SpatialGrid::Triplet<double> const&, inet::SpatialGrid::Triplet<int>&, inet::SpatialGrid::Triplet<int>&) const", "runs": ["0c4a912cc4", "4ec0307d99", "64b3e15f67", "8a98f4fd9a", "e31d1455c1", "eaa88ae623"]},
+{"constructor_or_destructor": true, "lines": [48, 58], "name": "inet::SpatialGrid::SpatialGrid(inet::Coord const&, inet::Coord const&, inet::Coord const&)", "runs": ["0c4a912cc4", "4ec0307d99", "64b3e15f67", "8a98f4fd9a", "e31d1455c1", "eaa88ae623"]},
+{"lines": [61, 69], "name": "inet::SpatialGrid::insertPoint(omnetpp::cObject const*, inet::Coord const&)", "runs": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"]},
+{"lines": [72, 74], "name": "inet::SpatialGrid::removePoint(omnetpp::cObject const*)"},
+{"lines": [77, 79], "name": "inet::SpatialGrid::movePoint(omnetpp::cObject const*, inet::Coord const&)"},
+{"lines": [82, 95], "name": "inet::SpatialGrid::rangeQuery(inet::Coord const&, double, inet::IVisitor const*) const", "runs": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"]},
+{"lines": [98, 113], "name": "inet::SpatialGrid::lineSegmentQuery(inet::LineSegment const&, inet::IVisitor const*) const", "runs": ["0c4a912cc4", "4ec0307d99", "eaa88ae623"]},
+{"lines": [116, 119], "name": "inet::SpatialGrid::computeConstraintAreaSideLengths() const", "runs": ["0c4a912cc4", "4ec0307d99", "64b3e15f67", "8a98f4fd9a", "e31d1455c1", "eaa88ae623"]},
+{"lines": [122, 127], "name": "inet::SpatialGrid::computeNumberOfVoxels() const", "runs": ["0c4a912cc4", "4ec0307d99", "64b3e15f67", "8a98f4fd9a", "e31d1455c1", "eaa88ae623"]},
+{"lines": [130, 136], "name": "inet::SpatialGrid::computeGridVectorLength() const", "runs": ["0c4a912cc4", "4ec0307d99", "64b3e15f67", "8a98f4fd9a", "e31d1455c1", "eaa88ae623"]},
+{"lines": [139, 150], "name": "inet::SpatialGrid::decodeRowMajorIndex(unsigned int) const"},
+{"lines": [153, 163], "name": "inet::SpatialGrid::rowMajorIndex(inet::SpatialGrid::Triplet<int> const&) const", "runs": ["0c4a912cc4", "4ec0307d99", "64b3e15f67", "8a98f4fd9a", "e31d1455c1", "eaa88ae623"]},
+{"lines": [166, 168], "name": "inet::SpatialGrid::coordToRowMajorIndex(inet::Coord const&) const", "runs": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"]},
+{"lines": [171, 174], "name": "inet::SpatialGrid::clearGrid()"},
+{"lines": [177, 182], "name": "inet::SpatialGrid::coordToMatrixIndices(inet::Coord const&) const", "runs": ["0c4a912cc4", "4ec0307d99", "64b3e15f67", "8a98f4fd9a", "e31d1455c1", "eaa88ae623"]},
+{"constructor_or_destructor": true, "lines": [185, 213], "name": "inet::SpatialGrid::LineSegmentIterator::LineSegmentIterator(inet::SpatialGrid const*, inet::LineSegment const&, inet::SpatialGrid::Triplet<double> const&, inet::SpatialGrid::Triplet<int> const&)", "runs": ["0c4a912cc4", "4ec0307d99", "eaa88ae623"]},
+{"lines": [216, 235], "name": "inet::SpatialGrid::LineSegmentIterator::operator++()", "runs": ["0c4a912cc4", "4ec0307d99", "eaa88ae623"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [25, 25], "name": "inet::physicallayer::LayeredErrorModelBase::numInitStages() const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"], "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/errormodel/ApskLayeredErrorModel.cc", "src/inet/physicallayer/wireless/common/base/bitlevel/LayeredErrorModelBase.cc", "src/inet/physicallayer/wireless/common/errormodel/bitlevel/StochasticLayeredErrorModel.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/errormodel/ApskLayeredErrorModel.cc", "src/inet/physicallayer/wireless/common/base/bitlevel/LayeredErrorModelBase.cc", "src/inet/physicallayer/wireless/common/errormodel/bitlevel/StochasticLayeredErrorModel.cc"]
+}

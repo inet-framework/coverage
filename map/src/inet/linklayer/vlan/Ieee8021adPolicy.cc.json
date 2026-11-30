@@ -1,0 +1,24 @@
+{
+"functions": [
+{"lines": [25, 33], "name": "inet::getPortTypeName(inet::Ieee8021adPolicy::PortType)", "runs": ["00e299f9c7", "21bfb4d00a", "58132152d9", "e112351d70"]},
+{"lines": [36, 44], "name": "inet::operator<<(std::ostream&, inet::Ieee8021adPolicy::Port const&)", "runs": ["58132152d9"]},
+{"lines": [47, 76], "name": "inet::Ieee8021adPolicy::initialize(int)", "runs": ["00e299f9c7", "0c06face2d", "1229a98ea7", "15cda39af1", "18e60f4b10", "21bfb4d00a", "2268bfda75", "34202cbc96", "547fc65eed", "58132152d9", "61f8475e9b", "70a6caea7e", "a42ba5e7e5", "b0ecf983c1", "bf60002001", "bf70d5f3e3", "d12b37f6b5", "d45acbe72d", "d4906d24e1", "e112351d70"]},
+{"lines": [79, 92], "name": "inet::Ieee8021adPolicy::handleMessage(omnetpp::cMessage*)"},
+{"lines": [95, 106], "name": "inet::Ieee8021adPolicy::getRegistrationForwardingGate(omnetpp::cGate*)", "runs": ["0c06face2d", "1229a98ea7", "18e60f4b10", "2268bfda75", "34202cbc96", "547fc65eed", "58132152d9", "61f8475e9b", "b0ecf983c1", "bf70d5f3e3", "d4906d24e1"]},
+{"lines": [109, 113], "name": "inet::parseVlanId(omnetpp::cComponent const*, char const*, char const*, omnetpp::cValue const&)", "runs": ["00e299f9c7", "0c06face2d", "1229a98ea7", "18e60f4b10", "21bfb4d00a", "2268bfda75", "34202cbc96", "547fc65eed", "58132152d9", "61f8475e9b", "70a6caea7e", "a42ba5e7e5", "b0ecf983c1", "bf60002001", "bf70d5f3e3", "d12b37f6b5", "d4906d24e1"]},
+{"lines": [116, 165], "name": "inet::Ieee8021adPolicy::parsePort(char const*, omnetpp::cValue const&) const", "runs": ["00e299f9c7", "0c06face2d", "1229a98ea7", "15cda39af1", "18e60f4b10", "21bfb4d00a", "2268bfda75", "34202cbc96", "547fc65eed", "58132152d9", "61f8475e9b", "70a6caea7e", "a42ba5e7e5", "b0ecf983c1", "bf60002001", "bf70d5f3e3", "d12b37f6b5", "d45acbe72d", "d4906d24e1", "e112351d70"]},
+{"lines": [168, 179], "name": "inet::Ieee8021adPolicy::checkPort(char const*, inet::Ieee8021adPolicy::Port const&) const", "runs": ["0c06face2d", "1229a98ea7", "18e60f4b10", "21bfb4d00a", "2268bfda75", "34202cbc96", "547fc65eed", "58132152d9", "61f8475e9b", "70a6caea7e", "a42ba5e7e5", "b0ecf983c1", "bf60002001", "bf70d5f3e3", "d12b37f6b5", "d4906d24e1"]},
+{"lines": [182, 192], "name": "inet::Ieee8021adPolicy::checkInterfaces() const", "runs": ["0c06face2d", "1229a98ea7", "18e60f4b10", "2268bfda75", "34202cbc96", "547fc65eed", "58132152d9", "61f8475e9b", "b0ecf983c1", "bf60002001", "bf70d5f3e3", "d12b37f6b5", "d4906d24e1"]},
+{"lines": [195, 200], "name": "inet::Ieee8021adPolicy::getPort(inet::NetworkInterface const*) const", "runs": ["0c06face2d", "1229a98ea7", "18e60f4b10", "2268bfda75", "34202cbc96", "547fc65eed", "58132152d9", "61f8475e9b", "b0ecf983c1", "bf70d5f3e3", "d4906d24e1"]},
+{"lines": [203, 214], "name": "inet::Ieee8021adPolicy::setPort(inet::NetworkInterface const*, inet::Ieee8021adPolicy::PortType, std::set<int, std::less<int>, std::allocator<int>> const&)", "runs": ["58132152d9"]},
+{"lines": [217, 222], "name": "inet::Ieee8021adPolicy::removePort(inet::NetworkInterface const*)", "runs": ["61f8475e9b"]},
+{"lines": [225, 231], "name": "inet::Ieee8021adPolicy::receiveSignal(omnetpp::cComponent*, int, omnetpp::cObject*, omnetpp::cObject*)", "runs": ["58132152d9"]},
+{"lines": [234, 244], "name": "inet::Ieee8021adPolicy::pushPacket(inet::Packet*, omnetpp::cGate const*)", "runs": ["0c06face2d", "1229a98ea7", "18e60f4b10", "2268bfda75", "34202cbc96", "547fc65eed", "58132152d9", "61f8475e9b", "b0ecf983c1", "bf70d5f3e3", "d4906d24e1"]},
+{"lines": [247, 274], "name": "inet::Ieee8021adPolicy::processReceivedPacket(inet::Packet*)", "runs": ["0c06face2d", "1229a98ea7", "18e60f4b10", "2268bfda75", "34202cbc96", "547fc65eed", "58132152d9", "61f8475e9b", "b0ecf983c1", "bf70d5f3e3", "d4906d24e1"]},
+{"lines": [277, 309], "name": "inet::Ieee8021adPolicy::processSentPacket(inet::Packet*)", "runs": ["0c06face2d", "1229a98ea7", "18e60f4b10", "2268bfda75", "34202cbc96", "547fc65eed", "58132152d9", "61f8475e9b", "b0ecf983c1", "bf70d5f3e3", "d4906d24e1"]},
+{"lines": [312, 316], "name": "inet::Ieee8021adPolicy::dropNotAcceptedPacket(inet::Packet*, char const*)", "runs": ["0c06face2d", "1229a98ea7", "18e60f4b10", "2268bfda75", "34202cbc96", "58132152d9", "61f8475e9b", "b0ecf983c1", "bf70d5f3e3", "d4906d24e1"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

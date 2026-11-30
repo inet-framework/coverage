@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [16, 39], "name": "inet::queueing::GateControlList::initialize(int)"},
+{"lines": [42, 71], "name": "inet::queueing::GateControlList::parseGcl()"},
+{"lines": [74, 91], "name": "inet::queueing::GateControlList::parseGclLine(char const*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

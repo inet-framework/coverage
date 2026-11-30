@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.inet.kidsnw1.KIDSNw1": ["3ab4644829", "a8a6dbd9ee", "c94a636ba9"],
+"inet.examples.inet.kidsnw1.KIDSNw1.ethernet": ["3ab4644829", "a8a6dbd9ee", "c94a636ba9"],
+"inet.examples.inet.kidsnw1.KIDSNw1.fiberrouterline": ["3ab4644829", "a8a6dbd9ee", "c94a636ba9"]
+}
+}

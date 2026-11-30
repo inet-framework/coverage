@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [27, 27], "name": "inet::IInterfaceRegistrationListener::handleUnregisterInterface(inet::NetworkInterface const&, omnetpp::cGate*, omnetpp::cGate*)", "tus": ["src/inet/common/MessageDispatcher.cc", "src/inet/networklayer/mpls/Mpls.cc"]}
+],
+"included_by": ["src/inet/common/IInterfaceRegistrationListener.cc", "src/inet/common/MessageDispatcher.cc", "src/inet/emulation/common/ExtInterface.cc", "src/inet/linklayer/base/MacProtocolBase.cc", "src/inet/networklayer/common/NetworkInterface.cc", "src/inet/networklayer/mpls/Mpls.cc"]
+}

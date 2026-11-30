@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/common/geometry/container/QuadTree.cc", "src/inet/physicallayer/wireless/common/neighborcache/QuadTreeNeighborCache.cc"]
+}

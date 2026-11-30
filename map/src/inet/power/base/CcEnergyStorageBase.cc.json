@@ -1,0 +1,15 @@
+{
+"functions": [
+{"lines": [15, 22], "name": "inet::power::CcEnergyStorageBase::initialize(int)", "runs": ["0f0c84db1e"]},
+{"lines": [25, 28], "name": "inet::power::CcEnergyStorageBase::updateTotalCurrentConsumption()", "runs": ["0f0c84db1e"]},
+{"lines": [31, 34], "name": "inet::power::CcEnergyStorageBase::updateTotalCurrentGeneration()"},
+{"lines": [37, 40], "name": "inet::power::CcEnergyStorageBase::addEnergyConsumer(inet::power::IEnergyConsumer const*)", "runs": ["0f0c84db1e"]},
+{"lines": [43, 46], "name": "inet::power::CcEnergyStorageBase::removeEnergyConsumer(inet::power::IEnergyConsumer const*)"},
+{"lines": [49, 52], "name": "inet::power::CcEnergyStorageBase::addEnergyGenerator(inet::power::IEnergyGenerator const*)"},
+{"lines": [55, 58], "name": "inet::power::CcEnergyStorageBase::removeEnergyGenerator(inet::power::IEnergyGenerator const*)"},
+{"lines": [61, 68], "name": "inet::power::CcEnergyStorageBase::receiveSignal(omnetpp::cComponent*, int, double, omnetpp::cObject*)", "runs": ["0f0c84db1e"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

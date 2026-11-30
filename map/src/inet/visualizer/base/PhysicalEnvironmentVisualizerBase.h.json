@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/visualizer/base/PhysicalEnvironmentVisualizerBase.cc", "src/inet/visualizer/canvas/environment/PhysicalEnvironmentCanvasVisualizer.cc", "src/inet/visualizer/osg/environment/PhysicalEnvironmentOsgVisualizer.cc"]
+}

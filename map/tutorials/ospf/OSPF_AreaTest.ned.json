@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.tutorials.ospf.OSPF_AreaTest": ["0884b7861b", "3312fd4b6e", "338501253e", "33f880ebf9", "3a76f22fa8", "41b23457c7", "45681bea28", "53d2ddc8cb", "59492911ee", "5d44956bad", "5d55d1c9f1", "61b6296e71", "66439682c5", "6963a292d9", "705d84c69e", "7b85d0b8d5", "8f57d10cc7", "91cae2919e", "9c9079badb", "a1bd59c95c", "ac53388290", "b75dabd2d1", "baa55eab69", "c1a768422e", "d7c880ebff", "ed3839e783", "ff588b24c3"],
+"inet.tutorials.ospf.OSPF_AreaTest.PppLink100M": ["0884b7861b", "3312fd4b6e", "338501253e", "33f880ebf9", "3a76f22fa8", "41b23457c7", "45681bea28", "53d2ddc8cb", "59492911ee", "5d44956bad", "5d55d1c9f1", "61b6296e71", "66439682c5", "6963a292d9", "705d84c69e", "7b85d0b8d5", "8f57d10cc7", "91cae2919e", "9c9079badb", "a1bd59c95c", "ac53388290", "b75dabd2d1", "baa55eab69", "c1a768422e", "d7c880ebff", "ed3839e783", "ff588b24c3"]
+}
+}

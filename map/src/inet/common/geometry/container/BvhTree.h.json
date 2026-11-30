@@ -1,0 +1,11 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [33, 33], "name": "inet::BvhTree::Axis::Axis(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> const&)", "runs": ["04186befc3", "267b3ff539", "4510d2a7c4", "5ea2231923", "83f264f203", "ff7a57b25d"], "tus": ["src/inet/environment/objectcache/BvhObjectCache.cc"]},
+{"lines": [35, 38], "name": "inet::BvhTree::Axis::getNextAxis()", "runs": ["04186befc3", "267b3ff539", "4510d2a7c4", "5ea2231923", "83f264f203", "ff7a57b25d"], "tus": ["src/inet/common/geometry/container/BvhTree.cc"]},
+{"lines": [40, 40], "name": "inet::BvhTree::Axis::getCurrentAxis() const", "runs": ["04186befc3", "267b3ff539", "4510d2a7c4", "5ea2231923", "83f264f203", "ff7a57b25d"], "tus": ["src/inet/common/geometry/container/BvhTree.cc"]},
+{"constructor_or_destructor": true, "lines": [48, 48], "name": "inet::BvhTree::BvhTreeVisitor::~BvhTreeVisitor()"},
+{"constructor_or_destructor": true, "lines": [55, 55], "name": "inet::BvhTree::AxisComparator::AxisComparator(char)", "runs": ["04186befc3", "267b3ff539", "4510d2a7c4", "5ea2231923", "83f264f203", "ff7a57b25d"], "tus": ["src/inet/common/geometry/container/BvhTree.cc"]},
+{"lines": [57, 66], "name": "inet::BvhTree::AxisComparator::operator()(inet::physicalenvironment::IPhysicalObject const*, inet::physicalenvironment::IPhysicalObject const*) const", "runs": ["04186befc3", "267b3ff539", "4510d2a7c4", "5ea2231923", "83f264f203", "ff7a57b25d"], "tus": ["src/inet/common/geometry/container/BvhTree.cc"]}
+],
+"included_by": ["src/inet/common/geometry/container/BvhTree.cc", "src/inet/environment/objectcache/BvhObjectCache.cc"]
+}

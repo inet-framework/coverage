@@ -1,0 +1,12 @@
+{
+"sections": {
+"Config AutomaticTsn": ["07ee281a98", "2b3ac6c003", "2f45b35734", "3dde3bd959", "eb7f41b8cb", "efa85f7167", "fe1f37012d"],
+"Config ManualTsn": ["0692e6a414", "366cf93a39", "3d0fd609cd", "412f4a00e5", "a80e681d40", "fc0700d5c5", "fec7603391"],
+"Config StandardEthernet": ["0819551065", "7a33d1a4ed", "8ec6906262", "aad8fa54fa", "c8260d8751", "cb032aa0d5", "f214e44f5e"],
+"Config TimeSensitiveNetworkingBase": ["0692e6a414", "07ee281a98", "2b3ac6c003", "2f45b35734", "366cf93a39", "3d0fd609cd", "3dde3bd959", "412f4a00e5", "a80e681d40", "eb7f41b8cb", "efa85f7167", "fc0700d5c5", "fe1f37012d", "fec7603391"],
+"General": ["0692e6a414", "07ee281a98", "0819551065", "2b3ac6c003", "2f45b35734", "366cf93a39", "3d0fd609cd", "3dde3bd959", "412f4a00e5", "7a33d1a4ed", "8ec6906262", "a80e681d40", "aad8fa54fa", "c8260d8751", "cb032aa0d5", "eb7f41b8cb", "efa85f7167", "f214e44f5e", "fc0700d5c5", "fe1f37012d", "fec7603391"]
+},
+"data": {
+"read": ["0692e6a414", "07ee281a98", "0819551065", "2b3ac6c003", "2f45b35734", "366cf93a39", "3d0fd609cd", "3dde3bd959", "412f4a00e5", "7a33d1a4ed", "8ec6906262", "a80e681d40", "aad8fa54fa", "c8260d8751", "cb032aa0d5", "eb7f41b8cb", "efa85f7167", "f214e44f5e", "fc0700d5c5", "fe1f37012d", "fec7603391"]
+}
+}

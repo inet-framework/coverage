@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.queueing.classifier.ContentBasedClassifier": ["09990f10a6", "0ace121fd9", "11f42cb420", "124d156e19", "162f315e45", "166d6b0ff7", "1e7fffb203", "2154ce644b", "220a527a75", "26eb888a3c", "2e59573daa", "32dc30378a", "3359dc4b48", "349cf420ad", "3d14d0666d", "43ee33964e", "45b5f55014", "45bb9e793e", "4627d0cb57", "48a9dd394c", "4e20a7c21a", "51e1cecd4c", "59d89ea623", "603332adb5", "638ae20062", "70eb09abec", "725fe08d0f", "79a3c0b310", "79f3bc143d", "7b524d7ce8", "7c4abaea83", "7f20f0ce76", "7fd54376af", "81e27b90c2", "849810352f", "888896a01a", "8a7a21ade5", "9017c7f9e9", "933ea9a92e", "9b5a14f387", "9ba2eb93a9", "a95937e864", "a9d5398e25", "b70aa8415d", "b8ed8fc9ec", "be17e5d1e0", "c55295f411", "c7a03dd43b", "ca10694a3d", "caac5a5622", "d19a39ba7d", "d6510b5288", "d8c946b27b", "dc1078360f", "e221667d1a", "ea18b37e29", "efc1c4c3ee", "f48473acb0", "f74868c644", "f9bd4dcf24"]
+}
+}

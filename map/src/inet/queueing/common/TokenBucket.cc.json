@@ -1,0 +1,15 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [14, 19], "name": "inet::queueing::TokenBucket::TokenBucket(double, double, double, inet::queueing::ITokenStorage*)", "runs": ["0692e6a414", "09757451ba", "11d944a288", "366cf93a39", "3d0fd609cd", "3f41435712", "412f4a00e5", "4ab39f62ee", "4dbe739524", "563b307373", "736620f53f", "7395c27d37", "80ceccb6b2", "a1c00cf9ed", "a80e681d40", "afa13f1009", "bbcc3c95e4", "dcef798045", "fa7fc9280e", "fc0700d5c5", "fec7603391"]},
+{"lines": [22, 25], "name": "inet::queueing::TokenBucket::getNumTokens() const", "runs": ["0692e6a414", "09757451ba", "11d944a288", "366cf93a39", "3d0fd609cd", "3f41435712", "412f4a00e5", "4ab39f62ee", "4dbe739524", "563b307373", "736620f53f", "7395c27d37", "80ceccb6b2", "a1c00cf9ed", "a80e681d40", "afa13f1009", "bbcc3c95e4", "dcef798045", "fa7fc9280e", "fc0700d5c5", "fec7603391"]},
+{"lines": [28, 43], "name": "inet::queueing::TokenBucket::addTokens(double)", "runs": ["0692e6a414", "09757451ba", "11d944a288", "366cf93a39", "3d0fd609cd", "3f41435712", "412f4a00e5", "4ab39f62ee", "4dbe739524", "563b307373", "736620f53f", "7395c27d37", "80ceccb6b2", "a1c00cf9ed", "a80e681d40", "afa13f1009", "bbcc3c95e4", "dcef798045", "fa7fc9280e", "fc0700d5c5", "fec7603391"]},
+{"lines": [46, 60], "name": "inet::queueing::TokenBucket::removeTokens(double)", "runs": ["0692e6a414", "09757451ba", "11d944a288", "366cf93a39", "3d0fd609cd", "3f41435712", "412f4a00e5", "4ab39f62ee", "4dbe739524", "563b307373", "736620f53f", "7395c27d37", "80ceccb6b2", "a1c00cf9ed", "a80e681d40", "afa13f1009", "bbcc3c95e4", "dcef798045", "fa7fc9280e", "fc0700d5c5", "fec7603391"]},
+{"lines": [63, 78], "name": "inet::queueing::TokenBucket::addTokenProductionRate(double)"},
+{"lines": [81, 96], "name": "inet::queueing::TokenBucket::removeTokenProductionRate(double)"},
+{"lines": [99, 107], "name": "inet::queueing::TokenBucket::getOverflowTime()"},
+{"lines": [110, 115], "name": "inet::queueing::TokenBucket::updateNumTokens()", "runs": ["0692e6a414", "09757451ba", "11d944a288", "366cf93a39", "3d0fd609cd", "3f41435712", "412f4a00e5", "4ab39f62ee", "4dbe739524", "563b307373", "736620f53f", "7395c27d37", "80ceccb6b2", "a1c00cf9ed", "a80e681d40", "afa13f1009", "bbcc3c95e4", "dcef798045", "fa7fc9280e", "fc0700d5c5", "fec7603391"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

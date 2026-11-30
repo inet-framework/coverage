@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [17, 21], "name": "inet::operator<<(std::ostream&, inet::EthernetSocketTable::Socket const&)"},
+{"constructor_or_destructor": true, "lines": [24, 27], "name": "inet::EthernetSocketTable::~EthernetSocketTable()", "runs": ["565e9d6b5a"]},
+{"lines": [30, 33], "name": "inet::EthernetSocketTable::initialize(int)", "runs": ["565e9d6b5a"]},
+{"lines": [36, 45], "name": "inet::EthernetSocketTable::addSocket(int, inet::MacAddress, inet::MacAddress, inet::Protocol const*, bool)", "runs": ["565e9d6b5a"]},
+{"lines": [48, 56], "name": "inet::EthernetSocketTable::removeSocket(int)"},
+{"lines": [59, 72], "name": "inet::EthernetSocketTable::findSockets(inet::MacAddress, inet::MacAddress, inet::Protocol const*) const", "runs": ["565e9d6b5a"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

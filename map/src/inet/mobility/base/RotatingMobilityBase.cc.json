@@ -1,0 +1,16 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [13, 19], "name": "inet::RotatingMobilityBase::RotatingMobilityBase()"},
+{"constructor_or_destructor": true, "lines": [22, 24], "name": "inet::RotatingMobilityBase::~RotatingMobilityBase()"},
+{"lines": [27, 35], "name": "inet::RotatingMobilityBase::initialize(int)"},
+{"lines": [38, 42], "name": "inet::RotatingMobilityBase::initializeOrientation()"},
+{"lines": [45, 52], "name": "inet::RotatingMobilityBase::rotateAndUpdate()"},
+{"lines": [55, 58], "name": "inet::RotatingMobilityBase::handleSelfMessage(omnetpp::cMessage*)"},
+{"lines": [61, 76], "name": "inet::RotatingMobilityBase::scheduleUpdate()"},
+{"lines": [79, 82], "name": "inet::RotatingMobilityBase::getCurrentAngularPosition()"},
+{"lines": [85, 88], "name": "inet::RotatingMobilityBase::getCurrentAngularVelocity()"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

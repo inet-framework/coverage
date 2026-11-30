@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ipv6.mipv6roaming.Mipv6RoamingNetwork": ["919307054a", "dc69120e0e", "e170cb70ff"],
+"inet.examples.ipv6.mipv6roaming.ethernetline": ["919307054a", "dc69120e0e", "e170cb70ff"]
+}
+}

@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [19, 35], "name": "inet::queueing::PacketBasedTokenGenerator::initialize(int)", "runs": ["0d280e466a", "124d156e19", "12fa49e3a1", "2e53f12889", "30874fdc87", "3904bb2f30", "4d918af69f", "523f5d0913", "56959a1918", "71b7a4dd4c", "9a8cb2f80e", "caac5a5622", "e63d3030bb", "f48473acb0", "f81477dd28", "fdc186fc53"]},
+{"lines": [38, 48], "name": "inet::queueing::PacketBasedTokenGenerator::pushPacket(inet::Packet*, omnetpp::cGate const*)", "runs": ["0d280e466a", "124d156e19", "12fa49e3a1", "2e53f12889", "30874fdc87", "3904bb2f30", "4d918af69f", "523f5d0913", "56959a1918", "71b7a4dd4c", "9a8cb2f80e", "caac5a5622", "e63d3030bb", "f48473acb0", "f81477dd28", "fdc186fc53"]},
+{"lines": [51, 64], "name": "inet::queueing::PacketBasedTokenGenerator::resolveDirective[abi:cxx11](char) const"},
+{"lines": [67, 76], "name": "inet::queueing::PacketBasedTokenGenerator::receiveSignal(omnetpp::cComponent*, int, double, omnetpp::cObject*)", "runs": ["0d280e466a", "124d156e19", "12fa49e3a1", "2e53f12889", "30874fdc87", "3904bb2f30", "4d918af69f", "523f5d0913", "56959a1918", "71b7a4dd4c", "9a8cb2f80e", "caac5a5622", "e63d3030bb", "f48473acb0", "f81477dd28", "fdc186fc53"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,28 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [19, 29], "name": "inet::rtp::RtpParticipantInfo::RtpParticipantInfo(unsigned int)", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"constructor_or_destructor": true, "lines": [31, 34], "name": "inet::rtp::RtpParticipantInfo::RtpParticipantInfo(inet::rtp::RtpParticipantInfo const&)"},
+{"constructor_or_destructor": true, "lines": [37, 38], "name": "inet::rtp::RtpParticipantInfo::~RtpParticipantInfo()", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [41, 47], "name": "inet::rtp::RtpParticipantInfo::operator=(inet::rtp::RtpParticipantInfo const&)"},
+{"lines": [50, 53], "name": "inet::rtp::RtpParticipantInfo::copy(inet::rtp::RtpParticipantInfo const&)"},
+{"lines": [56, 58], "name": "inet::rtp::RtpParticipantInfo::dup() const"},
+{"lines": [61, 65], "name": "inet::rtp::RtpParticipantInfo::processRTPPacket(inet::Packet*, int, omnetpp::SimTime)", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [68, 70], "name": "inet::rtp::RtpParticipantInfo::processSenderReport(inet::rtp::SenderReport const&, omnetpp::SimTime)", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [73, 75], "name": "inet::rtp::RtpParticipantInfo::processReceptionReport(inet::rtp::ReceptionReport const&, omnetpp::SimTime)"},
+{"lines": [78, 85], "name": "inet::rtp::RtpParticipantInfo::processSDESChunk(inet::rtp::SdesChunk const*, omnetpp::SimTime)", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [88, 90], "name": "inet::rtp::RtpParticipantInfo::getSDESChunk() const", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [93, 95], "name": "inet::rtp::RtpParticipantInfo::addSDESItem(inet::rtp::SdesItem*)", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [98, 100], "name": "inet::rtp::RtpParticipantInfo::isSender() const", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [103, 105], "name": "inet::rtp::RtpParticipantInfo::receptionReport(omnetpp::SimTime)"},
+{"lines": [108, 110], "name": "inet::rtp::RtpParticipantInfo::senderReport(omnetpp::SimTime)"},
+{"lines": [113, 115], "name": "inet::rtp::RtpParticipantInfo::nextInterval(omnetpp::SimTime)", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [118, 120], "name": "inet::rtp::RtpParticipantInfo::toBeDeleted(omnetpp::SimTime)", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [123, 125], "name": "inet::rtp::RtpParticipantInfo::getSsrc() const", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [128, 130], "name": "inet::rtp::RtpParticipantInfo::setSsrc(unsigned int)", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [133, 135], "name": "inet::rtp::RtpParticipantInfo::addSDESItem(inet::rtp::SdesItem::SdesItemType, char const*)"},
+{"lines": [138, 142], "name": "inet::rtp::RtpParticipantInfo::ssrcToName[abi:cxx11](unsigned int)", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

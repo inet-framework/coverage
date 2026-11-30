@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config NoStreamFiltering": ["378c3e1c57", "68967dc1b7", "7deabd31c2", "b6ddc2e215"],
+"Config StreamFiltering": ["09757451ba", "4dbe739524", "7395c27d37", "dcef798045"],
+"General": ["09757451ba", "378c3e1c57", "4dbe739524", "68967dc1b7", "7395c27d37", "7deabd31c2", "b6ddc2e215", "dcef798045"]
+},
+"data": {
+"read": ["09757451ba", "378c3e1c57", "4dbe739524", "68967dc1b7", "7395c27d37", "7deabd31c2", "b6ddc2e215", "dcef798045"]
+}
+}

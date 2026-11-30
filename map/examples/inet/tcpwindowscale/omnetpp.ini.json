@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config WS_disabled": ["3396e55a57", "b67d907360", "cad75ab28a"],
+"Config WS_enabled": ["07bcc3c30e", "45b4ed4994", "593864a005"],
+"General": ["07bcc3c30e", "3396e55a57", "45b4ed4994", "593864a005", "b67d907360", "cad75ab28a"]
+},
+"data": {
+"read": ["07bcc3c30e", "3396e55a57", "45b4ed4994", "593864a005", "b67d907360", "cad75ab28a"]
+}
+}

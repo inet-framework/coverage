@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ospfv3.small.small": ["17d790480e", "a04e20195e", "f49fd0e5d1"],
+"inet.examples.ospfv3.small.small.Channel": ["17d790480e", "a04e20195e", "f49fd0e5d1"]
+}
+}

@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.tutorials.protocol.ClientHost3": ["4824fd8a04", "c36c5debf0", "c9292aae28"],
+"inet.tutorials.protocol.Network3": ["4824fd8a04", "c36c5debf0", "c9292aae28"],
+"inet.tutorials.protocol.ServerHost3": ["4824fd8a04", "c36c5debf0", "c9292aae28"]
+}
+}

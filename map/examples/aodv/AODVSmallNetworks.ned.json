@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.aodv.ShortestPath": ["176b32d7b2", "5b295461bd", "5e49f12ed5"],
+"inet.examples.aodv.SimpleRREQ": ["1247f5b205", "bb597591eb", "e3f9029873"],
+"inet.examples.aodv.SimpleRREQ2": ["0bee0941f0", "1e15cd9805", "8225b68931", "978f875307", "a170f5ea63", "a69fef18f3"]
+}
+}

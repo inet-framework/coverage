@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [111, 111], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Dscp const&)"},
+{"lines": [112, 112], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Dscp&)"}
+],
+"included_by": ["src/inet/networklayer/diffserv/DiffservUtil.cc", "src/inet/networklayer/diffserv/DscpMarker.cc", "src/inet/networklayer/diffserv/Dscp_m.cc"]
+}

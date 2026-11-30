@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [40, 40], "name": "inet::physicallayer::Ieee80211OfdmModulator::getModulation() const", "runs": ["4a2223e9c0", "d369a1cd06", "d516b225de"], "tus": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmModulator.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmTransmitter.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmModulator.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmModulatorModule.cc"]
+}

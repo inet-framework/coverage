@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [18, 35], "name": "inet::BonnMotionMobility::computeMaxSpeed()", "runs": ["1e9cd03df4", "3170c71eed", "3495325561", "409dcada31", "4becae2ec4", "5617fe8c0e", "6ae7ae006f", "8f22c257bf", "f126ed0de1"]},
+{"lines": [38, 57], "name": "inet::BonnMotionMobility::initialize(int)", "runs": ["1e9cd03df4", "3170c71eed", "3495325561", "409dcada31", "4becae2ec4", "5617fe8c0e", "6ae7ae006f", "8f22c257bf", "f126ed0de1"]},
+{"lines": [60, 66], "name": "inet::BonnMotionMobility::setInitialPosition()", "runs": ["1e9cd03df4", "3170c71eed", "3495325561", "409dcada31", "4becae2ec4", "5617fe8c0e", "6ae7ae006f", "8f22c257bf", "f126ed0de1"]},
+{"lines": [69, 82], "name": "inet::BonnMotionMobility::setTargetPosition()", "runs": ["1e9cd03df4", "3170c71eed", "3495325561", "409dcada31", "4becae2ec4", "5617fe8c0e", "6ae7ae006f", "8f22c257bf", "f126ed0de1"]},
+{"lines": [85, 88], "name": "inet::BonnMotionMobility::move()", "runs": ["1e9cd03df4", "3170c71eed", "3495325561", "409dcada31", "4becae2ec4", "5617fe8c0e", "6ae7ae006f", "8f22c257bf", "f126ed0de1"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

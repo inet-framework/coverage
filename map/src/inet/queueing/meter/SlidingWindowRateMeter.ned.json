@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.queueing.meter.SlidingWindowRateMeter": ["2d87c6cbf6", "3ef6de6cca", "4b52670f57", "e2b62f6d76"]
+}
+}

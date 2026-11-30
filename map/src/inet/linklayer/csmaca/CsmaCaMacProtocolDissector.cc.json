@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [19, 31], "name": "inet::CsmaCaMacProtocolDissector::dissect(inet::Packet*, inet::Protocol const*, inet::ProtocolDissector::ICallback&) const", "runs": ["12fee1e097", "1b4cdc2b3a", "6a72ef2080", "999d79a48b", "a36af2cce9", "d8d6ec80f1", "e3dd9b92ee", "e4cf70a651", "e77031e562"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,11 @@
+{
+"types": {
+"inet.examples.ethernet.lans.LargeLAN": ["0cf126848e", "8738d26623", "eebafb9f48"],
+"inet.examples.ethernet.lans.LargeLAN.cabletobus": ["0cf126848e", "8738d26623", "eebafb9f48"],
+"inet.examples.ethernet.lans.LargeNet": ["0cf126848e", "8738d26623", "eebafb9f48"],
+"inet.examples.ethernet.lans.LargeNet.cabletoserver": ["0cf126848e", "8738d26623", "eebafb9f48"],
+"inet.examples.ethernet.lans.MediumLAN": ["0cf126848e", "8738d26623", "eebafb9f48"],
+"inet.examples.ethernet.lans.SmallLAN": ["0cf126848e", "8738d26623", "eebafb9f48"],
+"inet.examples.ethernet.lans.cable": ["0cf126848e", "8738d26623", "eebafb9f48"]
+}
+}

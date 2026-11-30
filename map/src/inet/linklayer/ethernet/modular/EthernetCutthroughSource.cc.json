@@ -1,0 +1,15 @@
+{
+"functions": [
+{"lines": [18, 27], "name": "inet::EthernetCutthroughSource::initialize(int)", "runs": ["2feb47b4b1", "5e5d580686", "69a11f2b72", "69f75857e1", "782ea467e2", "86dcfce915", "a784f021ea", "e0589d21a0", "e69bf84a64", "efcd02776d"]},
+{"lines": [30, 46], "name": "inet::EthernetCutthroughSource::handleMessage(omnetpp::cMessage*)", "runs": ["2feb47b4b1", "5e5d580686", "69a11f2b72", "69f75857e1", "782ea467e2", "86dcfce915", "a784f021ea", "e0589d21a0", "e69bf84a64", "efcd02776d"]},
+{"lines": [49, 58], "name": "inet::EthernetCutthroughSource::getCutthroughSwitchingHeaderSize(inet::Packet*) const", "runs": ["2feb47b4b1", "5e5d580686", "69a11f2b72", "69f75857e1", "782ea467e2", "86dcfce915", "a784f021ea", "e0589d21a0", "e69bf84a64", "efcd02776d"]},
+{"lines": [61, 64], "name": "inet::EthernetCutthroughSource::EthernetCutthroughDissectorCallback::shouldDissectProtocolDataUnit(inet::Protocol const*)", "runs": ["2feb47b4b1", "5e5d580686", "69a11f2b72", "69f75857e1", "782ea467e2", "86dcfce915", "a784f021ea", "e0589d21a0", "e69bf84a64", "efcd02776d"]},
+{"lines": [67, 75], "name": "inet::EthernetCutthroughSource::EthernetCutthroughDissectorCallback::visitChunk(inet::IntrusivePtr<inet::Chunk const> const&, inet::Protocol const*)", "runs": ["2feb47b4b1", "5e5d580686", "69a11f2b72", "69f75857e1", "782ea467e2", "86dcfce915", "a784f021ea", "e0589d21a0", "e69bf84a64", "efcd02776d"]},
+{"lines": [78, 85], "name": "inet::EthernetCutthroughSource::pushPacketStart(inet::Packet*, omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1,", "runs": ["2feb47b4b1", "5e5d580686", "69a11f2b72", "69f75857e1", "782ea467e2", "86dcfce915", "a784f021ea", "e0589d21a0", "e69bf84a64", "efcd02776d"]},
+{"lines": [88, 106], "name": "inet::EthernetCutthroughSource::pushPacketEnd(inet::Packet*, omnetpp::cGate const*)", "runs": ["2feb47b4b1", "5e5d580686", "69a11f2b72", "69f75857e1", "782ea467e2", "86dcfce915", "a784f021ea", "e0589d21a0", "e69bf84a64", "efcd02776d"]},
+{"lines": [109, 114], "name": "inet::EthernetCutthroughSource::isEligibleForCutthrough(inet::Packet*) const", "runs": ["2feb47b4b1", "5e5d580686", "69a11f2b72", "69f75857e1", "782ea467e2", "86dcfce915", "a784f021ea", "e0589d21a0", "e69bf84a64", "efcd02776d"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

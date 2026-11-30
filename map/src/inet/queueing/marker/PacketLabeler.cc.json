@@ -1,0 +1,11 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [18, 21], "name": "inet::queueing::PacketLabeler::~PacketLabeler()", "runs": ["1f4344dd10", "ba399ad4c8"]},
+{"lines": [24, 33], "name": "inet::queueing::PacketLabeler::initialize(int)", "runs": ["1f4344dd10", "ba399ad4c8"]},
+{"lines": [36, 38], "name": "inet::queueing::PacketLabeler::createFilterFunction(char const*) const", "runs": ["1f4344dd10", "ba399ad4c8"]},
+{"lines": [41, 50], "name": "inet::queueing::PacketLabeler::markPacket(inet::Packet*)", "runs": ["1f4344dd10", "ba399ad4c8"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

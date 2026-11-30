@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [43, 43], "name": "inet::EligibilityTimeGate::~EligibilityTimeGate()", "runs": ["01aa649a09", "03d550e2b8", "04a0c2eaca", "0e79965480", "18b33aa72a", "2622ebf2a2", "26eb888a3c", "58ae7a8bac", "6e55c73b45", "7483b652e7", "88b383122b", "9b5a14f387", "9d512efdf4", "a4f2b691a4", "a9d5398e25", "bed9ca5b39", "e7e63ad827", "f9bd4dcf24"], "tus": ["src/inet/protocolelement/shaper/EligibilityTimeGate.cc"]}
+],
+"included_by": ["src/inet/protocolelement/shaper/EligibilityTimeGate.cc"]
+}

@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [62, 62], "name": "inet::ieee80211::doParsimPacking(omnetpp::cCommBuffer*, inet::ieee80211::FrameTransmissionStatus const&)", "tus": ["src/inet/linklayer/ieee80211/mac/contract/FrameTransmissionDetails_m.cc"]},
+{"lines": [63, 63], "name": "inet::ieee80211::doParsimUnpacking(omnetpp::cCommBuffer*, inet::ieee80211::FrameTransmissionStatus&)", "tus": ["src/inet/linklayer/ieee80211/mac/contract/FrameTransmissionDetails_m.cc"]},
+{"lines": [95, 95], "name": "inet::ieee80211::FrameTransmissionDetails::dup() const", "tus": ["src/inet/linklayer/ieee80211/mac/contract/FrameTransmissionDetails_m.cc"]},
+{"lines": [103, 103], "name": "inet::ieee80211::doParsimPacking(omnetpp::cCommBuffer*, inet::ieee80211::FrameTransmissionDetails const&)"},
+{"lines": [104, 104], "name": "inet::ieee80211::doParsimUnpacking(omnetpp::cCommBuffer*, inet::ieee80211::FrameTransmissionDetails&)"},
+{"lines": [113, 113], "name": "inet::ieee80211::FrameTransmissionDetails* omnetpp::fromAnyPtr<inet::ieee80211::FrameTransmissionDetails>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee80211/mac/contract/FrameTransmissionDetails_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee80211/mac/common/ResultFilters.cc", "src/inet/linklayer/ieee80211/mac/contract/FrameTransmissionDetails_m.cc", "src/inet/linklayer/ieee80211/mac/coordinationfunction/Dcf.cc", "src/inet/linklayer/ieee80211/mac/coordinationfunction/Hcf.cc", "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtAp.cc", "src/inet/visualizer/base/Ieee80211VisualizerBase.cc"],
+"test_runs": ["063af970a3", "0d4ffc9969", "0e178847cf", "2d72f72703", "2f5f8f19dc", "30d4893d3c", "491057b038", "49a805b0b2", "71b03ca8d1", "8568fe7b82", "8c579a31a7", "988c8d5d1c", "a223f9ade0", "a4608ca489", "a946827970", "b9fb1d763e", "d3ae5ac221"]
+}

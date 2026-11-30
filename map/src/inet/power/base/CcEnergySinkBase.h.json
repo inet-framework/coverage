@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [29, 29], "name": "inet::power::CcEnergySinkBase::getTotalCurrentGeneration() const", "tus": ["src/inet/power/base/CcEnergySinkBase.cc", "src/inet/power/base/CcEnergyStorageBase.cc", "src/inet/power/storage/SimpleCcBattery.cc"]}
+],
+"included_by": ["src/inet/power/base/CcEnergySinkBase.cc", "src/inet/power/base/CcEnergyStorageBase.cc", "src/inet/power/storage/SimpleCcBattery.cc"]
+}

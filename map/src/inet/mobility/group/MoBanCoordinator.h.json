@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [161, 161], "name": "inet::MoBanCoordinator::numInitStages() const", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"], "tus": ["src/inet/mobility/group/MoBanCoordinator.cc"]},
+{"lines": [171, 171], "name": "inet::MoBanCoordinator::findSubjectModule()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"], "tus": ["src/inet/mobility/group/MoBanCoordinator.cc"]},
+{"lines": [211, 211], "name": "inet::MoBanCoordinator::getMaxSpeed() const", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"], "tus": ["src/inet/mobility/group/MoBanCoordinator.cc"]}
+],
+"included_by": ["src/inet/mobility/group/MoBanCoordinator.cc", "src/inet/mobility/group/MoBanLocal.cc"]
+}

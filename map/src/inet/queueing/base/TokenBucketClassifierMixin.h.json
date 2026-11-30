@@ -1,0 +1,7 @@
+{
+"functions": [
+{"instances": 2, "lines": [25, 31], "name": "inet::queueing::TokenBucketClassifierMixin<inet::queueing::MultiTokenBucketMixin<inet::queueing::PacketClassifierBase>>::initialize(int)", "runs": ["3f41435712", "4ab39f62ee", "563b307373", "a1c00cf9ed"], "tus": ["src/inet/queueing/classifier/MultiTokenBucketClassifier.cc", "src/inet/queueing/classifier/TokenBucketClassifier.cc"]},
+{"instances": 2, "lines": [34, 36], "name": "inet::queueing::TokenBucketClassifierMixin<inet::queueing::MultiTokenBucketMixin<inet::queueing::PacketClassifierBase>>::getNumPacketTokens(inet::Packet*) const", "runs": ["3f41435712", "4ab39f62ee", "563b307373", "a1c00cf9ed"], "tus": ["src/inet/queueing/classifier/MultiTokenBucketClassifier.cc", "src/inet/queueing/classifier/TokenBucketClassifier.cc"]}
+],
+"included_by": ["src/inet/queueing/classifier/MultiTokenBucketClassifier.cc", "src/inet/queueing/classifier/TokenBucketClassifier.cc"]
+}

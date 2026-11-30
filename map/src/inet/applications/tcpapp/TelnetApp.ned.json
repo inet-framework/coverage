@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.applications.tcpapp.TelnetApp": ["0c7f473e3f", "1068ae68a6", "10954f6f4d", "343e64b0df", "41cac5edc9", "4aaefb3984", "5c0c6c4318", "633d5ecf2e", "634098b71c", "6e4081b419", "77121022b6", "8d2e9ffd15", "9098bc6d2c", "921f06ce1d", "9433d88c0d", "a1a447f99c", "a288ead534", "a34c63a057", "a5873964b7", "ac29012c4b", "b0befcc401", "c7affa5bf4", "ce703edf18", "d60b5044e5", "d67d68b99d", "e4c9bdb31a", "ebda5bc29d", "ec23892c2f", "f7d6b0d9eb"]
+}
+}

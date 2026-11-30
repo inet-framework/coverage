@@ -1,0 +1,26 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [56, 59], "name": "inet::PostureTransition::PostureTransition(int)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"constructor_or_destructor": true, "lines": [62, 82], "name": "inet::PostureTransition::~PostureTransition()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [89, 121], "name": "inet::PostureTransition::addMatrix(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>, double**, bool)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [129, 158], "name": "inet::PostureTransition::addSteadyState(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>, double*)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [165, 179], "name": "inet::PostureTransition::addAreaType(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [185, 193], "name": "inet::PostureTransition::setAreaBoundry(int, inet::Coord, inet::Coord)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [200, 214], "name": "inet::PostureTransition::addTimeDomain(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [220, 228], "name": "inet::PostureTransition::setTimeBoundry(int, omnetpp::SimTime, omnetpp::SimTime)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [237, 295], "name": "inet::PostureTransition::addCombination(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>, ", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [303, 322], "name": "inet::PostureTransition::getMatrix(omnetpp::SimTime, inet::Coord)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [329, 344], "name": "inet::PostureTransition::findTimeDomain(omnetpp::SimTime)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [351, 366], "name": "inet::PostureTransition::findAreaType(inet::Coord)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [373, 388], "name": "inet::PostureTransition::isMarkovian(double**)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [395, 407], "name": "inet::PostureTransition::isMarkovian(double*)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [413, 422], "name": "inet::PostureTransition::multMatrix(double**, double**, double**)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [428, 434], "name": "inet::PostureTransition::addMatrix(double**, double**, double**)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [440, 446], "name": "inet::PostureTransition::subtractMatrix(double**, double**, double**)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [452, 458], "name": "inet::PostureTransition::multVector(double*, double**)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [465, 569], "name": "inet::PostureTransition::extractMatrixFromSteadyState(double*)", "runs": ["78a5d9984f", "8f02adefa0", "ed631671b5"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

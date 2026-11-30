@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.showcases.visualizer.canvas.physicallinkactivity.PhysicalLinkVisualizerEnablingShowcase": ["7939197da8", "986b630d7e", "ce9ab980da"],
+"inet.showcases.visualizer.canvas.physicallinkactivity.PhysicalLinkVisualizerFilteringShowcase": ["180cacd92a", "799dd3c56a", "cf69594d07"],
+"inet.showcases.visualizer.canvas.physicallinkactivity.PhysicalLinkVisualizerMobileShowcase": ["0f7c2bd86a", "3031c92de6", "832faef522"]
+}
+}

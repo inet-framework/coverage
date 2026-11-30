@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [25, 25], "name": "inet::PppHeaderSerializer::PppHeaderSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ppp/PppHeaderSerializer.cc"]},
+{"constructor_or_destructor": true, "lines": [38, 38], "name": "inet::PppTrailerSerializer::PppTrailerSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ppp/PppHeaderSerializer.cc"]}
+],
+"included_by": ["src/inet/linklayer/ppp/PppHeaderSerializer.cc"]
+}

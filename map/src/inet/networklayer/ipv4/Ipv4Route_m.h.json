@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [53, 53], "name": "inet::Ipv4Route* omnetpp::fromAnyPtr<inet::Ipv4Route>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/ipv4/Ipv4Route_m.cc"]}
+],
+"included_by": ["src/inet/networklayer/ipv4/Ipv4Route_m.cc"]
+}

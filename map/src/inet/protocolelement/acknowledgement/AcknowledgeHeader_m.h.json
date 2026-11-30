@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [70, 70], "name": "inet::AcknowledgeHeader::dup() const", "tus": ["src/inet/protocolelement/acknowledgement/AcknowledgeHeader_m.cc"]},
+{"lines": [78, 78], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::AcknowledgeHeader const&)"},
+{"lines": [79, 79], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::AcknowledgeHeader&)"},
+{"lines": [87, 87], "name": "inet::AcknowledgeHeader* omnetpp::fromAnyPtr<inet::AcknowledgeHeader>(omnetpp::any_ptr)", "tus": ["src/inet/protocolelement/acknowledgement/AcknowledgeHeader_m.cc"]}
+],
+"included_by": ["src/inet/protocolelement/acknowledgement/AcknowledgeHeader_m.cc", "src/inet/protocolelement/acknowledgement/ReceiveWithAcknowledge.cc", "src/inet/protocolelement/acknowledgement/SendWithAcknowledge.cc"]
+}

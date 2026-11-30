@@ -1,0 +1,8 @@
+{
+"types": {
+"inet.examples.inet.multicast.MulticastNetwork": ["03178d3eca", "052d93fefb", "0de30be310"],
+"inet.examples.inet.multicast.MulticastNetwork.dialup": ["03178d3eca", "052d93fefb", "0de30be310"],
+"inet.examples.inet.multicast.MulticastNetwork.ethernet": ["03178d3eca", "052d93fefb", "0de30be310"],
+"inet.examples.inet.multicast.MulticastNetwork.fiberrouter": ["03178d3eca", "052d93fefb", "0de30be310"]
+}
+}

@@ -1,0 +1,14 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [19, 22], "name": "inet::sctp::SctpNatHook::SctpNatHook()", "runs": ["e8d4132b27"]},
+{"constructor_or_destructor": true, "lines": [25, 26], "name": "inet::sctp::SctpNatHook::~SctpNatHook()", "runs": ["e8d4132b27"]},
+{"lines": [29, 35], "name": "inet::sctp::SctpNatHook::initialize()", "runs": ["e8d4132b27"]},
+{"lines": [39, 141], "name": "inet::sctp::SctpNatHook::datagramForwardHook(inet::Packet*)", "runs": ["e8d4132b27"]},
+{"lines": [145, 295], "name": "inet::sctp::SctpNatHook::datagramPreRoutingHook(inet::Packet*)", "runs": ["e8d4132b27"]},
+{"lines": [298, 313], "name": "inet::sctp::SctpNatHook::sendBackError(inet::sctp::SctpHeader*)", "runs": ["e8d4132b27"]},
+{"lines": [316, 322], "name": "inet::sctp::SctpNatHook::finish()", "runs": ["e8d4132b27"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,16 @@
+{
+"functions": [
+{"lines": [39, 80], "name": "inet::Flooding::initialize(int)", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"]},
+{"lines": [83, 96], "name": "inet::Flooding::finish()", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"]},
+{"lines": [113, 137], "name": "inet::Flooding::handleUpperPacket(inet::Packet*)", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"]},
+{"lines": [154, 204], "name": "inet::Flooding::handleLowerPacket(inet::Packet*)", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"]},
+{"lines": [207, 214], "name": "inet::Flooding::forwardPacket(inet::Packet*)", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"]},
+{"lines": [226, 253], "name": "inet::Flooding::notBroadcasted(inet::FloodingHeader const*)", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"]},
+{"lines": [259, 276], "name": "inet::Flooding::decapsulate(inet::Packet*)", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"]},
+{"lines": [283, 328], "name": "inet::Flooding::encapsulate(inet::Packet*)", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"]},
+{"lines": [334, 338], "name": "inet::Flooding::setDownControlInfo(inet::Packet*, inet::MacAddress const&)", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

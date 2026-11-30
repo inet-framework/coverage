@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.inet.redmarker.FastP": ["0831c7f113", "4f18939306", "eb584df815"],
+"inet.examples.inet.redmarker.NormalP": ["0831c7f113", "4f18939306", "eb584df815"],
+"inet.examples.inet.redmarker.RedMarkerNetwork": ["0831c7f113", "4f18939306", "eb584df815"]
+}
+}

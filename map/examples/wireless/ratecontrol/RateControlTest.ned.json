@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.wireless.ratecontrol.Client": ["00ba4736f1", "75460ca249", "fa73e30ffa"],
+"inet.examples.wireless.ratecontrol.RateControlTest": ["00ba4736f1", "75460ca249", "fa73e30ffa"],
+"inet.examples.wireless.ratecontrol.SinkClient": ["00ba4736f1", "75460ca249", "fa73e30ffa"]
+}
+}

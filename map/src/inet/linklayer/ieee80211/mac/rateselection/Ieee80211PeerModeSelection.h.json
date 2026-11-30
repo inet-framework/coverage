@@ -1,0 +1,4 @@
+{
+"included_by": ["src/inet/linklayer/ieee80211/mac/coordinationfunction/Hcf.cc", "src/inet/linklayer/ieee80211/mac/rateselection/Ieee80211PeerModeSelection.cc", "src/inet/linklayer/ieee80211/mac/rateselection/QosRateSelection.cc", "src/inet/linklayer/ieee80211/mac/rateselection/RateSelection.cc"],
+"test_runs": ["3dc31d8227", "a946827970"]
+}

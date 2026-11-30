@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/common/energyconsumer/StateBasedCcEnergyConsumer.cc", "src/inet/power/base/CcEnergySourceBase.cc", "src/inet/power/base/CcEnergyStorageBase.cc", "src/inet/power/contract/ICcEnergySource.cc", "src/inet/power/contract/ICcEnergyStorage.cc", "src/inet/power/storage/SimpleCcBattery.cc", "src/inet/visualizer/base/EnergyStorageVisualizerBase.cc"]
+}

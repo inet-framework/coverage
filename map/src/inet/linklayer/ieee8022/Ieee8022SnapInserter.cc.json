@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [20, 26], "name": "inet::Ieee8022SnapInserter::initialize(int)"},
+{"lines": [29, 50], "name": "inet::Ieee8022SnapInserter::processPacket(inet::Packet*)"},
+{"lines": [53, 58], "name": "inet::Ieee8022SnapInserter::getProtocol(inet::IntrusivePtr<inet::Ieee8022SnapHeader const> const&)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

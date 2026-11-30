@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config Aggregation": ["324a721b54", "5e94c4a460", "719e1c3dcf", "8a9d574916", "d28e1a7234", "d9dd62fe5e", "e3a8b76790", "edd43e6e1b"],
+"Config NoAggregation": ["479e230b56", "62681da279", "8d5ce51f96", "ad26c505d6"],
+"Config VoicePriorityAggregation": ["324a721b54", "719e1c3dcf", "d28e1a7234", "e3a8b76790"],
+"General": ["324a721b54", "479e230b56", "5e94c4a460", "62681da279", "719e1c3dcf", "8a9d574916", "8d5ce51f96", "ad26c505d6", "d28e1a7234", "d9dd62fe5e", "e3a8b76790", "edd43e6e1b"]
+},
+"data": {
+"read": ["324a721b54", "479e230b56", "5e94c4a460", "62681da279", "719e1c3dcf", "8a9d574916", "8d5ce51f96", "ad26c505d6", "d28e1a7234", "d9dd62fe5e", "e3a8b76790", "edd43e6e1b"]
+}
+}

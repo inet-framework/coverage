@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [34, 34], "name": "inet::physicallayer::Qam1024Modulation::printToStream(std::ostream&, int, int) const", "tus": ["src/inet/physicallayer/wireless/common/modulation/Qam1024Modulation.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/modulation/Qam1024Modulation.cc", "src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/Ieee80211NistErrorModel.cc", "src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/Ieee80211YansErrorModel.cc"]
+}

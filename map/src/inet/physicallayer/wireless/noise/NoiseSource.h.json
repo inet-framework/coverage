@@ -1,0 +1,20 @@
+{
+"functions": [
+{"lines": [34, 34], "name": "inet::physicallayer::NoiseSource::numInitStages() const", "runs": ["155085613c", "295350b8a7", "a987be8a46", "fe5de23a6b"], "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [47, 47], "name": "inet::physicallayer::NoiseSource::getRadioGate() const", "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [49, 49], "name": "inet::physicallayer::NoiseSource::getRadioMode() const", "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [50, 50], "name": "inet::physicallayer::NoiseSource::setRadioMode(inet::physicallayer::IRadio::RadioMode)", "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [52, 52], "name": "inet::physicallayer::NoiseSource::getReceptionState() const", "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [53, 53], "name": "inet::physicallayer::NoiseSource::getTransmissionState() const", "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [55, 55], "name": "inet::physicallayer::NoiseSource::getId() const", "runs": ["155085613c", "295350b8a7", "a987be8a46", "fe5de23a6b"], "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [57, 57], "name": "inet::physicallayer::NoiseSource::getAntenna() const", "runs": ["155085613c", "295350b8a7", "a987be8a46", "fe5de23a6b"], "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [58, 58], "name": "inet::physicallayer::NoiseSource::getTransmitter() const", "runs": ["155085613c", "295350b8a7", "a987be8a46", "fe5de23a6b"], "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [59, 59], "name": "inet::physicallayer::NoiseSource::getReceiver() const", "runs": ["155085613c", "295350b8a7", "a987be8a46", "fe5de23a6b"], "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [60, 60], "name": "inet::physicallayer::NoiseSource::getMedium() const", "runs": ["155085613c", "295350b8a7", "fe5de23a6b"], "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [64, 64], "name": "inet::physicallayer::NoiseSource::getReceptionInProgress() const", "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [65, 65], "name": "inet::physicallayer::NoiseSource::getReceptionsInProgress() const", "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [67, 67], "name": "inet::physicallayer::NoiseSource::getTransmittedSignalPart() const", "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]},
+{"lines": [68, 68], "name": "inet::physicallayer::NoiseSource::getReceivedSignalPart() const", "tus": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/noise/NoiseSource.cc"]
+}

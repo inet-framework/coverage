@@ -1,0 +1,32 @@
+{
+"functions": [
+{"lines": [23, 33], "name": "inet::osg::createCircleVertices(inet::Coord const&, double, int)"},
+{"lines": [36, 55], "name": "inet::osg::createAnnulusVertices(inet::Coord const&, double, double, int)"},
+{"lines": [58, 69], "name": "inet::osg::createLineGeometry(inet::Coord const&, inet::Coord const&)"},
+{"lines": [72, 103], "name": "inet::osg::createArrowheadGeometry(inet::Coord const&, inet::Coord const&, double, double)"},
+{"lines": [106, 117], "name": "inet::osg::createPolylineGeometry(std::vector<inet::Coord, std::allocator<inet::Coord>> const&)"},
+{"lines": [120, 125], "name": "inet::osg::createCircleGeometry(inet::Coord const&, double, int)"},
+{"lines": [128, 133], "name": "inet::osg::createAnnulusGeometry(inet::Coord const&, double, double, int)"},
+{"lines": [136, 146], "name": "inet::osg::createQuadGeometry(inet::Coord const&, inet::Coord const&)"},
+{"lines": [149, 157], "name": "inet::osg::createPolygonGeometry(std::vector<inet::Coord, std::allocator<inet::Coord>> const&, inet::Coord const&)"},
+{"lines": [160, 169], "name": "inet::osg::createArrowhead(inet::Coord const&, inet::Coord const&, double, double)"},
+{"lines": [172, 183], "name": "inet::osg::createLine(inet::Coord const&, inet::Coord const&, omnetpp::cFigure::Arrowhead, omnetpp::cFigure::Arrowhead)"},
+{"lines": [186, 197], "name": "inet::osg::createPolyline(std::vector<inet::Coord, std::allocator<inet::Coord>> const&, omnetpp::cFigure::Arrowhead, omnetpp::cFigure::Arrowhead)"},
+{"lines": [200, 207], "name": "inet::osg::createText(char const*, inet::Coord const&, omnetpp::cFigure::Color const&)"},
+{"lines": [210, 219], "name": "inet::osg::createAutoTransform(osg::Drawable*, osg::AutoTransform::AutoRotateMode, bool, inet::Coord const&)"},
+{"lines": [222, 227], "name": "inet::osg::createPositionAttitudeTransform(inet::Coord const&, inet::Quaternion const&)"},
+{"lines": [230, 240], "name": "inet::osg::resolveImageResource[abi:cxx11](char const*, omnetpp::cComponent*)"},
+{"lines": [243, 248], "name": "inet::osg::createImage(char const*)"},
+{"lines": [251, 253], "name": "inet::osg::createImageFromResource(char const*)"},
+{"lines": [256, 266], "name": "inet::osg::createTexture(char const*, bool)"},
+{"lines": [269, 271], "name": "inet::osg::createTextureFromResource(char const*, bool)"},
+{"lines": [274, 291], "name": "inet::osg::createStateSet(omnetpp::cFigure::Color const&, double, bool)"},
+{"lines": [294, 328], "name": "inet::osg::createLineStateSet(omnetpp::cFigure::Color const&, omnetpp::cFigure::LineStyle const&, double, bool)"},
+{"constructor_or_destructor": true, "lines": [331, 343], "name": "inet::osg::LineNode::LineNode(inet::Coord const&, inet::Coord const&, omnetpp::cFigure::Arrowhead, omnetpp::cFigure::Arrowhead, double)"},
+{"lines": [346, 358], "name": "inet::osg::LineNode::setStart(inet::Coord const&)"},
+{"lines": [361, 373], "name": "inet::osg::LineNode::setEnd(inet::Coord const&)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

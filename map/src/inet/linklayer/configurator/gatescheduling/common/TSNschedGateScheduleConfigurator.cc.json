@@ -1,0 +1,18 @@
+{
+"functions": [
+{"lines": [18, 56], "name": "inet::printJson(std::ostream&, omnetpp::cValue const&, int)"},
+{"lines": [59, 140], "name": "inet::TSNschedGateScheduleConfigurator::convertInputToJson(inet::GateScheduleConfiguratorBase::Input const&) const"},
+{"lines": [143, 213], "name": "inet::TSNschedGateScheduleConfigurator::convertJsonToOutput(inet::GateScheduleConfiguratorBase::Input const&, omnetpp::cValueMap const*) const"},
+{"lines": [149, 149], "name": "inet::TSNschedGateScheduleConfigurator::convertJsonToOutput(inet::GateScheduleConfiguratorBase::Input const&, omnetpp::cValueMap const*) const::$_0::operator()(inet::GateScheduleConfiguratorBase::Inpu"},
+{"lines": [159, 159], "name": "inet::TSNschedGateScheduleConfigurator::convertJsonToOutput(inet::GateScheduleConfiguratorBase::Input const&, omnetpp::cValueMap const*) const::$_1::operator()(inet::GateScheduleConfiguratorBase::Inpu"},
+{"lines": [189, 191], "name": "inet::TSNschedGateScheduleConfigurator::convertJsonToOutput(inet::GateScheduleConfiguratorBase::Input const&, omnetpp::cValueMap const*) const::$_2::operator()(inet::GateScheduleConfiguratorBase::Outp"},
+{"lines": [200, 200], "name": "inet::TSNschedGateScheduleConfigurator::convertJsonToOutput(inet::GateScheduleConfiguratorBase::Input const&, omnetpp::cValueMap const*) const::$_3::operator()(inet::GateScheduleConfiguratorBase::Inpu"},
+{"lines": [216, 224], "name": "inet::TSNschedGateScheduleConfigurator::writeInputToFile(inet::GateScheduleConfiguratorBase::Input const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>) const"},
+{"lines": [227, 238], "name": "inet::TSNschedGateScheduleConfigurator::readOutputFromFile(inet::GateScheduleConfiguratorBase::Input const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>) const"},
+{"lines": [241, 247], "name": "inet::TSNschedGateScheduleConfigurator::executeTSNsched(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>) const"},
+{"lines": [250, 259], "name": "inet::TSNschedGateScheduleConfigurator::computeGateScheduling(inet::GateScheduleConfiguratorBase::Input const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

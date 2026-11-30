@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [16, 20], "name": "inet::NextHopInterfaceData::str[abi:cxx11]() const"},
+{"lines": [23, 28], "name": "inet::NextHopInterfaceData::detailedInfo[abi:cxx11]() const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

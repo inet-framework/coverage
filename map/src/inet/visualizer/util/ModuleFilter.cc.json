@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [15, 17], "name": "inet::visualizer::ModuleFilter::setPattern(char const*)"},
+{"lines": [20, 23], "name": "inet::visualizer::ModuleFilter::matches(omnetpp::cModule const*) const"}
+]
+}

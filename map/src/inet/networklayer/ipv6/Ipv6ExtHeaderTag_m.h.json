@@ -1,0 +1,20 @@
+{
+"functions": [
+{"lines": [78, 78], "name": "inet::Ipv6ExtHeaderTagBase::dup() const", "tus": ["src/inet/networklayer/ipv6/Ipv6ExtHeaderTag_m.cc"]},
+{"lines": [85, 85], "name": "inet::Ipv6ExtHeaderTagBase::getExtensionHeaderForUpdate(unsigned long)", "tus": ["src/inet/networklayer/ipv6/Ipv6ExtHeaderTag_m.cc"]},
+{"lines": [88, 88], "name": "inet::Ipv6ExtHeaderTagBase::dropExtensionHeader(unsigned long)"},
+{"lines": [90, 90], "name": "inet::Ipv6ExtHeaderTagBase::insertExtensionHeader(inet::Ipv6ExtensionHeader*)"},
+{"lines": [102, 102], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ipv6ExtHeaderTagBase const&)"},
+{"lines": [103, 103], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ipv6ExtHeaderTagBase&)"},
+{"lines": [128, 128], "name": "inet::Ipv6ExtHeaderReq::dup() const", "tus": ["src/inet/networklayer/ipv6/Ipv6ExtHeaderTag_m.cc"]},
+{"lines": [133, 133], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ipv6ExtHeaderReq const&)"},
+{"lines": [134, 134], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ipv6ExtHeaderReq&)"},
+{"lines": [159, 159], "name": "inet::Ipv6ExtHeaderInd::dup() const", "tus": ["src/inet/networklayer/ipv6/Ipv6ExtHeaderTag_m.cc"]},
+{"lines": [164, 164], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ipv6ExtHeaderInd const&)"},
+{"lines": [165, 165], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ipv6ExtHeaderInd&)"},
+{"lines": [173, 173], "name": "inet::Ipv6ExtHeaderTagBase* omnetpp::fromAnyPtr<inet::Ipv6ExtHeaderTagBase>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/ipv6/Ipv6ExtHeaderTag_m.cc"]},
+{"lines": [174, 174], "name": "inet::Ipv6ExtHeaderReq* omnetpp::fromAnyPtr<inet::Ipv6ExtHeaderReq>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/ipv6/Ipv6ExtHeaderTag_m.cc"]},
+{"lines": [175, 175], "name": "inet::Ipv6ExtHeaderInd* omnetpp::fromAnyPtr<inet::Ipv6ExtHeaderInd>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/ipv6/Ipv6ExtHeaderTag_m.cc"]}
+],
+"included_by": ["src/inet/networklayer/icmpv6/Mldv1.cc", "src/inet/networklayer/icmpv6/Mldv2.cc", "src/inet/networklayer/ipv6/Ipv6.cc", "src/inet/networklayer/ipv6/Ipv6ExtHeaderTagBase.cc", "src/inet/networklayer/ipv6/Ipv6ExtHeaderTag_m.cc"]
+}

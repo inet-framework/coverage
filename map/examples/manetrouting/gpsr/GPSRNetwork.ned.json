@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.manetrouting.gpsr.GPSRNetworkManual": ["039ef1b4d9", "18491887cf", "7b0281ad9f"],
+"inet.examples.manetrouting.gpsr.GPSRNetworkRandom": ["0836661232", "0908cab0ea", "0fbb4a6cf7", "160d65dd80", "1a7930490c", "1c23446f51", "2bff188ae9", "32f2b5c23b", "3a483f3d42", "3a9b8e4417", "493e3752a5", "49596a77e4", "76dc1e8a85", "8090574929", "82f6c096cd", "887aa327fa", "96b2a6fab9", "99bd444e8a", "9ac8d94763", "a2ca84497e", "aee860acb5", "cea7affb2a", "d8e8a44f09", "daf1a3fbf2", "f5202d7954", "f566550d12", "f84c61f422"]
+}
+}

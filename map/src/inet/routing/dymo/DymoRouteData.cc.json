@@ -1,0 +1,9 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [15, 21], "name": "inet::dymo::DymoRouteData::DymoRouteData()", "runs": ["198842fb27", "2189497f8e", "26b0b2d5a7", "578272db7e", "5dd8ca81b3", "6c3ba5e21a", "72271e1e50", "7f49e73c70", "8e793abed4", "91598134d4", "958cdcc9dd", "963092672b", "9707dc75ff", "a2e59b9e12", "b0c5de41cc", "bce8207719", "c51a6473b3", "c551f4dfa6", "c67c229626", "c68421a342", "c8d3bfe5e3", "cd97f15590", "d83d29b5df", "dff4c2a81f"]},
+{"lines": [24, 32], "name": "inet::dymo::DymoRouteData::str[abi:cxx11]() const", "runs": ["2189497f8e", "26b0b2d5a7", "578272db7e", "5dd8ca81b3", "6c3ba5e21a", "72271e1e50", "8e793abed4", "91598134d4", "958cdcc9dd", "a2e59b9e12", "b0c5de41cc", "bce8207719", "c51a6473b3", "c551f4dfa6", "c67c229626", "c68421a342", "c8d3bfe5e3", "dff4c2a81f"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

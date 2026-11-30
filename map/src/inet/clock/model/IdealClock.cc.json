@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [15, 17], "name": "inet::IdealClock::computeClockTimeFromSimTime(omnetpp::SimTime, bool) const", "runs": ["1b59072e20", "d933d2ffbd", "ff57d6a4f0"]},
+{"lines": [20, 22], "name": "inet::IdealClock::computeSimTimeFromClockTime(inet::ClockTime, bool) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,19 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [24, 25], "name": "inet::TunnelApp::TunnelApp()", "runs": ["3cc3cb9c2d", "593a0b14a9", "6dbfeb581a", "7bad20b4d1", "eed29d19de", "f6c9e47571"]},
+{"constructor_or_destructor": true, "lines": [28, 29], "name": "inet::TunnelApp::~TunnelApp()", "runs": ["3cc3cb9c2d", "593a0b14a9", "6dbfeb581a", "7bad20b4d1", "eed29d19de", "f6c9e47571"]},
+{"lines": [32, 74], "name": "inet::TunnelApp::initialize(int)", "runs": ["3cc3cb9c2d", "593a0b14a9", "6dbfeb581a", "7bad20b4d1", "eed29d19de", "f6c9e47571"]},
+{"lines": [77, 99], "name": "inet::TunnelApp::handleMessageWhenUp(omnetpp::cMessage*)", "runs": ["3cc3cb9c2d", "593a0b14a9", "6dbfeb581a", "7bad20b4d1", "eed29d19de", "f6c9e47571"]},
+{"lines": [102, 112], "name": "inet::TunnelApp::socketDataArrived(inet::UdpSocket*, inet::Packet*)", "runs": ["3cc3cb9c2d", "593a0b14a9", "6dbfeb581a", "7bad20b4d1", "eed29d19de", "f6c9e47571"]},
+{"lines": [115, 117], "name": "inet::TunnelApp::socketErrorArrived(inet::UdpSocket*, inet::Indication*)"},
+{"lines": [120, 122], "name": "inet::TunnelApp::socketClosed(inet::UdpSocket*)"},
+{"lines": [126, 136], "name": "inet::TunnelApp::socketDataArrived(inet::Ipv4Socket*, inet::Packet*)"},
+{"lines": [139, 141], "name": "inet::TunnelApp::socketClosed(inet::Ipv4Socket*)"},
+{"lines": [145, 162], "name": "inet::TunnelApp::socketDataArrived(inet::TunSocket*, inet::Packet*)", "runs": ["3cc3cb9c2d", "593a0b14a9", "6dbfeb581a", "7bad20b4d1", "eed29d19de", "f6c9e47571"]},
+{"lines": [165, 172], "name": "inet::TunnelApp::handleStopOperation(inet::LifecycleOperation*)"},
+{"lines": [175, 182], "name": "inet::TunnelApp::handleCrashOperation(inet::LifecycleOperation*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

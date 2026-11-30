@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config FiltersAndMappers": ["5503cfc930", "672cc84428"],
+"Config PortTypes": ["34202cbc96", "b0ecf983c1"],
+"General": ["34202cbc96", "5503cfc930", "672cc84428", "b0ecf983c1"]
+},
+"data": {
+"read": ["34202cbc96", "5503cfc930", "672cc84428", "b0ecf983c1"]
+}
+}

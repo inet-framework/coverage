@@ -1,0 +1,18 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [13, 26], "name": "inet::Prism::Prism(double, inet::Polygon const&)", "runs": ["37d6281d07", "3aee19cdec", "56d25ee799", "6482974a89", "6b46b8140d", "820ea98a1b", "8a0d433d29", "b20476fcfc", "d129f12d12"]},
+{"lines": [29, 37], "name": "inet::Prism::computeBoundingBoxSize() const"},
+{"lines": [40, 63], "name": "inet::Prism::genereateFaces()", "runs": ["37d6281d07", "3aee19cdec", "56d25ee799", "6482974a89", "6b46b8140d", "820ea98a1b", "8a0d433d29", "b20476fcfc", "d129f12d12"]},
+{"lines": [66, 80], "name": "inet::Prism::computeOutwardNormalVector(unsigned int) const", "runs": ["37d6281d07", "3aee19cdec", "56d25ee799", "6482974a89", "6b46b8140d", "820ea98a1b", "8a0d433d29", "b20476fcfc", "d129f12d12"]},
+{"lines": [83, 89], "name": "inet::Prism::isVisibleFromPoint(unsigned int, inet::Coord const&, inet::RotationMatrix const&) const"},
+{"lines": [92, 96], "name": "inet::Prism::isVisibleFromView(unsigned int, inet::RotationMatrix const&, inet::RotationMatrix const&) const"},
+{"lines": [99, 103], "name": "inet::Prism::computeOutwardNormalVectors()", "runs": ["37d6281d07", "3aee19cdec", "56d25ee799", "6482974a89", "6b46b8140d", "820ea98a1b", "8a0d433d29", "b20476fcfc", "d129f12d12"]},
+{"lines": [106, 158], "name": "inet::Prism::computeIntersection(inet::LineSegment const&, inet::Coord&, inet::Coord&, inet::Coord&, inet::Coord&) const", "runs": ["37d6281d07", "3aee19cdec", "b20476fcfc"]},
+{"lines": [161, 171], "name": "inet::Prism::setHeight(double)"},
+{"lines": [174, 184], "name": "inet::Prism::setBase(inet::Polygon const&)"},
+{"lines": [187, 198], "name": "inet::Prism::computeVisibleFaces(std::vector<std::vector<inet::Coord, std::allocator<inet::Coord>>, std::allocator<std::vector<inet::Coord, std::allocator<inet::Coord>>>>&, inet::RotationMatrix const&"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

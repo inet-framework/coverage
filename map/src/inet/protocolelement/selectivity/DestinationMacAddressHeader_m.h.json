@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [72, 72], "name": "inet::DestinationMacAddressHeader::dup() const", "tus": ["src/inet/protocolelement/selectivity/DestinationMacAddressHeader_m.cc"]},
+{"lines": [77, 77], "name": "inet::DestinationMacAddressHeader::getDestinationAddressForUpdate()", "tus": ["src/inet/protocolelement/selectivity/DestinationMacAddressHeader_m.cc"]},
+{"lines": [81, 81], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::DestinationMacAddressHeader const&)"},
+{"lines": [82, 82], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::DestinationMacAddressHeader&)"},
+{"lines": [90, 90], "name": "inet::DestinationMacAddressHeader* omnetpp::fromAnyPtr<inet::DestinationMacAddressHeader>(omnetpp::any_ptr)", "tus": ["src/inet/protocolelement/selectivity/DestinationMacAddressHeader_m.cc"]}
+],
+"included_by": ["src/inet/protocolelement/selectivity/DestinationMacAddressHeader_m.cc", "src/inet/protocolelement/selectivity/ReceiveAtMacAddress.cc", "src/inet/protocolelement/selectivity/SendToMacAddress.cc"]
+}

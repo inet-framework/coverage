@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [21, 25], "name": "inet::EthernetSocketPacketProcessor::initialize(int)", "runs": ["565e9d6b5a"]},
+{"lines": [28, 35], "name": "inet::EthernetSocketPacketProcessor::getRegistrationForwardingGate(omnetpp::cGate*)", "runs": ["565e9d6b5a"]},
+{"lines": [38, 63], "name": "inet::EthernetSocketPacketProcessor::pushPacket(inet::Packet*, omnetpp::cGate const*)", "runs": ["565e9d6b5a"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

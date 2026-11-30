@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [55, 55], "name": "inet::ChunkQueue* omnetpp::fromAnyPtr<inet::ChunkQueue>(omnetpp::any_ptr)", "tus": ["src/inet/common/packet/ChunkQueue_m.cc"]}
+],
+"included_by": ["src/inet/common/packet/ChunkQueue_m.cc", "src/inet/transportlayer/tcp/TcpConnection_m.cc"]
+}

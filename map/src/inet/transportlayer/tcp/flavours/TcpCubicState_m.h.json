@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [88, 88], "name": "inet::tcp::doParsimPacking(omnetpp::cCommBuffer*, inet::tcp::TcpCubicStateVariables const&)"},
+{"lines": [89, 89], "name": "inet::tcp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::tcp::TcpCubicStateVariables&)"}
+],
+"included_by": ["src/inet/transportlayer/tcp/flavours/TcpCubic.cc", "src/inet/transportlayer/tcp/flavours/TcpCubicState_m.cc"]
+}

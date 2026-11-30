@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/visualizer/base/MediumVisualizerBase.cc", "src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc", "src/inet/visualizer/osg/physicallayer/MediumOsgVisualizer.cc"]
+}

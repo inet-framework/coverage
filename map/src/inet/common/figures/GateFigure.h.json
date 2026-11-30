@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [29, 29], "name": "inet::GateFigure::getLabel() const"},
+{"lines": [32, 32], "name": "inet::GateFigure::getSpacing() const"},
+{"lines": [33, 33], "name": "inet::GateFigure::setSpacing(double)", "tus": ["src/inet/visualizer/canvas/common/GateScheduleCanvasVisualizer.cc"]},
+{"lines": [35, 35], "name": "inet::GateFigure::getPosition() const"}
+],
+"included_by": ["src/inet/common/figures/GateFigure.cc", "src/inet/visualizer/canvas/common/GateScheduleCanvasVisualizer.cc"]
+}

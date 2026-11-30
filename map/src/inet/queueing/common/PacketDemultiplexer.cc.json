@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [19, 37], "name": "inet::queueing::PacketDemultiplexer::initialize(int)", "runs": ["14dd2d8fcb", "5b7c6a4dc1", "69d56cad52", "e2edb7b33c"]},
+{"lines": [40, 49], "name": "inet::queueing::PacketDemultiplexer::pullPacket(omnetpp::cGate const*)", "runs": ["14dd2d8fcb", "5b7c6a4dc1", "69d56cad52", "e2edb7b33c"]},
+{"lines": [52, 58], "name": "inet::queueing::PacketDemultiplexer::handleCanPullPacketChanged(omnetpp::cGate const*)", "runs": ["14dd2d8fcb", "5b7c6a4dc1", "69d56cad52", "e2edb7b33c"]},
+{"lines": [61, 64], "name": "inet::queueing::PacketDemultiplexer::handlePullPacketProcessed(inet::Packet*, omnetpp::cGate const*, bool)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

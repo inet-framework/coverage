@@ -1,0 +1,21 @@
+{
+"functions": [
+{"lines": [96, 96], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::XMacTypes const&)", "tus": ["src/inet/linklayer/xmac/XMacHeader_m.cc"]},
+{"lines": [97, 97], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::XMacTypes&)", "tus": ["src/inet/linklayer/xmac/XMacHeader_m.cc"]},
+{"lines": [131, 131], "name": "inet::XMacHeaderBase::dup() const", "tus": ["src/inet/linklayer/xmac/XMacHeader_m.cc"]},
+{"lines": [136, 136], "name": "inet::XMacHeaderBase::getSrcAddrForUpdate()", "tus": ["src/inet/linklayer/xmac/XMacHeader_m.cc"]},
+{"lines": [140, 140], "name": "inet::XMacHeaderBase::getDestAddrForUpdate()", "tus": ["src/inet/linklayer/xmac/XMacHeader_m.cc"]},
+{"lines": [147, 147], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::XMacHeaderBase const&)"},
+{"lines": [148, 148], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::XMacHeaderBase&)"},
+{"lines": [177, 177], "name": "inet::XMacControlFrame::dup() const", "tus": ["src/inet/linklayer/xmac/XMacHeader_m.cc"]},
+{"lines": [182, 182], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::XMacControlFrame const&)"},
+{"lines": [183, 183], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::XMacControlFrame&)"},
+{"lines": [216, 216], "name": "inet::XMacDataFrameHeader::dup() const", "tus": ["src/inet/linklayer/xmac/XMacHeader_m.cc"]},
+{"lines": [227, 227], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::XMacDataFrameHeader const&)"},
+{"lines": [228, 228], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::XMacDataFrameHeader&)"},
+{"lines": [236, 236], "name": "inet::XMacHeaderBase* omnetpp::fromAnyPtr<inet::XMacHeaderBase>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/xmac/XMacHeader_m.cc"]},
+{"lines": [237, 237], "name": "inet::XMacControlFrame* omnetpp::fromAnyPtr<inet::XMacControlFrame>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/xmac/XMacHeader_m.cc"]},
+{"lines": [238, 238], "name": "inet::XMacDataFrameHeader* omnetpp::fromAnyPtr<inet::XMacDataFrameHeader>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/xmac/XMacHeader_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/xmac/XMac.cc", "src/inet/linklayer/xmac/XMacHeaderSerializer.cc", "src/inet/linklayer/xmac/XMacHeader_m.cc", "src/inet/linklayer/xmac/XMacProtocolDissector.cc", "src/inet/linklayer/xmac/XMacProtocolPrinter.cc"]
+}

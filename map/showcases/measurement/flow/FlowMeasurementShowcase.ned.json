@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.showcases.measurement.flow.FlowMeasurementShowcase": ["011cc94de8", "296be0bda3", "33f3b57499", "35824511ae", "387aebb545", "41f53da3f8", "5df7ceef70", "eb20c180c6"],
+"inet.showcases.measurement.flow.MyStandardHost": ["33f3b57499", "35824511ae", "5df7ceef70", "eb20c180c6"]
+}
+}

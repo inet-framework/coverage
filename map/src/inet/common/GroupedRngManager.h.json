@@ -1,0 +1,8 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [63, 63], "name": "inet::GroupedRngManager::GroupedRngManager()", "tus": ["src/inet/common/GroupedRngManager.cc"]},
+{"lines": [70, 70], "name": "inet::GroupedRngManager::setKeyFunction(std::function<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> (omnetpp::cComponent*)>)", "tus": ["src/inet/common/GroupedRngManager.cc"]},
+{"lines": [75, 75], "name": "inet::GroupedRngManager::getKeyFunction[abi:cxx11]() const", "tus": ["src/inet/common/GroupedRngManager.cc"]}
+],
+"included_by": ["src/inet/common/GroupedRngManager.cc"]
+}

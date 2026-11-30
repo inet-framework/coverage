@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [28, 28], "name": "inet::physicallayer::ApskModulator::numInitStages() const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"], "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskModulator.cc"]},
+{"lines": [35, 35], "name": "inet::physicallayer::ApskModulator::getModulation() const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"], "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskModulator.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc", "src/inet/physicallayer/wireless/apsk/bitlevel/ApskModulator.cc"]
+}

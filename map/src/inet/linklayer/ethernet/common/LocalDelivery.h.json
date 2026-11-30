@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [33, 33], "name": "inet::LocalDelivery::supportsPacketPushing(omnetpp::cGate const*) const", "tus": ["src/inet/linklayer/ethernet/common/LocalDelivery.cc"]},
+{"lines": [34, 34], "name": "inet::LocalDelivery::supportsPacketPulling(omnetpp::cGate const*) const", "tus": ["src/inet/linklayer/ethernet/common/LocalDelivery.cc"]},
+{"lines": [36, 36], "name": "inet::LocalDelivery::canPushSomePacket(omnetpp::cGate const*) const", "tus": ["src/inet/linklayer/ethernet/common/LocalDelivery.cc"]},
+{"lines": [37, 37], "name": "inet::LocalDelivery::canPushPacket(inet::Packet*, omnetpp::cGate const*) const", "tus": ["src/inet/linklayer/ethernet/common/LocalDelivery.cc"]},
+{"lines": [41, 41], "name": "inet::LocalDelivery::pushPacketStart(inet::Packet*, omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1>>>)", "tus": ["src/inet/linklayer/ethernet/common/LocalDelivery.cc"]},
+{"lines": [42, 42], "name": "inet::LocalDelivery::pushPacketEnd(inet::Packet*, omnetpp::cGate const*)", "tus": ["src/inet/linklayer/ethernet/common/LocalDelivery.cc"]},
+{"lines": [43, 43], "name": "inet::LocalDelivery::pushPacketProgress(inet::Packet*, omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1>>>, i", "tus": ["src/inet/linklayer/ethernet/common/LocalDelivery.cc"]}
+],
+"included_by": ["src/inet/linklayer/ethernet/common/LocalDelivery.cc"]
+}

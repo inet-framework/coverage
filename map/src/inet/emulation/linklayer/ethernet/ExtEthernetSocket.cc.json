@@ -1,0 +1,14 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [34, 36], "name": "inet::ExtEthernetSocket::~ExtEthernetSocket()"},
+{"lines": [39, 54], "name": "inet::ExtEthernetSocket::initialize(int)"},
+{"lines": [57, 89], "name": "inet::ExtEthernetSocket::handleMessage(omnetpp::cMessage*)"},
+{"lines": [92, 95], "name": "inet::ExtEthernetSocket::finish()"},
+{"lines": [98, 134], "name": "inet::ExtEthernetSocket::openSocket()"},
+{"lines": [137, 144], "name": "inet::ExtEthernetSocket::closeSocket()"},
+{"lines": [147, 172], "name": "inet::ExtEthernetSocket::notify(int)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

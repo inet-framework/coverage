@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [22, 25], "name": "inet::physicallayer::LayeredErrorModelBase::initialize(int)", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [28, 38], "name": "inet::physicallayer::LayeredErrorModelBase::computePacketModel(inet::physicallayer::ITransmission const*, double) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [41, 52], "name": "inet::physicallayer::LayeredErrorModelBase::computeBitModel(inet::physicallayer::ITransmission const*, double) const"},
+{"lines": [55, 72], "name": "inet::physicallayer::LayeredErrorModelBase::computeSymbolModel(inet::physicallayer::ITransmission const*, double) const"},
+{"lines": [75, 93], "name": "inet::physicallayer::LayeredErrorModelBase::computeCorruptSymbol(inet::physicallayer::ApskModulationBase const*, inet::physicallayer::ApskSymbol const*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

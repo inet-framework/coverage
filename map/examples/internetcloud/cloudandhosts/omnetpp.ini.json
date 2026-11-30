@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config simple": ["7a92beb3a4", "a4de5481a8", "b795e9c42f"],
+"Config ten_senders": ["231d1c772d", "31118c9875", "7519926894"],
+"Config two_senders": ["25ade15dd6", "af994b62ee", "e8c0885f3d"],
+"General": ["231d1c772d", "25ade15dd6", "31118c9875", "7519926894", "7a92beb3a4", "a4de5481a8", "af994b62ee", "b795e9c42f", "e8c0885f3d"]
+},
+"data": {
+"read": ["231d1c772d", "25ade15dd6", "31118c9875", "7519926894", "7a92beb3a4", "a4de5481a8", "af994b62ee", "b795e9c42f", "e8c0885f3d"]
+}
+}

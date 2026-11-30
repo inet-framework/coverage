@@ -1,0 +1,23 @@
+{
+"functions": [
+{"lines": [80, 80], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::LMacType const&)", "tus": ["src/inet/linklayer/lmac/LMacHeader_m.cc"]},
+{"lines": [81, 81], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::LMacType&)", "tus": ["src/inet/linklayer/lmac/LMacHeader_m.cc"]},
+{"lines": [120, 120], "name": "inet::LMacHeaderBase::dup() const", "tus": ["src/inet/linklayer/lmac/LMacHeader_m.cc"]},
+{"lines": [125, 125], "name": "inet::LMacHeaderBase::getSrcAddrForUpdate()", "tus": ["src/inet/linklayer/lmac/LMacHeader_m.cc"]},
+{"lines": [129, 129], "name": "inet::LMacHeaderBase::getDestAddrForUpdate()", "tus": ["src/inet/linklayer/lmac/LMacHeader_m.cc"]},
+{"lines": [141, 141], "name": "inet::LMacHeaderBase::getOccupiedSlotsForUpdate(unsigned long)", "tus": ["src/inet/linklayer/lmac/LMacHeader_m.cc"]},
+{"lines": [144, 144], "name": "inet::LMacHeaderBase::insertOccupiedSlots(inet::MacAddress const&)"},
+{"lines": [149, 149], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::LMacHeaderBase const&)"},
+{"lines": [150, 150], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::LMacHeaderBase&)"},
+{"lines": [179, 179], "name": "inet::LMacControlFrame::dup() const", "tus": ["src/inet/linklayer/lmac/LMacHeader_m.cc"]},
+{"lines": [184, 184], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::LMacControlFrame const&)"},
+{"lines": [185, 185], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::LMacControlFrame&)"},
+{"lines": [216, 216], "name": "inet::LMacDataFrameHeader::dup() const", "tus": ["src/inet/linklayer/lmac/LMacHeader_m.cc"]},
+{"lines": [224, 224], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::LMacDataFrameHeader const&)"},
+{"lines": [225, 225], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::LMacDataFrameHeader&)"},
+{"lines": [233, 233], "name": "inet::LMacHeaderBase* omnetpp::fromAnyPtr<inet::LMacHeaderBase>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/lmac/LMacHeader_m.cc"]},
+{"lines": [234, 234], "name": "inet::LMacControlFrame* omnetpp::fromAnyPtr<inet::LMacControlFrame>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/lmac/LMacHeader_m.cc"]},
+{"lines": [235, 235], "name": "inet::LMacDataFrameHeader* omnetpp::fromAnyPtr<inet::LMacDataFrameHeader>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/lmac/LMacHeader_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/lmac/LMac.cc", "src/inet/linklayer/lmac/LMacHeader_m.cc", "src/inet/linklayer/lmac/LMacProtocolDissector.cc", "src/inet/linklayer/lmac/LMacProtocolPrinter.cc"]
+}

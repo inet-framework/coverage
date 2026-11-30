@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [20, 29], "name": "inet::VlanIndMapper::initialize(int)", "runs": ["122cb3dacc", "2877faeb66", "5503cfc930", "6082a1e24f", "672cc84428", "c7485bfbae", "f2ec670fc7"]},
+{"lines": [32, 39], "name": "inet::VlanIndMapper::getRegistrationForwardingGate(omnetpp::cGate*)", "runs": ["5503cfc930", "6082a1e24f", "672cc84428", "c7485bfbae", "f2ec670fc7"]},
+{"lines": [42, 59], "name": "inet::VlanIndMapper::processPacket(inet::Packet*)", "runs": ["5503cfc930", "6082a1e24f", "672cc84428", "c7485bfbae", "f2ec670fc7"]},
+{"lines": [62, 70], "name": "inet::VlanIndMapper::setInterfaceVlanIdMap(inet::NetworkInterface const*, std::map<int, int, std::less<int>, std::allocator<std::pair<int const, int>>> const&)", "runs": ["c7485bfbae"]},
+{"lines": [73, 78], "name": "inet::VlanIndMapper::removeInterfaceVlanIdMap(inet::NetworkInterface const*)"},
+{"lines": [81, 87], "name": "inet::VlanIndMapper::receiveSignal(omnetpp::cComponent*, int, omnetpp::cObject*, omnetpp::cObject*)", "runs": ["c7485bfbae"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

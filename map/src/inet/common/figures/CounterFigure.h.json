@@ -1,0 +1,8 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [22, 22], "name": "inet::CounterFigure::Digit::Digit(omnetpp::cRectangleFigure*, omnetpp::cTextFigure*)", "runs": ["00b9f5d34c", "04bf2311f3", "0ce31b6eb6", "1dc04a9729", "2a0c52f081", "2d77f6c534", "2e632bb509", "30f4f9cba3", "50636b1126", "551566f9e9", "5a6f07fbe8", "5f3f475e2b", "60ec9d24f5", "6cc896bbb6", "781a3937da", "7c80fe7bee", "8722510f5d", "87b6054b43", "8c6d191bdd", "8f94560f6e", "9f8c9a8592", "a4862c500e", "a6ac20f32d", "ace02778d9", "ae06917b89", "afa8b88c01", "bb9699ae61", "cdad4bb096", "d3309ad18c", "e1c8fe61d2", "e30e70fcba", "e507da46bd", "e95bfcdca3", "ec17ec28da", "ee3addaca0", "f0630bfb7b", "fa4e7c9e09", "fa687ec4e7", "faad5783c8"], "tus": ["src/inet/common/figures/CounterFigure.cc"]},
+{"constructor_or_destructor": true, "lines": [44, 44], "name": "inet::CounterFigure::~CounterFigure()", "runs": ["00b9f5d34c", "04bf2311f3", "0ce31b6eb6", "1dc04a9729", "2a0c52f081", "2d77f6c534", "2e632bb509", "30f4f9cba3", "50636b1126", "551566f9e9", "5a6f07fbe8", "5f3f475e2b", "60ec9d24f5", "6cc896bbb6", "781a3937da", "7c80fe7bee", "8722510f5d", "87b6054b43", "8c6d191bdd", "8f94560f6e", "9f8c9a8592", "a4862c500e", "a6ac20f32d", "ace02778d9", "ae06917b89", "afa8b88c01", "bb9699ae61", "cdad4bb096", "d3309ad18c", "e1c8fe61d2", "e30e70fcba", "e507da46bd", "e95bfcdca3", "ec17ec28da", "ee3addaca0", "f0630bfb7b", "fa4e7c9e09", "fa687ec4e7", "faad5783c8"], "tus": ["src/inet/common/figures/CounterFigure.cc"]},
+{"lines": [48, 48], "name": "inet::CounterFigure::getSize() const", "tus": ["src/inet/common/figures/CounterFigure.cc"]}
+],
+"included_by": ["src/inet/common/figures/CounterFigure.cc"]
+}

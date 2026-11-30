@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [31, 33], "name": "inet::physicallayer::(anonymous namespace)::isPositive(double)", "runs": ["51a3dcd183", "5989d7a547", "bb610353ec", "c8e5993c51"]},
+{"lines": [37, 39], "name": "inet::physicallayer::(anonymous namespace)::getRadiotapDbm(double)", "runs": ["51a3dcd183", "5989d7a547", "bb610353ec", "c8e5993c51"]},
+{"lines": [43, 51], "name": "inet::physicallayer::(anonymous namespace)::getRadiotapVhtBandwidth(inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>)", "runs": ["bb610353ec"]},
+{"lines": [56, 58], "name": "inet::physicallayer::Ieee80211RadiotapPcapRecorderHelper::protocolToLinkType(inet::Protocol const*) const", "runs": ["51a3dcd183", "5989d7a547", "bb610353ec", "c8e5993c51"]},
+{"lines": [61, 64], "name": "inet::physicallayer::Ieee80211RadiotapPcapRecorderHelper::matchesLinkType(inet::PcapLinkType, inet::Protocol const*) const", "runs": ["51a3dcd183", "5989d7a547", "bb610353ec", "c8e5993c51"]},
+{"lines": [67, 76], "name": "inet::physicallayer::Ieee80211RadiotapPcapRecorderHelper::tryConvertToLinkType(inet::Packet const*, inet::units::value<long, inet::units::units::b>, inet::units::value<long, inet::units::units::b>, in", "runs": ["51a3dcd183", "5989d7a547", "bb610353ec", "c8e5993c51"]},
+{"lines": [79, 178], "name": "inet::physicallayer::Ieee80211RadiotapPcapRecorderHelper::createHeader(inet::Packet const*, inet::Direction) const", "runs": ["51a3dcd183", "5989d7a547", "bb610353ec", "c8e5993c51"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

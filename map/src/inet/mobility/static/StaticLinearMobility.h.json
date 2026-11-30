@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [31, 31], "name": "inet::StaticLinearMobility::numInitStages() const", "tus": ["src/inet/mobility/static/StaticLinearMobility.cc"]}
+],
+"included_by": ["src/inet/mobility/static/StaticLinearMobility.cc"]
+}

@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [59, 59], "name": "inet::physicallayer::ReceptionBase* omnetpp::fromAnyPtr<inet::physicallayer::ReceptionBase>(omnetpp::any_ptr)", "tus": ["src/inet/physicallayer/wireless/common/base/packetlevel/ReceptionBase_m.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/base/packetlevel/ReceptionBase_m.cc"]
+}

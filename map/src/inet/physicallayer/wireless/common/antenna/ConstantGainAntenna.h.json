@@ -1,0 +1,10 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [24, 24], "name": "inet::physicallayer::ConstantGainAntenna::AntennaGain::AntennaGain(double)", "runs": ["3627813b8e", "ddff8517d5", "eb79250c71"], "tus": ["src/inet/physicallayer/wireless/common/antenna/ConstantGainAntenna.cc"]},
+{"lines": [25, 25], "name": "inet::physicallayer::ConstantGainAntenna::AntennaGain::getMinGain() const", "runs": ["3627813b8e", "ddff8517d5", "eb79250c71"], "tus": ["src/inet/physicallayer/wireless/common/antenna/ConstantGainAntenna.cc"]},
+{"lines": [26, 26], "name": "inet::physicallayer::ConstantGainAntenna::AntennaGain::getMaxGain() const", "runs": ["3627813b8e", "ddff8517d5", "eb79250c71"], "tus": ["src/inet/physicallayer/wireless/common/antenna/ConstantGainAntenna.cc"]},
+{"lines": [27, 27], "name": "inet::physicallayer::ConstantGainAntenna::AntennaGain::computeGain(inet::Quaternion const&) const", "tus": ["src/inet/physicallayer/wireless/common/antenna/ConstantGainAntenna.cc"]},
+{"lines": [39, 39], "name": "inet::physicallayer::ConstantGainAntenna::getGain() const", "runs": ["3627813b8e", "ddff8517d5", "eb79250c71"], "tus": ["src/inet/physicallayer/wireless/common/antenna/ConstantGainAntenna.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/antenna/ConstantGainAntenna.cc"]
+}

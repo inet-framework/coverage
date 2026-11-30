@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [57, 57], "name": "omnetpp::toAnyPtr(inet::physicallayer::UnitDiskTransmissionAnalogModel const*)"},
+{"lines": [58, 58], "name": "inet::physicallayer::UnitDiskTransmissionAnalogModel* omnetpp::fromAnyPtr<inet::physicallayer::UnitDiskTransmissionAnalogModel>(omnetpp::any_ptr)", "tus": ["src/inet/physicallayer/wireless/common/analogmodel/unitdisk/UnitDiskTransmissionAnalogModel_m.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/analogmodel/unitdisk/UnitDiskTransmissionAnalogModel_m.cc"]
+}

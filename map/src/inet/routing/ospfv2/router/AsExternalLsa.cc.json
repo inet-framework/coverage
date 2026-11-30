@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [13, 21], "name": "inet::ospfv2::AsExternalLsa::update(inet::ospfv2::Ospfv2AsExternalLsa const*)"},
+{"lines": [24, 61], "name": "inet::ospfv2::AsExternalLsa::differsFrom(inet::ospfv2::Ospfv2AsExternalLsa const*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

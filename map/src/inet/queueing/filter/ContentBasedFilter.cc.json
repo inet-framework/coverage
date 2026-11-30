@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [16, 20], "name": "inet::queueing::ContentBasedFilter::initialize(int)", "runs": ["1a7c4c307a", "2fb6921537", "4541337258", "a7431ef316", "c90a5c9d61", "c9ff9812ed", "dc6cbf000b"]},
+{"lines": [23, 30], "name": "inet::queueing::ContentBasedFilter::getRegistrationForwardingGate(omnetpp::cGate*)"},
+{"lines": [33, 35], "name": "inet::queueing::ContentBasedFilter::matchesPacket(inet::Packet const*) const", "runs": ["1a7c4c307a", "2fb6921537", "4541337258", "a7431ef316", "c90a5c9d61", "c9ff9812ed", "dc6cbf000b"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

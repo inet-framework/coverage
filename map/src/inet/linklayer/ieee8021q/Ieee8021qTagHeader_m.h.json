@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [96, 96], "name": "inet::Ieee8021qTagTpidHeader::dup() const", "tus": ["src/inet/linklayer/ieee8021q/Ieee8021qTagHeader_m.cc"]},
+{"lines": [113, 113], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ieee8021qTagTpidHeader const&)"},
+{"lines": [114, 114], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ieee8021qTagTpidHeader&)"},
+{"lines": [176, 176], "name": "inet::Ieee8021qTagEpdHeader::dup() const", "tus": ["src/inet/linklayer/ieee8021q/Ieee8021qTagHeader_m.cc"]},
+{"lines": [193, 193], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ieee8021qTagEpdHeader const&)"},
+{"lines": [194, 194], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ieee8021qTagEpdHeader&)"},
+{"lines": [202, 202], "name": "inet::Ieee8021qTagTpidHeader* omnetpp::fromAnyPtr<inet::Ieee8021qTagTpidHeader>(omnetpp::any_ptr)", "runs": ["48bce6a6a6"], "tus": ["src/inet/linklayer/ieee8021q/Ieee8021qTagHeader_m.cc"]},
+{"lines": [203, 203], "name": "inet::Ieee8021qTagEpdHeader* omnetpp::fromAnyPtr<inet::Ieee8021qTagEpdHeader>(omnetpp::any_ptr)", "runs": ["1229a98ea7", "3012da930b", "48bce6a6a6", "547fc65eed", "6082a1e24f", "6c148a84ec", "bf70d5f3e3", "c268381c24", "d4906d24e1", "d8e024e70f"], "tus": ["src/inet/linklayer/ieee8021q/Ieee8021qTagHeader_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee8021q/Ieee8021qTagEpdHeaderChecker.cc", "src/inet/linklayer/ieee8021q/Ieee8021qTagEpdHeaderInserter.cc", "src/inet/linklayer/ieee8021q/Ieee8021qTagEpdProtocolDissector.cc", "src/inet/linklayer/ieee8021q/Ieee8021qTagEpdProtocolPrinter.cc", "src/inet/linklayer/ieee8021q/Ieee8021qTagHeaderSerializer.cc", "src/inet/linklayer/ieee8021q/Ieee8021qTagHeader_m.cc", "src/inet/linklayer/ieee8021q/Ieee8021qTagTpidHeaderChecker.cc", "src/inet/linklayer/ieee8021q/Ieee8021qTagTpidHeaderInserter.cc"],
+"test_runs": ["48bce6a6a6", "6645702d1b", "6c148a84ec", "baf816ae35", "bf73d85e4e", "c268381c24", "d8e024e70f", "ff35734a71"]
+}

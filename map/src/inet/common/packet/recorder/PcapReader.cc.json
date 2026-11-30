@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [19, 21], "name": "inet::swapByteOrder16(unsigned short)"},
+{"lines": [24, 26], "name": "inet::swapByteOrder32(unsigned int)"},
+{"lines": [31, 33], "name": "inet::radiotapReadLe32(unsigned char const*, unsigned long)", "runs": ["51a3dcd183"]},
+{"lines": [41, 65], "name": "inet::radiotapHasFcs(unsigned char const*, unsigned int)", "runs": ["51a3dcd183"]},
+{"lines": [68, 92], "name": "inet::PcapReader::openPcap(char const*, char const*)", "runs": ["51a3dcd183"]},
+{"lines": [95, 175], "name": "inet::PcapReader::readPacket()", "runs": ["51a3dcd183"]},
+{"lines": [178, 183], "name": "inet::PcapReader::closePcap()", "runs": ["51a3dcd183"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

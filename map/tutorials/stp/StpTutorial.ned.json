@@ -1,0 +1,11 @@
+{
+"types": {
+"inet.tutorials.stp.LargeNet": ["0094da98d6", "4b044d8519", "64ab8bfad2", "6861d7459c", "a254afcc3b", "adf5d7e4ec", "b91de30693", "caba749ac4", "f3c56bd7b1"],
+"inet.tutorials.stp.LoopNetwork": ["245c7169d4", "5837ef4776", "97d83e81cb"],
+"inet.tutorials.stp.RstpLargeNet": ["0094da98d6", "4b044d8519", "64ab8bfad2", "a254afcc3b", "adf5d7e4ec", "caba749ac4"],
+"inet.tutorials.stp.RstpSwitchNetwork": ["3cbdd999ff", "642ccedb46", "f1939b994f"],
+"inet.tutorials.stp.StpLargeNet": ["6861d7459c", "b91de30693", "f3c56bd7b1"],
+"inet.tutorials.stp.StpSwitchNetwork": ["27c3809eb0", "30c4ed81fb", "47a9d804a8", "5eb7cf7b31", "9eb4f1abeb", "aa7904d7ff", "b58d5051b6", "bce1a930c9", "ece292361d"],
+"inet.tutorials.stp.SwitchNetwork": ["0094da98d6", "27c3809eb0", "30c4ed81fb", "3cbdd999ff", "47a9d804a8", "4b044d8519", "5eb7cf7b31", "642ccedb46", "64ab8bfad2", "6861d7459c", "9eb4f1abeb", "a254afcc3b", "aa7904d7ff", "adf5d7e4ec", "b58d5051b6", "b91de30693", "bce1a930c9", "caba749ac4", "ece292361d", "f1939b994f", "f3c56bd7b1"]
+}
+}

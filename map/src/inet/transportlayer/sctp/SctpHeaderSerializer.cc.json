@@ -1,0 +1,17 @@
+{
+"functions": [
+{"lines": [38, 41], "name": "inet::sctp::SctpHeaderSerializer::getKeysHandle()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}},
+{"lines": [46, 63], "name": "inet::sctp::writeAddressParameter(void*, inet::L3Address const&)", "runs": ["000f56d8b6", "1700bd8505", "1eabea02a7", "3184a546c8", "520cd075ff", "74c75646dd", "7b1f4c1a9c", "993736a3ce", "b4a49f162e", "e8d4132b27", "ebd2253bc8"]},
+{"lines": [68, 82], "name": "inet::sctp::readAddressParameter(void const*, inet::L3Address&)"},
+{"lines": [88, 97], "name": "inet::sctp::writeHeartbeatInfo(inet::sctp::heartbeat_info*, inet::L3Address const&, omnetpp::SimTime)", "runs": ["000f56d8b6", "1700bd8505", "1eabea02a7", "3184a546c8", "520cd075ff", "74c75646dd", "7b1f4c1a9c", "993736a3ce", "b4a49f162e", "e8d4132b27", "ebd2253bc8"]},
+{"lines": [103, 114], "name": "inet::sctp::readHeartbeatInfo(inet::sctp::heartbeat_info const*, unsigned short, inet::L3Address&, omnetpp::SimTime&)"},
+{"lines": [117, 1129], "name": "inet::sctp::SctpHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["000f56d8b6", "1700bd8505", "1eabea02a7", "1f0bd36277", "3184a546c8", "42f06d3e39", "520cd075ff", "74c75646dd", "7b1f4c1a9c", "993736a3ce", "a82a669c25", "aa77ee9421", "b4a49f162e", "e41a37b34f", "e88c88becc", "e8d4132b27", "ebd2253bc8"]},
+{"lines": [1132, 1137], "name": "inet::sctp::SctpHeaderSerializer::hmacSha1(unsigned char const*, unsigned int, unsigned char const*, unsigned int, unsigned char*)", "runs": ["e8d4132b27"]},
+{"lines": [1140, 2285], "name": "inet::sctp::SctpHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"},
+{"lines": [2288, 2307], "name": "inet::sctp::SctpHeaderSerializer::compareRandom()"},
+{"lines": [2310, 2328], "name": "inet::sctp::SctpHeaderSerializer::calculateSharedKey()"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

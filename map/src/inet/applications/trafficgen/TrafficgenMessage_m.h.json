@@ -1,0 +1,27 @@
+{
+"functions": [
+{"lines": [64, 64], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TrafficGenControlType const&)"},
+{"lines": [65, 65], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TrafficGenControlType&)"},
+{"lines": [84, 84], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TrafficgenMessagetype const&)"},
+{"lines": [85, 85], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TrafficgenMessagetype&)"},
+{"lines": [102, 102], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TrafficgenInfotype const&)"},
+{"lines": [103, 103], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TrafficgenInfotype&)"},
+{"lines": [130, 130], "name": "inet::Trafficgen::dup() const", "tus": ["src/inet/applications/trafficgen/TrafficgenMessage_m.cc"]},
+{"lines": [138, 138], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Trafficgen const&)"},
+{"lines": [139, 139], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Trafficgen&)"},
+{"lines": [172, 172], "name": "inet::TrafficgenData::dup() const", "tus": ["src/inet/applications/trafficgen/TrafficgenMessage_m.cc"]},
+{"lines": [189, 189], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TrafficgenData const&)"},
+{"lines": [190, 190], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TrafficgenData&)"},
+{"lines": [220, 220], "name": "inet::TrafficgenInfo::dup() const", "tus": ["src/inet/applications/trafficgen/TrafficgenMessage_m.cc"]},
+{"lines": [231, 231], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TrafficgenInfo const&)"},
+{"lines": [232, 232], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TrafficgenInfo&)"},
+{"lines": [261, 261], "name": "inet::TrafficgenControl::dup() const", "runs": ["6c607d361e", "db2d7489a0", "ea0b9623d8"], "tus": ["src/inet/applications/trafficgen/TrafficgenMessage_m.cc"]},
+{"lines": [272, 272], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TrafficgenControl const&)"},
+{"lines": [273, 273], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TrafficgenControl&)"},
+{"lines": [281, 281], "name": "inet::Trafficgen* omnetpp::fromAnyPtr<inet::Trafficgen>(omnetpp::any_ptr)", "tus": ["src/inet/applications/trafficgen/TrafficgenMessage_m.cc"]},
+{"lines": [282, 282], "name": "inet::TrafficgenData* omnetpp::fromAnyPtr<inet::TrafficgenData>(omnetpp::any_ptr)", "tus": ["src/inet/applications/trafficgen/TrafficgenMessage_m.cc"]},
+{"lines": [283, 283], "name": "inet::TrafficgenInfo* omnetpp::fromAnyPtr<inet::TrafficgenInfo>(omnetpp::any_ptr)", "tus": ["src/inet/applications/trafficgen/TrafficgenMessage_m.cc"]},
+{"lines": [284, 284], "name": "inet::TrafficgenControl* omnetpp::fromAnyPtr<inet::TrafficgenControl>(omnetpp::any_ptr)", "tus": ["src/inet/applications/trafficgen/TrafficgenMessage_m.cc"]}
+],
+"included_by": ["src/inet/applications/quicapp/QuicOrderedTrafficgen.cc", "src/inet/applications/quicapp/QuicTrafficgen.cc", "src/inet/applications/trafficgen/TrafficgenMessage_m.cc", "src/inet/applications/trafficgen/TrafficgenSimple.cc"]
+}

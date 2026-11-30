@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config Handover": ["0c393cd944", "b36d7bea00", "e3f99ea73b"],
+"Config RouteOptimizationTwoCNs": ["0697f72682", "5a05efa18a", "998d5dfee5"],
+"General": ["0697f72682", "0c393cd944", "5a05efa18a", "998d5dfee5", "b36d7bea00", "e3f99ea73b"]
+},
+"data": {
+"read": ["0697f72682", "0c393cd944", "5a05efa18a", "998d5dfee5", "b36d7bea00", "e3f99ea73b"]
+}
+}

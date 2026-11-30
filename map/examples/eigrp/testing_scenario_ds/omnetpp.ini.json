@@ -1,0 +1,12 @@
+{
+"sections": {
+"Config EIGRP-IPv6_exp1_datarate-change": ["51c46eddc5", "c81d3f8863", "d6649e3386"],
+"Config EIGRP-IPv6_exp1_datarate-change_global-addr": ["8c0f76ebc0", "ee8c2bcbe9", "f4febf905f"],
+"Config EIGRP-IPv6_exp2_interface-down": ["77b8e3ce04", "7a2317d5e2", "daa04d9acc"],
+"Config EIGRP-IPv6_exp2_interface-down_global-addr": ["6191574dff", "8ff04bbf2d", "b5905a8ed1"],
+"General": ["51c46eddc5", "6191574dff", "77b8e3ce04", "7a2317d5e2", "8c0f76ebc0", "8ff04bbf2d", "b5905a8ed1", "c81d3f8863", "d6649e3386", "daa04d9acc", "ee8c2bcbe9", "f4febf905f"]
+},
+"data": {
+"read": ["51c46eddc5", "6191574dff", "77b8e3ce04", "7a2317d5e2", "8c0f76ebc0", "8ff04bbf2d", "b5905a8ed1", "c81d3f8863", "d6649e3386", "daa04d9acc", "ee8c2bcbe9", "f4febf905f"]
+}
+}

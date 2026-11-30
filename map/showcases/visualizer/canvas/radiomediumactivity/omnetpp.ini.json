@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config DisplayingSignalsTransmissionsReceptions": ["03a391e024", "7845d03e74", "cb43d1347f"],
+"Config InterferingSignals": ["138f150413", "21de6103d6", "ae5a1dbf41"],
+"Config MultipleNodes": ["027342de89", "5cca934d7a", "c68c06596f"],
+"General": ["027342de89", "03a391e024", "138f150413", "21de6103d6", "5cca934d7a", "7845d03e74", "ae5a1dbf41", "c68c06596f", "cb43d1347f"]
+},
+"data": {
+"read": ["027342de89", "03a391e024", "138f150413", "21de6103d6", "5cca934d7a", "7845d03e74", "ae5a1dbf41", "c68c06596f", "cb43d1347f"]
+}
+}

@@ -1,0 +1,19 @@
+{
+"functions": [
+{"lines": [33, 35], "name": "inet::physicallayer::Ieee802154UwbIrTransmitter::printToStream(std::ostream&, int, int) const"},
+{"lines": [38, 40], "name": "inet::physicallayer::Ieee802154UwbIrTransmitter::getFrameDuration(int) const"},
+{"lines": [43, 45], "name": "inet::physicallayer::Ieee802154UwbIrTransmitter::getMaxFrameDuration() const"},
+{"lines": [48, 55], "name": "inet::physicallayer::Ieee802154UwbIrTransmitter::getPhyMaxFrameDuration() const"},
+{"lines": [58, 75], "name": "inet::physicallayer::Ieee802154UwbIrTransmitter::getThdr() const"},
+{"lines": [78, 93], "name": "inet::physicallayer::Ieee802154UwbIrTransmitter::generateSyncPreamble(std::map<inet::units::value<omnetpp::SimTime, inet::units::units::s>, inet::units::value<double, inet::units::compose<inet::units:"},
+{"lines": [96, 109], "name": "inet::physicallayer::Ieee802154UwbIrTransmitter::generateSFD(std::map<inet::units::value<omnetpp::SimTime, inet::units::units::s>, inet::units::value<double, inet::units::compose<inet::units::compose<"},
+{"lines": [112, 114], "name": "inet::physicallayer::Ieee802154UwbIrTransmitter::generatePhyHeader(std::map<inet::units::value<omnetpp::SimTime, inet::units::units::s>, inet::units::value<double, inet::units::compose<inet::units::co"},
+{"lines": [117, 127], "name": "inet::physicallayer::Ieee802154UwbIrTransmitter::generatePulse(std::map<inet::units::value<omnetpp::SimTime, inet::units::units::s>, inet::units::value<double, inet::units::compose<inet::units::compos"},
+{"lines": [130, 139], "name": "inet::physicallayer::Ieee802154UwbIrTransmitter::generateBurst(std::map<inet::units::value<omnetpp::SimTime, inet::units::units::s>, inet::units::value<double, inet::units::compose<inet::units::compos"},
+{"lines": [142, 170], "name": "inet::physicallayer::Ieee802154UwbIrTransmitter::generateIEEE802154AUWBSignal(omnetpp::SimTime, std::vector<bool, std::allocator<bool>>*) const"},
+{"lines": [173, 198], "name": "inet::physicallayer::Ieee802154UwbIrTransmitter::createTransmission(inet::physicallayer::IRadio const*, inet::Packet const*, omnetpp::SimTime) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

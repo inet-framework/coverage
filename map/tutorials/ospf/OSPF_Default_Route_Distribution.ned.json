@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.tutorials.ospf.OSPF_Default_Route_Distribution": ["1ee4f77fca", "2e9f4faa93", "6331e27085"],
+"inet.tutorials.ospf.OSPF_Default_Route_Distribution.PppLink100M": ["1ee4f77fca", "2e9f4faa93", "6331e27085"]
+}
+}

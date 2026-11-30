@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [35, 37], "name": "inet::roundUpToMobilityHeaderBoundary(int)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4", "abfecf0e98"]},
+{"lines": [40, 43], "name": "inet::MobilityHeaderSerializer::getProxyBindingUpdateLength(unsigned long)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"]},
+{"lines": [46, 49], "name": "inet::MobilityHeaderSerializer::getProxyBindingAcknowledgementLength(unsigned long)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4", "abfecf0e98"]},
+{"lines": [54, 60], "name": "inet::writeMobileNodeIdentifier(inet::MemoryOutputStream&, char const*)", "runs": ["73f77f1fde", "abfecf0e98"]},
+{"lines": [63, 69], "name": "inet::readMobileNodeIdentifier[abi:cxx11](inet::MemoryInputStream&)", "runs": ["abfecf0e98"]},
+{"lines": [98, 221], "name": "inet::MobilityHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["0697f72682", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "73f77f1fde", "7f5fcfc9cb", "919307054a", "998d5dfee5", "a18f784d74", "abfecf0e98", "b209cfcabc", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b"]},
+{"lines": [224, 357], "name": "inet::MobilityHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const", "runs": ["abfecf0e98"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

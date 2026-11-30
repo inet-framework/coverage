@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [49, 49], "name": "inet::LinearGaugeFigure::getSize() const", "tus": ["src/inet/common/figures/LinearGaugeFigure.cc"]}
+],
+"included_by": ["src/inet/common/figures/LinearGaugeFigure.cc"]
+}

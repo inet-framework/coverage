@@ -1,0 +1,15 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [22, 22], "name": "inet::ModulePathAddressType::ModulePathAddressType()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/networklayer/common/ModulePathAddressType.cc"]},
+{"constructor_or_destructor": true, "lines": [23, 23], "name": "inet::ModulePathAddressType::~ModulePathAddressType()", "tus": ["src/inet/networklayer/common/ModulePathAddressType.cc"]},
+{"lines": [25, 25], "name": "inet::ModulePathAddressType::getAddressBitLength() const", "runs": ["0836661232", "160d65dd80", "3a483f3d42", "493e3752a5", "82f6c096cd", "96b2a6fab9", "aee860acb5", "cea7affb2a", "f5202d7954"], "tus": ["src/inet/networklayer/common/ModulePathAddressType.cc"]},
+{"lines": [26, 26], "name": "inet::ModulePathAddressType::getMaxPrefixLength() const", "runs": ["2189497f8e", "26b0b2d5a7", "578272db7e", "91598134d4", "958cdcc9dd", "b0c5de41cc", "bce8207719", "c51a6473b3", "c67c229626"], "tus": ["src/inet/networklayer/common/ModulePathAddressType.cc"]},
+{"lines": [27, 27], "name": "inet::ModulePathAddressType::getUnspecifiedAddress() const", "tus": ["src/inet/networklayer/common/ModulePathAddressType.cc"]},
+{"lines": [28, 28], "name": "inet::ModulePathAddressType::getBroadcastAddress() const", "runs": ["000b776673", "2ff4a909fb", "56cc3bd0a4", "6813a63747", "9a1d6bead3", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b"], "tus": ["src/inet/networklayer/common/ModulePathAddressType.cc"]},
+{"lines": [29, 29], "name": "inet::ModulePathAddressType::getLinkLocalManetRoutersMulticastAddress() const", "runs": ["0836661232", "160d65dd80", "2189497f8e", "26b0b2d5a7", "3a483f3d42", "493e3752a5", "578272db7e", "82f6c096cd", "91598134d4", "958cdcc9dd", "96b2a6fab9", "aee860acb5", "b0c5de41cc", "bce8207719", "c51a6473b3", "c67c229626", "cea7affb2a", "f5202d7954"], "tus": ["src/inet/networklayer/common/ModulePathAddressType.cc"]},
+{"lines": [30, 30], "name": "inet::ModulePathAddressType::getLinkLocalRIPRoutersMulticastAddress() const", "tus": ["src/inet/networklayer/common/ModulePathAddressType.cc"]},
+{"lines": [31, 31], "name": "inet::ModulePathAddressType::getNetworkProtocol() const", "runs": ["05bf986d6d", "0836661232", "11647a05ae", "160d65dd80", "2189497f8e", "26b0b2d5a7", "3a483f3d42", "3d8b1b6732", "493e3752a5", "578272db7e", "766284e192", "80fd6220fd", "82f6c096cd", "91598134d4", "958cdcc9dd", "96b2a6fab9", "a545931631", "aee860acb5", "b0c5de41cc", "bce8207719", "c40775c173", "c51a6473b3", "c67c229626", "cea7affb2a", "d12b0d1332", "e650df1d78", "f5202d7954"], "tus": ["src/inet/networklayer/common/ModulePathAddressType.cc"]},
+{"lines": [32, 32], "name": "inet::ModulePathAddressType::getLinkLocalAddress(inet::NetworkInterface const*) const", "tus": ["src/inet/networklayer/common/ModulePathAddressType.cc"]}
+],
+"included_by": ["src/inet/networklayer/common/L3Address.cc", "src/inet/networklayer/common/ModulePathAddressType.cc"]
+}

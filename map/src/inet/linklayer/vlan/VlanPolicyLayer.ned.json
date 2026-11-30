@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.linklayer.vlan.VlanPolicyLayer": ["00e299f9c7", "1229a98ea7", "122cb3dacc", "15cda39af1", "21bfb4d00a", "2268bfda75", "2877faeb66", "2a1362d32b", "2c862be614", "3abb013168", "3c5ba47a41", "4182c29465", "47820b2b03", "547fc65eed", "5503cfc930", "58132152d9", "6082a1e24f", "61f8475e9b", "672cc84428", "70a6caea7e", "749cae1abb", "95cb2edbba", "a06900734f", "a3cb691540", "a42ba5e7e5", "a789ca10f5", "a7bc008886", "abddccdd79", "ae7a92ddc2", "b4b433c327", "bf60002001", "c61f6335a2", "c7485bfbae", "d12b37f6b5", "d45acbe72d", "d4906d24e1", "d5be714ce1", "d6529e6f3b", "e112351d70", "e4ccdf068e", "f054965c17", "f2ec670fc7", "f650988f65", "fa268b51ac"]
+}
+}

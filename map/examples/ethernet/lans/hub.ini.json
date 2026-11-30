@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config Hub1": ["3cb0219539", "703f6c3029", "bf23eabdbb"],
+"Config Hub2": ["5ff52d0574", "c33b113ade", "c747de1b39"],
+"Config Hub3": ["1b59c1e3ac", "7567615575", "781a5c54c9"],
+"General": ["1b59c1e3ac", "3cb0219539", "5ff52d0574", "703f6c3029", "7567615575", "781a5c54c9", "bf23eabdbb", "c33b113ade", "c747de1b39"]
+},
+"data": {
+"read": ["1b59c1e3ac", "3cb0219539", "5ff52d0574", "703f6c3029", "7567615575", "781a5c54c9", "bf23eabdbb", "c33b113ade", "c747de1b39"]
+}
+}

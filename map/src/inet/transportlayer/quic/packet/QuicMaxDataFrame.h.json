@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [27, 29], "name": "inet::quic::QuicMaxDataFrame::setConnection(inet::quic::Connection*)", "runs": ["6c607d361e", "db2d7489a0", "ea0b9623d8"], "tus": ["src/inet/transportlayer/quic/packet/QuicMaxDataFrame.cc"]}
+],
+"included_by": ["src/inet/transportlayer/quic/flowcontroller/ConnectionFlowControlResponder.cc", "src/inet/transportlayer/quic/packet/QuicMaxDataFrame.cc"]
+}

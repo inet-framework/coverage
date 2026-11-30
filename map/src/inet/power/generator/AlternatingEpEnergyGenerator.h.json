@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [37, 37], "name": "inet::power::AlternatingEpEnergyGenerator::numInitStages() const", "runs": ["2298faa678", "2d6bca805d", "2f9eae4e89", "31688158ad", "3831d0d4c4", "645db25f31", "68a1d76dd1", "6c620bb45b", "73629b020d", "aa72321438", "f05ed33433"], "tus": ["src/inet/power/generator/AlternatingEpEnergyGenerator.cc"]},
+{"lines": [47, 47], "name": "inet::power::AlternatingEpEnergyGenerator::getEnergySink() const", "tus": ["src/inet/power/generator/AlternatingEpEnergyGenerator.cc"]},
+{"lines": [48, 48], "name": "inet::power::AlternatingEpEnergyGenerator::getPowerGeneration() const", "runs": ["2298faa678", "2d6bca805d", "2f9eae4e89", "31688158ad", "3831d0d4c4", "645db25f31", "68a1d76dd1", "6c620bb45b", "73629b020d", "aa72321438", "f05ed33433"], "tus": ["src/inet/power/generator/AlternatingEpEnergyGenerator.cc"]}
+],
+"included_by": ["src/inet/power/generator/AlternatingEpEnergyGenerator.cc"]
+}

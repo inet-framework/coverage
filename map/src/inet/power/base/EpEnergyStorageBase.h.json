@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/power/base/EpEnergyStorageBase.cc", "src/inet/power/storage/IdealEpEnergyStorage.cc", "src/inet/power/storage/SimpleEpEnergyStorage.cc"]
+}

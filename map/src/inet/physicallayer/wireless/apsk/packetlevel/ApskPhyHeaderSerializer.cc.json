@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [20, 38], "name": "inet::physicallayer::ApskPhyHeaderSerializer::serialize(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&, inet::units::value<long, inet::units::units::b>, inet::units::value<lon", "runs": ["0a3f031c18", "0bd9afa978", "1290f89df0", "12fee1e097", "1696b4f713", "17f5999d4d", "19cab492e7", "1f2e47b52a", "1f545b651c", "26585d4205", "2943c7e8b9", "29f6158f84", "2b8bd02470", "2d423557b8", "30f0866411", "34156ab212", "34e9fae77e", "38c85d276d", "3999603bad", "39a05fbfad", "41844145b1", "49a5066a06", "4a187f10d9", "4b9746bc65", "52344e22a0", "6231049ee6", "6243aa4cfb", "6243b44e2d", "66a51915d2", "6cf30613bd", "70238705ce", "75f7aa1106", "76309321c2", "765299c1ef", "766b9d3076", "7804723301", "7e8c11f4a5", "817adce56c", "90300efee5", "966cfd2c6a", "9852e03175", "98a56d7410", "99230532cc", "9d3da94e21", "a1a10c7985", "aa28148b89", "ad8bd27f5f", "af3ca6b116", "b0de2fe89b", "b152f05b4d", "b1656a0775", "bf1c0e985a", "c4292a1d5f", "c507aac3cf", "cb900bdffe", "ce23bc34c6", "ce2cdf61bd", "cfd1205a2a", "d12b753791", "d142194109", "d18ed8b7fd", "d1ca5f5564", "d217d88cef", "d24584ce30", "d3a3e7d014", "d6615e79e7", "d6c3770ded", "d7c0219124", "d9d0cc9bad", "db6293c7e3", "db9ce0a03b", "ddd4712873", "df861f800d", "e088b9bf47", "e18606bc97", "e2cd18a9b2", "e4cf70a651", "e8557a8043", "e96310a4df", "eb79250c71", "ee2f9b7ea0", "f05017c499", "f0ad8fefae", "f1e510c1dc", "ff32233413", "fff2398cd6"]},
+{"lines": [41, 65], "name": "inet::physicallayer::ApskPhyHeaderSerializer::deserialize(inet::MemoryInputStream&, std::type_info const&) const", "runs": ["19cab492e7", "1f2e47b52a", "6243b44e2d", "66a51915d2", "d6615e79e7", "f0ad8fefae"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

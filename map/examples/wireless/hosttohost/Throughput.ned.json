@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.wireless.hosttohost.Throughput": ["3bb292fd9b", "87997b6364", "a8cb1dc345"],
+"inet.examples.wireless.hosttohost.ThroughputClient": ["3bb292fd9b", "87997b6364", "a8cb1dc345"],
+"inet.examples.wireless.hosttohost.ThroughputServer": ["3bb292fd9b", "87997b6364", "a8cb1dc345"]
+}
+}

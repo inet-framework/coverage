@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ospfv2.backbone.Backbone": ["44f3507fdd", "7dbac73e2c", "b7a430a5bd"],
+"inet.examples.ospfv2.backbone.Backbone.C": ["44f3507fdd", "7dbac73e2c", "b7a430a5bd"]
+}
+}

@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [30, 30], "name": "inet::queueing::PcapFilePacketConsumer::supportsPacketPushing(omnetpp::cGate const*) const", "tus": ["src/inet/queueing/sink/PcapFilePacketConsumer.cc"]},
+{"lines": [31, 31], "name": "inet::queueing::PcapFilePacketConsumer::supportsPacketPulling(omnetpp::cGate const*) const", "tus": ["src/inet/queueing/sink/PcapFilePacketConsumer.cc"]}
+],
+"included_by": ["src/inet/queueing/sink/PcapFilePacketConsumer.cc"]
+}

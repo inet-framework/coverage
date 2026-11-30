@@ -1,0 +1,9 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [15, 17], "name": "inet::Sphere::Sphere(double)", "runs": ["9382e3b2f6", "d793095189", "e56a8ef73d"]},
+{"lines": [20, 62], "name": "inet::Sphere::computeIntersection(inet::LineSegment const&, inet::Coord&, inet::Coord&, inet::Coord&, inet::Coord&) const", "runs": ["9382e3b2f6", "d793095189", "e56a8ef73d"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

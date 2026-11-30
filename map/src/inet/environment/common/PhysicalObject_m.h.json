@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [57, 57], "name": "inet::physicalenvironment::PhysicalObject* omnetpp::fromAnyPtr<inet::physicalenvironment::PhysicalObject>(omnetpp::any_ptr)", "tus": ["src/inet/environment/common/PhysicalObject_m.cc"]}
+],
+"included_by": ["src/inet/environment/common/PhysicalObject_m.cc"]
+}

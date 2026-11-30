@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.applications.dhcp.DhcpServer": ["057b9f06e3", "0ab45e31c1", "0ba604fba0", "0c9663588e", "18850790d0", "1934fc64a2", "1a0db484c9", "1d648b7b68", "23ba756466", "2f6b533a8a", "360d36a762", "368dc3d93a", "3c8b7dd020", "3ee06cc2de", "4133f4189e", "425e12a152", "468f8eb310", "4ba9119b8a", "53cab04acb", "5df4c1533d", "67693b867b", "73ce18a533", "7534dfcc62", "77d63e13c0", "7b025c8d2e", "80d34b03a6", "81c7912fdb", "86ed5c7ac9", "92b9277970", "9def218f59", "a34889c4eb", "b7dcf9d21f", "bc2c915321", "bc68b9ecac", "befd12d26f", "c21af33abd", "d03e9d3796", "d106f2da4a", "d7baf105d9", "e08faedc54", "e6144ecfe6", "ed804a9273", "f7dd369c55", "f89c2e3259", "fc59aa0dd6", "fe93e0151d"]
+}
+}

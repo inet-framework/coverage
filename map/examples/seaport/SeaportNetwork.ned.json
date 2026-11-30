@@ -1,0 +1,8 @@
+{
+"types": {
+"inet.examples.seaport.GpsrRouter": ["4aada252bc", "b7f2007381", "e36ecec245"],
+"inet.examples.seaport.GpsrStandardHost": ["4aada252bc", "b7f2007381", "e36ecec245"],
+"inet.examples.seaport.GpsrWirelessHost": ["4aada252bc", "b7f2007381", "e36ecec245"],
+"inet.examples.seaport.SeaportNetwork": ["4aada252bc", "b7f2007381", "e36ecec245"]
+}
+}

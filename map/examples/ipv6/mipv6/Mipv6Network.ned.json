@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ipv6.mipv6.Mipv6Network": ["0697f72682", "0c393cd944", "5a05efa18a", "998d5dfee5", "b36d7bea00", "e3f99ea73b"],
+"inet.examples.ipv6.mipv6.ethernetline": ["0697f72682", "0c393cd944", "5a05efa18a", "998d5dfee5", "b36d7bea00", "e3f99ea73b"]
+}
+}

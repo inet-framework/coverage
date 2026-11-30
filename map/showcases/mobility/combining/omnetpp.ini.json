@@ -1,0 +1,14 @@
+{
+"sections": {
+"Config AntennaOrientation": ["23127abb87", "88d4b609b9", "bf5ed6cc4e"],
+"Config Attached1": ["4abb64be3f", "6ed4ec104e", "de67ec3403"],
+"Config Attached2": ["5689097fed", "5f0e53ccff", "cbe4e1c676"],
+"Config Attached3D": ["b0ab08a5d3", "d53bce6c86", "d9e387e883"],
+"Config Superpositioning1": ["2866a0fdba", "b3b13474df", "e354df7ad3"],
+"Config Superpositioning2": ["915bed3388", "e5820c09f7", "e6cdd8d543"],
+"General": ["23127abb87", "2866a0fdba", "4abb64be3f", "5689097fed", "5f0e53ccff", "6ed4ec104e", "88d4b609b9", "915bed3388", "b0ab08a5d3", "b3b13474df", "bf5ed6cc4e", "cbe4e1c676", "d53bce6c86", "d9e387e883", "de67ec3403", "e354df7ad3", "e5820c09f7", "e6cdd8d543"]
+},
+"data": {
+"read": ["23127abb87", "2866a0fdba", "4abb64be3f", "5689097fed", "5f0e53ccff", "6ed4ec104e", "88d4b609b9", "915bed3388", "b0ab08a5d3", "b3b13474df", "bf5ed6cc4e", "cbe4e1c676", "d53bce6c86", "d9e387e883", "de67ec3403", "e354df7ad3", "e5820c09f7", "e6cdd8d543"]
+}
+}

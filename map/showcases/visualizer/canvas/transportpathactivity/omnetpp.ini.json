@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config EnablingPathVisualizationWired": ["0b12cd0862", "8f1f8ab5cb", "8fae883be2"],
+"Config EnablingPathVisualizationWireless": ["43471240d0", "6cfe4a59cf", "a7c9903176"],
+"Config Filtering": ["770fa0c041", "d4f8b76fe2", "ec0caffd2f"]
+},
+"data": {
+"read": ["0b12cd0862", "43471240d0", "6cfe4a59cf", "770fa0c041", "8f1f8ab5cb", "8fae883be2", "a7c9903176", "d4f8b76fe2", "ec0caffd2f"]
+}
+}

@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/clock/model/IdealClock.cc"]
+}

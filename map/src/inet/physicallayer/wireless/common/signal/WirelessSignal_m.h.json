@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [55, 55], "name": "omnetpp::toAnyPtr(inet::physicallayer::ITransmission const*)", "tus": ["src/inet/physicallayer/wireless/common/base/packetlevel/ReceptionBase_m.cc", "src/inet/physicallayer/wireless/common/signal/WirelessSignal_m.cc"]},
+{"lines": [56, 56], "name": "inet::physicallayer::ITransmission* omnetpp::fromAnyPtr<inet::physicallayer::ITransmission>(omnetpp::any_ptr)"},
+{"lines": [57, 57], "name": "omnetpp::toAnyPtr(inet::physicallayer::IArrival const*)", "tus": ["src/inet/physicallayer/wireless/common/signal/WirelessSignal_m.cc"]},
+{"lines": [58, 58], "name": "inet::physicallayer::IArrival* omnetpp::fromAnyPtr<inet::physicallayer::IArrival>(omnetpp::any_ptr)"},
+{"lines": [59, 59], "name": "omnetpp::toAnyPtr(inet::physicallayer::IListening const*)", "tus": ["src/inet/physicallayer/wireless/common/signal/WirelessSignal_m.cc"]},
+{"lines": [60, 60], "name": "inet::physicallayer::IListening* omnetpp::fromAnyPtr<inet::physicallayer::IListening>(omnetpp::any_ptr)"},
+{"lines": [61, 61], "name": "omnetpp::toAnyPtr(inet::physicallayer::IReception const*)", "tus": ["src/inet/physicallayer/wireless/common/signal/WirelessSignal_m.cc"]},
+{"lines": [62, 62], "name": "inet::physicallayer::IReception* omnetpp::fromAnyPtr<inet::physicallayer::IReception>(omnetpp::any_ptr)"},
+{"lines": [63, 63], "name": "inet::physicallayer::WirelessSignal* omnetpp::fromAnyPtr<inet::physicallayer::WirelessSignal>(omnetpp::any_ptr)", "tus": ["src/inet/physicallayer/wireless/common/signal/WirelessSignal_m.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/base/packetlevel/ReceptionBase_m.cc", "src/inet/physicallayer/wireless/common/signal/WirelessSignal_m.cc"]
+}

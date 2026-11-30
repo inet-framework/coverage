@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [17, 24], "name": "inet::SubpacketLengthHeaderBasedAggregator::continueAggregation(inet::Packet*)", "runs": ["93287cd33b", "ea6ce04cd8"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [31, 31], "name": "inet::RandomWaypointMobility::numInitStages() const", "runs": ["1eb38cc650", "448e843a35", "5a5f96bd2d", "b992e33c35", "f30c834edc", "ff6874baa2"], "tus": ["src/inet/mobility/single/RandomWaypointMobility.cc"]}
+],
+"included_by": ["src/inet/mobility/single/RandomWaypointMobility.cc"]
+}

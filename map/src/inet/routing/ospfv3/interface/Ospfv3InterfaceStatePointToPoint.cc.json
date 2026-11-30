@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [12, 42], "name": "inet::ospfv3::Ospfv3InterfaceStatePointToPoint::processEvent(inet::ospfv3::Ospfv3Interface*, inet::ospfv3::Ospfv3Interface::Ospfv3InterfaceEvent)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

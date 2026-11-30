@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [29, 29], "name": "inet::visualizer::InfoVisualizerBase::InfoVisualization::~InfoVisualization()", "tus": ["src/inet/visualizer/base/InfoVisualizerBase.cc", "src/inet/visualizer/canvas/common/InfoCanvasVisualizer.cc", "src/inet/visualizer/osg/common/InfoOsgVisualizer.cc"]},
+{"constructor_or_destructor": true, "lines": [37, 37], "name": "inet::visualizer::InfoVisualizerBase::DirectiveResolver::DirectiveResolver(omnetpp::cModule const*)", "tus": ["src/inet/visualizer/base/InfoVisualizerBase.cc"]}
+],
+"included_by": ["src/inet/visualizer/base/InfoVisualizerBase.cc", "src/inet/visualizer/canvas/common/InfoCanvasVisualizer.cc", "src/inet/visualizer/osg/common/InfoOsgVisualizer.cc"]
+}

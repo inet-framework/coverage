@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [24, 41], "name": "inet::TunLoopbackApp::initialize(int)", "runs": ["cc67eeda3b"]},
+{"lines": [44, 76], "name": "inet::TunLoopbackApp::handleMessage(omnetpp::cMessage*)", "runs": ["cc67eeda3b"]},
+{"lines": [79, 82], "name": "inet::TunLoopbackApp::finish()", "runs": ["cc67eeda3b"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

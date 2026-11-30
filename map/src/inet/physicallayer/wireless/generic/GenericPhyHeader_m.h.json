@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [71, 71], "name": "inet::GenericPhyHeader::dup() const", "runs": ["8fb8840f03", "c07fbff086", "fa15e2f66d"], "tus": ["src/inet/physicallayer/wireless/generic/GenericPhyHeader_m.cc"]},
+{"lines": [79, 79], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::GenericPhyHeader const&)"},
+{"lines": [80, 80], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::GenericPhyHeader&)"},
+{"lines": [88, 88], "name": "inet::GenericPhyHeader* omnetpp::fromAnyPtr<inet::GenericPhyHeader>(omnetpp::any_ptr)", "tus": ["src/inet/physicallayer/wireless/generic/GenericPhyHeader_m.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/generic/GenericPhyHeaderSerializer.cc", "src/inet/physicallayer/wireless/generic/GenericPhyHeader_m.cc", "src/inet/physicallayer/wireless/generic/GenericProtocolDissector.cc", "src/inet/physicallayer/wireless/generic/GenericRadio.cc", "src/inet/physicallayer/wireless/generic/GenericTransmitter.cc"]
+}

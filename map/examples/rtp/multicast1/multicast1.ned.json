@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.rtp.multicast1.RTPMulticast1": ["03a43a1448", "328536a7c4", "3abd93a088"],
+"inet.examples.rtp.multicast1.RTPMulticast1.ethernet": ["03a43a1448", "328536a7c4", "3abd93a088"]
+}
+}

@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.node.ethernet.EthernetHub": ["014bf67f58", "04f9e8b197", "055264371e", "0cf126848e", "0f004850c1", "0f12a9dfb3", "0fd9334f40", "0fd9d042b6", "180b701cfe", "19028563dd", "1b59c1e3ac", "27e5d7f756", "2eb80070e1", "307d52e5f5", "31883808e4", "3b9aaed0ff", "3cb0219539", "438f3fe2fc", "444a35688d", "4b36f43204", "4d1194fc20", "530e8ce6ca", "54bea8c90e", "56faa11aa7", "5abbafa1b4", "5b64b89809", "5ba3f0a0c9", "5ff52d0574", "62d51fa725", "671f6e875d", "687945f9ed", "6e5bde7cb2", "6f30d25103", "6fbb92999d", "703f6c3029", "7567615575", "781a5c54c9", "8738d26623", "8ed0369398", "907c62e866", "9cbbb1a5ad", "9f179eb7a6", "a451276149", "a45fb1f126", "a51f084664", "a6ef8c27ca", "a6efb7029a", "abc6f3b998", "b6a797c2c3", "b6d4c08dcb", "b76594f221", "bf23eabdbb", "bfea74e3ae", "c1385473f1", "c33b113ade", "c3d7847f4b", "c747de1b39", "ca3a1d6722", "d7e1f3c8af", "ddefcbd009", "df5e0bdfaa", "df6edb8aed", "e18fa50c70", "e2845ff3a8", "e3397edd32", "e4121f1708", "e85ae910eb", "e92c39f990", "eb58b24580", "eebafb9f48", "f024dd0e42", "f578d46f3b", "f83c515b42"]
+}
+}

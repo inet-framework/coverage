@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [28, 28], "name": "inet::LabeledPolylineFigure::getPolylineFigure() const", "tus": ["src/inet/visualizer/canvas/base/PathCanvasVisualizerBase.cc", "src/inet/visualizer/canvas/base/TreeCanvasVisualizerBase.cc"]},
+{"lines": [29, 29], "name": "inet::LabeledPolylineFigure::getLabelFigure() const", "tus": ["src/inet/visualizer/canvas/base/PathCanvasVisualizerBase.cc"]}
+],
+"included_by": ["src/inet/common/figures/LabeledPolylineFigure.cc", "src/inet/visualizer/canvas/base/PathCanvasVisualizerBase.cc", "src/inet/visualizer/canvas/base/TreeCanvasVisualizerBase.cc", "src/inet/visualizer/canvas/configurator/FailureProtectionConfigurationCanvasVisualizer.cc", "src/inet/visualizer/canvas/configurator/StreamRedundancyConfigurationCanvasVisualizer.cc", "src/inet/visualizer/canvas/flow/PacketFlowCanvasVisualizer.cc", "src/inet/visualizer/canvas/networklayer/NetworkRouteCanvasVisualizer.cc", "src/inet/visualizer/canvas/transportlayer/TransportRouteCanvasVisualizer.cc"]
+}

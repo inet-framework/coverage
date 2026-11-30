@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config AnyLocation": ["33f3b57499", "35824511ae", "5df7ceef70", "eb20c180c6"],
+"Config Basic": ["011cc94de8", "296be0bda3", "387aebb545", "41f53da3f8"],
+"General": ["011cc94de8", "296be0bda3", "33f3b57499", "35824511ae", "387aebb545", "41f53da3f8", "5df7ceef70", "eb20c180c6"]
+},
+"data": {
+"read": ["011cc94de8", "296be0bda3", "33f3b57499", "35824511ae", "387aebb545", "41f53da3f8", "5df7ceef70", "eb20c180c6"]
+}
+}

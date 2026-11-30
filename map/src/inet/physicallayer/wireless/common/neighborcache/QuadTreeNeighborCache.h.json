@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [34, 34], "name": "inet::physicallayer::QuadTreeNeighborCache::QuadTreeNeighborCacheVisitor::QuadTreeNeighborCacheVisitor(inet::physicallayer::RadioMedium*, inet::physicallayer::IRadio*, inet::physicallayer::IWirelessSi", "runs": ["0142b7b651", "217f8e5d7f", "8689b2740b"], "tus": ["src/inet/physicallayer/wireless/common/neighborcache/QuadTreeNeighborCache.cc"]},
+{"lines": [48, 48], "name": "inet::physicallayer::QuadTreeNeighborCache::numInitStages() const", "runs": ["0142b7b651", "217f8e5d7f", "8689b2740b"], "tus": ["src/inet/physicallayer/wireless/common/neighborcache/QuadTreeNeighborCache.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/neighborcache/QuadTreeNeighborCache.cc"]
+}

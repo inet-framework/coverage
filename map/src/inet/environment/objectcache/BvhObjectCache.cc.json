@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [19, 23], "name": "inet::physicalenvironment::BvhObjectCache::BvhObjectCache()", "runs": ["04186befc3", "267b3ff539", "4510d2a7c4", "5ea2231923", "83f264f203", "ff7a57b25d"]},
+{"constructor_or_destructor": true, "lines": [26, 28], "name": "inet::physicalenvironment::BvhObjectCache::~BvhObjectCache()", "runs": ["04186befc3", "267b3ff539", "4510d2a7c4", "5ea2231923", "83f264f203", "ff7a57b25d"]},
+{"lines": [31, 41], "name": "inet::physicalenvironment::BvhObjectCache::initialize(int)", "runs": ["04186befc3", "267b3ff539", "4510d2a7c4", "5ea2231923", "83f264f203", "ff7a57b25d"]},
+{"lines": [44, 51], "name": "inet::physicalenvironment::BvhObjectCache::insertObject(inet::physicalenvironment::IPhysicalObject const*)", "runs": ["04186befc3", "267b3ff539", "4510d2a7c4", "5ea2231923", "83f264f203", "ff7a57b25d"]},
+{"lines": [54, 61], "name": "inet::physicalenvironment::BvhObjectCache::visitObjects(inet::IVisitor const*, inet::LineSegment const&) const", "runs": ["04186befc3", "267b3ff539", "4510d2a7c4", "5ea2231923", "83f264f203", "ff7a57b25d"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

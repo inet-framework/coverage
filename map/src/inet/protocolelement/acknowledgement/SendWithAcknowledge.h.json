@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [30, 30], "name": "inet::SendWithAcknowledge::processPacket(inet::Packet*)", "tus": ["src/inet/protocolelement/acknowledgement/SendWithAcknowledge.cc"]}
+],
+"included_by": ["src/inet/protocolelement/acknowledgement/SendWithAcknowledge.cc"]
+}

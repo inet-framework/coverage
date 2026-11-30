@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [27, 27], "name": "inet::CloudDelayerBase::numInitStages() const", "tus": ["src/inet/networklayer/internetcloud/CloudDelayerBase.cc"]}
+],
+"included_by": ["src/inet/networklayer/internetcloud/CloudDelayerBase.cc", "src/inet/networklayer/internetcloud/MatrixCloudDelayer.cc"]
+}

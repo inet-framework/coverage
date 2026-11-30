@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [15, 22], "name": "inet::FacingMobility::initialize(int)", "runs": ["10b61810a4", "23127abb87", "311a878f2b", "3b1968b695", "3f76a2bf88", "717bc2a63d", "7253779076", "88d4b609b9", "bf5ed6cc4e"]},
+{"lines": [25, 34], "name": "inet::FacingMobility::getCurrentAngularPosition()", "runs": ["3b1968b695", "3f76a2bf88", "7253779076"]},
+{"lines": [37, 42], "name": "inet::FacingMobility::handleParameterChange(char const*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

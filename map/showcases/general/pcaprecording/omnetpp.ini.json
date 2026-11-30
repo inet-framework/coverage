@@ -1,0 +1,9 @@
+{
+"sections": {
+"Config PcapRecording": ["0ae2e868f5", "4a58762b35", "5989d7a547", "b452019db5", "c8e5993c51"],
+"Config Radiotap": ["5989d7a547", "c8e5993c51"]
+},
+"data": {
+"read": ["0ae2e868f5", "4a58762b35", "5989d7a547", "b452019db5", "c8e5993c51"]
+}
+}

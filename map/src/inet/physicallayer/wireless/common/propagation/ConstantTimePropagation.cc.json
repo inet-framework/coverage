@@ -1,0 +1,11 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [19, 21], "name": "inet::physicallayer::ConstantTimePropagation::ConstantTimePropagation()", "runs": ["1eab077feb", "3781c4809b", "43d3f1bc75", "4a5a9480ad", "61c4333fbc", "63d67eaa66", "8d12857d56", "906029e7d7", "9ae8fe76a4", "9b52583e6c", "b29eedc68b", "d06d76dd5e", "d638d07a11", "fae4318503"]},
+{"lines": [24, 28], "name": "inet::physicallayer::ConstantTimePropagation::initialize(int)", "runs": ["1eab077feb", "3781c4809b", "43d3f1bc75", "4a5a9480ad", "61c4333fbc", "63d67eaa66", "8d12857d56", "906029e7d7", "9ae8fe76a4", "9b52583e6c", "b29eedc68b", "d06d76dd5e", "d638d07a11", "fae4318503"]},
+{"lines": [31, 41], "name": "inet::physicallayer::ConstantTimePropagation::computeArrival(inet::physicallayer::ITransmission const*, inet::IMobility*) const", "runs": ["1eab077feb", "3781c4809b", "43d3f1bc75", "4a5a9480ad", "61c4333fbc", "63d67eaa66", "8d12857d56", "9ae8fe76a4", "9b52583e6c", "b29eedc68b", "d06d76dd5e", "d638d07a11", "fae4318503"]},
+{"lines": [44, 49], "name": "inet::physicallayer::ConstantTimePropagation::printToStream(std::ostream&, int, int) const", "runs": ["1eab077feb", "9b52583e6c", "fae4318503"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,10 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [13, 22], "name": "inet::GateFigure::GateFigure(char const*)"},
+{"lines": [25, 28], "name": "inet::GateFigure::setBounds(omnetpp::cFigure::Rectangle const&)"},
+{"lines": [31, 42], "name": "inet::GateFigure::setLabel(char const*)"},
+{"lines": [45, 50], "name": "inet::GateFigure::setPosition(double)"},
+{"lines": [53, 62], "name": "inet::GateFigure::addSchedule(double, double, bool)"},
+{"lines": [65, 69], "name": "inet::GateFigure::clearSchedule()"}
+]
+}

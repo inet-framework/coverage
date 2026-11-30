@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [130, 130], "name": "inet::ipsec::IPsec::numInitStages() const", "runs": ["029efcdc07", "08d09238c5", "0dcd3196fb", "0e0e97ab3a", "10b7366b97", "1b9e83b9e9", "218b8de02b", "229f6992db", "301c3d0c46", "35ea2d1788", "375d1ebffe", "38203cd9c5", "384fb617d8", "3947d1893f", "4133134e61", "41891b4bd7", "4efeecf050", "504a427955", "51065840fe", "67350d742b", "6cfaf48b8c", "6f18dee06c", "7026b9d362", "807d2d1d10", "95eaac1045", "961897acec", "9b36456f96", "9c40b46094", "9c4a197a80", "a024ad60be", "a19ab59198", "a689ab0398", "ac9bd46e6e", "b4ff6ff8c2", "bb84675328", "c16733750b", "c23432e71a", "c396f5fdb2", "c9269fc008", "cf94388138", "d7becc9be8", "d8cc80cf10", "dd4e0203d4", "e845ffb385", "f4d1321b38", "f5f09af26c", "f87309ba29", "f87e182a54", "f974e6ac33", "fd1ed9ab81"], "tus": ["src/inet/networklayer/ipsec/IPsec.cc"]}
+],
+"included_by": ["src/inet/networklayer/ipsec/IPsec.cc"]
+}

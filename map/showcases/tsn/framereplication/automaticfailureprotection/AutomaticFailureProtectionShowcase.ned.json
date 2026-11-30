@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.showcases.tsn.framereplication.automaticfailureprotection.AutomaticFailureProtectionShowcase": ["18d2c4948f", "361a314384", "3c9e4de4e9", "3f7481dec1", "40ee228dfa", "5bb1e36113", "60756972fb", "9c4985622b"],
+"inet.showcases.tsn.framereplication.automaticfailureprotection.LocalTsnSwitch": ["18d2c4948f", "361a314384", "3c9e4de4e9", "3f7481dec1", "40ee228dfa", "5bb1e36113", "60756972fb", "9c4985622b"]
+}
+}

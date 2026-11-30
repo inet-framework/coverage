@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.transportlayer.tcp_common.TcpSpoof": ["09542e2200", "0fcbc29bf6", "2e48550aee", "301e3c7c23", "40553326b8", "6024d6ef55", "669627cd58", "6ca62a8a2a", "939ea22ed0", "9b4a874b3f", "9c9c094c93", "b3c8f8d799", "c5ee1fe030", "e6aed208f4", "e748519264"]
+}
+}

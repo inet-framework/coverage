@@ -1,0 +1,13 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [15, 18], "name": "inet::ShortBitVector::ShortBitVector()", "runs": ["28ca26c824", "329fa5ccce", "3a313259cc", "4a2223e9c0", "4bbe6dc798", "4d93ad0a10", "5eb09dfa04", "6af946abb9", "729e2acde3", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d371921d1e", "d516b225de", "d5f66b78a6", "d6477dae1f", "f41f48ec85"]},
+{"constructor_or_destructor": true, "lines": [21, 33], "name": "inet::ShortBitVector::ShortBitVector(char const*)", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}},
+{"constructor_or_destructor": true, "lines": [36, 42], "name": "inet::ShortBitVector::ShortBitVector(unsigned int)"},
+{"constructor_or_destructor": true, "lines": [45, 50], "name": "inet::ShortBitVector::ShortBitVector(unsigned int, unsigned int)", "runs": ["28ca26c824", "329fa5ccce", "3a313259cc", "4a2223e9c0", "4bbe6dc798", "4d93ad0a10", "5eb09dfa04", "6af946abb9", "729e2acde3", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d371921d1e", "d516b225de", "d5f66b78a6", "d6477dae1f", "f41f48ec85"]},
+{"lines": [53, 63], "name": "inet::operator<<(std::ostream&, inet::ShortBitVector const&)"},
+{"lines": [66, 75], "name": "inet::ShortBitVector::toString[abi:cxx11]() const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

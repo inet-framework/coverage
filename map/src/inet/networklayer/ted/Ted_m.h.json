@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [72, 72], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TeLinkStateInfo const&)", "tus": ["src/inet/networklayer/ted/LinkStatePacket_m.cc"]},
+{"lines": [73, 73], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TeLinkStateInfo&)", "tus": ["src/inet/networklayer/ted/LinkStatePacket_m.cc"]},
+{"lines": [106, 106], "name": "inet::TedChangeInfo::dup() const", "tus": ["src/inet/networklayer/ted/Ted_m.cc"]},
+{"lines": [115, 115], "name": "inet::TedChangeInfo::insertTedLinkIndices(int)"},
+{"lines": [120, 120], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TedChangeInfo const&)"},
+{"lines": [121, 121], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TedChangeInfo&)"},
+{"lines": [129, 129], "name": "omnetpp::toAnyPtr(inet::TeLinkStateInfo const*)", "tus": ["src/inet/networklayer/ted/LinkStatePacket_m.cc"]},
+{"lines": [130, 130], "name": "inet::TeLinkStateInfo* omnetpp::fromAnyPtr<inet::TeLinkStateInfo>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/ted/Ted_m.cc"]},
+{"lines": [131, 131], "name": "inet::TedChangeInfo* omnetpp::fromAnyPtr<inet::TedChangeInfo>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/ted/Ted_m.cc"]}
+],
+"included_by": ["src/inet/networklayer/ldp/Ldp.cc", "src/inet/networklayer/rsvpte/RsvpTe.cc", "src/inet/networklayer/ted/LinkStatePacket_m.cc", "src/inet/networklayer/ted/LinkStateRouting.cc", "src/inet/networklayer/ted/LsrProtocolDissector.cc", "src/inet/networklayer/ted/Ted.cc", "src/inet/networklayer/ted/Ted_m.cc"]
+}

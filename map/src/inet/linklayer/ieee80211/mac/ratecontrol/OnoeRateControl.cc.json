@@ -1,0 +1,16 @@
+{
+"functions": [
+{"lines": [18, 24], "name": "inet::ieee80211::OnoeRateControl::initialize(int)"},
+{"lines": [27, 38], "name": "inet::ieee80211::OnoeRateControl::getState(inet::MacAddress const&)"},
+{"lines": [41, 45], "name": "inet::ieee80211::OnoeRateControl::resetStatisticalVariables(inet::ieee80211::OnoeRateControl::State&)"},
+{"lines": [48, 50], "name": "inet::ieee80211::OnoeRateControl::handleMessage(omnetpp::cMessage*)"},
+{"lines": [53, 62], "name": "inet::ieee80211::OnoeRateControl::frameTransmitted(inet::Packet*, int, bool, bool)"},
+{"lines": [65, 70], "name": "inet::ieee80211::OnoeRateControl::computeModeIfTimerIsExpired(inet::ieee80211::OnoeRateControl::State&)"},
+{"lines": [73, 74], "name": "inet::ieee80211::OnoeRateControl::frameReceived(inet::Packet*)"},
+{"lines": [77, 102], "name": "inet::ieee80211::OnoeRateControl::computeMode(inet::ieee80211::OnoeRateControl::State&)"},
+{"lines": [105, 111], "name": "inet::ieee80211::OnoeRateControl::getRate(inet::MacAddress const&)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

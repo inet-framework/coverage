@@ -1,0 +1,16 @@
+{
+"functions": [
+{"lines": [58, 58], "name": "inet::physicallayer::ApskLayeredTransmitter::getEncoder() const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"], "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc"]},
+{"lines": [59, 59], "name": "inet::physicallayer::ApskLayeredTransmitter::getModulator() const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"], "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc"]},
+{"lines": [60, 60], "name": "inet::physicallayer::ApskLayeredTransmitter::getPulseShaper() const", "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc"]},
+{"lines": [61, 61], "name": "inet::physicallayer::ApskLayeredTransmitter::getDigitalAnalogConverter() const", "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc"]},
+{"lines": [62, 62], "name": "inet::physicallayer::ApskLayeredTransmitter::getPower() const", "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc"]},
+{"lines": [63, 63], "name": "inet::physicallayer::ApskLayeredTransmitter::getBitrate() const", "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc"]},
+{"lines": [64, 64], "name": "inet::physicallayer::ApskLayeredTransmitter::getBandwidth() const", "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc"]},
+{"lines": [65, 65], "name": "inet::physicallayer::ApskLayeredTransmitter::getCenterFrequency() const", "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc"]},
+{"lines": [66, 66], "name": "inet::physicallayer::ApskLayeredTransmitter::getMaxPower() const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"], "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc"]},
+{"lines": [67, 67], "name": "inet::physicallayer::ApskLayeredTransmitter::getMaxCommunicationRange() const", "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc"]},
+{"lines": [68, 68], "name": "inet::physicallayer::ApskLayeredTransmitter::getMaxInterferenceRange() const", "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc", "src/inet/physicallayer/wireless/apsk/packetlevel/ApskRadio.cc"]
+}

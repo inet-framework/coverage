@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.physicallayer.wireless.common.obstacleloss.DielectricObstacleLoss": ["00ba4736f1", "04186befc3", "04b4f942a6", "0c4a912cc4", "13bba7c9e9", "1841902974", "196865c056", "1a9fb65908", "22acdbe4d6", "24dced2279", "267b3ff539", "28e86db2ea", "37d6281d07", "3aee19cdec", "4510d2a7c4", "496a920d23", "4d23b1da20", "4ec0307d99", "5565407073", "5975df86ef", "5ea2231923", "6551f85c89", "6e647d0598", "75460ca249", "7a1fc01428", "83f264f203", "9382e3b2f6", "97273631d3", "9ae5d75c80", "a4000d2327", "b20476fcfc", "b9738c4274", "c54f62d348", "d20b2cc36f", "d793095189", "d8a82b3733", "e56a8ef73d", "eaa88ae623", "f57bdc9349", "fa73e30ffa", "ff7a57b25d"]
+}
+}

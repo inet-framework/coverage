@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [28, 28], "name": "inet::Ieee8022LlcSocketTable::Socket::Socket(int)", "tus": ["src/inet/linklayer/ieee8022/Ieee8022LlcSocketTable.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee8022/Ieee8022LlcSocketCommandProcessor.cc", "src/inet/linklayer/ieee8022/Ieee8022LlcSocketPacketProcessor.cc", "src/inet/linklayer/ieee8022/Ieee8022LlcSocketTable.cc"]
+}

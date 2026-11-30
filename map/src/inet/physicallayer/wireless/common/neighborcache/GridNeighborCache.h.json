@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [34, 34], "name": "inet::physicallayer::GridNeighborCache::GridNeighborCacheVisitor::GridNeighborCacheVisitor(inet::physicallayer::RadioMedium*, inet::physicallayer::IRadio*, inet::physicallayer::IWirelessSignal const*)", "runs": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"], "tus": ["src/inet/physicallayer/wireless/common/neighborcache/GridNeighborCache.cc"]},
+{"lines": [48, 48], "name": "inet::physicallayer::GridNeighborCache::numInitStages() const", "runs": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"], "tus": ["src/inet/physicallayer/wireless/common/neighborcache/GridNeighborCache.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/neighborcache/GridNeighborCache.cc"]
+}

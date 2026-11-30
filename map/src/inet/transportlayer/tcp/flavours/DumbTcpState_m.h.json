@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [61, 61], "name": "inet::tcp::doParsimPacking(omnetpp::cCommBuffer*, inet::tcp::DumbTcpStateVariables const&)"},
+{"lines": [62, 62], "name": "inet::tcp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::tcp::DumbTcpStateVariables&)"}
+],
+"included_by": ["src/inet/transportlayer/tcp/flavours/DumbTcp.cc", "src/inet/transportlayer/tcp/flavours/DumbTcpState_m.cc"]
+}

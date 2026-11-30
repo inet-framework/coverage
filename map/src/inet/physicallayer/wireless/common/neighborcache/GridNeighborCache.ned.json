@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.physicallayer.wireless.common.neighborcache.GridNeighborCache": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"]
+}
+}

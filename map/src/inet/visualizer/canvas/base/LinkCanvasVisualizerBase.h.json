@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/visualizer/canvas/base/LinkCanvasVisualizerBase.cc", "src/inet/visualizer/canvas/linklayer/DataLinkCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/PhysicalLinkCanvasVisualizer.cc"]
+}

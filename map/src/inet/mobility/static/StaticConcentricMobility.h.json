@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [29, 29], "name": "inet::StaticConcentricMobility::StaticConcentricMobility()", "runs": ["10b61810a4", "311a878f2b", "717bc2a63d"], "tus": ["src/inet/mobility/static/StaticConcentricMobility.cc"]}
+],
+"included_by": ["src/inet/mobility/static/StaticConcentricMobility.cc"]
+}

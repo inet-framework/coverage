@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [82, 82], "name": "inet::Stp::numInitStages() const", "runs": ["0b745c05f0", "1c04dff212", "1d25df8dd1", "1e0eb07a38", "27c3809eb0", "30c4ed81fb", "4008454319", "47a9d804a8", "5eb7cf7b31", "670b8cb76a", "6861d7459c", "6be9c85ba3", "8729b5db19", "87a74a8896", "9a490bd948", "9eb4f1abeb", "aa7904d7ff", "b58d5051b6", "b91de30693", "bce1a930c9", "cccda91db1", "d7c07c4869", "df21ef4f59", "e66542bb6f", "e78168936d", "ece292361d", "f2ba8a6f09", "f3c56bd7b1", "fb073378bb"], "tus": ["src/inet/linklayer/ieee8021d/stp/Stp.cc"]},
+{"lines": [161, 185], "name": "inet::operator<<(std::ostream&, inet::Ieee8021dInterfaceData::PortRole)"},
+{"lines": [188, 216], "name": "inet::operator<<(std::ostream&, inet::Ieee8021dInterfaceData::PortState)"},
+{"lines": [219, 236], "name": "inet::operator<<(std::ostream&, inet::Ieee8021dInterfaceData*)"},
+{"lines": [239, 256], "name": "inet::operator<<(std::ostream&, inet::Stp const&)"}
+],
+"included_by": ["src/inet/linklayer/ieee8021d/stp/Stp.cc", "src/inet/linklayer/ieee8021d/tester/StpTester.cc"]
+}

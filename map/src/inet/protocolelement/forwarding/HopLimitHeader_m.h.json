@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [70, 70], "name": "inet::HopLimitHeader::dup() const", "tus": ["src/inet/protocolelement/forwarding/HopLimitHeader_m.cc"]},
+{"lines": [78, 78], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::HopLimitHeader const&)"},
+{"lines": [79, 79], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::HopLimitHeader&)"},
+{"lines": [87, 87], "name": "inet::HopLimitHeader* omnetpp::fromAnyPtr<inet::HopLimitHeader>(omnetpp::any_ptr)", "tus": ["src/inet/protocolelement/forwarding/HopLimitHeader_m.cc"]}
+],
+"included_by": ["src/inet/protocolelement/forwarding/HopLimitHeader_m.cc", "src/inet/protocolelement/forwarding/ReceiveWithHopLimit.cc", "src/inet/protocolelement/forwarding/SendWithHopLimit.cc"],
+"test_runs": ["f20b77e60f"]
+}

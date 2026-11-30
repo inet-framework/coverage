@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [53, 53], "name": "inet::physicallayer::Signal* omnetpp::fromAnyPtr<inet::physicallayer::Signal>(omnetpp::any_ptr)", "tus": ["src/inet/physicallayer/common/Signal_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ethernet/base/EthernetMacBase.cc", "src/inet/linklayer/ethernet/basic/EthernetCsmaMac.cc", "src/inet/linklayer/ethernet/basic/EthernetCsmaMacPhy.cc", "src/inet/linklayer/ethernet/basic/EthernetMacPhy.cc", "src/inet/physicallayer/common/Signal_m.cc", "src/inet/physicallayer/wired/ethernet/EthernetCsmaPhy.cc", "src/inet/physicallayer/wired/ethernet/EthernetPhy.cc", "src/inet/physicallayer/wired/ethernet/EthernetPlca.cc", "src/inet/physicallayer/wired/ethernet/EthernetSignal_m.cc", "src/inet/physicallayer/wireless/common/base/packetlevel/ReceptionBase_m.cc", "src/inet/physicallayer/wireless/common/signal/WirelessSignal_m.cc"],
+"test_runs": ["ced80834d5"]
+}

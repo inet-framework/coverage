@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [20, 26], "name": "inet::Ieee8022SnapChecker::initialize(int)"},
+{"lines": [29, 33], "name": "inet::Ieee8022SnapChecker::matchesPacket(inet::Packet const*) const"},
+{"lines": [36, 39], "name": "inet::Ieee8022SnapChecker::dropPacket(inet::Packet*)"},
+{"lines": [42, 47], "name": "inet::Ieee8022SnapChecker::processPacket(inet::Packet*)"},
+{"lines": [50, 55], "name": "inet::Ieee8022SnapChecker::getProtocol(inet::IntrusivePtr<inet::Ieee8022SnapHeader const> const&)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

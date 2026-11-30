@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [34, 34], "name": "inet::HostAutoConfigurator::numInitStages() const", "runs": ["24c89db32f", "74cfde6476", "d6432cbe5b", "d70ddc7866", "e809be21a3", "fde6901d84"], "tus": ["src/inet/networklayer/configurator/ipv4/HostAutoConfigurator.cc"]},
+{"lines": [43, 43], "name": "inet::HostAutoConfigurator::isInitializeStage(int) const", "runs": ["24c89db32f", "74cfde6476", "d6432cbe5b", "d70ddc7866", "e809be21a3", "fde6901d84"], "tus": ["src/inet/networklayer/configurator/ipv4/HostAutoConfigurator.cc"]},
+{"lines": [44, 44], "name": "inet::HostAutoConfigurator::isModuleStartStage(int) const", "tus": ["src/inet/networklayer/configurator/ipv4/HostAutoConfigurator.cc"]},
+{"lines": [45, 45], "name": "inet::HostAutoConfigurator::isModuleStopStage(int) const", "tus": ["src/inet/networklayer/configurator/ipv4/HostAutoConfigurator.cc"]}
+],
+"included_by": ["src/inet/networklayer/configurator/ipv4/HostAutoConfigurator.cc"]
+}

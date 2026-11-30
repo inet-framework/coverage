@@ -1,0 +1,13 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [21, 23], "name": "inet::physicallayer::Ieee80211OfdmDemodulator::Ieee80211OfdmDemodulator(inet::physicallayer::Ieee80211OfdmModulation const*)", "runs": ["3a313259cc", "4a2223e9c0", "4d93ad0a10", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"lines": [26, 31], "name": "inet::physicallayer::Ieee80211OfdmDemodulator::printToStream(std::ostream&, int, int) const"},
+{"lines": [34, 48], "name": "inet::physicallayer::Ieee80211OfdmDemodulator::demodulateSymbol(inet::physicallayer::Ieee80211OfdmSymbol const*) const", "runs": ["3a313259cc", "4a2223e9c0", "4d93ad0a10", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"lines": [51, 53], "name": "inet::physicallayer::Ieee80211OfdmDemodulator::createBitModel(inet::BitVector const*, int, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s", "runs": ["3a313259cc", "4a2223e9c0", "4d93ad0a10", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"lines": [56, 58], "name": "inet::physicallayer::Ieee80211OfdmDemodulator::isPilotOrDcSubcarrier(int) const", "runs": ["3a313259cc", "4a2223e9c0", "4d93ad0a10", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"lines": [61, 71], "name": "inet::physicallayer::Ieee80211OfdmDemodulator::demodulate(inet::physicallayer::IReceptionSymbolModel const*) const", "runs": ["3a313259cc", "4a2223e9c0", "4d93ad0a10", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d516b225de", "d5f66b78a6", "f41f48ec85"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [72, 72], "name": "inet::FragmentNumberHeader::dup() const", "tus": ["src/inet/protocolelement/fragmentation/header/FragmentNumberHeader_m.cc"]},
+{"lines": [83, 83], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::FragmentNumberHeader const&)"},
+{"lines": [84, 84], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::FragmentNumberHeader&)"},
+{"lines": [92, 92], "name": "inet::FragmentNumberHeader* omnetpp::fromAnyPtr<inet::FragmentNumberHeader>(omnetpp::any_ptr)", "runs": ["2328d63625"], "tus": ["src/inet/protocolelement/fragmentation/header/FragmentNumberHeader_m.cc"]}
+],
+"included_by": ["src/inet/protocolelement/fragmentation/FragmentNumberHeaderBasedDefragmenter.cc", "src/inet/protocolelement/fragmentation/FragmentNumberHeaderBasedFragmenter.cc", "src/inet/protocolelement/fragmentation/FragmentNumberHeaderChecker.cc", "src/inet/protocolelement/fragmentation/FragmentNumberHeaderInserter.cc", "src/inet/protocolelement/fragmentation/base/FragmenterBase.cc", "src/inet/protocolelement/fragmentation/header/FragmentNumberHeader_m.cc", "src/inet/protocolelement/fragmentation/serializer/FragmentNumberHeaderSerializer.cc"]
+}

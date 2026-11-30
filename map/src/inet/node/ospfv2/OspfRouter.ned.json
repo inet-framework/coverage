@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.node.ospfv2.OspfRouter": ["0186c954ad", "029a8300ff", "10e742f3f0", "1261f1214b", "154efd5d85", "18230f21ab", "270f418005", "360912e8ff", "3a12071232", "3aff8e7856", "3d48f5b367", "427f93fb98", "44f3507fdd", "476cf42675", "481589bc9d", "4ba1c6342a", "4e1981dfdd", "4f35fbb45d", "539f1385fa", "559cc4d78f", "58e3d67a40", "5d15cb5491", "6334bfc415", "696f30cb93", "6b5f3257ab", "6e33753f38", "6ee87ac357", "7dbac73e2c", "8121bf19be", "85d314176b", "86097bb6ad", "88194e6fc3", "88dbb48fec", "8992fee7ae", "8a52d74e75", "8ca2d03adf", "8cf2496acc", "91a9be6d25", "9ad134b2dd", "a991814268", "acc706e59d", "ae77518c8b", "b49274f9f9", "b7a430a5bd", "c5cb5198fb", "c5d06f5daf", "c712b213b9", "caf3cba5dd", "cb68286d95", "cbe69d0ca3", "d291976a90", "d6899e09bc", "db4e6ba481", "decc72fe99", "e1a01a6f36", "e5f0cc3d12", "e74618fa59", "e9862e0e14", "f646b9bbf7", "f7a3d3fe14", "fbc0a5eb31", "fc509acc24", "fd853bd7f2", "fe458b4c97"]
+}
+}

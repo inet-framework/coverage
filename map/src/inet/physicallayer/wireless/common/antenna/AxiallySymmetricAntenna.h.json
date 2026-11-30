@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [30, 30], "name": "inet::physicallayer::AxiallySymmetricAntenna::AntennaGain::getMinGain() const", "runs": ["04186befc3", "25784c16b9", "4510d2a7c4", "58d0b428d9", "72c61efc5d", "83f264f203", "afc6f173e8"], "tus": ["src/inet/physicallayer/wireless/common/antenna/AxiallySymmetricAntenna.cc"]},
+{"lines": [31, 31], "name": "inet::physicallayer::AxiallySymmetricAntenna::AntennaGain::getMaxGain() const", "runs": ["04186befc3", "25784c16b9", "4510d2a7c4", "58d0b428d9", "72c61efc5d", "83f264f203", "afc6f173e8"], "tus": ["src/inet/physicallayer/wireless/common/antenna/AxiallySymmetricAntenna.cc"]},
+{"lines": [44, 44], "name": "inet::physicallayer::AxiallySymmetricAntenna::getGain() const", "runs": ["04186befc3", "25784c16b9", "4510d2a7c4", "58d0b428d9", "72c61efc5d", "83f264f203", "afc6f173e8"], "tus": ["src/inet/physicallayer/wireless/common/antenna/AxiallySymmetricAntenna.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/antenna/AxiallySymmetricAntenna.cc"]
+}

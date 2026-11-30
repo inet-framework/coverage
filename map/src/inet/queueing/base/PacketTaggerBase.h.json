@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/queueing/base/PacketTaggerBase.cc", "src/inet/queueing/marker/ContentBasedTagger.cc", "src/inet/queueing/marker/PacketTagger.cc"]
+}

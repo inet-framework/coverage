@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [27, 38], "name": "inet::visualizer::DataLinkCanvasVisualizer::isLinkStart(omnetpp::cModule*) const"},
+{"lines": [41, 52], "name": "inet::visualizer::DataLinkCanvasVisualizer::isLinkEnd(omnetpp::cModule*) const"},
+{"lines": [55, 61], "name": "inet::visualizer::DataLinkCanvasVisualizer::createLinkVisualization(omnetpp::cModule*, omnetpp::cModule*, omnetpp::cPacket*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

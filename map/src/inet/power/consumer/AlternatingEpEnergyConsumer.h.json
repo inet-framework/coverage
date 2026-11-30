@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [37, 37], "name": "inet::power::AlternatingEpEnergyConsumer::numInitStages() const", "runs": ["2298faa678", "31688158ad", "73629b020d"], "tus": ["src/inet/power/consumer/AlternatingEpEnergyConsumer.cc"]},
+{"lines": [47, 47], "name": "inet::power::AlternatingEpEnergyConsumer::getEnergySource() const", "tus": ["src/inet/power/consumer/AlternatingEpEnergyConsumer.cc"]},
+{"lines": [48, 48], "name": "inet::power::AlternatingEpEnergyConsumer::getPowerConsumption() const", "runs": ["2298faa678", "31688158ad", "73629b020d"], "tus": ["src/inet/power/consumer/AlternatingEpEnergyConsumer.cc"]}
+],
+"included_by": ["src/inet/power/consumer/AlternatingEpEnergyConsumer.cc"]
+}

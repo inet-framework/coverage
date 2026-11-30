@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [161, 161], "name": "inet::PatternMatcher::debugStr[abi:cxx11]()"},
+{"lines": [167, 167], "name": "inet::PatternMatcher::dump()"}
+],
+"included_by": ["src/inet/common/PatternMatcher.cc", "src/inet/common/Topology.cc", "src/inet/linklayer/configurator/common/L2NetworkConfigurator.cc", "src/inet/linklayer/configurator/common/L2NodeConfigurator.cc", "src/inet/linklayer/configurator/gatescheduling/base/GateScheduleConfiguratorBase.cc", "src/inet/linklayer/configurator/gatescheduling/common/EagerGateScheduleConfigurator.cc", "src/inet/networklayer/common/InterfaceMatcher.cc", "src/inet/networklayer/common/L3AddressResolver.cc", "src/inet/networklayer/configurator/base/L3NetworkConfiguratorBase.cc", "src/inet/networklayer/configurator/ipv4/Ipv4NetworkConfigurator.cc", "src/inet/networklayer/configurator/ipv4/Ipv4NodeConfigurator.cc", "src/inet/networklayer/configurator/ipv6/Ipv6NetworkConfigurator.cc", "src/inet/networklayer/configurator/ipv6/Ipv6NodeConfigurator.cc", "src/inet/networklayer/configurator/nexthop/NextHopNetworkConfigurator.cc", "src/inet/networklayer/internetcloud/MatrixCloudDelayer.cc", "src/inet/networklayer/ipv4/Ipv4RoutingTable.cc", "src/inet/protocolelement/redundancy/StreamFilter.cc", "src/inet/queueing/filter/LabelFilter.cc", "src/inet/routing/ospfv2/Ospfv2ConfigReader.cc"],
+"test_runs": ["61a1051c9f"]
+}

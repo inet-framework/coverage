@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.rip.simpletest.SimpleTest": ["01c995d7de", "49f521283f", "73e9613266", "769a206ff6", "91e727f13d", "bc35831c50", "c344a81a94", "ce5cf35743", "e1e5662076"],
+"inet.examples.rip.simpletest.SimpleTest.C": ["01c995d7de", "49f521283f", "73e9613266", "769a206ff6", "91e727f13d", "bc35831c50", "c344a81a94", "ce5cf35743", "e1e5662076"]
+}
+}

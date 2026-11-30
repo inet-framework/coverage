@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [53, 53], "name": "inet::IdealOscillator::getComputationOrigin() const", "tus": ["src/inet/clock/oscillator/IdealOscillator.cc"]},
+{"lines": [55, 55], "name": "inet::IdealOscillator::getNominalTickLength() const", "tus": ["src/inet/clock/oscillator/IdealOscillator.cc"]},
+{"lines": [57, 57], "name": "inet::IdealOscillator::getNumTicksAtOrigin() const", "tus": ["src/inet/clock/oscillator/IdealOscillator.cc"]}
+],
+"included_by": ["src/inet/clock/oscillator/IdealOscillator.cc"]
+}

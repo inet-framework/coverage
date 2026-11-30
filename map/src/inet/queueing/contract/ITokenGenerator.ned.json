@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.queueing.contract.ITokenGenerator": ["03123ed3be", "044502dbaf", "08c2c7d236", "0ae292c8a0", "0d174a8113", "0d280e466a", "124d156e19", "12fa49e3a1", "245e368e87", "2e53f12889", "30874fdc87", "310f096233", "3904bb2f30", "397496cb91", "3af379898f", "4ae542e018", "4d918af69f", "523f5d0913", "5451b217f8", "56959a1918", "71b7a4dd4c", "9a8cb2f80e", "9e637ddc33", "a133d679a8", "b8e9e84b1c", "bb5a595b01", "c88812eead", "caac5a5622", "d82a0c5f12", "e63d3030bb", "f48473acb0", "f81477dd28", "fdb070cb59", "fdc186fc53", "ff73c9b214"]
+}
+}

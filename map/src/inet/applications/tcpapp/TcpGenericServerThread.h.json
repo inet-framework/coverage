@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [22, 22], "name": "inet::TcpGenericServerThread::TcpGenericServerThread()", "tus": ["src/inet/applications/tcpapp/TcpGenericServerThread.cc"]}
+],
+"included_by": ["src/inet/applications/tcpapp/TcpGenericServerThread.cc"]
+}

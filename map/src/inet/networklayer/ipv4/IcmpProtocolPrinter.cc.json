@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [19, 56], "name": "inet::IcmpProtocolPrinter::print(inet::IntrusivePtr<inet::Chunk const> const&, inet::Protocol const*, omnetpp::cMessagePrinter::Options const*, inet::ProtocolPrinter::Context&) const", "runs": ["38fa7bc103", "3fdb9ab28e", "412cbf43d8", "b17dc308f5", "c750f1945a", "dc38a2461e"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

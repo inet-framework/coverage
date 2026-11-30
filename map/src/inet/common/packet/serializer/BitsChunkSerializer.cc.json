@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [18, 23], "name": "inet::BitsChunkSerializer::serialize(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&, inet::units::value<long, inet::units::units::b>, inet::units::value<long, inet::units::uni", "runs": ["6243b44e2d", "66a51915d2", "d6615e79e7"]},
+{"lines": [26, 34], "name": "inet::BitsChunkSerializer::deserialize(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

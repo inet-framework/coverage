@@ -1,0 +1,10 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [13, 17], "name": "inet::HeatMapFigure::HeatMapFigure(int, char const*)"},
+{"lines": [20, 22], "name": "inet::HeatMapFigure::getHeat(int, int)"},
+{"lines": [25, 31], "name": "inet::HeatMapFigure::setHeat(int, int, double)"},
+{"lines": [34, 37], "name": "inet::HeatMapFigure::heatPoint(int, int)"},
+{"lines": [40, 67], "name": "inet::HeatMapFigure::heatLine(int, int, int, int)"},
+{"lines": [70, 78], "name": "inet::HeatMapFigure::coolDown()"}
+]
+}

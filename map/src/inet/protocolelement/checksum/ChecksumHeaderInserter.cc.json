@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [20, 27], "name": "inet::ChecksumHeaderInserter::initialize(int)", "runs": ["248e8b5e11", "3234777de4", "35f0d51999", "366c8c1407", "36ad5d5bce", "377b01e99b", "4085cc7234", "518a7cf6cb", "5cc2e3554d", "611da85de1", "7c723a8574", "e33a929bd4", "f44045b756", "f76a7df92b", "f9c4101f9b"]},
+{"lines": [30, 39], "name": "inet::ChecksumHeaderInserter::processPacket(inet::Packet*)", "runs": ["248e8b5e11", "3234777de4", "35f0d51999", "366c8c1407", "36ad5d5bce", "377b01e99b", "4085cc7234", "518a7cf6cb", "5cc2e3554d", "611da85de1", "7c723a8574", "e33a929bd4", "f44045b756", "f76a7df92b", "f9c4101f9b"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

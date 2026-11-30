@@ -1,0 +1,15 @@
+{
+"functions": [
+{"lines": [23, 25], "name": "inet::physicallayer::Ieee802154UwbIrReceiver::printToStream(std::ostream&, int, int) const"},
+{"lines": [28, 30], "name": "inet::physicallayer::Ieee802154UwbIrReceiver::createListening(inet::physicallayer::IRadio const*, omnetpp::SimTime, omnetpp::SimTime, inet::Coord const&, inet::Coord const&) const"},
+{"lines": [33, 35], "name": "inet::physicallayer::Ieee802154UwbIrReceiver::computeListeningDecision(inet::physicallayer::IListening const*, inet::physicallayer::IInterference const*) const"},
+{"lines": [38, 40], "name": "inet::physicallayer::Ieee802154UwbIrReceiver::computeIsReceptionAttempted(inet::physicallayer::IListening const*, inet::physicallayer::IReception const*, inet::physicallayer::IRadioSignal::SignalPart,"},
+{"lines": [43, 59], "name": "inet::physicallayer::Ieee802154UwbIrReceiver::computeIsReceptionSuccessful(inet::physicallayer::IListening const*, inet::physicallayer::IReception const*, inet::physicallayer::IRadioSignal::SignalPart"},
+{"lines": [62, 65], "name": "inet::physicallayer::Ieee802154UwbIrReceiver::computeReceptionDecision(inet::physicallayer::IListening const*, inet::physicallayer::IReception const*, inet::physicallayer::IRadioSignal::SignalPart, in"},
+{"lines": [68, 107], "name": "inet::physicallayer::Ieee802154UwbIrReceiver::decode(inet::physicallayer::IReception const*, std::vector<inet::physicallayer::IReception const*, std::allocator<inet::physicallayer::IReception const*>>"},
+{"lines": [116, 167], "name": "inet::physicallayer::Ieee802154UwbIrReceiver::integrateWindow(omnetpp::SimTime const&, omnetpp::SimTime const&, inet::physicallayer::IReception const*, std::vector<inet::physicallayer::IReception cons"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

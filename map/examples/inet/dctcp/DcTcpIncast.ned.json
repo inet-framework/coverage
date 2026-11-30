@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.inet.dctcp.DcTcpIncast": ["3d994b3c2e", "4fb3cee254", "551664be39", "6b2ccd8fde", "cb532287e6", "f8f04b323e"],
+"inet.examples.inet.dctcp.DcTcpIncast.NormalP": ["3d994b3c2e", "4fb3cee254", "551664be39", "6b2ccd8fde", "cb532287e6", "f8f04b323e"]
+}
+}

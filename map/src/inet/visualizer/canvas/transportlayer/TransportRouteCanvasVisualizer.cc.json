@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [37, 49], "name": "inet::visualizer::TransportRouteCanvasVisualizer::isPathStart(omnetpp::cModule*) const"},
+{"lines": [52, 64], "name": "inet::visualizer::TransportRouteCanvasVisualizer::isPathEnd(omnetpp::cModule*) const"},
+{"lines": [67, 84], "name": "inet::visualizer::TransportRouteCanvasVisualizer::isPathElement(omnetpp::cModule*) const"},
+{"lines": [87, 93], "name": "inet::visualizer::TransportRouteCanvasVisualizer::createPathVisualization(char const*, std::vector<int, std::allocator<int>> const&, omnetpp::cPacket*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

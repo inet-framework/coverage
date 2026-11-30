@@ -1,0 +1,25 @@
+{
+"functions": [
+{"lines": [37, 37], "name": "inet::SignalFigure::setOpacity(double)", "tus": ["src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]},
+{"lines": [38, 38], "name": "inet::SignalFigure::setBounds(omnetpp::cFigure::Rectangle const&)", "tus": ["src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]},
+{"lines": [39, 39], "name": "inet::SignalFigure::setInnerRx(double)", "tus": ["src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]},
+{"lines": [40, 40], "name": "inet::SignalFigure::setInnerRy(double)", "tus": ["src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]},
+{"lines": [42, 42], "name": "inet::SignalFigure::getRingCount() const"},
+{"lines": [45, 45], "name": "inet::SignalFigure::getRingSize() const"},
+{"lines": [46, 46], "name": "inet::SignalFigure::setRingSize(double)", "tus": ["src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]},
+{"lines": [48, 48], "name": "inet::SignalFigure::getFadingDistance() const"},
+{"lines": [49, 49], "name": "inet::SignalFigure::setFadingDistance(double)", "tus": ["src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]},
+{"lines": [51, 51], "name": "inet::SignalFigure::getFadingFactor() const"},
+{"lines": [52, 52], "name": "inet::SignalFigure::setFadingFactor(double)", "tus": ["src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]},
+{"lines": [54, 54], "name": "inet::SignalFigure::getWaveCount() const"},
+{"lines": [57, 57], "name": "inet::SignalFigure::getWaveLength() const", "tus": ["src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]},
+{"lines": [58, 58], "name": "inet::SignalFigure::setWaveLength(double)", "tus": ["src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]},
+{"lines": [60, 60], "name": "inet::SignalFigure::getWaveWidth() const"},
+{"lines": [61, 61], "name": "inet::SignalFigure::setWaveWidth(double)", "tus": ["src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]},
+{"lines": [63, 63], "name": "inet::SignalFigure::getWaveOffset() const"},
+{"lines": [64, 64], "name": "inet::SignalFigure::setWaveOffset(double)", "tus": ["src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]},
+{"lines": [66, 66], "name": "inet::SignalFigure::getWaveOpacityFactor() const"},
+{"lines": [67, 67], "name": "inet::SignalFigure::setWaveOpacityFactor(double)", "tus": ["src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]}
+],
+"included_by": ["src/inet/common/figures/SignalFigure.cc", "src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]
+}

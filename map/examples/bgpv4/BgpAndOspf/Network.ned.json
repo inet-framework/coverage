@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.bgpv4.BgpAndOspf.BgpNetwork": ["3d48f5b367", "481589bc9d", "c5d06f5daf"],
+"inet.examples.bgpv4.BgpAndOspf.BgpNetwork.LINK_100": ["3d48f5b367", "481589bc9d", "c5d06f5daf"]
+}
+}

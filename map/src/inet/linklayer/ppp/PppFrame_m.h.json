@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [89, 89], "name": "inet::PppHeader::dup() const", "tus": ["src/inet/linklayer/ppp/PppFrame_m.cc"]},
+{"lines": [106, 106], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::PppHeader const&)"},
+{"lines": [107, 107], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::PppHeader&)"},
+{"lines": [137, 137], "name": "inet::PppTrailer::dup() const", "tus": ["src/inet/linklayer/ppp/PppFrame_m.cc"]},
+{"lines": [148, 148], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::PppTrailer const&)"},
+{"lines": [149, 149], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::PppTrailer&)"},
+{"lines": [157, 157], "name": "inet::PppHeader* omnetpp::fromAnyPtr<inet::PppHeader>(omnetpp::any_ptr)", "runs": ["a3a5d809e9"], "tus": ["src/inet/linklayer/ppp/PppFrame_m.cc"]},
+{"lines": [158, 158], "name": "inet::PppTrailer* omnetpp::fromAnyPtr<inet::PppTrailer>(omnetpp::any_ptr)", "runs": ["a3a5d809e9"], "tus": ["src/inet/linklayer/ppp/PppFrame_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ppp/Ppp.cc", "src/inet/linklayer/ppp/PppFrame_m.cc", "src/inet/linklayer/ppp/PppHeaderSerializer.cc", "src/inet/linklayer/ppp/PppProtocolDissector.cc", "src/inet/linklayer/ppp/PppProtocolPrinter.cc"],
+"test_runs": ["140ae6ea7e", "3db6da3344", "4251c04451", "617a3a1459", "6c0c5f4c5d", "727f19e327", "7b8148533d", "81dab7491f", "84158af014", "9633dbde30", "a2da9dc507", "c9df3d7c93", "caab9ae19b", "cb4809bc66", "e033ece060", "f2b691b1dd", "f3ccf6ed39", "f40c5098b8", "f77c52310d", "f883a8346f", "ffff67339c"]
+}

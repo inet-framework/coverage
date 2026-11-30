@@ -1,0 +1,11 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [25, 25], "name": "inet::EthernetMacAddressFieldsSerializer::EthernetMacAddressFieldsSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ethernet/common/EthernetMacHeaderSerializer.cc"]},
+{"constructor_or_destructor": true, "lines": [38, 38], "name": "inet::EthernetTypeOrLengthFieldSerializer::EthernetTypeOrLengthFieldSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ethernet/common/EthernetMacHeaderSerializer.cc"]},
+{"constructor_or_destructor": true, "lines": [51, 51], "name": "inet::EthernetMacHeaderSerializer::EthernetMacHeaderSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ethernet/common/EthernetMacHeaderSerializer.cc"]},
+{"constructor_or_destructor": true, "lines": [61, 61], "name": "inet::EthernetPaddingSerializer::EthernetPaddingSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ethernet/common/EthernetMacHeaderSerializer.cc"]},
+{"constructor_or_destructor": true, "lines": [71, 71], "name": "inet::EthernetFcsSerializer::EthernetFcsSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ethernet/common/EthernetMacHeaderSerializer.cc"]}
+],
+"included_by": ["src/inet/linklayer/ethernet/common/EthernetMacHeaderSerializer.cc"],
+"test_runs": ["733e98bdc7"]
+}

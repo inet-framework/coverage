@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [23, 50], "name": "inet::Ipv4FlatNetworkConfigurator::initialize(int)"},
+{"lines": [53, 70], "name": "inet::Ipv4FlatNetworkConfigurator::extractTopology(inet::Topology&, std::vector<inet::Ipv4FlatNetworkConfigurator::NodeInfo, std::allocator<inet::Ipv4FlatNetworkConfigurator::NodeInfo>>&)"},
+{"lines": [73, 101], "name": "inet::Ipv4FlatNetworkConfigurator::assignAddresses(inet::Topology&, std::vector<inet::Ipv4FlatNetworkConfigurator::NodeInfo, std::allocator<inet::Ipv4FlatNetworkConfigurator::NodeInfo>>&)"},
+{"lines": [104, 141], "name": "inet::Ipv4FlatNetworkConfigurator::addDefaultRoutes(inet::Topology&, std::vector<inet::Ipv4FlatNetworkConfigurator::NodeInfo, std::allocator<inet::Ipv4FlatNetworkConfigurator::NodeInfo>>&)"},
+{"lines": [144, 196], "name": "inet::Ipv4FlatNetworkConfigurator::fillRoutingTables(inet::Topology&, std::vector<inet::Ipv4FlatNetworkConfigurator::NodeInfo, std::allocator<inet::Ipv4FlatNetworkConfigurator::NodeInfo>>&)"},
+{"lines": [199, 201], "name": "inet::Ipv4FlatNetworkConfigurator::handleMessage(omnetpp::cMessage*)"},
+{"lines": [204, 210], "name": "inet::Ipv4FlatNetworkConfigurator::updateNodeCounts(inet::Topology&, std::vector<inet::Ipv4FlatNetworkConfigurator::NodeInfo, std::allocator<inet::Ipv4FlatNetworkConfigurator::NodeInfo>>&)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

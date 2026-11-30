@@ -1,0 +1,17 @@
+{
+"functions": [
+{"lines": [74, 74], "name": "inet::DscpTagBase::dup() const", "tus": ["src/inet/networklayer/common/DscpTag_m.cc"]},
+{"lines": [82, 82], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::DscpTagBase const&)"},
+{"lines": [83, 83], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::DscpTagBase&)"},
+{"lines": [112, 112], "name": "inet::DscpReq::dup() const", "tus": ["src/inet/networklayer/common/DscpTag_m.cc"]},
+{"lines": [117, 117], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::DscpReq const&)"},
+{"lines": [118, 118], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::DscpReq&)"},
+{"lines": [147, 147], "name": "inet::DscpInd::dup() const", "runs": ["0697f72682", "0c393cd944", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "7f5fcfc9cb", "8ef6f32c8d", "919307054a", "998d5dfee5", "a18f784d74", "b209cfcabc", "b36d7bea00", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b"], "tus": ["src/inet/networklayer/common/DscpTag_m.cc"]},
+{"lines": [152, 152], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::DscpInd const&)"},
+{"lines": [153, 153], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::DscpInd&)"},
+{"lines": [161, 161], "name": "inet::DscpTagBase* omnetpp::fromAnyPtr<inet::DscpTagBase>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/common/DscpTag_m.cc"]},
+{"lines": [162, 162], "name": "inet::DscpReq* omnetpp::fromAnyPtr<inet::DscpReq>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/common/DscpTag_m.cc"]},
+{"lines": [163, 163], "name": "inet::DscpInd* omnetpp::fromAnyPtr<inet::DscpInd>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/common/DscpTag_m.cc"]}
+],
+"included_by": ["src/inet/emulation/networklayer/ipv4/Ipv4Encap.cc", "src/inet/networklayer/common/DscpTag_m.cc", "src/inet/networklayer/ipv4/Igmpv3.cc", "src/inet/networklayer/ipv4/Ipv4.cc", "src/inet/networklayer/ipv6/Ipv6.cc", "src/inet/queueing/base/PacketTaggerBase.cc", "src/inet/transportlayer/contract/udp/UdpSocket.cc", "src/inet/transportlayer/tcp/TcpConnectionUtil.cc", "src/inet/transportlayer/udp/Udp.cc"]
+}

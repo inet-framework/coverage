@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [61, 61], "name": "inet::bgp::doParsimPacking(omnetpp::cCommBuffer*, inet::bgp::BgpSessionType const&)", "tus": ["src/inet/routing/bgpv4/bgpmessage/BgpHeader_m.cc"]},
+{"lines": [62, 62], "name": "inet::bgp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::bgp::BgpSessionType&)", "tus": ["src/inet/routing/bgpv4/bgpmessage/BgpHeader_m.cc"]},
+{"lines": [79, 79], "name": "inet::bgp::doParsimPacking(omnetpp::cCommBuffer*, inet::bgp::BgpPathSegmentType const&)", "tus": ["src/inet/routing/bgpv4/bgpmessage/BgpHeader_m.cc"]},
+{"lines": [80, 80], "name": "inet::bgp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::bgp::BgpPathSegmentType&)", "tus": ["src/inet/routing/bgpv4/bgpmessage/BgpHeader_m.cc"]},
+{"lines": [101, 101], "name": "inet::bgp::doParsimPacking(omnetpp::cCommBuffer*, inet::bgp::BgpSelfMsgKind const&)"},
+{"lines": [102, 102], "name": "inet::bgp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::bgp::BgpSelfMsgKind&)"},
+{"lines": [127, 127], "name": "inet::bgp::doParsimPacking(omnetpp::cCommBuffer*, inet::bgp::BgpProcessResult const&)"},
+{"lines": [128, 128], "name": "inet::bgp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::bgp::BgpProcessResult&)"}
+],
+"included_by": ["src/inet/routing/bgpv4/Bgp.cc", "src/inet/routing/bgpv4/BgpCommon_m.cc", "src/inet/routing/bgpv4/BgpConfigReader.cc", "src/inet/routing/bgpv4/BgpFsm.cc", "src/inet/routing/bgpv4/BgpProtocolDissector.cc", "src/inet/routing/bgpv4/BgpRouter.cc", "src/inet/routing/bgpv4/BgpSession.cc", "src/inet/routing/bgpv4/bgpmessage/BgpHeaderSerializer.cc", "src/inet/routing/bgpv4/bgpmessage/BgpHeader_m.cc", "src/inet/routing/bgpv4/bgpmessage/BgpUpdate.cc"]
+}

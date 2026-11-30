@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [29, 29], "name": "inet::queueing::PacketSendToPush::getConsumer(omnetpp::cGate const*)", "tus": ["src/inet/queueing/common/PacketSendToPush.cc"]},
+{"lines": [31, 31], "name": "inet::queueing::PacketSendToPush::supportsPacketPushing(omnetpp::cGate const*) const", "runs": ["df863fc611"], "tus": ["src/inet/queueing/common/PacketSendToPush.cc"]},
+{"lines": [32, 32], "name": "inet::queueing::PacketSendToPush::supportsPacketPulling(omnetpp::cGate const*) const", "runs": ["df863fc611"], "tus": ["src/inet/queueing/common/PacketSendToPush.cc"]},
+{"lines": [34, 34], "name": "inet::queueing::PacketSendToPush::handleCanPushPacketChanged(omnetpp::cGate const*)", "runs": ["df863fc611"], "tus": ["src/inet/queueing/common/PacketSendToPush.cc"]},
+{"lines": [35, 35], "name": "inet::queueing::PacketSendToPush::handlePushPacketProcessed(inet::Packet*, omnetpp::cGate const*, bool)", "tus": ["src/inet/queueing/common/PacketSendToPush.cc"]}
+],
+"included_by": ["src/inet/queueing/common/PacketSendToPush.cc"]
+}

@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [20, 29], "name": "inet::EthernetFragmentFcsInserter::computeComputedChecksum(inet::Packet const*, inet::ChecksumType) const", "runs": ["0b8d07df43", "31f0b871d2", "331620bc1b", "43352b566c", "71379fc243", "72e8cba564", "8b684303d4", "8e6fe34193", "e21250d4ab"]},
+{"lines": [32, 46], "name": "inet::EthernetFragmentFcsInserter::processPacket(inet::Packet*)", "runs": ["0b8d07df43", "31f0b871d2", "331620bc1b", "43352b566c", "71379fc243", "72e8cba564", "8b684303d4", "8e6fe34193", "c6bf7001a3", "cd9d6513ce", "e21250d4ab"]},
+{"lines": [49, 52], "name": "inet::EthernetFragmentFcsInserter::handlePacketProcessed(inet::Packet*)", "runs": ["0b8d07df43", "31f0b871d2", "331620bc1b", "43352b566c", "71379fc243", "72e8cba564", "8b684303d4", "8e6fe34193", "c6bf7001a3", "cd9d6513ce", "e21250d4ab"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,10 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [20, 22], "name": "inet::physicallayer::QbpskModulation::QbpskModulation()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}},
+{"lines": [25, 29], "name": "inet::physicallayer::QbpskModulation::calculateSER(double, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::compose<inet::units::unit"},
+{"lines": [32, 37], "name": "inet::physicallayer::QbpskModulation::calculateBER(double, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::compose<inet::units::unit"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

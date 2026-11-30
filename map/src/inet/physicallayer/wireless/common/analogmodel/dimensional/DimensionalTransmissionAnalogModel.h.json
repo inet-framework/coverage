@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/common/analogmodel/dimensional/DimensionalTransmissionAnalogModel.cc", "src/inet/physicallayer/wireless/common/analogmodel/dimensional/DimensionalTransmitterAnalogModel.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmTransmitter.cc", "src/inet/physicallayer/wireless/ieee802154/bitlevel/Ieee802154UwbIrTransmitter.cc"]
+}

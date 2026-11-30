@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [11, 26], "name": "InstrumentUtil::ComputeOutCode(double, double, double, double, double, double)"},
+{"lines": [29, 85], "name": "InstrumentUtil::CohenSutherlandLineClip(double&, double&, double&, double&, double, double, double, double)"}
+]
+}

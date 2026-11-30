@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.quic.byte_order.Byte_order": ["8b44ac6e4b", "c98897913f", "cdb981085c"],
+"inet.examples.quic.byte_order.Byte_order.bottleneckLink": ["8b44ac6e4b", "c98897913f", "cdb981085c"],
+"inet.examples.quic.byte_order.Byte_order.link": ["8b44ac6e4b", "c98897913f", "cdb981085c"]
+}
+}

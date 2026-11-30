@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [47, 47], "name": "doParsimPacking(omnetpp::cCommBuffer*, EigrpTimerType const&)"},
+{"lines": [48, 48], "name": "doParsimUnpacking(omnetpp::cCommBuffer*, EigrpTimerType&)"},
+{"lines": [76, 76], "name": "EigrpTimer::dup() const", "tus": ["src/inet/routing/eigrp/EigrpTimer_m.cc"]},
+{"lines": [84, 84], "name": "doParsimPacking(omnetpp::cCommBuffer*, EigrpTimer const&)"},
+{"lines": [85, 85], "name": "doParsimUnpacking(omnetpp::cCommBuffer*, EigrpTimer&)"},
+{"lines": [90, 90], "name": "EigrpTimer* omnetpp::fromAnyPtr<EigrpTimer>(omnetpp::any_ptr)", "tus": ["src/inet/routing/eigrp/EigrpTimer_m.cc"]}
+],
+"included_by": ["src/inet/routing/eigrp/EigrpDual.cc", "src/inet/routing/eigrp/EigrpRtp.cc", "src/inet/routing/eigrp/EigrpTimer_m.cc", "src/inet/routing/eigrp/pdms/EigrpIpv4Pdm.cc", "src/inet/routing/eigrp/pdms/EigrpIpv6Pdm.cc", "src/inet/routing/eigrp/pdms/EigrpMetricHelper.cc", "src/inet/routing/eigrp/tables/EigrpDisabledInterfaces.cc", "src/inet/routing/eigrp/tables/EigrpInterfaceTable.cc", "src/inet/routing/eigrp/tables/EigrpNeighborTable.cc", "src/inet/routing/eigrp/tables/EigrpRoute.cc", "src/inet/routing/eigrp/tables/EigrpTopologyTable.cc"]
+}

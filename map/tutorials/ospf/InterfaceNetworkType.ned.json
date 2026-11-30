@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.tutorials.ospf.InterfaceNetworkType": ["0488448bf1", "200d4ea7c0", "3a4e1b16f4", "96fa801363", "b8162b9429", "d166e9a1a9"],
+"inet.tutorials.ospf.InterfaceNetworkType.PppLink100M": ["0488448bf1", "200d4ea7c0", "3a4e1b16f4", "96fa801363", "b8162b9429", "d166e9a1a9"]
+}
+}

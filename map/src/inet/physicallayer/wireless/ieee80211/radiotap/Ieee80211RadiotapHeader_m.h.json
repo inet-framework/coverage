@@ -1,0 +1,20 @@
+{
+"functions": [
+{"lines": [82, 82], "name": "inet::physicallayer::doParsimPacking(omnetpp::cCommBuffer*, inet::physicallayer::Ieee80211RadiotapField const&)"},
+{"lines": [83, 83], "name": "inet::physicallayer::doParsimUnpacking(omnetpp::cCommBuffer*, inet::physicallayer::Ieee80211RadiotapField&)"},
+{"lines": [105, 105], "name": "inet::physicallayer::doParsimPacking(omnetpp::cCommBuffer*, inet::physicallayer::Ieee80211RadiotapFlag const&)"},
+{"lines": [106, 106], "name": "inet::physicallayer::doParsimUnpacking(omnetpp::cCommBuffer*, inet::physicallayer::Ieee80211RadiotapFlag&)"},
+{"lines": [130, 130], "name": "inet::physicallayer::doParsimPacking(omnetpp::cCommBuffer*, inet::physicallayer::Ieee80211RadiotapChannelFlag const&)"},
+{"lines": [131, 131], "name": "inet::physicallayer::doParsimUnpacking(omnetpp::cCommBuffer*, inet::physicallayer::Ieee80211RadiotapChannelFlag&)"},
+{"lines": [167, 167], "name": "inet::physicallayer::doParsimPacking(omnetpp::cCommBuffer*, inet::physicallayer::Ieee80211RadiotapMcsBit const&)"},
+{"lines": [168, 168], "name": "inet::physicallayer::doParsimUnpacking(omnetpp::cCommBuffer*, inet::physicallayer::Ieee80211RadiotapMcsBit&)"},
+{"lines": [192, 192], "name": "inet::physicallayer::doParsimPacking(omnetpp::cCommBuffer*, inet::physicallayer::Ieee80211RadiotapVhtBit const&)"},
+{"lines": [193, 193], "name": "inet::physicallayer::doParsimUnpacking(omnetpp::cCommBuffer*, inet::physicallayer::Ieee80211RadiotapVhtBit&)"},
+{"lines": [273, 273], "name": "inet::physicallayer::Ieee80211RadiotapHeader::dup() const", "tus": ["src/inet/physicallayer/wireless/ieee80211/radiotap/Ieee80211RadiotapHeader_m.cc"]},
+{"lines": [345, 345], "name": "inet::physicallayer::doParsimPacking(omnetpp::cCommBuffer*, inet::physicallayer::Ieee80211RadiotapHeader const&)"},
+{"lines": [346, 346], "name": "inet::physicallayer::doParsimUnpacking(omnetpp::cCommBuffer*, inet::physicallayer::Ieee80211RadiotapHeader&)"},
+{"lines": [355, 355], "name": "inet::physicallayer::Ieee80211RadiotapHeader* omnetpp::fromAnyPtr<inet::physicallayer::Ieee80211RadiotapHeader>(omnetpp::any_ptr)", "tus": ["src/inet/physicallayer/wireless/ieee80211/radiotap/Ieee80211RadiotapHeader_m.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/ieee80211/radiotap/Ieee80211RadiotapHeaderSerializer.cc", "src/inet/physicallayer/wireless/ieee80211/radiotap/Ieee80211RadiotapHeader_m.cc", "src/inet/physicallayer/wireless/ieee80211/radiotap/Ieee80211RadiotapPcapRecorderHelper.cc"],
+"test_runs": ["bb610353ec", "c4a50b2a9b"]
+}

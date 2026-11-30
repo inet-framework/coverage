@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [25, 25], "name": "inet::physicallayer::_4PpmModulation::printToStream(std::ostream&, int, int) const", "tus": ["src/inet/physicallayer/wireless/common/modulation/4PpmModulation.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/modulation/4PpmModulation.cc", "src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211IrMode.cc"]
+}

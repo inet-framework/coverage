@@ -1,0 +1,12 @@
+{
+"sections": {
+"Config DisplayingAll": ["15eec5f700", "319f52195f", "4b4ac4c147"],
+"Config Dynamic": ["39f95f7c0f", "4beaefb11e", "5a0a469ac6"],
+"Config Filtered": ["2d2560a214", "608baf5762", "7595d5f91f"],
+"Config Unfiltered": ["13b1877f45", "22bd613cbb", "f5c53adc6c"],
+"General": ["13b1877f45", "15eec5f700", "22bd613cbb", "2d2560a214", "319f52195f", "39f95f7c0f", "4b4ac4c147", "4beaefb11e", "5a0a469ac6", "608baf5762", "7595d5f91f", "f5c53adc6c"]
+},
+"data": {
+"read": ["13b1877f45", "15eec5f700", "22bd613cbb", "2d2560a214", "319f52195f", "39f95f7c0f", "4b4ac4c147", "4beaefb11e", "5a0a469ac6", "608baf5762", "7595d5f91f", "f5c53adc6c"]
+}
+}

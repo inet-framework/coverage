@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [25, 27], "name": "inet::ospf::OspfPacketSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const"},
+{"lines": [30, 65], "name": "inet::ospf::OspfPacketSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

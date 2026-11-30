@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [74, 74], "name": "inet::ChecksumHeader::dup() const", "tus": ["src/inet/protocolelement/checksum/header/ChecksumHeader_m.cc"]},
+{"lines": [85, 85], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::ChecksumHeader const&)"},
+{"lines": [86, 86], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::ChecksumHeader&)"},
+{"lines": [94, 94], "name": "inet::ChecksumHeader* omnetpp::fromAnyPtr<inet::ChecksumHeader>(omnetpp::any_ptr)", "tus": ["src/inet/protocolelement/checksum/header/ChecksumHeader_m.cc"]}
+],
+"included_by": ["src/inet/protocolelement/checksum/ChecksumHeaderChecker.cc", "src/inet/protocolelement/checksum/ChecksumHeaderInserter.cc", "src/inet/protocolelement/checksum/header/ChecksumHeader_m.cc", "src/inet/protocolelement/checksum/serializer/ChecksumHeaderSerializer.cc"],
+"test_runs": ["f44045b756"]
+}

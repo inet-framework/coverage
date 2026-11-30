@@ -1,0 +1,17 @@
+{
+"functions": [
+{"lines": [19, 33], "name": "inet::queueing::DynamicClassifier::initialize(int)", "runs": ["65f45d56eb", "9d9bb672e6", "b7bff00cc1", "c2e905fbe0", "e6bfe5f8e4"]},
+{"lines": [36, 38], "name": "inet::queueing::DynamicClassifier::getClassIndex(inet::Packet*) const", "runs": ["9d9bb672e6", "b7bff00cc1", "c2e905fbe0", "e6bfe5f8e4"]},
+{"lines": [41, 44], "name": "inet::queueing::DynamicClassifier::classifyPacket(inet::Packet*) const", "runs": ["9d9bb672e6", "b7bff00cc1", "c2e905fbe0", "e6bfe5f8e4"]},
+{"lines": [47, 51], "name": "inet::queueing::DynamicClassifier::createBranchIfNeeded(inet::Packet*)", "runs": ["9d9bb672e6", "b7bff00cc1", "c2e905fbe0", "e6bfe5f8e4"]},
+{"lines": [54, 83], "name": "inet::queueing::DynamicClassifier::createBranch()", "runs": ["9d9bb672e6", "b7bff00cc1", "c2e905fbe0", "e6bfe5f8e4"]},
+{"lines": [86, 98], "name": "inet::queueing::DynamicClassifier::createBranchModule(int, omnetpp::cGate*)", "runs": ["9d9bb672e6", "b7bff00cc1", "c2e905fbe0", "e6bfe5f8e4"]},
+{"lines": [101, 104], "name": "inet::queueing::DynamicClassifier::startPacketStreaming(inet::Packet*)"},
+{"lines": [107, 112], "name": "inet::queueing::DynamicClassifier::canPushPacket(inet::Packet*, omnetpp::cGate const*) const", "runs": ["9d9bb672e6", "c2e905fbe0", "e6bfe5f8e4"]},
+{"lines": [115, 118], "name": "inet::queueing::DynamicClassifier::canPushSomePacket(omnetpp::cGate const*) const", "runs": ["b7bff00cc1", "e6bfe5f8e4"]},
+{"lines": [121, 125], "name": "inet::queueing::DynamicClassifier::pushPacket(inet::Packet*, omnetpp::cGate const*)", "runs": ["9d9bb672e6", "b7bff00cc1", "c2e905fbe0", "e6bfe5f8e4"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

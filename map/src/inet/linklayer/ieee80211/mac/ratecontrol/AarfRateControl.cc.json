@@ -1,0 +1,17 @@
+{
+"functions": [
+{"lines": [18, 33], "name": "inet::ieee80211::AarfRateControl::initialize(int)", "runs": ["00ba4736f1", "0d4ffc9969", "1841902974", "1c0559b77e", "22acdbe4d6", "3781c4809b", "5975df86ef", "5f746ef6b7", "75460ca249", "7fa9df3de7", "89a2d0c124", "97273631d3", "d3309ad18c", "e30e70fcba", "fa687ec4e7", "fa73e30ffa"]},
+{"lines": [36, 38], "name": "inet::ieee80211::AarfRateControl::handleMessage(omnetpp::cMessage*)"},
+{"lines": [41, 53], "name": "inet::ieee80211::AarfRateControl::getState(inet::MacAddress const&)", "runs": ["00ba4736f1", "0d4ffc9969", "1841902974", "1c0559b77e", "22acdbe4d6", "3781c4809b", "5975df86ef", "5f746ef6b7", "75460ca249", "7fa9df3de7", "89a2d0c124", "97273631d3", "d3309ad18c", "e30e70fcba", "fa687ec4e7", "fa73e30ffa"]},
+{"lines": [56, 89], "name": "inet::ieee80211::AarfRateControl::frameTransmitted(inet::Packet*, int, bool, bool)", "runs": ["00ba4736f1", "0d4ffc9969", "1841902974", "1c0559b77e", "22acdbe4d6", "3781c4809b", "5975df86ef", "5f746ef6b7", "75460ca249", "7fa9df3de7", "89a2d0c124", "97273631d3", "d3309ad18c", "e30e70fcba", "fa687ec4e7", "fa73e30ffa"]},
+{"lines": [92, 95], "name": "inet::ieee80211::AarfRateControl::multiplyIncreaseThreshold(inet::ieee80211::AarfRateControl::State&, double)", "runs": ["1841902974", "22acdbe4d6", "89a2d0c124", "97273631d3", "d3309ad18c", "e30e70fcba", "fa687ec4e7"]},
+{"lines": [98, 100], "name": "inet::ieee80211::AarfRateControl::resetIncreaseThreshdold(inet::ieee80211::AarfRateControl::State&)", "runs": ["1841902974", "22acdbe4d6", "89a2d0c124", "97273631d3", "d3309ad18c", "e30e70fcba", "fa687ec4e7"]},
+{"lines": [103, 105], "name": "inet::ieee80211::AarfRateControl::resetTimer(inet::ieee80211::AarfRateControl::State&)", "runs": ["00ba4736f1", "0d4ffc9969", "1841902974", "1c0559b77e", "22acdbe4d6", "3781c4809b", "5975df86ef", "5f746ef6b7", "75460ca249", "89a2d0c124", "97273631d3", "d3309ad18c", "e30e70fcba", "fa687ec4e7", "fa73e30ffa"]},
+{"lines": [108, 115], "name": "inet::ieee80211::AarfRateControl::increaseRateIfTimerIsExpired(inet::ieee80211::AarfRateControl::State&)", "runs": ["00ba4736f1", "0d4ffc9969", "1841902974", "1c0559b77e", "22acdbe4d6", "3781c4809b", "5975df86ef", "5f746ef6b7", "75460ca249", "7fa9df3de7", "89a2d0c124", "97273631d3", "d3309ad18c", "e30e70fcba", "fa687ec4e7", "fa73e30ffa"]},
+{"lines": [118, 119], "name": "inet::ieee80211::AarfRateControl::frameReceived(inet::Packet*)"},
+{"lines": [122, 128], "name": "inet::ieee80211::AarfRateControl::getRate(inet::MacAddress const&)", "runs": ["0d4ffc9969", "1841902974", "1c0559b77e", "22acdbe4d6", "3781c4809b", "5975df86ef", "5f746ef6b7", "7fa9df3de7", "89a2d0c124", "97273631d3", "d3309ad18c", "e30e70fcba", "fa687ec4e7"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

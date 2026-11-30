@@ -1,0 +1,16 @@
+{
+"functions": [
+{"lines": [17, 29], "name": "inet::queueing::PacketPullerBase::initialize(int)"},
+{"lines": [32, 34], "name": "inet::queueing::PacketPullerBase::canPullSomePacket(omnetpp::cGate const*) const"},
+{"lines": [37, 39], "name": "inet::queueing::PacketPullerBase::canPullPacket(omnetpp::cGate const*) const"},
+{"lines": [42, 44], "name": "inet::queueing::PacketPullerBase::pullPacket(omnetpp::cGate const*)"},
+{"lines": [47, 49], "name": "inet::queueing::PacketPullerBase::pullPacketStart(omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1>>>)"},
+{"lines": [52, 54], "name": "inet::queueing::PacketPullerBase::pullPacketEnd(omnetpp::cGate const*)"},
+{"lines": [57, 59], "name": "inet::queueing::PacketPullerBase::pullPacketProgress(omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1>>>, ine"},
+{"lines": [62, 66], "name": "inet::queueing::PacketPullerBase::handleCanPullPacketChanged(omnetpp::cGate const*)"},
+{"lines": [69, 73], "name": "inet::queueing::PacketPullerBase::handlePullPacketProcessed(inet::Packet*, omnetpp::cGate const*, bool)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

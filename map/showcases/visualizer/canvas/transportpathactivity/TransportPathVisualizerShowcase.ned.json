@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.showcases.visualizer.canvas.transportpathactivity.TransportPathVisualizerFilteringShowcase": ["770fa0c041", "d4f8b76fe2", "ec0caffd2f"],
+"inet.showcases.visualizer.canvas.transportpathactivity.TransportPathVisualizerSimpleWiredShowcase": ["0b12cd0862", "8f1f8ab5cb", "8fae883be2"],
+"inet.showcases.visualizer.canvas.transportpathactivity.TransportPathVisualizerSimpleWirelessShowcase": ["43471240d0", "6cfe4a59cf", "a7c9903176"]
+}
+}

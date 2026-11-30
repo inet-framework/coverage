@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.physicallayer.wireless.ieee802154.packetlevel.Ieee802154NarrowbandScalarRadioMedium": ["150dca022b", "34a3f78da0", "834e2a7817", "c57e382721"]
+}
+}

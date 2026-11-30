@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [14, 24], "name": "inet::quic::QuicMaxDataFrame::QuicMaxDataFrame(inet::quic::Connection*, unsigned long)", "runs": ["6c607d361e", "db2d7489a0", "ea0b9623d8"]},
+{"constructor_or_destructor": true, "lines": [27, 28], "name": "inet::quic::QuicMaxDataFrame::~QuicMaxDataFrame()", "runs": ["6c607d361e", "db2d7489a0", "ea0b9623d8"]},
+{"lines": [31, 34], "name": "inet::quic::QuicMaxDataFrame::setHeader(inet::IntrusivePtr<inet::quic::FrameHeader const>)", "runs": ["6c607d361e", "db2d7489a0", "ea0b9623d8"]},
+{"lines": [37, 39], "name": "inet::quic::QuicMaxDataFrame::onFrameLost()"},
+{"lines": [42, 48], "name": "inet::quic::QuicMaxDataFrame::createHeader()", "runs": ["6c607d361e", "db2d7489a0", "ea0b9623d8"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

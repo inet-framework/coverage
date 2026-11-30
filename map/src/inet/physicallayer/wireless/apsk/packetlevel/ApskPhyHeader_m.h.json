@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [84, 84], "name": "inet::ApskPhyHeader::dup() const", "runs": ["1cd201c347", "1f545b651c", "26585d4205", "34156ab212", "6243aa4cfb", "720658a0a9", "75f7aa1106", "a1a10c7985", "b152f05b4d", "f9451b8b4e"], "tus": ["src/inet/physicallayer/wireless/apsk/packetlevel/ApskPhyHeader_m.cc"]},
+{"lines": [104, 104], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::ApskPhyHeader const&)"},
+{"lines": [105, 105], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::ApskPhyHeader&)"},
+{"lines": [113, 113], "name": "inet::ApskPhyHeader* omnetpp::fromAnyPtr<inet::ApskPhyHeader>(omnetpp::any_ptr)", "tus": ["src/inet/physicallayer/wireless/apsk/packetlevel/ApskPhyHeader_m.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskEncoder.cc", "src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredReceiver.cc", "src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc", "src/inet/physicallayer/wireless/apsk/bitlevel/errormodel/ApskLayeredErrorModel.cc", "src/inet/physicallayer/wireless/apsk/packetlevel/ApskPhyHeaderSerializer.cc", "src/inet/physicallayer/wireless/apsk/packetlevel/ApskPhyHeader_m.cc", "src/inet/physicallayer/wireless/apsk/packetlevel/ApskProtocolDissector.cc", "src/inet/physicallayer/wireless/apsk/packetlevel/ApskRadio.cc", "src/inet/physicallayer/wireless/apsk/packetlevel/ApskTransmitter.cc"]
+}

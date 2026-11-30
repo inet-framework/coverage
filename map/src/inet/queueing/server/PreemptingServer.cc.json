@@ -1,0 +1,16 @@
+{
+"functions": [
+{"lines": [16, 22], "name": "inet::queueing::PreemptingServer::initialize(int)", "runs": ["0b8d07df43", "31f0b871d2", "331620bc1b", "43352b566c", "71379fc243", "72e8cba564", "8b684303d4", "8e6fe34193", "c6bf7001a3", "cd9d6513ce", "e21250d4ab"]},
+{"lines": [25, 30], "name": "inet::queueing::PreemptingServer::handleMessage(omnetpp::cMessage*)", "runs": ["0b8d07df43", "31f0b871d2", "331620bc1b", "43352b566c", "71379fc243", "72e8cba564", "8b684303d4", "8e6fe34193", "c6bf7001a3", "cd9d6513ce", "e21250d4ab"]},
+{"lines": [33, 35], "name": "inet::queueing::PreemptingServer::canStartStreaming() const", "runs": ["0b8d07df43", "31f0b871d2", "331620bc1b", "43352b566c", "71379fc243", "72e8cba564", "8b684303d4", "8e6fe34193", "c6bf7001a3", "cd9d6513ce", "e21250d4ab"]},
+{"lines": [38, 46], "name": "inet::queueing::PreemptingServer::startStreaming()", "runs": ["0b8d07df43", "31f0b871d2", "331620bc1b", "43352b566c", "71379fc243", "72e8cba564", "8b684303d4", "8e6fe34193", "c6bf7001a3", "cd9d6513ce", "e21250d4ab"]},
+{"lines": [49, 58], "name": "inet::queueing::PreemptingServer::endStreaming()", "runs": ["0b8d07df43", "31f0b871d2", "331620bc1b", "43352b566c", "71379fc243", "72e8cba564", "8b684303d4", "8e6fe34193", "c6bf7001a3", "cd9d6513ce", "e21250d4ab"]},
+{"lines": [61, 66], "name": "inet::queueing::PreemptingServer::handleCanPushPacketChanged(omnetpp::cGate const*)", "runs": ["0b8d07df43", "31f0b871d2", "331620bc1b", "43352b566c", "71379fc243", "72e8cba564", "8b684303d4", "8e6fe34193", "c6bf7001a3", "cd9d6513ce", "e21250d4ab"]},
+{"lines": [69, 74], "name": "inet::queueing::PreemptingServer::handleCanPullPacketChanged(omnetpp::cGate const*)", "runs": ["0b8d07df43", "31f0b871d2", "331620bc1b", "43352b566c", "71379fc243", "72e8cba564", "8b684303d4", "8e6fe34193", "c6bf7001a3", "cd9d6513ce", "e21250d4ab"]},
+{"lines": [77, 87], "name": "inet::queueing::PreemptingServer::handlePushPacketProcessed(inet::Packet*, omnetpp::cGate const*, bool)"},
+{"lines": [90, 99], "name": "inet::queueing::PreemptingServer::pushPacketEnd(inet::Packet*, omnetpp::cGate const*)", "runs": ["0b8d07df43", "31f0b871d2", "331620bc1b", "43352b566c", "71379fc243", "72e8cba564", "8b684303d4", "8e6fe34193", "c6bf7001a3", "cd9d6513ce", "e21250d4ab"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

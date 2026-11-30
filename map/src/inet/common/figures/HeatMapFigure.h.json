@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [31, 31], "name": "inet::HeatMapFigure::getClassNameForRenderer() const", "tus": ["src/inet/common/figures/HeatMapFigure.cc"]}
+],
+"included_by": ["src/inet/common/figures/HeatMapFigure.cc", "src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]
+}

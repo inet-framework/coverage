@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [70, 70], "name": "inet::FlowTag::dup() const", "runs": ["011cc94de8", "296be0bda3", "33f3b57499", "34bb031197", "35824511ae", "387aebb545", "41f53da3f8", "5df7ceef70", "a0fc3c9df8", "a5f9301429", "eb20c180c6"], "tus": ["src/inet/common/FlowTag_m.cc"]},
+{"lines": [79, 79], "name": "inet::FlowTag::insertNames(char const*)"},
+{"lines": [84, 84], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::FlowTag const&)"},
+{"lines": [85, 85], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::FlowTag&)"},
+{"lines": [93, 93], "name": "inet::FlowTag* omnetpp::fromAnyPtr<inet::FlowTag>(omnetpp::any_ptr)", "tus": ["src/inet/common/FlowTag_m.cc"]}
+],
+"included_by": ["src/inet/common/FlowTag.cc", "src/inet/common/FlowTag_m.cc", "src/inet/common/ResultFilters.cc", "src/inet/queueing/flow/FlowMeasurementRecorder.cc", "src/inet/queueing/flow/FlowMeasurementStarter.cc", "src/inet/visualizer/base/PathVisualizerBase.cc", "src/inet/visualizer/base/TreeVisualizerBase.cc", "src/inet/visualizer/canvas/flow/PacketFlowCanvasVisualizer.cc"]
+}

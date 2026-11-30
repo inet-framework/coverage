@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.applications.quicapp.QuicClient": ["02e50eab22", "0ef3856ba1", "13bccf6ff3", "337b5bacf1", "360cc7a814", "625b279f90", "70e0f28370", "87a3ffd586", "ab719457f4", "c72cf00dd3", "ddd247d9c7"]
+}
+}

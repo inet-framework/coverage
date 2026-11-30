@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [32, 32], "name": "inet::visualizer::AnimationSpeedInterpolator::getTargetType() const"},
+{"lines": [33, 33], "name": "inet::visualizer::AnimationSpeedInterpolator::getTargetTime() const"},
+{"lines": [35, 35], "name": "inet::visualizer::AnimationSpeedInterpolator::getTargetAnimationSpeed() const", "tus": ["src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc"]}
+],
+"included_by": ["src/inet/visualizer/base/MediumVisualizerBase.cc", "src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc", "src/inet/visualizer/osg/physicallayer/MediumOsgVisualizer.cc", "src/inet/visualizer/util/AnimationSpeedInterpolator.cc"]
+}

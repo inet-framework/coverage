@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [23, 25], "name": "inet::tcp::TcpVegas::createStateVariables()", "runs": ["1454916b3e", "1d3f1c0919", "2aba2eb765", "312a60580e", "3587cd146b", "3dc5e40328", "4ee260075d", "75e610e9b1", "7739af27e7", "780d167057", "7b58909ca1", "8203a5de98", "826d4ac68b", "8dcbfd4792", "931e8051b4", "9387b6d886", "a55653bb56", "a83aaa5118", "c3e8f6627a", "d124aca6c9", "d16bf078d7", "d50b241947", "d9c1ab9f90", "efba69b1d1", "f2c17d4e0d", "f3394b3c1e", "f3fe45750b"], "tus": ["src/inet/transportlayer/tcp/flavours/TcpVegas.cc"]}
+],
+"included_by": ["src/inet/transportlayer/tcp/flavours/TcpVegas.cc"]
+}

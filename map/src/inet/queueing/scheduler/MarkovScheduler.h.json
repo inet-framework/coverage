@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [44, 44], "name": "inet::queueing::MarkovScheduler::getConsumer(omnetpp::cGate const*)", "tus": ["src/inet/queueing/scheduler/MarkovScheduler.cc"]},
+{"lines": [46, 46], "name": "inet::queueing::MarkovScheduler::supportsPacketPushing(omnetpp::cGate const*) const", "runs": ["0d280e466a", "12fa49e3a1", "20191ef92f", "3100449cd5", "368f77965d", "3b26b4e3d0", "6f9d949b8e", "8a05c26558", "b5558c1b81", "bf765ad2ab", "d7144656d2", "f81477dd28", "fbae793c03"], "tus": ["src/inet/queueing/scheduler/MarkovScheduler.cc"]},
+{"lines": [47, 47], "name": "inet::queueing::MarkovScheduler::supportsPacketPulling(omnetpp::cGate const*) const", "runs": ["0d280e466a", "12fa49e3a1", "20191ef92f", "3100449cd5", "368f77965d", "3b26b4e3d0", "6f9d949b8e", "8a05c26558", "b5558c1b81", "bf765ad2ab", "d7144656d2", "f81477dd28", "fbae793c03"], "tus": ["src/inet/queueing/scheduler/MarkovScheduler.cc"]},
+{"lines": [54, 54], "name": "inet::queueing::MarkovScheduler::pushPacketStart(inet::Packet*, omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1", "tus": ["src/inet/queueing/scheduler/MarkovScheduler.cc"]},
+{"lines": [55, 55], "name": "inet::queueing::MarkovScheduler::pushPacketEnd(inet::Packet*, omnetpp::cGate const*)", "tus": ["src/inet/queueing/scheduler/MarkovScheduler.cc"]},
+{"lines": [56, 56], "name": "inet::queueing::MarkovScheduler::pushPacketProgress(inet::Packet*, omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s,", "tus": ["src/inet/queueing/scheduler/MarkovScheduler.cc"]}
+],
+"included_by": ["src/inet/queueing/scheduler/MarkovScheduler.cc"]
+}

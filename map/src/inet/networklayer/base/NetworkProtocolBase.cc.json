@@ -1,0 +1,16 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [25, 26], "name": "inet::NetworkProtocolBase::NetworkProtocolBase()", "runs": ["000b776673", "2ff4a909fb", "56cc3bd0a4", "59c35270c6", "66ab73490e", "6813a63747", "9a1d6bead3", "b9314f511e", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b"]},
+{"lines": [29, 37], "name": "inet::NetworkProtocolBase::initialize(int)", "runs": ["000b776673", "2ff4a909fb", "56cc3bd0a4", "59c35270c6", "66ab73490e", "6813a63747", "9a1d6bead3", "b9314f511e", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b"]},
+{"lines": [40, 42], "name": "inet::NetworkProtocolBase::handleRegisterService(inet::Protocol const&, omnetpp::cGate*, inet::ServicePrimitive)", "runs": ["000b776673", "2ff4a909fb", "56cc3bd0a4", "59c35270c6", "66ab73490e", "6813a63747", "9a1d6bead3", "b9314f511e", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b"]},
+{"lines": [45, 49], "name": "inet::NetworkProtocolBase::handleRegisterProtocol(inet::Protocol const&, omnetpp::cGate*, inet::ServicePrimitive)", "runs": ["000b776673", "2ff4a909fb", "56cc3bd0a4", "59c35270c6", "66ab73490e", "6813a63747", "9a1d6bead3", "b9314f511e", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b"]},
+{"lines": [52, 89], "name": "inet::NetworkProtocolBase::sendUp(omnetpp::cMessage*)", "runs": ["000b776673", "2ff4a909fb", "56cc3bd0a4", "59c35270c6", "66ab73490e", "6813a63747", "9a1d6bead3", "b9314f511e", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b"]},
+{"lines": [92, 123], "name": "inet::NetworkProtocolBase::sendDown(omnetpp::cMessage*, int)", "runs": ["000b776673", "2ff4a909fb", "56cc3bd0a4", "59c35270c6", "66ab73490e", "6813a63747", "9a1d6bead3", "b9314f511e", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b"]},
+{"lines": [126, 128], "name": "inet::NetworkProtocolBase::isUpperMessage(omnetpp::cMessage*) const", "runs": ["000b776673", "2ff4a909fb", "56cc3bd0a4", "59c35270c6", "66ab73490e", "6813a63747", "9a1d6bead3", "b9314f511e", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b"]},
+{"lines": [131, 133], "name": "inet::NetworkProtocolBase::isLowerMessage(omnetpp::cMessage*) const", "runs": ["000b776673", "2ff4a909fb", "56cc3bd0a4", "59c35270c6", "66ab73490e", "6813a63747", "9a1d6bead3", "b9314f511e", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b"]},
+{"lines": [136, 167], "name": "inet::NetworkProtocolBase::handleUpperCommand(omnetpp::cMessage*)", "runs": ["000b776673", "2ff4a909fb", "56cc3bd0a4", "59c35270c6", "66ab73490e", "6813a63747", "9a1d6bead3", "b9314f511e", "c7ac59859a", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

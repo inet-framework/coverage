@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [21, 28], "name": "inet::ReceiveAtPort::initialize(int)", "runs": ["635dc87c9e", "ff781d6e13"]},
+{"lines": [31, 33], "name": "inet::ReceiveAtPort::processPacket(inet::Packet*)", "runs": ["635dc87c9e"]},
+{"lines": [36, 39], "name": "inet::ReceiveAtPort::matchesPacket(inet::Packet const*) const", "runs": ["635dc87c9e", "ff781d6e13"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

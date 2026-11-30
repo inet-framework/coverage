@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [23, 23], "name": "inet::physicallayer::ParabolicAntenna::AntennaGain::getMaxGain() const", "runs": ["5043670db4", "6e282dfd1a", "71044de92f", "77d18fc1a6"], "tus": ["src/inet/physicallayer/wireless/common/antenna/ParabolicAntenna.cc"]},
+{"lines": [24, 24], "name": "inet::physicallayer::ParabolicAntenna::AntennaGain::getMinGain() const", "runs": ["5043670db4", "6e282dfd1a", "71044de92f", "77d18fc1a6"], "tus": ["src/inet/physicallayer/wireless/common/antenna/ParabolicAntenna.cc"]},
+{"lines": [25, 25], "name": "inet::physicallayer::ParabolicAntenna::AntennaGain::getBeamWidth() const", "tus": ["src/inet/physicallayer/wireless/common/antenna/ParabolicAntenna.cc"]},
+{"lines": [43, 43], "name": "inet::physicallayer::ParabolicAntenna::getGain() const", "runs": ["5043670db4", "6e282dfd1a", "71044de92f", "77d18fc1a6"], "tus": ["src/inet/physicallayer/wireless/common/antenna/ParabolicAntenna.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/antenna/ParabolicAntenna.cc"]
+}

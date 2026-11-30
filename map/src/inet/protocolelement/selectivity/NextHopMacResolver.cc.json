@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [19, 23], "name": "inet::NextHopMacResolver::initialize(int)", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f"]},
+{"lines": [27, 37], "name": "inet::NextHopMacResolver::parseNeighbors(char const*)", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f"]},
+{"lines": [40, 49], "name": "inet::NextHopMacResolver::processPacket(inet::Packet*)", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

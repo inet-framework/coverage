@@ -1,0 +1,18 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [18, 20], "name": "inet::queueing::MarkovClassifier::~MarkovClassifier()", "runs": ["1ab918dd97", "8903b89fbf", "9c89b74c2a", "c3f8a7ad3b"]},
+{"lines": [23, 58], "name": "inet::queueing::MarkovClassifier::initialize(int)", "runs": ["1ab918dd97", "8903b89fbf", "9c89b74c2a", "c3f8a7ad3b"]},
+{"lines": [61, 79], "name": "inet::queueing::MarkovClassifier::handleMessage(omnetpp::cMessage*)", "runs": ["1ab918dd97", "8903b89fbf", "9c89b74c2a", "c3f8a7ad3b"]},
+{"lines": [82, 84], "name": "inet::queueing::MarkovClassifier::classifyPacket(inet::Packet*) const", "runs": ["8903b89fbf", "9c89b74c2a", "c3f8a7ad3b"]},
+{"lines": [87, 89], "name": "inet::queueing::MarkovClassifier::scheduleWaitTimer()", "runs": ["1ab918dd97", "8903b89fbf", "9c89b74c2a", "c3f8a7ad3b"]},
+{"lines": [92, 94], "name": "inet::queueing::MarkovClassifier::canPullSomePacket(omnetpp::cGate const*) const", "runs": ["1ab918dd97"]},
+{"lines": [97, 99], "name": "inet::queueing::MarkovClassifier::canPullPacket(omnetpp::cGate const*) const"},
+{"lines": [102, 113], "name": "inet::queueing::MarkovClassifier::pullPacket(omnetpp::cGate const*)", "runs": ["1ab918dd97"]},
+{"lines": [116, 123], "name": "inet::queueing::MarkovClassifier::resolveDirective[abi:cxx11](char) const"},
+{"lines": [126, 130], "name": "inet::queueing::MarkovClassifier::handleCanPullPacketChanged(omnetpp::cGate const*)", "runs": ["1ab918dd97"]},
+{"lines": [133, 137], "name": "inet::queueing::MarkovClassifier::handlePullPacketProcessed(inet::Packet*, omnetpp::cGate const*, bool)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

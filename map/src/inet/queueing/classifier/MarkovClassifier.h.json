@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [45, 45], "name": "inet::queueing::MarkovClassifier::getProvider(omnetpp::cGate const*)", "tus": ["src/inet/queueing/classifier/MarkovClassifier.cc"]},
+{"lines": [47, 47], "name": "inet::queueing::MarkovClassifier::supportsPacketPushing(omnetpp::cGate const*) const", "runs": ["1ab918dd97", "8903b89fbf", "9c89b74c2a", "c3f8a7ad3b"], "tus": ["src/inet/queueing/classifier/MarkovClassifier.cc"]},
+{"lines": [48, 48], "name": "inet::queueing::MarkovClassifier::supportsPacketPulling(omnetpp::cGate const*) const", "runs": ["1ab918dd97", "8903b89fbf", "9c89b74c2a", "c3f8a7ad3b"], "tus": ["src/inet/queueing/classifier/MarkovClassifier.cc"]},
+{"lines": [55, 55], "name": "inet::queueing::MarkovClassifier::pullPacketStart(omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1>>>)", "tus": ["src/inet/queueing/classifier/MarkovClassifier.cc"]},
+{"lines": [56, 56], "name": "inet::queueing::MarkovClassifier::pullPacketEnd(omnetpp::cGate const*)", "tus": ["src/inet/queueing/classifier/MarkovClassifier.cc"]},
+{"lines": [57, 57], "name": "inet::queueing::MarkovClassifier::pullPacketProgress(omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1>>>, ine", "tus": ["src/inet/queueing/classifier/MarkovClassifier.cc"]}
+],
+"included_by": ["src/inet/queueing/classifier/MarkovClassifier.cc"]
+}

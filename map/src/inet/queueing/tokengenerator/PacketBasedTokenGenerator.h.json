@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [34, 34], "name": "inet::queueing::PacketBasedTokenGenerator::supportsPacketPushing(omnetpp::cGate const*) const", "runs": ["0d280e466a", "124d156e19", "12fa49e3a1", "2e53f12889", "30874fdc87", "3904bb2f30", "4d918af69f", "523f5d0913", "56959a1918", "71b7a4dd4c", "9a8cb2f80e", "caac5a5622", "e63d3030bb", "f48473acb0", "f81477dd28", "fdc186fc53"], "tus": ["src/inet/queueing/tokengenerator/PacketBasedTokenGenerator.cc"]},
+{"lines": [35, 35], "name": "inet::queueing::PacketBasedTokenGenerator::supportsPacketPulling(omnetpp::cGate const*) const", "runs": ["0d280e466a", "124d156e19", "12fa49e3a1", "2e53f12889", "30874fdc87", "3904bb2f30", "4d918af69f", "523f5d0913", "56959a1918", "71b7a4dd4c", "9a8cb2f80e", "caac5a5622", "e63d3030bb", "f48473acb0", "f81477dd28", "fdc186fc53"], "tus": ["src/inet/queueing/tokengenerator/PacketBasedTokenGenerator.cc"]},
+{"lines": [37, 37], "name": "inet::queueing::PacketBasedTokenGenerator::canPushSomePacket(omnetpp::cGate const*) const", "runs": ["3904bb2f30", "4d918af69f", "71b7a4dd4c"], "tus": ["src/inet/queueing/tokengenerator/PacketBasedTokenGenerator.cc"]},
+{"lines": [38, 38], "name": "inet::queueing::PacketBasedTokenGenerator::canPushPacket(inet::Packet*, omnetpp::cGate const*) const", "tus": ["src/inet/queueing/tokengenerator/PacketBasedTokenGenerator.cc"]}
+],
+"included_by": ["src/inet/queueing/tokengenerator/PacketBasedTokenGenerator.cc"]
+}

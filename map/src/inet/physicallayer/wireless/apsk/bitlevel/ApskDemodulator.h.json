@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [28, 28], "name": "inet::physicallayer::ApskDemodulator::numInitStages() const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"], "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskDemodulator.cc"]},
+{"lines": [35, 35], "name": "inet::physicallayer::ApskDemodulator::getModulation() const", "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskDemodulator.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskDemodulator.cc", "src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredReceiver.cc"]
+}

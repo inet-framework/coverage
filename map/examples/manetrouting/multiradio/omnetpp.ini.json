@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config MultiRadio": ["7f49e73c70", "9707dc75ff", "d83d29b5df"],
+"Config SingleRadio": ["198842fb27", "963092672b", "cd97f15590"],
+"General": ["198842fb27", "7f49e73c70", "963092672b", "9707dc75ff", "cd97f15590", "d83d29b5df"]
+},
+"data": {
+"read": ["198842fb27", "7f49e73c70", "963092672b", "9707dc75ff", "cd97f15590", "d83d29b5df"]
+}
+}

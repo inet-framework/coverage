@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [34, 36], "name": "inet::tcp::DumbTcp::createStateVariables()", "runs": ["0434e22855", "0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "27ca59f6b5", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04", "fc22ee1dd5"], "tus": ["src/inet/transportlayer/tcp/flavours/DumbTcp.cc"]},
+{"lines": [74, 74], "name": "inet::tcp::DumbTcp::rttMeasurementComplete(omnetpp::SimTime, omnetpp::SimTime)", "tus": ["src/inet/transportlayer/tcp/flavours/DumbTcp.cc"]}
+],
+"included_by": ["src/inet/transportlayer/tcp/flavours/DumbTcp.cc"]
+}

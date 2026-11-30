@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.applications.udpapp.UdpBasicBurst": ["0f3937b1b0", "11d0b9960b", "145d57d7f4", "157c30110d", "1752e81bd8", "235ee2b4b7", "2386d4653a", "2a72ec3f0a", "2e023e2af1", "4964bfc5a5", "534dd49a54", "552bdb195a", "597dc8bd6e", "59cd40be0c", "5a7166364e", "5ac98fc580", "5b5f5c116b", "5d2cf6f6a1", "68d903f230", "6a32db2dfb", "73c024b187", "75999c0231", "78889de837", "7bd8688388", "7f2306ef7e", "7f295e4391", "82d8f67a9d", "86bbfe1dc6", "906e3de7a4", "9982cfb252", "a6827ddc2b", "a801333de4", "aa9b392097", "ad26d51988", "ae9612d54f", "b005e7d56b", "ba10f5b2c1", "ba3f71f7a9", "bc33b259c7", "be22bb787f", "c204cb0dde", "c36635daed", "c3a549b293", "c9be8670ed", "d3692c35b9", "d3ff856883", "e934662b80", "ec45221693", "edd4d33ac0", "edd97e5016", "efbd938421", "f61523d95c", "f98807be9e", "fb17d95194", "fb9c52f170", "fc3500d593", "fede21d596"]
+}
+}

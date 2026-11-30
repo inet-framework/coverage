@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [18, 22], "name": "inet::TcpServerSocketIo::initialize()", "runs": ["20191ef92f", "2e53f12889", "3b26b4e3d0", "523f5d0913", "6f9d949b8e", "9a8cb2f80e"]},
+{"lines": [25, 31], "name": "inet::TcpServerSocketIo::acceptSocket(inet::TcpAvailableInfo*)", "runs": ["20191ef92f", "2e53f12889", "3b26b4e3d0", "523f5d0913", "6f9d949b8e", "9a8cb2f80e"]},
+{"lines": [34, 50], "name": "inet::TcpServerSocketIo::handleMessage(omnetpp::cMessage*)", "runs": ["20191ef92f", "2e53f12889", "3b26b4e3d0", "523f5d0913", "6f9d949b8e", "9a8cb2f80e"]},
+{"lines": [53, 59], "name": "inet::TcpServerSocketIo::socketDataArrived(inet::TcpSocket*, inet::Packet*, bool)", "runs": ["20191ef92f", "2e53f12889", "3b26b4e3d0", "523f5d0913", "6f9d949b8e", "9a8cb2f80e"]},
+{"lines": [62, 65], "name": "inet::TcpServerSocketIo::socketEstablished(inet::TcpSocket*)", "runs": ["20191ef92f", "2e53f12889", "3b26b4e3d0", "523f5d0913", "6f9d949b8e", "9a8cb2f80e"]},
+{"lines": [68, 83], "name": "inet::TcpServerSocketIo::sendOrScheduleReadCommandIfNeeded()", "runs": ["20191ef92f", "2e53f12889", "3b26b4e3d0", "523f5d0913", "6f9d949b8e", "9a8cb2f80e"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

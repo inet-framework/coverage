@@ -1,0 +1,8 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [18, 18], "name": "inet::ospfv3::Ospfv3NeighborState2Way::~Ospfv3NeighborState2Way()", "runs": ["03b77962c5", "07f36bfb92", "17d790480e", "4b182a8b79", "a04e20195e", "a3b44e2cf0", "b725da0e73", "baa14475b7", "c22f1f5d9b", "d5ccd41992", "eafb9ba3a2", "f49fd0e5d1", "fa4fedf6c6"], "tus": ["src/inet/routing/ospfv3/neighbor/Ospfv3NeighborState2Way.cc"]},
+{"lines": [20, 20], "name": "inet::ospfv3::Ospfv3NeighborState2Way::getState() const", "runs": ["03b77962c5", "07f36bfb92", "17d790480e", "4b182a8b79", "a04e20195e", "a3b44e2cf0", "b725da0e73", "baa14475b7", "c22f1f5d9b", "d5ccd41992", "eafb9ba3a2", "f49fd0e5d1", "fa4fedf6c6"], "tus": ["src/inet/routing/ospfv3/neighbor/Ospfv3NeighborState2Way.cc"]},
+{"lines": [21, 21], "name": "inet::ospfv3::Ospfv3NeighborState2Way::getNeighborStateString[abi:cxx11]()", "tus": ["src/inet/routing/ospfv3/neighbor/Ospfv3NeighborState2Way.cc"]}
+],
+"included_by": ["src/inet/routing/ospfv3/neighbor/Ospfv3NeighborState2Way.cc", "src/inet/routing/ospfv3/neighbor/Ospfv3NeighborStateExStart.cc", "src/inet/routing/ospfv3/neighbor/Ospfv3NeighborStateExchange.cc", "src/inet/routing/ospfv3/neighbor/Ospfv3NeighborStateFull.cc", "src/inet/routing/ospfv3/neighbor/Ospfv3NeighborStateInit.cc", "src/inet/routing/ospfv3/neighbor/Ospfv3NeighborStateLoading.cc"]
+}

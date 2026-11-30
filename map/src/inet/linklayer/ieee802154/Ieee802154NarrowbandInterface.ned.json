@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.linklayer.ieee802154.Ieee802154NarrowbandInterface": ["07eab7f9e9", "0b99832ddb", "150dca022b", "1ba3ec4d8b", "22c86361e1", "2c55e82be0", "2e3c3b859d", "34a3f78da0", "35d9a2b384", "369ac2ca18", "3944cf7b78", "39a892b4bf", "45cfffe597", "5175d3701a", "54cb1bcd4e", "5538c61378", "6d4115f39a", "74d87b7e85", "7696581882", "769b8b26dd", "7a6dd08cd0", "7a7cc31314", "7e2db87054", "8210efa3af", "834e2a7817", "85f4c18f28", "8bb585664f", "9159ef67f3", "91f8b05e12", "95dcc5ebb9", "968b0f13f2", "9e27b846e9", "a30d22ea2f", "a30e905afd", "a7ee120f08", "a9c5d22a1e", "accaf87813", "b0a12a2429", "b9ac03ee1a", "b9bdb05786", "ba3234d19b", "c05b7aab66", "c47fb2b95b", "c4b725e6d6", "c57e382721", "cc65b07cb3", "ce6e9d7fbe", "d211c421ff", "d21a7cb18e", "d301e5fb2c", "d466f7e88d", "d8c2a9683a", "e998c15d60", "f18dbf86c9", "f1fdcf2f93", "f2252bee15", "f5a5b27ce5", "fba256a326"]
+}
+}

@@ -1,0 +1,9 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [20, 28], "name": "inet::CallTrace::CallTrace(bool, char const*, int, char const*)"},
+{"constructor_or_destructor": true, "lines": [31, 35], "name": "inet::CallTrace::~CallTrace()"},
+{"lines": [38, 47], "name": "inet::CallTrace::demangle[abi:cxx11](char const*)"},
+{"lines": [58, 76], "name": "__cyg_profile_func_enter"},
+{"lines": [79, 97], "name": "__cyg_profile_func_exit"}
+]
+}

@@ -1,0 +1,9 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [34, 34], "name": "inet::visualizer::RoutingTableVisualizerBase::RouteVisualization::~RouteVisualization()", "tus": ["src/inet/visualizer/base/RoutingTableVisualizerBase.cc", "src/inet/visualizer/canvas/networklayer/RoutingTableCanvasVisualizer.cc", "src/inet/visualizer/osg/networklayer/RoutingTableOsgVisualizer.cc"]},
+{"constructor_or_destructor": true, "lines": [44, 44], "name": "inet::visualizer::RoutingTableVisualizerBase::MulticastRouteVisualization::~MulticastRouteVisualization()", "tus": ["src/inet/visualizer/base/RoutingTableVisualizerBase.cc", "src/inet/visualizer/canvas/networklayer/RoutingTableCanvasVisualizer.cc", "src/inet/visualizer/osg/networklayer/RoutingTableOsgVisualizer.cc"]},
+{"constructor_or_destructor": true, "lines": [52, 52], "name": "inet::visualizer::RoutingTableVisualizerBase::DirectiveResolver::DirectiveResolver(inet::Ipv4Route const*)", "tus": ["src/inet/visualizer/base/RoutingTableVisualizerBase.cc"]},
+{"constructor_or_destructor": true, "lines": [62, 62], "name": "inet::visualizer::RoutingTableVisualizerBase::MulticastDirectiveResolver::MulticastDirectiveResolver(inet::Ipv4MulticastRoute const*)", "tus": ["src/inet/visualizer/base/RoutingTableVisualizerBase.cc"]}
+],
+"included_by": ["src/inet/visualizer/base/RoutingTableVisualizerBase.cc", "src/inet/visualizer/canvas/networklayer/RoutingTableCanvasVisualizer.cc", "src/inet/visualizer/osg/networklayer/RoutingTableOsgVisualizer.cc"]
+}

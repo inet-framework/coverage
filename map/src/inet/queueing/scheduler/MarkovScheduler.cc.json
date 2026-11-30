@@ -1,0 +1,18 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [18, 20], "name": "inet::queueing::MarkovScheduler::~MarkovScheduler()", "runs": ["0d280e466a", "12fa49e3a1", "20191ef92f", "3100449cd5", "368f77965d", "3b26b4e3d0", "6f9d949b8e", "8a05c26558", "b5558c1b81", "bf765ad2ab", "d7144656d2", "f81477dd28", "fbae793c03"]},
+{"lines": [23, 58], "name": "inet::queueing::MarkovScheduler::initialize(int)", "runs": ["0d280e466a", "12fa49e3a1", "20191ef92f", "3100449cd5", "368f77965d", "3b26b4e3d0", "6f9d949b8e", "8a05c26558", "b5558c1b81", "bf765ad2ab", "d7144656d2", "f81477dd28", "fbae793c03"]},
+{"lines": [61, 79], "name": "inet::queueing::MarkovScheduler::handleMessage(omnetpp::cMessage*)", "runs": ["0d280e466a", "12fa49e3a1", "20191ef92f", "3100449cd5", "368f77965d", "3b26b4e3d0", "6f9d949b8e", "8a05c26558", "b5558c1b81", "bf765ad2ab", "d7144656d2", "f81477dd28", "fbae793c03"]},
+{"lines": [82, 84], "name": "inet::queueing::MarkovScheduler::schedulePacket() const", "runs": ["8a05c26558", "b5558c1b81", "fbae793c03"]},
+{"lines": [87, 89], "name": "inet::queueing::MarkovScheduler::scheduleWaitTimer()", "runs": ["0d280e466a", "12fa49e3a1", "20191ef92f", "3100449cd5", "368f77965d", "3b26b4e3d0", "6f9d949b8e", "8a05c26558", "b5558c1b81", "bf765ad2ab", "d7144656d2", "f81477dd28", "fbae793c03"]},
+{"lines": [92, 94], "name": "inet::queueing::MarkovScheduler::canPushSomePacket(omnetpp::cGate const*) const", "runs": ["0d280e466a", "12fa49e3a1", "20191ef92f", "3100449cd5", "368f77965d", "3b26b4e3d0", "6f9d949b8e", "bf765ad2ab", "d7144656d2", "f81477dd28"]},
+{"lines": [97, 99], "name": "inet::queueing::MarkovScheduler::canPushPacket(inet::Packet*, omnetpp::cGate const*) const"},
+{"lines": [102, 111], "name": "inet::queueing::MarkovScheduler::pushPacket(inet::Packet*, omnetpp::cGate const*)", "runs": ["0d280e466a", "12fa49e3a1", "20191ef92f", "3100449cd5", "368f77965d", "3b26b4e3d0", "6f9d949b8e", "bf765ad2ab", "d7144656d2", "f81477dd28"]},
+{"lines": [114, 121], "name": "inet::queueing::MarkovScheduler::resolveDirective[abi:cxx11](char) const"},
+{"lines": [124, 128], "name": "inet::queueing::MarkovScheduler::handleCanPushPacketChanged(omnetpp::cGate const*)", "runs": ["0d280e466a", "12fa49e3a1", "3100449cd5", "f81477dd28"]},
+{"lines": [131, 135], "name": "inet::queueing::MarkovScheduler::handlePushPacketProcessed(inet::Packet*, omnetpp::cGate const*, bool)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

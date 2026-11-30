@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [16, 33], "name": "inet::physicallayer::createConstellation(unsigned int)"},
+{"constructor_or_destructor": true, "instances": 2, "lines": [35, 37], "name": "inet::physicallayer::MqamModulation::MqamModulation(unsigned int)"},
+{"constructor_or_destructor": true, "lines": [40, 42], "name": "inet::physicallayer::MqamModulation::~MqamModulation()"},
+{"lines": [45, 48], "name": "inet::physicallayer::MqamModulation::printToStream(std::ostream&, int, int) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

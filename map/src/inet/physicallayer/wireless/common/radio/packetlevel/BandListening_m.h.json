@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [55, 55], "name": "omnetpp::toAnyPtr(inet::physicallayer::BandListening const*)"},
+{"lines": [56, 56], "name": "inet::physicallayer::BandListening* omnetpp::fromAnyPtr<inet::physicallayer::BandListening>(omnetpp::any_ptr)", "tus": ["src/inet/physicallayer/wireless/common/radio/packetlevel/BandListening_m.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/radio/packetlevel/BandListening_m.cc"]
+}

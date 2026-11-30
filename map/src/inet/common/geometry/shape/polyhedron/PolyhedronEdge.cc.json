@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [13, 15], "name": "inet::PolyhedronEdge::getEdgeVector() const", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]},
+{"lines": [18, 21], "name": "inet::PolyhedronEdge::operator==(inet::PolyhedronEdge const&) const", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

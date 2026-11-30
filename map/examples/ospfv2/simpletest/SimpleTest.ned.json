@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ospfv2.simpletest.SimpleTest": ["10e742f3f0", "1261f1214b", "360912e8ff", "3aff8e7856", "4e1981dfdd", "4f35fbb45d", "6e33753f38", "caf3cba5dd", "fe458b4c97"],
+"inet.examples.ospfv2.simpletest.SimpleTest.C": ["10e742f3f0", "1261f1214b", "360912e8ff", "3aff8e7856", "4e1981dfdd", "4f35fbb45d", "6e33753f38", "caf3cba5dd", "fe458b4c97"]
+}
+}

@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/power/base/EpEnergySinkBase.cc", "src/inet/power/base/EpEnergyStorageBase.cc", "src/inet/power/contract/IEpEnergySink.cc", "src/inet/power/contract/IEpEnergyStorage.cc", "src/inet/power/generator/AlternatingEpEnergyGenerator.cc", "src/inet/power/management/SimpleEpEnergyManagement.cc", "src/inet/power/storage/IdealEpEnergyStorage.cc", "src/inet/power/storage/SimpleEpEnergyStorage.cc", "src/inet/visualizer/base/EnergyStorageVisualizerBase.cc"]
+}

@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.bgpv4.Bgp2RoutersInAS.BgpNetwork": ["3a12071232", "427f93fb98", "88194e6fc3"],
+"inet.examples.bgpv4.Bgp2RoutersInAS.BgpNetwork.LINK_100": ["3a12071232", "427f93fb98", "88194e6fc3"]
+}
+}

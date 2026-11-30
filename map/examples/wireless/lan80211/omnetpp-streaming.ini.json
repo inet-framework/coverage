@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config Streaming1": ["270c7e88ea", "290c577816", "ac26a933b9"],
+"Config Streaming2": ["01c8f55302", "7945fe23d4"],
+"General": ["01c8f55302", "270c7e88ea", "290c577816", "7945fe23d4", "ac26a933b9"]
+},
+"data": {
+"read": ["01c8f55302", "270c7e88ea", "290c577816", "7945fe23d4", "ac26a933b9"]
+}
+}

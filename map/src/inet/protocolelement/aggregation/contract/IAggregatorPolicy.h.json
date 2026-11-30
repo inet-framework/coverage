@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/protocolelement/aggregation/SubpacketLengthHeaderBasedAggregator.cc", "src/inet/protocolelement/aggregation/base/AggregatorBase.cc", "src/inet/protocolelement/aggregation/policy/LengthBasedAggregatorPolicy.cc"]
+}

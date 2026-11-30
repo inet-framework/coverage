@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.bgpv4.Bgp3Routers.BgpNetwork": ["6334bfc415", "696f30cb93", "d6899e09bc"],
+"inet.examples.bgpv4.Bgp3Routers.BgpNetwork.LINK_100": ["6334bfc415", "696f30cb93", "d6899e09bc"]
+}
+}

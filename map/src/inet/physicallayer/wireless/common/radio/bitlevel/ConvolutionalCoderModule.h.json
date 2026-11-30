@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [23, 23], "name": "inet::physicallayer::ConvolutionalCoderModule::numInitStages() const", "runs": ["4a2223e9c0", "4bbe6dc798", "729e2acde3", "887b57ec14", "d369a1cd06", "d516b225de", "d6477dae1f"], "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/ConvolutionalCoderModule.cc"]},
+{"lines": [25, 25], "name": "inet::physicallayer::ConvolutionalCoderModule::handleMessage(omnetpp::cMessage*)", "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/ConvolutionalCoderModule.cc"]},
+{"lines": [31, 31], "name": "inet::physicallayer::ConvolutionalCoderModule::encode(inet::BitVector const&) const", "runs": ["4bbe6dc798", "729e2acde3", "d6477dae1f"], "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/ConvolutionalCoderModule.cc"]},
+{"lines": [32, 32], "name": "inet::physicallayer::ConvolutionalCoderModule::decode(inet::BitVector const&) const", "runs": ["4bbe6dc798", "729e2acde3", "d6477dae1f"], "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/ConvolutionalCoderModule.cc"]},
+{"lines": [33, 33], "name": "inet::physicallayer::ConvolutionalCoderModule::getForwardErrorCorrection() const", "runs": ["4a2223e9c0", "887b57ec14", "d369a1cd06", "d516b225de"], "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/ConvolutionalCoderModule.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/radio/bitlevel/ConvolutionalCoderModule.cc"]
+}

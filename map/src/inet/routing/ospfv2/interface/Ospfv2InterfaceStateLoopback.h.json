@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [20, 20], "name": "inet::ospfv2::InterfaceStateLoopback::getState() const", "tus": ["src/inet/routing/ospfv2/interface/Ospfv2InterfaceStateLoopback.cc"]}
+],
+"included_by": ["src/inet/routing/ospfv2/interface/Ospfv2InterfaceStateBackup.cc", "src/inet/routing/ospfv2/interface/Ospfv2InterfaceStateDesignatedRouter.cc", "src/inet/routing/ospfv2/interface/Ospfv2InterfaceStateDown.cc", "src/inet/routing/ospfv2/interface/Ospfv2InterfaceStateLoopback.cc", "src/inet/routing/ospfv2/interface/Ospfv2InterfaceStateNotDesignatedRouter.cc", "src/inet/routing/ospfv2/interface/Ospfv2InterfaceStatePointToPoint.cc", "src/inet/routing/ospfv2/interface/Ospfv2InterfaceStateWaiting.cc"]
+}

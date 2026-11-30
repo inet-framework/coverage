@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [17, 20], "name": "inet::NoClockServo::adjustClockForDifference(inet::ClockTime, inet::units::value<double, inet::units::scale<inet::units::pow<inet::units::internal::none, 0, 1>, 1000000, 1>>)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

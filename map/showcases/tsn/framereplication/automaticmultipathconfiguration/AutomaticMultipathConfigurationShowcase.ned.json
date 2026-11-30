@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.showcases.tsn.framereplication.automaticmultipathconfiguration.AutomaticMultipathConfigurationShowcase": ["806b248a71", "8122d5ffc4", "a5210991e5", "bcc152e093"],
+"inet.showcases.tsn.framereplication.automaticmultipathconfiguration.LocalTsnSwitch": ["806b248a71", "8122d5ffc4", "a5210991e5", "bcc152e093"]
+}
+}

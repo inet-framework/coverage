@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.protocolelement.aggregation.contract.IPacketDeaggregator": ["ea6ce04cd8"]
+}
+}

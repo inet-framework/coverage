@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [59, 59], "name": "omnetpp::toAnyPtr(inet::ospfv2::DesignatedRouterId const*)", "tus": ["src/inet/routing/ospfv2/interface/Ospfv2Interface_m.cc", "src/inet/routing/ospfv2/neighbor/Ospfv2Neighbor_m.cc"]},
+{"lines": [60, 60], "name": "inet::ospfv2::DesignatedRouterId* omnetpp::fromAnyPtr<inet::ospfv2::DesignatedRouterId>(omnetpp::any_ptr)", "tus": ["src/inet/routing/ospfv2/router/Ospfv2Common_m.cc"]},
+{"lines": [61, 61], "name": "omnetpp::toAnyPtr(inet::ospfv2::Ipv4AddressRange const*)", "tus": ["src/inet/routing/ospfv2/interface/Ospfv2Interface_m.cc"]},
+{"lines": [62, 62], "name": "inet::ospfv2::Ipv4AddressRange* omnetpp::fromAnyPtr<inet::ospfv2::Ipv4AddressRange>(omnetpp::any_ptr)"},
+{"lines": [63, 63], "name": "omnetpp::toAnyPtr(inet::ospfv2::HostRouteParameters const*)"},
+{"lines": [64, 64], "name": "inet::ospfv2::HostRouteParameters* omnetpp::fromAnyPtr<inet::ospfv2::HostRouteParameters>(omnetpp::any_ptr)", "tus": ["src/inet/routing/ospfv2/router/Ospfv2Common_m.cc"]}
+],
+"included_by": ["src/inet/routing/ospfv2/interface/Ospfv2Interface_m.cc", "src/inet/routing/ospfv2/neighbor/Ospfv2Neighbor_m.cc", "src/inet/routing/ospfv2/router/Ospfv2Common_m.cc"]
+}

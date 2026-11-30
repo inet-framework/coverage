@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [25, 54], "name": "inet::visualizer::SceneOsgVisualizerBase::initializeScene()"},
+{"lines": [57, 70], "name": "inet::visualizer::SceneOsgVisualizerBase::initializeAxis(double)"},
+{"lines": [73, 86], "name": "inet::visualizer::SceneOsgVisualizerBase::initializeSceneFloor()"},
+{"lines": [89, 166], "name": "inet::visualizer::SceneOsgVisualizerBase::createSceneFloor(inet::Coord const&, inet::Coord const&, omnetpp::cFigure::Color&, osg::Image*, double, double, bool) const"},
+{"lines": [169, 194], "name": "inet::visualizer::SceneOsgVisualizerBase::getNetworkBoundingSphere()"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

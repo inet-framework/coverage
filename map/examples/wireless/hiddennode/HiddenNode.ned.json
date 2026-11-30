@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.wireless.hiddennode.HiddenNode": ["1ed07c9bb7", "8aa73115ba", "d90b3087ea"],
+"inet.examples.wireless.hiddennode.Node": ["1ed07c9bb7", "8aa73115ba", "d90b3087ea"],
+"inet.examples.wireless.hiddennode.SinkNode": ["1ed07c9bb7", "8aa73115ba", "d90b3087ea"]
+}
+}

@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.applications.quicapp.QuicZeroRttClient": ["0bd22e0bd7", "20dd759586", "57c5006903", "65b8e9f736", "8861687e5c", "a6ca6dd3d1", "ac469690c1", "d54f5581bd", "d779edaed5", "f07e6a5043"]
+}
+}

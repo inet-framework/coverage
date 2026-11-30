@@ -1,0 +1,16 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [18, 21], "name": "inet::EncryptedChunk::EncryptedChunk()"},
+{"constructor_or_destructor": true, "lines": [24, 29], "name": "inet::EncryptedChunk::EncryptedChunk(inet::IntrusivePtr<inet::Chunk> const&, inet::units::value<long, inet::units::units::b>)", "runs": ["029efcdc07", "08d09238c5", "0e0e97ab3a", "10b7366b97", "1b9e83b9e9", "218b8de02b", "229f6992db", "301c3d0c46", "35ea2d1788", "375d1ebffe", "384fb617d8", "41891b4bd7", "4efeecf050", "67350d742b", "6cfaf48b8c", "6f18dee06c", "7026b9d362", "95eaac1045", "961897acec", "9c40b46094", "9c4a197a80", "a024ad60be", "a689ab0398", "ac9bd46e6e", "b4ff6ff8c2", "c16733750b", "c9269fc008", "cf94388138", "dd4e0203d4", "f87309ba29", "f974e6ac33", "fd1ed9ab81"]},
+{"lines": [32, 35], "name": "inet::EncryptedChunk::parsimPack(omnetpp::cCommBuffer*) const"},
+{"lines": [38, 41], "name": "inet::EncryptedChunk::parsimUnpack(omnetpp::cCommBuffer*)"},
+{"lines": [44, 47], "name": "inet::EncryptedChunk::forEachChild(omnetpp::cVisitor*)"},
+{"lines": [50, 59], "name": "inet::EncryptedChunk::containsSameData(inet::Chunk const&) const"},
+{"lines": [62, 81], "name": "inet::EncryptedChunk::peekUnchecked(bool (*)(inet::IntrusivePtr<inet::Chunk> const&), inet::IntrusivePtr<inet::Chunk> const (*)(inet::IntrusivePtr<inet::Chunk> const&, inet::Chunk::Iterator const&, in", "runs": ["029efcdc07", "08d09238c5", "0e0e97ab3a", "10b7366b97", "1b9e83b9e9", "218b8de02b", "229f6992db", "301c3d0c46", "35ea2d1788", "375d1ebffe", "384fb617d8", "41891b4bd7", "4efeecf050", "67350d742b", "6cfaf48b8c", "6f18dee06c", "7026b9d362", "95eaac1045", "961897acec", "9c40b46094", "9c4a197a80", "a024ad60be", "a689ab0398", "ac9bd46e6e", "b4ff6ff8c2", "c16733750b", "c9269fc008", "cf94388138", "dd4e0203d4", "f87309ba29", "f974e6ac33", "fd1ed9ab81"]},
+{"lines": [84, 87], "name": "inet::EncryptedChunk::setLength(inet::units::value<long, inet::units::units::b>)"},
+{"lines": [90, 94], "name": "inet::EncryptedChunk::printFieldsToStream(std::ostream&, int, int) const", "runs": ["029efcdc07", "08d09238c5", "0e0e97ab3a", "229f6992db", "375d1ebffe", "41891b4bd7", "4efeecf050", "6cfaf48b8c", "95eaac1045", "961897acec", "9c4a197a80", "a024ad60be", "ac9bd46e6e", "b4ff6ff8c2", "c16733750b", "c9269fc008", "cf94388138", "dd4e0203d4", "f87309ba29", "f974e6ac33"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

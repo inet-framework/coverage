@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.tutorials.ospf.VirtualLink": ["7f16c93f77", "c680e81a64", "c7a4f03678"],
+"inet.tutorials.ospf.VirtualLink.PppLink100M": ["7f16c93f77", "c680e81a64", "c7a4f03678"]
+}
+}

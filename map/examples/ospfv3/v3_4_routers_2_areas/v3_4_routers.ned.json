@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ospfv3.v3_4_routers_2_areas.v3_4_routers_2_areas": ["42544bd89e", "ba6d8070e0", "feda60ea53"],
+"inet.examples.ospfv3.v3_4_routers_2_areas.v3_4_routers_2_areas.Channel": ["42544bd89e", "ba6d8070e0", "feda60ea53"]
+}
+}

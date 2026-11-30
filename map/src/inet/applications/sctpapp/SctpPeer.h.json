@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [87, 87], "name": "inet::SctpPeer::numInitStages() const", "tus": ["src/inet/applications/sctpapp/SctpPeer.cc"]},
+{"lines": [93, 93], "name": "inet::SctpPeer::socketAvailable(inet::SctpSocket*, inet::Indication*)", "tus": ["src/inet/applications/sctpapp/SctpPeer.cc"]}
+],
+"included_by": ["src/inet/applications/sctpapp/SctpPeer.cc"]
+}

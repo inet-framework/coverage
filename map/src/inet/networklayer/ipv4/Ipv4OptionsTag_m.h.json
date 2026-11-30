@@ -1,0 +1,20 @@
+{
+"functions": [
+{"lines": [74, 74], "name": "inet::Ipv4OptionsTagBase::dup() const", "tus": ["src/inet/networklayer/ipv4/Ipv4OptionsTag_m.cc"]},
+{"lines": [81, 81], "name": "inet::Ipv4OptionsTagBase::getOptionForUpdate(unsigned long)", "tus": ["src/inet/networklayer/ipv4/Ipv4OptionsTag_m.cc"]},
+{"lines": [84, 84], "name": "inet::Ipv4OptionsTagBase::dropOption(unsigned long)"},
+{"lines": [86, 86], "name": "inet::Ipv4OptionsTagBase::insertOption(inet::Ipv4Option*)"},
+{"lines": [91, 91], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ipv4OptionsTagBase const&)"},
+{"lines": [92, 92], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ipv4OptionsTagBase&)"},
+{"lines": [120, 120], "name": "inet::Ipv4OptionsReq::dup() const", "tus": ["src/inet/networklayer/ipv4/Ipv4OptionsTag_m.cc"]},
+{"lines": [125, 125], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ipv4OptionsReq const&)"},
+{"lines": [126, 126], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ipv4OptionsReq&)"},
+{"lines": [154, 154], "name": "inet::Ipv4OptionsInd::dup() const", "tus": ["src/inet/networklayer/ipv4/Ipv4OptionsTag_m.cc"]},
+{"lines": [159, 159], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ipv4OptionsInd const&)"},
+{"lines": [160, 160], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ipv4OptionsInd&)"},
+{"lines": [168, 168], "name": "inet::Ipv4OptionsTagBase* omnetpp::fromAnyPtr<inet::Ipv4OptionsTagBase>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/ipv4/Ipv4OptionsTag_m.cc"]},
+{"lines": [169, 169], "name": "inet::Ipv4OptionsReq* omnetpp::fromAnyPtr<inet::Ipv4OptionsReq>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/ipv4/Ipv4OptionsTag_m.cc"]},
+{"lines": [170, 170], "name": "inet::Ipv4OptionsInd* omnetpp::fromAnyPtr<inet::Ipv4OptionsInd>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/ipv4/Ipv4OptionsTag_m.cc"]}
+],
+"included_by": ["src/inet/networklayer/ipv4/Igmpv2.cc", "src/inet/networklayer/ipv4/Igmpv3.cc", "src/inet/networklayer/ipv4/Ipv4.cc", "src/inet/networklayer/ipv4/Ipv4OptionsTag_m.cc"]
+}

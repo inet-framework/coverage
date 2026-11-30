@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [28, 28], "name": "inet::visualizer::EnergyStorageVisualizerBase::EnergyStorageVisualization::~EnergyStorageVisualization()", "tus": ["src/inet/visualizer/base/EnergyStorageVisualizerBase.cc", "src/inet/visualizer/canvas/power/EnergyStorageCanvasVisualizer.cc", "src/inet/visualizer/osg/power/EnergyStorageOsgVisualizer.cc"]}
+],
+"included_by": ["src/inet/visualizer/base/EnergyStorageVisualizerBase.cc", "src/inet/visualizer/canvas/power/EnergyStorageCanvasVisualizer.cc", "src/inet/visualizer/osg/power/EnergyStorageOsgVisualizer.cc"]
+}

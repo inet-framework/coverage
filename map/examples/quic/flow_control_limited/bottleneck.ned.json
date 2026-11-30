@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.quic.flow_control_limited.bottleneck": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "70021c4d73", "8307b1127f", "c97b495dfe"],
+"inet.examples.quic.flow_control_limited.bottleneck.idealLink": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "70021c4d73", "8307b1127f", "c97b495dfe"],
+"inet.examples.quic.flow_control_limited.bottleneck.link": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "70021c4d73", "8307b1127f", "c97b495dfe"]
+}
+}

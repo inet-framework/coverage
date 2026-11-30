@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [15, 17], "name": "inet::visualizer::QueueFilter::setPattern(char const*)"},
+{"lines": [20, 23], "name": "inet::visualizer::QueueFilter::matches(inet::queueing::IPacketQueue const*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

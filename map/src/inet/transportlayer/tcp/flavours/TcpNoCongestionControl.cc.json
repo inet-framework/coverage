@@ -1,0 +1,13 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [17, 20], "name": "inet::tcp::TcpNoCongestionControl::TcpNoCongestionControl()", "runs": ["0d27d2f188", "0ee6342f66", "2c75ba2767", "3661ffbe72", "6302516aae", "864caa9e15", "b1967d68ca", "db01f450e8", "dd15006d4b", "f10de1e444", "f74743b637", "fafc2d595d"]},
+{"lines": [23, 28], "name": "inet::tcp::TcpNoCongestionControl::initializeAlgorithm()", "runs": ["0d27d2f188", "0ee6342f66", "2c75ba2767", "3661ffbe72", "6302516aae", "864caa9e15", "b1967d68ca", "db01f450e8", "dd15006d4b", "f10de1e444", "f74743b637", "fafc2d595d"]},
+{"lines": [31, 39], "name": "inet::tcp::TcpNoCongestionControl::established(bool)", "runs": ["0d27d2f188", "0ee6342f66", "2c75ba2767", "3661ffbe72", "6302516aae", "864caa9e15", "b1967d68ca", "db01f450e8", "dd15006d4b", "f10de1e444", "f74743b637", "fafc2d595d"]},
+{"lines": [42, 63], "name": "inet::tcp::TcpNoCongestionControl::sendData(bool)", "runs": ["0d27d2f188", "0ee6342f66", "2c75ba2767", "3661ffbe72", "6302516aae", "864caa9e15", "b1967d68ca", "db01f450e8", "dd15006d4b", "f10de1e444", "f74743b637", "fafc2d595d"]},
+{"lines": [66, 76], "name": "inet::tcp::TcpNoCongestionControl::processRexmitTimer(inet::tcp::TcpEventCode&)", "runs": ["0d27d2f188", "0ee6342f66", "2c75ba2767", "3661ffbe72", "6302516aae", "b1967d68ca", "db01f450e8", "dd15006d4b", "f10de1e444", "fafc2d595d"]},
+{"lines": [79, 86], "name": "inet::tcp::TcpNoCongestionControl::receivedAckForUnackedData(unsigned int)", "runs": ["0d27d2f188", "0ee6342f66", "2c75ba2767", "3661ffbe72", "6302516aae", "864caa9e15", "b1967d68ca", "db01f450e8", "dd15006d4b", "f10de1e444", "f74743b637", "fafc2d595d"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

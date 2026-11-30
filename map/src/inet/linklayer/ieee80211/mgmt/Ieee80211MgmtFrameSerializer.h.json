@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [32, 32], "name": "inet::ieee80211::Ieee80211MgmtFrameSerializer::Ieee80211MgmtFrameSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtFrameSerializer.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtFrameSerializer.cc"],
+"test_runs": ["f782fc50f7"]
+}

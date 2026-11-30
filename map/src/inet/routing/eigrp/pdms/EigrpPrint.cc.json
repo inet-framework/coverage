@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [53, 56], "name": "inet::operator<<(std::ostream&, inet::eigrp::EigrpNetwork<inet::Ipv4Address> const&)"},
+{"lines": [59, 62], "name": "inet::operator<<(std::ostream&, inet::eigrp::EigrpNetwork<inet::Ipv6Address> const&)"},
+{"lines": [65, 69], "name": "inet::operator<<(std::ostream&, inet::EigrpKValues const&)"},
+{"lines": [72, 80], "name": "inet::operator<<(std::ostream&, inet::EigrpStub const&)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

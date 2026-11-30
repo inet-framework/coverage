@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [28, 28], "name": "inet::queueing::PriorityScheduler::getMaxNumPackets() const", "tus": ["src/inet/queueing/scheduler/PriorityScheduler.cc"]},
+{"lines": [31, 31], "name": "inet::queueing::PriorityScheduler::getMaxTotalLength() const", "tus": ["src/inet/queueing/scheduler/PriorityScheduler.cc"]},
+{"lines": [34, 34], "name": "inet::queueing::PriorityScheduler::isEmpty() const", "runs": ["0f87ef16e0", "2f5f8f19dc", "c17c071d28", "e85d2f20e3", "eedbdc2883"], "tus": ["src/inet/queueing/scheduler/PriorityScheduler.cc"]}
+],
+"included_by": ["src/inet/queueing/scheduler/PriorityScheduler.cc"],
+"test_runs": ["372fdda5d6", "84c3f26147"]
+}

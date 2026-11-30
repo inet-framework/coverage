@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [32, 32], "name": "inet::queueing::TokenGeneratorBase::supportsPacketPushing(omnetpp::cGate const*) const", "tus": ["src/inet/common/clock/ClockUserModuleMixinImpl.cc", "src/inet/queueing/base/TokenGeneratorBase.cc", "src/inet/queueing/tokengenerator/QueueBasedTokenGenerator.cc", "src/inet/queueing/tokengenerator/SignalBasedTokenGenerator.cc", "src/inet/queueing/tokengenerator/TimeBasedTokenGenerator.cc"]},
+{"lines": [33, 33], "name": "inet::queueing::TokenGeneratorBase::supportsPacketPulling(omnetpp::cGate const*) const", "tus": ["src/inet/common/clock/ClockUserModuleMixinImpl.cc", "src/inet/queueing/base/TokenGeneratorBase.cc", "src/inet/queueing/tokengenerator/QueueBasedTokenGenerator.cc", "src/inet/queueing/tokengenerator/SignalBasedTokenGenerator.cc", "src/inet/queueing/tokengenerator/TimeBasedTokenGenerator.cc"]}
+],
+"included_by": ["src/inet/common/clock/ClockUserModuleMixinImpl.cc", "src/inet/queueing/base/TokenGeneratorBase.cc", "src/inet/queueing/tokengenerator/PacketBasedTokenGenerator.cc", "src/inet/queueing/tokengenerator/QueueBasedTokenGenerator.cc", "src/inet/queueing/tokengenerator/SignalBasedTokenGenerator.cc", "src/inet/queueing/tokengenerator/TimeBasedTokenGenerator.cc"]
+}

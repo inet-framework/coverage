@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [78, 78], "name": "inet::RateTag::dup() const", "tus": ["src/inet/queueing/common/RateTag_m.cc"]},
+{"lines": [89, 89], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::RateTag const&)"},
+{"lines": [90, 90], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::RateTag&)"},
+{"lines": [98, 98], "name": "inet::RateTag* omnetpp::fromAnyPtr<inet::RateTag>(omnetpp::any_ptr)", "tus": ["src/inet/queueing/common/RateTag_m.cc"]}
+],
+"included_by": ["src/inet/queueing/common/RateTag_m.cc", "src/inet/queueing/filter/StatisticalRateLimiter.cc", "src/inet/queueing/meter/ExponentialRateMeter.cc", "src/inet/queueing/meter/SlidingWindowRateMeter.cc"],
+"test_runs": ["102fd129d1", "b3c12a06e2"]
+}

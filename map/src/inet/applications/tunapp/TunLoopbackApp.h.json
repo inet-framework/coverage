@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [28, 28], "name": "inet::TunLoopbackApp::numInitStages() const", "runs": ["cc67eeda3b"], "tus": ["src/inet/applications/tunapp/TunLoopbackApp.cc"]}
+],
+"included_by": ["src/inet/applications/tunapp/TunLoopbackApp.cc"]
+}

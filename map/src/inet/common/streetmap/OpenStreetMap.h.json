@@ -1,0 +1,28 @@
+{
+"functions": [
+{"lines": [25, 25], "name": "inet::osm::Tags::add(char const*, char const*)", "tus": ["src/inet/common/streetmap/OpenStreetMap.cc"]},
+{"lines": [38, 38], "name": "inet::osm::Node::getId() const"},
+{"lines": [39, 39], "name": "inet::osm::Node::getLat() const", "tus": ["src/inet/visualizer/canvas/scene/OpenStreetMapSceneCanvasVisualizer.cc"]},
+{"lines": [40, 40], "name": "inet::osm::Node::getLon() const", "tus": ["src/inet/visualizer/canvas/scene/OpenStreetMapSceneCanvasVisualizer.cc"]},
+{"lines": [41, 41], "name": "inet::osm::Node::getTag(char const*) const"},
+{"lines": [53, 53], "name": "inet::osm::Way::getId() const", "tus": ["src/inet/visualizer/canvas/scene/OpenStreetMapSceneCanvasVisualizer.cc"]},
+{"lines": [54, 54], "name": "inet::osm::Way::getNodes() const", "tus": ["src/inet/visualizer/canvas/scene/OpenStreetMapSceneCanvasVisualizer.cc"]},
+{"lines": [55, 55], "name": "inet::osm::Way::getTag(char const*) const", "tus": ["src/inet/visualizer/canvas/scene/OpenStreetMapSceneCanvasVisualizer.cc"]},
+{"lines": [75, 75], "name": "inet::osm::Member::getType() const"},
+{"lines": [76, 76], "name": "inet::osm::Member::isResolved() const"},
+{"lines": [77, 77], "name": "inet::osm::Member::getNode() const"},
+{"lines": [78, 78], "name": "inet::osm::Member::getWay() const"},
+{"lines": [79, 79], "name": "inet::osm::Member::getRelation() const"},
+{"lines": [80, 80], "name": "inet::osm::Member::getUnresolvedId() const"},
+{"lines": [81, 81], "name": "inet::osm::Member::getRole() const"},
+{"lines": [93, 93], "name": "inet::osm::Relation::getId() const"},
+{"lines": [94, 94], "name": "inet::osm::Relation::getMembers() const"},
+{"lines": [95, 95], "name": "inet::osm::Relation::getTag(char const*) const"},
+{"constructor_or_destructor": true, "lines": [120, 120], "name": "inet::osm::OpenStreetMap::OpenStreetMap()", "tus": ["src/inet/common/streetmap/OpenStreetMap.cc"]},
+{"lines": [126, 126], "name": "inet::osm::OpenStreetMap::getBounds() const", "tus": ["src/inet/visualizer/canvas/scene/OpenStreetMapSceneCanvasVisualizer.cc"]},
+{"lines": [127, 127], "name": "inet::osm::OpenStreetMap::getNodes() const", "tus": ["src/inet/visualizer/canvas/scene/OpenStreetMapSceneCanvasVisualizer.cc"]},
+{"lines": [128, 128], "name": "inet::osm::OpenStreetMap::getWays() const", "tus": ["src/inet/visualizer/canvas/scene/OpenStreetMapSceneCanvasVisualizer.cc"]},
+{"lines": [129, 129], "name": "inet::osm::OpenStreetMap::getRelations() const"}
+],
+"included_by": ["src/inet/common/streetmap/OpenStreetMap.cc", "src/inet/visualizer/canvas/scene/OpenStreetMapSceneCanvasVisualizer.cc"]
+}

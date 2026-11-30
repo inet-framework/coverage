@@ -1,0 +1,10 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [45, 45], "name": "inet::rtp::RtpProfile::SsrcGate::SsrcGate(unsigned int)", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"], "tus": ["src/inet/transportlayer/rtp/RtpProfile.cc"]},
+{"lines": [46, 46], "name": "inet::rtp::RtpProfile::SsrcGate::getSsrc()"},
+{"lines": [47, 47], "name": "inet::rtp::RtpProfile::SsrcGate::setSSRC(unsigned int)"},
+{"lines": [48, 48], "name": "inet::rtp::RtpProfile::SsrcGate::getGateId()", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"], "tus": ["src/inet/transportlayer/rtp/RtpProfile.cc"]},
+{"lines": [49, 49], "name": "inet::rtp::RtpProfile::SsrcGate::setGateId(int)", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"], "tus": ["src/inet/transportlayer/rtp/RtpProfile.cc"]}
+],
+"included_by": ["src/inet/transportlayer/rtp/Rtp.cc", "src/inet/transportlayer/rtp/RtpProfile.cc", "src/inet/transportlayer/rtp/profiles/avprofile/RtpAvProfile.cc"]
+}

@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [29, 29], "name": "inet::PacketTransmitter::pushPacketProgress(inet::Packet*, omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1>>", "tus": ["src/inet/protocolelement/transceiver/PacketTransmitter.cc"]}
+],
+"included_by": ["src/inet/protocolelement/transceiver/PacketTransmitter.cc"]
+}

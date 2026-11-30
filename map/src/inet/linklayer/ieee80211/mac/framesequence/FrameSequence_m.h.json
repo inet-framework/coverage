@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [59, 59], "name": "inet::ieee80211::FrameSequenceContext* omnetpp::fromAnyPtr<inet::ieee80211::FrameSequenceContext>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee80211/mac/framesequence/FrameSequence_m.cc"]},
+{"lines": [60, 60], "name": "omnetpp::toAnyPtr(inet::ieee80211::IFrameSequenceStep const*)", "tus": ["src/inet/linklayer/ieee80211/mac/framesequence/FrameSequence_m.cc"]},
+{"lines": [61, 61], "name": "inet::ieee80211::IFrameSequenceStep* omnetpp::fromAnyPtr<inet::ieee80211::IFrameSequenceStep>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee80211/mac/framesequence/FrameSequence_m.cc"]},
+{"lines": [62, 62], "name": "inet::ieee80211::TransmitStep* omnetpp::fromAnyPtr<inet::ieee80211::TransmitStep>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee80211/mac/framesequence/FrameSequence_m.cc"]},
+{"lines": [63, 63], "name": "inet::ieee80211::ReceiveStep* omnetpp::fromAnyPtr<inet::ieee80211::ReceiveStep>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee80211/mac/framesequence/FrameSequence_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee80211/mac/framesequence/FrameSequence_m.cc"]
+}

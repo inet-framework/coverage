@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config OneMasterClock": ["5cf67df6eb", "b970a9f1bb", "be2da7ff9a", "eaa2ba60d5"],
+"Config PrimaryAndHotStandbyMasterClocks": ["2a3495705e", "a6ce4768f5", "dc475917c8", "f0fdcf5776"],
+"Config TwoMasterClocksExploitingNetworkRedundancy": ["2b1e7c48f0", "33fb59f446", "bb32df4c3f", "d3e02fabbf"],
+"General": ["2a3495705e", "2b1e7c48f0", "33fb59f446", "5cf67df6eb", "a6ce4768f5", "b970a9f1bb", "bb32df4c3f", "be2da7ff9a", "d3e02fabbf", "dc475917c8", "eaa2ba60d5", "f0fdcf5776"]
+},
+"data": {
+"read": ["2a3495705e", "2b1e7c48f0", "33fb59f446", "5cf67df6eb", "a6ce4768f5", "b970a9f1bb", "bb32df4c3f", "be2da7ff9a", "d3e02fabbf", "dc475917c8", "eaa2ba60d5", "f0fdcf5776"]
+}
+}

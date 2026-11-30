@@ -1,0 +1,12 @@
+{
+"types": {
+"inet.tutorials.protocol.ClientApp": ["229d50e415", "fefd9899a5"],
+"inet.tutorials.protocol.DataService": ["229d50e415", "fefd9899a5"],
+"inet.tutorials.protocol.ForwardingService": ["229d50e415", "fefd9899a5"],
+"inet.tutorials.protocol.Host": ["229d50e415", "fefd9899a5"],
+"inet.tutorials.protocol.IApp": ["229d50e415", "fefd9899a5"],
+"inet.tutorials.protocol.Network91": ["229d50e415", "fefd9899a5"],
+"inet.tutorials.protocol.Node": ["229d50e415", "fefd9899a5"],
+"inet.tutorials.protocol.Router": ["229d50e415", "fefd9899a5"]
+}
+}

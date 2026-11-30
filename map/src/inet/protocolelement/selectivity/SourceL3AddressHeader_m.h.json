@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [72, 72], "name": "inet::SourceL3AddressHeader::dup() const", "tus": ["src/inet/protocolelement/selectivity/SourceL3AddressHeader_m.cc"]},
+{"lines": [77, 77], "name": "inet::SourceL3AddressHeader::getSourceAddressForUpdate()", "tus": ["src/inet/protocolelement/selectivity/SourceL3AddressHeader_m.cc"]},
+{"lines": [81, 81], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::SourceL3AddressHeader const&)"},
+{"lines": [82, 82], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::SourceL3AddressHeader&)"},
+{"lines": [90, 90], "name": "inet::SourceL3AddressHeader* omnetpp::fromAnyPtr<inet::SourceL3AddressHeader>(omnetpp::any_ptr)", "tus": ["src/inet/protocolelement/selectivity/SourceL3AddressHeader_m.cc"]}
+],
+"included_by": ["src/inet/protocolelement/selectivity/ReceiveFromL3Address.cc", "src/inet/protocolelement/selectivity/SendFromL3Address.cc", "src/inet/protocolelement/selectivity/SourceL3AddressHeader_m.cc"],
+"test_runs": ["bbd9ad8e1e"]
+}

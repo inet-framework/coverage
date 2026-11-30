@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [18, 26], "name": "inet::queueing::EmptyPacketSource::initialize(int)", "runs": ["0d280e466a", "12fa49e3a1", "34bb031197", "886405fc97", "a0fc3c9df8", "a5f9301429", "d779275398", "f5d9ca0da4", "f81477dd28"]},
+{"lines": [29, 31], "name": "inet::queueing::EmptyPacketSource::handleCanPushPacketChanged(omnetpp::cGate const*)", "runs": ["0d280e466a", "12fa49e3a1", "d779275398", "f81477dd28"]},
+{"lines": [34, 36], "name": "inet::queueing::EmptyPacketSource::handlePushPacketProcessed(inet::Packet*, omnetpp::cGate const*, bool)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [29, 42], "name": "inet::Ipv4Encap::initialize(int)"},
+{"lines": [45, 94], "name": "inet::Ipv4Encap::handleMessage(omnetpp::cMessage*)"},
+{"lines": [97, 126], "name": "inet::Ipv4Encap::handleRequest(inet::Request*)"},
+{"lines": [129, 205], "name": "inet::Ipv4Encap::encapsulate(inet::Packet*)"},
+{"lines": [208, 226], "name": "inet::Ipv4Encap::decapsulate(inet::Packet*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

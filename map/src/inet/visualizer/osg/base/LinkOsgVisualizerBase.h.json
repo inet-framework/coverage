@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/visualizer/osg/base/LinkOsgVisualizerBase.cc", "src/inet/visualizer/osg/linklayer/DataLinkOsgVisualizer.cc", "src/inet/visualizer/osg/physicallayer/PhysicalLinkOsgVisualizer.cc"]
+}

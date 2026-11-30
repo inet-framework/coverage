@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [36, 36], "name": "inet::ExtEthernetSocket::numInitStages() const", "tus": ["src/inet/emulation/linklayer/ethernet/ExtEthernetSocket.cc"]}
+],
+"included_by": ["src/inet/emulation/linklayer/ethernet/ExtEthernetSocket.cc"]
+}

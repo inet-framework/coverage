@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config disconnect": ["47c89f97a3", "9bf7866af8", "e6689dad12"],
+"Config shutdown-restart": ["c1defff593", "cf3d420c80", "f14637c422"],
+"Config stable": ["89b7f4f421", "c85d2ce993", "cbd35a893d"],
+"General": ["47c89f97a3", "89b7f4f421", "9bf7866af8", "c1defff593", "c85d2ce993", "cbd35a893d", "cf3d420c80", "e6689dad12", "f14637c422"]
+},
+"data": {
+"read": ["47c89f97a3", "89b7f4f421", "9bf7866af8", "c1defff593", "c85d2ce993", "cbd35a893d", "cf3d420c80", "e6689dad12", "f14637c422"]
+}
+}

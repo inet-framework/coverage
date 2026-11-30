@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [21, 44], "name": "inet::visualizer::OpenStreetMapSceneCanvasVisualizer::initialize(int)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629", "b7dae67565", "c6cbb3ac7f", "da9e03b909"]},
+{"lines": [47, 50], "name": "inet::visualizer::OpenStreetMapSceneCanvasVisualizer::toCanvas(inet::osm::OpenStreetMap const&, double, double)"},
+{"lines": [53, 141], "name": "inet::visualizer::OpenStreetMapSceneCanvasVisualizer::createMapFigure(inet::osm::OpenStreetMap const&)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

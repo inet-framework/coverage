@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.quic.trafficgen.Trafficgen": ["6c607d361e", "db2d7489a0", "ea0b9623d8"],
+"inet.examples.quic.trafficgen.Trafficgen.etherline": ["6c607d361e", "db2d7489a0", "ea0b9623d8"]
+}
+}

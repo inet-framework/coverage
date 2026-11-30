@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [37, 37], "name": "inet::physicalenvironment::GridObjectCache::numInitStages() const", "runs": ["0c4a912cc4", "4ec0307d99", "eaa88ae623"], "tus": ["src/inet/environment/objectcache/GridObjectCache.cc"]}
+],
+"included_by": ["src/inet/environment/objectcache/GridObjectCache.cc"]
+}

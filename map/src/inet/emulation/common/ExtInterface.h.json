@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [26, 26], "name": "inet::ExtInterface::numInitStages() const", "tus": ["src/inet/emulation/common/ExtInterface.cc"]}
+],
+"included_by": ["src/inet/emulation/common/ExtInterface.cc"]
+}

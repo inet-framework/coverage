@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [129, 129], "name": "inet::MrpInterconnection::isInitializeStage(int) const", "runs": ["06da557c5b", "0812e76b98", "09f8c01e05", "0ca5c25c60", "0fce06c9cb", "14e49eb3cf", "1ca350d413", "1e0f9423ae", "1f4139020a", "227ddea951", "3368b8ecc4", "3a8dd6f737", "3dce907970", "3f9b9f584f", "45d6eaf941", "4779fc14f1", "481607c892", "4d7e774443", "6e966ff82a", "74be5d35f5", "76aba7f3cf", "85ac506c6c", "940cf5ff1a", "99023f07ab", "ab8a45cff4", "b54a3ab4e1", "bfe0d4e406", "c3a1153767", "c3f82c8fc2", "c4bd6384fa", "e4277b3972", "f66661dde7", "fb4b537f30"], "tus": ["src/inet/linklayer/mrp/MrpInterconnection.cc"]},
+{"lines": [130, 130], "name": "inet::MrpInterconnection::isModuleStartStage(int) const", "tus": ["src/inet/linklayer/mrp/MrpInterconnection.cc"]},
+{"lines": [131, 131], "name": "inet::MrpInterconnection::isModuleStopStage(int) const", "tus": ["src/inet/linklayer/mrp/MrpInterconnection.cc"]},
+{"lines": [132, 132], "name": "inet::MrpInterconnection::numInitStages() const", "runs": ["06da557c5b", "0812e76b98", "09f8c01e05", "0ca5c25c60", "0fce06c9cb", "14e49eb3cf", "1ca350d413", "1e0f9423ae", "1f4139020a", "227ddea951", "3368b8ecc4", "3a8dd6f737", "3dce907970", "3f9b9f584f", "45d6eaf941", "4779fc14f1", "481607c892", "4d7e774443", "6e966ff82a", "74be5d35f5", "76aba7f3cf", "85ac506c6c", "940cf5ff1a", "99023f07ab", "ab8a45cff4", "b54a3ab4e1", "bfe0d4e406", "c3a1153767", "c3f82c8fc2", "c4bd6384fa", "e4277b3972", "f66661dde7", "fb4b537f30"], "tus": ["src/inet/linklayer/mrp/MrpInterconnection.cc"]}
+],
+"included_by": ["src/inet/linklayer/mrp/MrpInterconnection.cc"]
+}

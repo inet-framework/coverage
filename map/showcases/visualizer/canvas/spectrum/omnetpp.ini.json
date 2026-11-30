@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config PowerDensityMap": ["04186befc3", "4510d2a7c4", "83f264f203"],
+"Config Spectrogram": ["1965d2fd79", "61794c338a", "747f4b464f"],
+"Config SpectrumFigure": ["54b85da8bb", "e4bfd32022", "f103c1704e"],
+"General": ["04186befc3", "1965d2fd79", "4510d2a7c4", "54b85da8bb", "61794c338a", "747f4b464f", "83f264f203", "e4bfd32022", "f103c1704e"]
+},
+"data": {
+"read": ["04186befc3", "1965d2fd79", "4510d2a7c4", "54b85da8bb", "61794c338a", "747f4b464f", "83f264f203", "e4bfd32022", "f103c1704e"]
+}
+}

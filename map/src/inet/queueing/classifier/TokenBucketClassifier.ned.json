@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.queueing.classifier.TokenBucketClassifier": ["4ab39f62ee", "a1c00cf9ed"]
+}
+}

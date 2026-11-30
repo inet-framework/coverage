@@ -1,0 +1,29 @@
+{
+"functions": [
+{"lines": [39, 74], "name": "inet::visualizer::MediumOsgVisualizer::initialize(int)", "runs": ["00fea0c157", "04b4f942a6", "13de27c3ee", "17dda684f7", "25e563b3da", "26e6d79af8", "2d7a14d4a0", "3e5751135e", "450a953359", "496a920d23", "4d23b1da20", "56be1f477b", "56d25ee799", "577841c4af", "6482974a89", "6551f85c89", "6b46b8140d", "70c125e2ef", "75e5985236", "79eb405cbd", "7b6e30ddd9", "7d198f2beb", "820ea98a1b", "82b3929cb2", "881ec3b917", "8a0d433d29", "91486e250a", "9382e3b2f6", "a19dedb162", "afbe9ba7d4", "bb18175ee4", "bdf5d8a7ae", "c0ef37d200", "cc775f869f", "cd63dae6c9", "cdc663347c", "cfe8964531", "d129f12d12", "d20b2cc36f", "d30bcfa1b7", "d793095189", "d8a82b3733", "dfa727322e", "e56a8ef73d", "ea35eecce9", "f2167e79e5", "f96ca699d8", "fb754b6a1e"]},
+{"lines": [77, 103], "name": "inet::visualizer::MediumOsgVisualizer::refreshDisplay() const"},
+{"lines": [106, 119], "name": "inet::visualizer::MediumOsgVisualizer::setAnimationSpeed() const"},
+{"lines": [122, 125], "name": "inet::visualizer::MediumOsgVisualizer::getRadioOsgNode(inet::physicallayer::IRadio const*) const"},
+{"lines": [128, 130], "name": "inet::visualizer::MediumOsgVisualizer::setRadioOsgNode(inet::physicallayer::IRadio const*, osg::Node*)"},
+{"lines": [133, 142], "name": "inet::visualizer::MediumOsgVisualizer::removeRadioOsgNode(inet::physicallayer::IRadio const*)"},
+{"lines": [145, 148], "name": "inet::visualizer::MediumOsgVisualizer::getSignalOsgNode(inet::physicallayer::ITransmission const*) const"},
+{"lines": [151, 153], "name": "inet::visualizer::MediumOsgVisualizer::setSignalOsgNode(inet::physicallayer::ITransmission const*, osg::Node*)"},
+{"lines": [156, 164], "name": "inet::visualizer::MediumOsgVisualizer::removeSignalOsgNode(inet::physicallayer::ITransmission const*)"},
+{"lines": [167, 182], "name": "inet::visualizer::MediumOsgVisualizer::createSignalNode(inet::physicallayer::ITransmission const*) const"},
+{"lines": [185, 258], "name": "inet::visualizer::MediumOsgVisualizer::createRingSignalNode(inet::physicallayer::ITransmission const*) const"},
+{"lines": [261, 284], "name": "inet::visualizer::MediumOsgVisualizer::createSphereSignalNode(inet::physicallayer::ITransmission const*) const"},
+{"lines": [287, 306], "name": "inet::visualizer::MediumOsgVisualizer::refreshRingTransmissionNode(inet::physicallayer::ITransmission const*, osg::Node*) const"},
+{"lines": [309, 335], "name": "inet::visualizer::MediumOsgVisualizer::refreshSphereTransmissionNode(inet::physicallayer::ITransmission const*, osg::Node*) const"},
+{"lines": [338, 394], "name": "inet::visualizer::MediumOsgVisualizer::handleRadioAdded(inet::physicallayer::IRadio const*)"},
+{"lines": [397, 405], "name": "inet::visualizer::MediumOsgVisualizer::handleRadioRemoved(inet::physicallayer::IRadio const*)"},
+{"lines": [408, 419], "name": "inet::visualizer::MediumOsgVisualizer::handleSignalAdded(inet::physicallayer::ITransmission const*)"},
+{"lines": [422, 432], "name": "inet::visualizer::MediumOsgVisualizer::handleSignalRemoved(inet::physicallayer::ITransmission const*)"},
+{"lines": [435, 444], "name": "inet::visualizer::MediumOsgVisualizer::handleSignalDepartureStarted(inet::physicallayer::ITransmission const*)"},
+{"lines": [447, 457], "name": "inet::visualizer::MediumOsgVisualizer::handleSignalDepartureEnded(inet::physicallayer::ITransmission const*)"},
+{"lines": [460, 469], "name": "inet::visualizer::MediumOsgVisualizer::handleSignalArrivalStarted(inet::physicallayer::IReception const*)"},
+{"lines": [472, 482], "name": "inet::visualizer::MediumOsgVisualizer::handleSignalArrivalEnded(inet::physicallayer::IReception const*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

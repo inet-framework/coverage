@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [34, 34], "name": "inet::queueing::PacketPullerBase::getProvider(omnetpp::cGate const*)", "tus": ["src/inet/queueing/base/PacketPullerBase.cc"]},
+{"lines": [36, 36], "name": "inet::queueing::PacketPullerBase::supportsPacketPushing(omnetpp::cGate const*) const", "tus": ["src/inet/queueing/base/PacketPullerBase.cc"]},
+{"lines": [37, 37], "name": "inet::queueing::PacketPullerBase::supportsPacketPulling(omnetpp::cGate const*) const", "tus": ["src/inet/queueing/base/PacketPullerBase.cc"]},
+{"lines": [43, 43], "name": "inet::queueing::PacketPullerBase::canPullPacket(omnetpp::cGate const*, inet::queueing::IPacketFilterFunction const*) const", "tus": ["src/inet/queueing/base/PacketPullerBase.cc"]},
+{"lines": [44, 44], "name": "inet::queueing::PacketPullerBase::pullPacket(omnetpp::cGate const*, inet::queueing::IPacketFilterFunction const*)", "tus": ["src/inet/queueing/base/PacketPullerBase.cc"]}
+],
+"included_by": ["src/inet/queueing/base/PacketPullerBase.cc"]
+}

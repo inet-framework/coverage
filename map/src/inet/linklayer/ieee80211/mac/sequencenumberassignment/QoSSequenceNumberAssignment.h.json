@@ -1,0 +1,4 @@
+{
+"included_by": ["src/inet/linklayer/ieee80211/mac/originator/OriginatorQosMacDataService.cc", "src/inet/linklayer/ieee80211/mac/sequencenumberassignment/QoSSequenceNumberAssignment.cc"],
+"test_runs": ["e4816ad054"]
+}

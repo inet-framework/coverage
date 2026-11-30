@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [28, 28], "name": "inet::ExtLowerUdp::Socket::Socket(int)", "tus": ["src/inet/emulation/transportlayer/udp/ExtLowerUdp.cc"]},
+{"lines": [38, 38], "name": "inet::ExtLowerUdp::numInitStages() const", "tus": ["src/inet/emulation/transportlayer/udp/ExtLowerUdp.cc"]}
+],
+"included_by": ["src/inet/emulation/transportlayer/udp/ExtLowerUdp.cc"]
+}

@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [13, 18], "name": "inet::BarFigure::BarFigure(char const*)"},
+{"lines": [21, 26], "name": "inet::BarFigure::setValue(double)"},
+{"lines": [29, 35], "name": "inet::BarFigure::refreshDisplay()"}
+]
+}

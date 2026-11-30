@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.tutorials.fingerprint.RegressionTestingTutorialWired": ["491c0bbc02", "52fc55cf91", "6cb040cf72", "745869f536", "ac29c38fa5", "d8425c26bf"],
+"inet.tutorials.fingerprint.RegressionTestingTutorialWireless": ["085786ca44", "096681c49b", "33c1319bd3", "3c51b98564", "9b894cb499", "bda3092b64"]
+}
+}

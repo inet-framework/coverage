@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [37, 37], "name": "inet::power::IdealEpEnergyStorage::getNominalEnergyCapacity() const", "tus": ["src/inet/power/storage/IdealEpEnergyStorage.cc"]},
+{"lines": [38, 38], "name": "inet::power::IdealEpEnergyStorage::getResidualEnergyCapacity() const", "tus": ["src/inet/power/storage/IdealEpEnergyStorage.cc"]},
+{"lines": [39, 39], "name": "inet::power::IdealEpEnergyStorage::getEnergyBalance()", "tus": ["src/inet/power/storage/IdealEpEnergyStorage.cc"]}
+],
+"included_by": ["src/inet/power/storage/IdealEpEnergyStorage.cc"]
+}

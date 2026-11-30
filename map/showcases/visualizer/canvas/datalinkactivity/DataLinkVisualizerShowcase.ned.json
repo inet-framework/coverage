@@ -1,0 +1,9 @@
+{
+"types": {
+"inet.showcases.visualizer.canvas.datalinkactivity.DataLinkVisualizerActivityLevelShowcase": ["50bb676032", "8f37e2ddfa", "c4f4b218c3"],
+"inet.showcases.visualizer.canvas.datalinkactivity.DataLinkVisualizerEnablingWiredShowcase": ["3366759029", "e265b0c693", "f5c841b857"],
+"inet.showcases.visualizer.canvas.datalinkactivity.DataLinkVisualizerEnablingWirelessShowcase": ["109714f439", "2476a99cac", "697f4f8a89"],
+"inet.showcases.visualizer.canvas.datalinkactivity.DataLinkVisualizerFilteringShowcase": ["0ebeb467c4", "35248920a9", "987d4a3332"],
+"inet.showcases.visualizer.canvas.datalinkactivity.DataLinkVisualizerMobileShowcase": ["7e94ad2c9e", "843af3a418", "b5ce138902"]
+}
+}

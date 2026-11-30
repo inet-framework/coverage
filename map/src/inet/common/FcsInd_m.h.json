@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [78, 78], "name": "inet::FcsInd::dup() const", "tus": ["src/inet/common/FcsInd_m.cc"]},
+{"lines": [86, 86], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::FcsInd const&)"},
+{"lines": [87, 87], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::FcsInd&)"},
+{"lines": [95, 95], "name": "inet::FcsInd* omnetpp::fromAnyPtr<inet::FcsInd>(omnetpp::any_ptr)", "tus": ["src/inet/common/FcsInd_m.cc"]}
+],
+"included_by": ["src/inet/common/FcsInd_m.cc", "src/inet/common/packet/recorder/PcapReader.cc", "src/inet/physicallayer/wireless/ieee80211/radiotap/Ieee80211RadiotapPcapRecorderHelper.cc"],
+"test_runs": ["51a3dcd183", "bb610353ec"]
+}

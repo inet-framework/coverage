@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [57, 57], "name": "omnetpp::toAnyPtr(inet::ChunkBuffer::Region const*)", "tus": ["src/inet/common/packet/ChunkBuffer_m.cc"]},
+{"lines": [58, 58], "name": "inet::ChunkBuffer::Region* omnetpp::fromAnyPtr<inet::ChunkBuffer::Region>(omnetpp::any_ptr)", "tus": ["src/inet/common/packet/ChunkBuffer_m.cc"]},
+{"lines": [59, 59], "name": "inet::ChunkBuffer* omnetpp::fromAnyPtr<inet::ChunkBuffer>(omnetpp::any_ptr)", "tus": ["src/inet/common/packet/ChunkBuffer_m.cc"]},
+{"lines": [60, 60], "name": "inet::ReorderBuffer* omnetpp::fromAnyPtr<inet::ReorderBuffer>(omnetpp::any_ptr)", "tus": ["src/inet/common/packet/ChunkBuffer_m.cc"]},
+{"lines": [61, 61], "name": "inet::ReassemblyBuffer* omnetpp::fromAnyPtr<inet::ReassemblyBuffer>(omnetpp::any_ptr)", "tus": ["src/inet/common/packet/ChunkBuffer_m.cc"]}
+],
+"included_by": ["src/inet/common/packet/ChunkBuffer_m.cc", "src/inet/transportlayer/tcp/TcpConnection_m.cc"]
+}

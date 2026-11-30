@@ -1,0 +1,11 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [17, 21], "name": "inet::RectangleMobility::RectangleMobility()", "runs": ["00ba4736f1", "02a78dd82c", "04b4f942a6", "17cb75cf43", "1841902974", "196865c056", "1d648b7b68", "22acdbe4d6", "23ba756466", "336c7eaca9", "360d36a762", "44382f5e7d", "5975df86ef", "632f30766d", "64e22452f7", "75460ca249", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "97273631d3", "9ae5d75c80", "a18f784d74", "b209cfcabc", "c54f62d348", "d20b2cc36f", "d8a82b3733", "dfea1b5b61", "f3591f3e97", "f57bdc9349", "fa73e30ffa"]},
+{"lines": [24, 57], "name": "inet::RectangleMobility::initialize(int)", "runs": ["00ba4736f1", "02a78dd82c", "04b4f942a6", "17cb75cf43", "1841902974", "196865c056", "1d648b7b68", "22acdbe4d6", "23ba756466", "336c7eaca9", "360d36a762", "44382f5e7d", "5975df86ef", "632f30766d", "64e22452f7", "75460ca249", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "97273631d3", "9ae5d75c80", "a18f784d74", "b209cfcabc", "c54f62d348", "d20b2cc36f", "d8a82b3733", "dfea1b5b61", "f3591f3e97", "f57bdc9349", "fa73e30ffa"]},
+{"lines": [60, 63], "name": "inet::RectangleMobility::setInitialPosition()", "runs": ["00ba4736f1", "02a78dd82c", "04b4f942a6", "17cb75cf43", "1841902974", "196865c056", "1d648b7b68", "22acdbe4d6", "23ba756466", "336c7eaca9", "360d36a762", "44382f5e7d", "5975df86ef", "632f30766d", "64e22452f7", "75460ca249", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "97273631d3", "9ae5d75c80", "a18f784d74", "b209cfcabc", "c54f62d348", "d20b2cc36f", "d8a82b3733", "dfea1b5b61", "f3591f3e97", "f57bdc9349", "fa73e30ffa"]},
+{"lines": [66, 100], "name": "inet::RectangleMobility::move()", "runs": ["00ba4736f1", "02a78dd82c", "04b4f942a6", "17cb75cf43", "1841902974", "196865c056", "1d648b7b68", "22acdbe4d6", "23ba756466", "336c7eaca9", "360d36a762", "44382f5e7d", "5975df86ef", "632f30766d", "64e22452f7", "75460ca249", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "97273631d3", "9ae5d75c80", "a18f784d74", "b209cfcabc", "c54f62d348", "d20b2cc36f", "d8a82b3733", "dfea1b5b61", "f3591f3e97", "f57bdc9349", "fa73e30ffa"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [57, 57], "name": "inet::physicalenvironment::Material* omnetpp::fromAnyPtr<inet::physicalenvironment::Material>(omnetpp::any_ptr)", "tus": ["src/inet/environment/common/Material_m.cc"]}
+],
+"included_by": ["src/inet/environment/common/Material_m.cc"]
+}

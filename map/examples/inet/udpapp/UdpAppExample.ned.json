@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.inet.udpapp.UdpAppExample": ["30874fdc87", "368f77965d", "56959a1918", "bf765ad2ab", "d7144656d2", "fdc186fc53"],
+"inet.examples.inet.udpapp.UdpAppExample.C": ["30874fdc87", "368f77965d", "56959a1918", "bf765ad2ab", "d7144656d2", "fdc186fc53"]
+}
+}

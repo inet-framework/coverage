@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [76, 76], "name": "inet::ieee80211::Ieee80211MgmtTransactionTag::dup() const", "tus": ["src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtTransactionTag_m.cc"]},
+{"lines": [84, 84], "name": "inet::ieee80211::doParsimPacking(omnetpp::cCommBuffer*, inet::ieee80211::Ieee80211MgmtTransactionTag const&)"},
+{"lines": [85, 85], "name": "inet::ieee80211::doParsimUnpacking(omnetpp::cCommBuffer*, inet::ieee80211::Ieee80211MgmtTransactionTag&)"},
+{"lines": [94, 94], "name": "inet::ieee80211::Ieee80211MgmtTransactionTag* omnetpp::fromAnyPtr<inet::ieee80211::Ieee80211MgmtTransactionTag>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtTransactionTag_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee80211/mac/coordinationfunction/Dcf.cc", "src/inet/linklayer/ieee80211/mac/coordinationfunction/Hcf.cc", "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtAp.cc", "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtTransactionTag_m.cc"],
+"test_runs": ["00493c8d46", "0d4ffc9969", "2d72f72703", "2f5f8f19dc", "49a805b0b2", "5eb09dfa04", "8568fe7b82", "8c579a31a7", "988c8d5d1c", "a223f9ade0", "a4608ca489", "a946827970", "b9fb1d763e"]
+}

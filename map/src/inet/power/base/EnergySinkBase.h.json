@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [23, 23], "name": "inet::power::EnergySinkBase::getNumEnergyGenerators() const", "tus": ["src/inet/power/base/CcEnergySinkBase.cc", "src/inet/power/base/CcEnergyStorageBase.cc", "src/inet/power/base/EnergySinkBase.cc", "src/inet/power/base/EpEnergySinkBase.cc", "src/inet/power/base/EpEnergyStorageBase.cc", "src/inet/power/storage/IdealEpEnergyStorage.cc", "src/inet/power/storage/SimpleCcBattery.cc", "src/inet/power/storage/SimpleEpEnergyStorage.cc"]}
+],
+"included_by": ["src/inet/power/base/CcEnergySinkBase.cc", "src/inet/power/base/CcEnergyStorageBase.cc", "src/inet/power/base/EnergySinkBase.cc", "src/inet/power/base/EnergyStorageBase.cc", "src/inet/power/base/EpEnergySinkBase.cc", "src/inet/power/base/EpEnergyStorageBase.cc", "src/inet/power/storage/IdealEpEnergyStorage.cc", "src/inet/power/storage/SimpleCcBattery.cc", "src/inet/power/storage/SimpleEpEnergyStorage.cc"]
+}

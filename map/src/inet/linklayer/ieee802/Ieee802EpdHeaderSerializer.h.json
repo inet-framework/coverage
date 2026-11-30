@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [21, 21], "name": "inet::Ieee802EpdHeaderSerializer::Ieee802EpdHeaderSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/ieee802/Ieee802EpdHeaderSerializer.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee802/Ieee802EpdHeaderSerializer.cc"]
+}

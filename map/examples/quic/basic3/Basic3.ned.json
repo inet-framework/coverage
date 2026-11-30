@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.quic.basic3.Basic3": ["02e50eab22", "0ef3856ba1", "360cc7a814"],
+"inet.examples.quic.basic3.Basic3.etherline": ["02e50eab22", "0ef3856ba1", "360cc7a814"]
+}
+}

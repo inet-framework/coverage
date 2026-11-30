@@ -1,0 +1,8 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [20, 20], "name": "inet::ospfv3::Ospfv3InterfaceStateLoopback::~Ospfv3InterfaceStateLoopback()", "tus": ["src/inet/routing/ospfv3/interface/Ospfv3InterfaceStateLoopback.cc"]},
+{"lines": [22, 22], "name": "inet::ospfv3::Ospfv3InterfaceStateLoopback::getState() const", "tus": ["src/inet/routing/ospfv3/interface/Ospfv3InterfaceStateLoopback.cc"]},
+{"lines": [23, 23], "name": "inet::ospfv3::Ospfv3InterfaceStateLoopback::getInterfaceStateString[abi:cxx11]() const", "tus": ["src/inet/routing/ospfv3/interface/Ospfv3InterfaceStateLoopback.cc"]}
+],
+"included_by": ["src/inet/routing/ospfv3/interface/Ospfv3InterfaceStateBackup.cc", "src/inet/routing/ospfv3/interface/Ospfv3InterfaceStateDown.cc", "src/inet/routing/ospfv3/interface/Ospfv3InterfaceStateDr.cc", "src/inet/routing/ospfv3/interface/Ospfv3InterfaceStateDrOther.cc", "src/inet/routing/ospfv3/interface/Ospfv3InterfaceStateLoopback.cc", "src/inet/routing/ospfv3/interface/Ospfv3InterfaceStatePointToPoint.cc", "src/inet/routing/ospfv3/interface/Ospfv3InterfaceStateWaiting.cc"]
+}

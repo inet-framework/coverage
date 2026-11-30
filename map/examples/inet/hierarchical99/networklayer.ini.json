@@ -1,0 +1,15 @@
+{
+"sections": {
+"Config AdaptiveProbabilisticBroadcast": ["9a1d6bead3", "c7ac59859a", "e8bbc7fb1d"],
+"Config Flooding": ["59c35270c6", "66ab73490e", "b9314f511e"],
+"Config Generic": ["1972758822", "2a8e6b7967", "63bb34be7a"],
+"Config IPv4": ["66d6eb8a8a", "c60199dfb4", "cfd90240ce"],
+"Config IPv6": ["b0a2ca815c", "c7ff926b7c", "ddd4a4cfee"],
+"Config ProbabilisticBroadcast": ["2ff4a909fb", "56cc3bd0a4", "e61bd0cb94"],
+"Config WiseRoute": ["000b776673", "6813a63747", "ec17fcbd5b"],
+"General": ["000b776673", "1972758822", "2a8e6b7967", "2ff4a909fb", "56cc3bd0a4", "59c35270c6", "63bb34be7a", "66ab73490e", "66d6eb8a8a", "6813a63747", "9a1d6bead3", "b0a2ca815c", "b9314f511e", "c60199dfb4", "c7ac59859a", "c7ff926b7c", "cfd90240ce", "ddd4a4cfee", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b"]
+},
+"data": {
+"read": ["000b776673", "1972758822", "2a8e6b7967", "2ff4a909fb", "56cc3bd0a4", "59c35270c6", "63bb34be7a", "66ab73490e", "66d6eb8a8a", "6813a63747", "9a1d6bead3", "b0a2ca815c", "b9314f511e", "c60199dfb4", "c7ac59859a", "c7ff926b7c", "cfd90240ce", "ddd4a4cfee", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b"]
+}
+}

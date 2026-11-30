@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [18, 47], "name": "inet::NextHopRoute::str[abi:cxx11]() const"},
+{"lines": [50, 52], "name": "inet::NextHopRoute::detailedInfo[abi:cxx11]() const"},
+{"lines": [55, 57], "name": "inet::NextHopRoute::equals(inet::IRoute const&) const"},
+{"lines": [60, 63], "name": "inet::NextHopRoute::changed(int)", "runs": ["1972758822", "2189497f8e", "26b0b2d5a7", "2a8e6b7967", "578272db7e", "63bb34be7a", "91598134d4", "958cdcc9dd", "b0c5de41cc", "bce8207719", "c51a6473b3", "c67c229626"]},
+{"lines": [66, 68], "name": "inet::NextHopRoute::getRoutingTableAsGeneric() const", "runs": ["1972758822", "2189497f8e", "26b0b2d5a7", "2a8e6b7967", "578272db7e", "63bb34be7a", "91598134d4", "958cdcc9dd", "b0c5de41cc", "bce8207719", "c51a6473b3", "c67c229626"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

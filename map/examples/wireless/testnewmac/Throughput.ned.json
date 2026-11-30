@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.wireless.testnewmac.Throughput": ["36d61c597f", "b20adf57c8", "ef244c9713"],
+"inet.examples.wireless.testnewmac.ThroughputClient": ["36d61c597f", "b20adf57c8", "ef244c9713"],
+"inet.examples.wireless.testnewmac.ThroughputServer": ["36d61c597f", "b20adf57c8", "ef244c9713"]
+}
+}

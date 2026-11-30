@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/common/radio/bitlevel/DigitalAnalogConverter.cc"]
+}

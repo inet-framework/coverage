@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [18, 23], "name": "inet::ProtocolChecker::initialize(int)"},
+{"lines": [26, 30], "name": "inet::ProtocolChecker::matchesPacket(inet::Packet const*) const"},
+{"lines": [33, 41], "name": "inet::ProtocolChecker::dropPacket(inet::Packet*)"},
+{"lines": [44, 48], "name": "inet::ProtocolChecker::handleRegisterProtocol(inet::Protocol const&, omnetpp::cGate*, inet::ServicePrimitive)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

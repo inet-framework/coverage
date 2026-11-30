@@ -1,0 +1,11 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [60, 60], "name": "inet::WiseRoute::WiseRoute()", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"], "tus": ["src/inet/networklayer/wiseroute/WiseRoute.cc"]},
+{"lines": [62, 62], "name": "inet::WiseRoute::numInitStages() const", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"], "tus": ["src/inet/networklayer/wiseroute/WiseRoute.cc"]},
+{"lines": [70, 70], "name": "inet::WiseRoute::getProtocol() const", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"], "tus": ["src/inet/networklayer/wiseroute/WiseRoute.cc"]},
+{"lines": [73, 73], "name": "inet::WiseRoute::handleStartOperation(inet::LifecycleOperation*)", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"], "tus": ["src/inet/networklayer/wiseroute/WiseRoute.cc"]},
+{"lines": [74, 74], "name": "inet::WiseRoute::handleStopOperation(inet::LifecycleOperation*)", "tus": ["src/inet/networklayer/wiseroute/WiseRoute.cc"]},
+{"lines": [75, 75], "name": "inet::WiseRoute::handleCrashOperation(inet::LifecycleOperation*)", "tus": ["src/inet/networklayer/wiseroute/WiseRoute.cc"]}
+],
+"included_by": ["src/inet/networklayer/wiseroute/WiseRoute.cc"]
+}

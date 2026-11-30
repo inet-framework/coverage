@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [20, 55], "name": "inet::Ipv6ProtocolDissector::dissect(inet::Packet*, inet::Protocol const*, inet::ProtocolDissector::ICallback&) const", "runs": ["01e8724776", "041077918a", "0caa24d5da", "1136f9b7ab", "2a3a8ac896", "2e48550aee", "33d82859a3", "35c5dbd114", "3610840c17", "3e85e852ec", "40279d4f4a", "4069f99a00", "44e8f2ce24", "4867f0123d", "4c8edf65ff", "5005766495", "5a90063dc8", "5dd16884e7", "61fe01f9a4", "658725deb1", "6b43e37f34", "7001959be2", "739c9cae7a", "85f6404f10", "8dd18dfe5a", "b7117c63aa", "c0ddaae4dc", "c7ac4f93ec", "d25bd0aadc", "d76995cbd1", "ea35881fa0", "ea869f75e7", "eb7199b568", "ec16fe0178", "f1e591a538", "fc90e5be1a"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

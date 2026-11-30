@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.linklayer.ieee8021as.GptpSlave": ["06f2dbc2d3", "07f543c8fc", "2618499e55", "2aa8479ad3", "2f8a54590c", "327f13341d", "34d0ce3cc0", "39a17ff305", "464f0383fd", "57295f7d81", "5c4e0544ba", "6109d0b165", "638b9d9a7f", "66d9eb2c61", "67f5d904bf", "71d0261305", "7c3479caab", "802b6a60e1", "826fac20d4", "84007f19d4", "8490db9f87", "916d4cf872", "9d5f213e9f", "a119a4694a", "ad331b8719", "bdea269e81", "c00114ce87", "c15ae9c3f1", "d3c2a5a61a", "e0cc0c0781", "ebfabaaf5a", "f06f3c10d5", "fd3f378bc8"]
+}
+}

@@ -1,0 +1,27 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [20, 24], "name": "inet::tcp::DumbTcp::DumbTcp()", "runs": ["0434e22855", "0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "27ca59f6b5", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04", "fc22ee1dd5"]},
+{"constructor_or_destructor": true, "lines": [27, 31], "name": "inet::tcp::DumbTcp::~DumbTcp()", "runs": ["0434e22855", "0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "27ca59f6b5", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04", "fc22ee1dd5"]},
+{"lines": [34, 39], "name": "inet::tcp::DumbTcp::initializeAlgorithm()", "runs": ["0434e22855", "0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "27ca59f6b5", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04", "fc22ee1dd5"]},
+{"lines": [42, 50], "name": "inet::tcp::DumbTcp::established(bool)", "runs": ["0434e22855", "0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "27ca59f6b5", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04", "fc22ee1dd5"]},
+{"lines": [53, 55], "name": "inet::tcp::DumbTcp::connectionClosed()", "runs": ["0da23b7eae", "1d71ec1b8c", "20b86163fd", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04"]},
+{"lines": [58, 68], "name": "inet::tcp::DumbTcp::processTimer(omnetpp::cMessage*, inet::tcp::TcpEventCode&)", "runs": ["0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "27ca59f6b5", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04"]},
+{"lines": [71, 74], "name": "inet::tcp::DumbTcp::sendCommandInvoked()", "runs": ["0434e22855", "0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "27ca59f6b5", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04"]},
+{"lines": [77, 80], "name": "inet::tcp::DumbTcp::receivedOutOfOrderSegment()", "runs": ["0da23b7eae", "1d71ec1b8c", "20b86163fd", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04"]},
+{"lines": [83, 88], "name": "inet::tcp::DumbTcp::receiveSeqChanged()", "runs": ["0da23b7eae", "1d71ec1b8c", "20b86163fd", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04", "fc22ee1dd5"]},
+{"lines": [91, 99], "name": "inet::tcp::DumbTcp::receivedAckForUnackedData(unsigned int)", "runs": ["0434e22855", "0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "27ca59f6b5", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04"]},
+{"lines": [102, 119], "name": "inet::tcp::DumbTcp::receivedAckForAlreadyAckedData(inet::tcp::TcpHeader const*, unsigned int)", "runs": ["0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04", "fc22ee1dd5"]},
+{"lines": [122, 125], "name": "inet::tcp::DumbTcp::receivedAckForUnsentData(unsigned int)"},
+{"lines": [128, 129], "name": "inet::tcp::DumbTcp::ackSent()", "runs": ["0434e22855", "0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "27ca59f6b5", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04", "fc22ee1dd5"]},
+{"lines": [132, 134], "name": "inet::tcp::DumbTcp::dataSent(unsigned int)", "runs": ["0434e22855", "0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "27ca59f6b5", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04"]},
+{"lines": [137, 138], "name": "inet::tcp::DumbTcp::segmentRetransmitted(unsigned int, unsigned int)", "runs": ["0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04"]},
+{"lines": [141, 142], "name": "inet::tcp::DumbTcp::restartRexmitTimer()"},
+{"lines": [145, 146], "name": "inet::tcp::DumbTcp::rttMeasurementCompleteUsingTS(unsigned int)", "runs": ["0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04", "fc22ee1dd5"]},
+{"lines": [149, 151], "name": "inet::tcp::DumbTcp::shouldMarkAck()"},
+{"lines": [154, 155], "name": "inet::tcp::DumbTcp::processEcnInEstablished()", "runs": ["0434e22855", "0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "27ca59f6b5", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04", "fc22ee1dd5"]},
+{"lines": [158, 160], "name": "inet::tcp::DumbTcp::getBytesInFlight() const", "runs": ["0434e22855", "0b104fd524", "0da23b7eae", "1d71ec1b8c", "20b86163fd", "27ca59f6b5", "38b52d1555", "438f0f0109", "bc9e109dc5", "be029c680d", "c61fac67f0", "f01db7ccf9", "fb974b8d04"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

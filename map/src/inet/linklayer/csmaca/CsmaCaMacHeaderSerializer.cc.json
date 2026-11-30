@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [20, 44], "name": "inet::CsmaCaMacHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["12fee1e097", "19cab492e7", "1b4cdc2b3a", "1cd201c347", "1f2e47b52a", "26585d4205", "31520a962f", "36f0f067db", "545c02f0bb", "6243b44e2d", "66a51915d2", "6a72ef2080", "720658a0a9", "999d79a48b", "a36af2cce9", "adc8a1b5f7", "bdee8053df", "cb9fb15615", "d24584ce30", "d6615e79e7", "d8d6ec80f1", "df861f800d", "e088b9bf47", "e3dd9b92ee", "e4cf70a651", "e77031e562", "eb79250c71", "f0ad8fefae", "f1722f6c6f", "fcfada5699"]},
+{"lines": [47, 78], "name": "inet::CsmaCaMacHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const", "runs": ["6243b44e2d", "66a51915d2", "d6615e79e7"]},
+{"lines": [81, 87], "name": "inet::CsmaCaMacTrailerSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["12fee1e097", "19cab492e7", "1f2e47b52a", "26585d4205", "31520a962f", "545c02f0bb", "6243b44e2d", "66a51915d2", "a36af2cce9", "adc8a1b5f7", "cb9fb15615", "d24584ce30", "d6615e79e7", "df861f800d", "e088b9bf47", "e4cf70a651", "eb79250c71", "f0ad8fefae", "f1722f6c6f", "fcfada5699"]},
+{"lines": [90, 96], "name": "inet::CsmaCaMacTrailerSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const", "runs": ["6243b44e2d", "66a51915d2", "d6615e79e7"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

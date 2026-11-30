@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ipv6.nclients.NClientsEth": ["51c2d155ba", "7bf77aa306", "812e5e10a7", "8d2e9ffd15", "921f06ce1d", "b51ca5f8b2", "b8385d3811", "c27e5ccabf", "dc8a80fe53", "ea869f75e7", "f7d6b0d9eb", "f94b01fc0f"],
+"inet.examples.ipv6.nclients.NClientsEth.ethernetline": ["51c2d155ba", "7bf77aa306", "812e5e10a7", "8d2e9ffd15", "921f06ce1d", "b51ca5f8b2", "b8385d3811", "c27e5ccabf", "dc8a80fe53", "ea869f75e7", "f7d6b0d9eb", "f94b01fc0f"]
+}
+}

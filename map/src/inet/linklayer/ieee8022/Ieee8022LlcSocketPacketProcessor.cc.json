@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [20, 24], "name": "inet::Ieee8022LlcSocketPacketProcessor::initialize(int)"},
+{"lines": [27, 34], "name": "inet::Ieee8022LlcSocketPacketProcessor::getRegistrationForwardingGate(omnetpp::cGate*)"},
+{"lines": [37, 50], "name": "inet::Ieee8022LlcSocketPacketProcessor::pushPacket(inet::Packet*, omnetpp::cGate const*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

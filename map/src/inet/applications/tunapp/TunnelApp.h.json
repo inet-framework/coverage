@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [41, 41], "name": "inet::TunnelApp::numInitStages() const", "runs": ["3cc3cb9c2d", "593a0b14a9", "6dbfeb581a", "7bad20b4d1", "eed29d19de", "f6c9e47571"], "tus": ["src/inet/applications/tunapp/TunnelApp.cc"]},
+{"lines": [56, 56], "name": "inet::TunnelApp::socketClosed(inet::TunSocket*)", "tus": ["src/inet/applications/tunapp/TunnelApp.cc"]},
+{"lines": [59, 59], "name": "inet::TunnelApp::handleStartOperation(inet::LifecycleOperation*)", "runs": ["3cc3cb9c2d", "593a0b14a9", "6dbfeb581a", "7bad20b4d1", "eed29d19de", "f6c9e47571"], "tus": ["src/inet/applications/tunapp/TunnelApp.cc"]}
+],
+"included_by": ["src/inet/applications/tunapp/TunnelApp.cc"]
+}

@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [36, 36], "name": "inet::visualizer::PathVisualizerBase::PathVisualization::~PathVisualization()", "tus": ["src/inet/visualizer/base/PathVisualizerBase.cc", "src/inet/visualizer/canvas/base/PathCanvasVisualizerBase.cc", "src/inet/visualizer/osg/base/PathOsgVisualizerBase.cc"]},
+{"constructor_or_destructor": true, "lines": [46, 46], "name": "inet::visualizer::PathVisualizerBase::DirectiveResolver::DirectiveResolver(inet::visualizer::PathVisualizerBase::PathVisualization const*, omnetpp::cPacket const*)", "tus": ["src/inet/visualizer/base/PathVisualizerBase.cc"]}
+],
+"included_by": ["src/inet/visualizer/base/PathVisualizerBase.cc", "src/inet/visualizer/canvas/base/PathCanvasVisualizerBase.cc", "src/inet/visualizer/canvas/flow/PacketFlowCanvasVisualizer.cc", "src/inet/visualizer/canvas/networklayer/NetworkRouteCanvasVisualizer.cc", "src/inet/visualizer/canvas/transportlayer/TransportRouteCanvasVisualizer.cc", "src/inet/visualizer/osg/base/PathOsgVisualizerBase.cc", "src/inet/visualizer/osg/flow/PacketFlowOsgVisualizer.cc", "src/inet/visualizer/osg/networklayer/NetworkRouteOsgVisualizer.cc", "src/inet/visualizer/osg/transportlayer/TransportRouteOsgVisualizer.cc"]
+}

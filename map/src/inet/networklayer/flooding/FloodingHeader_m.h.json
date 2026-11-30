@@ -1,0 +1,18 @@
+{
+"functions": [
+{"lines": [89, 89], "name": "inet::FloodingHeader::dup() const", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"], "tus": ["src/inet/networklayer/flooding/FloodingHeader_m.cc"]},
+{"lines": [94, 94], "name": "inet::FloodingHeader::getSrcAddrForUpdate()", "tus": ["src/inet/networklayer/flooding/FloodingHeader_m.cc"]},
+{"lines": [98, 98], "name": "inet::FloodingHeader::getDestAddrForUpdate()", "tus": ["src/inet/networklayer/flooding/FloodingHeader_m.cc"]},
+{"lines": [115, 115], "name": "inet::FloodingHeader::getSourceAddress() const", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"], "tus": ["src/inet/networklayer/flooding/FloodingHeader_m.cc"]},
+{"lines": [116, 116], "name": "inet::FloodingHeader::setSourceAddress(inet::L3Address const&)", "tus": ["src/inet/networklayer/flooding/FloodingHeader_m.cc"]},
+{"lines": [117, 117], "name": "inet::FloodingHeader::getDestinationAddress() const", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"], "tus": ["src/inet/networklayer/flooding/FloodingHeader_m.cc"]},
+{"lines": [118, 118], "name": "inet::FloodingHeader::setDestinationAddress(inet::L3Address const&)", "tus": ["src/inet/networklayer/flooding/FloodingHeader_m.cc"]},
+{"lines": [119, 119], "name": "inet::FloodingHeader::getProtocol() const", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"], "tus": ["src/inet/networklayer/flooding/FloodingHeader_m.cc"]},
+{"lines": [120, 120], "name": "inet::FloodingHeader::setProtocol(inet::Protocol const*)", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"], "tus": ["src/inet/networklayer/flooding/FloodingHeader_m.cc"]},
+{"lines": [121, 121], "name": "inet::FloodingHeader::isFragment() const", "tus": ["src/inet/networklayer/flooding/FloodingHeader_m.cc"]},
+{"lines": [124, 124], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::FloodingHeader const&)"},
+{"lines": [125, 125], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::FloodingHeader&)"},
+{"lines": [133, 133], "name": "inet::FloodingHeader* omnetpp::fromAnyPtr<inet::FloodingHeader>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/flooding/FloodingHeader_m.cc"]}
+],
+"included_by": ["src/inet/networklayer/flooding/Flooding.cc", "src/inet/networklayer/flooding/FloodingHeader_m.cc", "src/inet/networklayer/flooding/FloodingProtocolDissector.cc", "src/inet/networklayer/flooding/FloodingProtocolPrinter.cc"]
+}

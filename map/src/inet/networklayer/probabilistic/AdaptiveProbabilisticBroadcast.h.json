@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [29, 29], "name": "inet::AdaptiveProbabilisticBroadcast::AdaptiveProbabilisticBroadcast()", "runs": ["9a1d6bead3", "c7ac59859a", "e8bbc7fb1d"], "tus": ["src/inet/networklayer/probabilistic/AdaptiveProbabilisticBroadcast.cc"]}
+],
+"included_by": ["src/inet/networklayer/probabilistic/AdaptiveProbabilisticBroadcast.cc"]
+}

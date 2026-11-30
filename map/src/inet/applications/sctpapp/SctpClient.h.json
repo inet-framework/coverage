@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [73, 73], "name": "inet::SctpClient::numInitStages() const", "runs": ["1eabea02a7", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b4a49f162e", "b621c5859d", "d273420165", "e88c88becc", "ebd2253bc8", "f5cf481de6"], "tus": ["src/inet/applications/sctpapp/SctpClient.cc"]},
+{"lines": [83, 83], "name": "inet::SctpClient::socketAvailable(inet::SctpSocket*, inet::Indication*)", "tus": ["src/inet/applications/sctpapp/SctpClient.cc"]}
+],
+"included_by": ["src/inet/applications/sctpapp/SctpClient.cc"]
+}

@@ -1,0 +1,21 @@
+{
+"functions": [
+{"lines": [28, 68], "name": "inet::serializeIpv6TlvOptions(inet::MemoryOutputStream&, inet::TlvOptions const&, inet::units::value<long, inet::units::intscale<inet::units::units::b, 1, 8>>)", "runs": ["5a05efa18a", "5d2cd1a4a2", "8eb43c1aec", "8ed0369398", "a42c1640c9", "b76594f221", "dc69120e0e"]},
+{"lines": [71, 118], "name": "inet::deserializeIpv6TlvOptions(inet::MemoryInputStream&, inet::TlvOptions&, inet::units::value<long, inet::units::intscale<inet::units::units::b, 1, 8>>)"},
+{"lines": [123, 131], "name": "inet::Ipv6HopByHopOptionsHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["5d2cd1a4a2", "8eb43c1aec", "8ed0369398", "a42c1640c9", "b76594f221"]},
+{"lines": [134, 142], "name": "inet::Ipv6HopByHopOptionsHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"},
+{"lines": [147, 155], "name": "inet::Ipv6DestinationOptionsHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["5a05efa18a", "dc69120e0e"]},
+{"lines": [158, 166], "name": "inet::Ipv6DestinationOptionsHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"},
+{"lines": [171, 185], "name": "inet::Ipv6RoutingHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["5a05efa18a", "dc69120e0e"]},
+{"lines": [188, 205], "name": "inet::Ipv6RoutingHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"},
+{"lines": [210, 220], "name": "inet::Ipv6FragmentHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const"},
+{"lines": [223, 232], "name": "inet::Ipv6FragmentHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"},
+{"lines": [237, 245], "name": "inet::Ipv6AuthenticationHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const"},
+{"lines": [248, 256], "name": "inet::Ipv6AuthenticationHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"},
+{"lines": [261, 269], "name": "inet::Ipv6EncapsulatingSecurityPayloadHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const"},
+{"lines": [272, 280], "name": "inet::Ipv6EncapsulatingSecurityPayloadHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [24, 24], "name": "inet::ApplicationOperationBase::ApplicationOperationBase()", "tus": ["src/inet/common/lifecycle/ApplicationOperations.cc"]},
+{"lines": [26, 26], "name": "inet::ApplicationOperationBase::getNumStages() const", "tus": ["src/inet/common/lifecycle/ApplicationOperations.cc"]}
+],
+"included_by": ["src/inet/common/lifecycle/ApplicationOperations.cc"]
+}

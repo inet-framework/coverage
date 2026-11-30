@@ -1,0 +1,14 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [30, 30], "name": "inet::TcpServerSocketIo::~TcpServerSocketIo()", "runs": ["20191ef92f", "2e53f12889", "3b26b4e3d0", "523f5d0913", "6f9d949b8e", "9a8cb2f80e"], "tus": ["src/inet/applications/tcpapp/TcpServerSocketIo.cc"]},
+{"lines": [32, 32], "name": "inet::TcpServerSocketIo::getSocket()", "tus": ["src/inet/applications/tcpapp/TcpServerSocketIo.cc"]},
+{"lines": [34, 34], "name": "inet::TcpServerSocketIo::close()", "tus": ["src/inet/applications/tcpapp/TcpServerSocketIo.cc"]},
+{"lines": [37, 37], "name": "inet::TcpServerSocketIo::socketAvailable(inet::TcpSocket*, inet::TcpAvailableInfo*)", "tus": ["src/inet/applications/tcpapp/TcpServerSocketIo.cc"]},
+{"lines": [39, 39], "name": "inet::TcpServerSocketIo::socketPeerClosed(inet::TcpSocket*)", "tus": ["src/inet/applications/tcpapp/TcpServerSocketIo.cc"]},
+{"lines": [40, 40], "name": "inet::TcpServerSocketIo::socketClosed(inet::TcpSocket*)", "tus": ["src/inet/applications/tcpapp/TcpServerSocketIo.cc"]},
+{"lines": [41, 41], "name": "inet::TcpServerSocketIo::socketFailure(inet::TcpSocket*, int)", "tus": ["src/inet/applications/tcpapp/TcpServerSocketIo.cc"]},
+{"lines": [42, 42], "name": "inet::TcpServerSocketIo::socketStatusArrived(inet::TcpSocket*, inet::TcpStatusInfo*)", "tus": ["src/inet/applications/tcpapp/TcpServerSocketIo.cc"]},
+{"lines": [43, 43], "name": "inet::TcpServerSocketIo::socketDeleted(inet::TcpSocket*)", "runs": ["20191ef92f", "2e53f12889", "3b26b4e3d0", "523f5d0913", "6f9d949b8e", "9a8cb2f80e"], "tus": ["src/inet/applications/tcpapp/TcpServerSocketIo.cc"]}
+],
+"included_by": ["src/inet/applications/tcpapp/TcpServerListener.cc", "src/inet/applications/tcpapp/TcpServerSocketIo.cc"]
+}

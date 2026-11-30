@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config FrameReplication": ["18d2c4948f", "40ee228dfa", "5bb1e36113", "9c4985622b"],
+"Config NoFrameReplication": ["361a314384", "3c9e4de4e9", "3f7481dec1", "60756972fb"],
+"General": ["18d2c4948f", "361a314384", "3c9e4de4e9", "3f7481dec1", "40ee228dfa", "5bb1e36113", "60756972fb", "9c4985622b"]
+},
+"data": {
+"read": ["18d2c4948f", "361a314384", "3c9e4de4e9", "3f7481dec1", "40ee228dfa", "5bb1e36113", "60756972fb", "9c4985622b"]
+}
+}

@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [33, 33], "name": "inet::TractorMobility::numInitStages() const", "runs": ["5e9bb3e276", "89a71ea649", "ebb4a246c9"], "tus": ["src/inet/mobility/single/TractorMobility.cc"]},
+{"lines": [46, 46], "name": "inet::TractorMobility::getMaxSpeed() const", "tus": ["src/inet/mobility/single/TractorMobility.cc"]}
+],
+"included_by": ["src/inet/mobility/single/TractorMobility.cc"]
+}

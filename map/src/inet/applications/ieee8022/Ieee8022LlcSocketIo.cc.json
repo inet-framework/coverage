@@ -1,0 +1,16 @@
+{
+"functions": [
+{"lines": [23, 62], "name": "inet::Ieee8022LlcSocketIo::initialize(int)"},
+{"lines": [65, 80], "name": "inet::Ieee8022LlcSocketIo::handleMessageWhenUp(omnetpp::cMessage*)"},
+{"lines": [83, 87], "name": "inet::Ieee8022LlcSocketIo::finish()"},
+{"lines": [90, 92], "name": "inet::Ieee8022LlcSocketIo::setSocketOptions()"},
+{"lines": [95, 101], "name": "inet::Ieee8022LlcSocketIo::socketDataArrived(inet::Ieee8022LlcSocket*, inet::Packet*)"},
+{"lines": [104, 107], "name": "inet::Ieee8022LlcSocketIo::socketClosed(inet::Ieee8022LlcSocket*)"},
+{"lines": [110, 114], "name": "inet::Ieee8022LlcSocketIo::handleStartOperation(inet::LifecycleOperation*)"},
+{"lines": [117, 120], "name": "inet::Ieee8022LlcSocketIo::handleStopOperation(inet::LifecycleOperation*)"},
+{"lines": [123, 125], "name": "inet::Ieee8022LlcSocketIo::handleCrashOperation(inet::LifecycleOperation*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

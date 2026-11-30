@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.bgpv4.BgpWithdrawal6.BgpWithdrawal6": ["0543170fac", "2327708568", "5d584aa304", "5fb458873c", "ccf2a9391c", "f11618cb2b"],
+"inet.examples.bgpv4.BgpWithdrawal6.BgpWithdrawal6.Link": ["0543170fac", "2327708568", "5d584aa304", "5fb458873c", "ccf2a9391c", "f11618cb2b"]
+}
+}

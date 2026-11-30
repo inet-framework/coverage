@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/networklayer/diffserv/BehaviorAggregateClassifier.cc", "src/inet/networklayer/diffserv/DiffservUtil.cc", "src/inet/networklayer/diffserv/DscpMarker.cc", "src/inet/networklayer/diffserv/MultiFieldClassifier.cc", "src/inet/networklayer/diffserv/SingleRateThreeColorMeter.cc", "src/inet/networklayer/diffserv/TokenBucketMeter.cc", "src/inet/networklayer/diffserv/TwoRateThreeColorMeter.cc"]
+}

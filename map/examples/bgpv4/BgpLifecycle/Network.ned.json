@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.bgpv4.BgpLifecycle.BgpNetwork": ["a030c7cafd", "a4b62c935e", "ea8f745531"],
+"inet.examples.bgpv4.BgpLifecycle.BgpNetwork.LINK_100": ["a030c7cafd", "a4b62c935e", "ea8f745531"]
+}
+}

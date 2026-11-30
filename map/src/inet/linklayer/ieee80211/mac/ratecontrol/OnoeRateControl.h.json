@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [39, 39], "name": "inet::ieee80211::OnoeRateControl::numInitStages() const", "tus": ["src/inet/linklayer/ieee80211/mac/ratecontrol/OnoeRateControl.cc"]},
+{"lines": [44, 44], "name": "inet::ieee80211::OnoeRateControl::resetRateControl()", "tus": ["src/inet/linklayer/ieee80211/mac/ratecontrol/OnoeRateControl.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee80211/mac/ratecontrol/OnoeRateControl.cc"]
+}

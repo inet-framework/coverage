@@ -1,0 +1,9 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [21, 24], "name": "inet::physicallayer::Ieee80211OfdmModulation::Ieee80211OfdmModulation(int, inet::physicallayer::ApskModulationBase const*)", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}},
+{"lines": [27, 32], "name": "inet::physicallayer::Ieee80211OfdmModulation::printToStream(std::ostream&, int, int) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

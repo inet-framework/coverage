@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [28, 28], "name": "inet::Ieee8022LlcSocketCommandProcessor::processPacket(inet::Packet*)", "tus": ["src/inet/linklayer/ieee8022/Ieee8022LlcSocketCommandProcessor.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee8022/Ieee8022LlcSocketCommandProcessor.cc"]
+}

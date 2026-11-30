@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [25, 25], "name": "inet::Ieee8021qSocketTable::Socket::Socket(int)", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"], "tus": ["src/inet/linklayer/ieee8021q/Ieee8021qSocketTable.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee8021q/Ieee8021qSocketCommandProcessor.cc", "src/inet/linklayer/ieee8021q/Ieee8021qSocketPacketProcessor.cc", "src/inet/linklayer/ieee8021q/Ieee8021qSocketTable.cc"]
+}

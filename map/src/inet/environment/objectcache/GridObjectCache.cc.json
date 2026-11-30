@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [19, 21], "name": "inet::physicalenvironment::GridObjectCache::GridObjectCache()", "runs": ["0c4a912cc4", "4ec0307d99", "eaa88ae623"]},
+{"constructor_or_destructor": true, "lines": [24, 26], "name": "inet::physicalenvironment::GridObjectCache::~GridObjectCache()", "runs": ["0c4a912cc4", "4ec0307d99", "eaa88ae623"]},
+{"lines": [29, 50], "name": "inet::physicalenvironment::GridObjectCache::initialize(int)", "runs": ["0c4a912cc4", "4ec0307d99", "eaa88ae623"]},
+{"lines": [53, 59], "name": "inet::physicalenvironment::GridObjectCache::insertObject(inet::physicalenvironment::IPhysicalObject const*)", "runs": ["0c4a912cc4", "4ec0307d99", "eaa88ae623"]},
+{"lines": [62, 64], "name": "inet::physicalenvironment::GridObjectCache::visitObjects(inet::IVisitor const*, inet::LineSegment const&) const", "runs": ["0c4a912cc4", "4ec0307d99", "eaa88ae623"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

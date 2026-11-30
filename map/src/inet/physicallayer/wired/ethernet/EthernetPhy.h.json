@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [25, 25], "name": "inet::physicallayer::EthernetPhy::numInitStages() const", "tus": ["src/inet/physicallayer/wired/ethernet/EthernetPhy.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wired/ethernet/EthernetPhy.cc"]
+}

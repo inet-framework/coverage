@@ -1,0 +1,25 @@
+{
+"functions": [
+{"lines": [68, 68], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::CsmaCaMacHeaderType const&)", "tus": ["src/inet/linklayer/csmaca/CsmaCaMacHeader_m.cc"]},
+{"lines": [69, 69], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::CsmaCaMacHeaderType&)", "tus": ["src/inet/linklayer/csmaca/CsmaCaMacHeader_m.cc"]},
+{"lines": [102, 102], "name": "inet::CsmaCaMacHeader::dup() const", "tus": ["src/inet/linklayer/csmaca/CsmaCaMacHeader_m.cc"]},
+{"lines": [113, 113], "name": "inet::CsmaCaMacHeader::getTransmitterAddressForUpdate()", "tus": ["src/inet/linklayer/csmaca/CsmaCaMacHeader_m.cc"]},
+{"lines": [117, 117], "name": "inet::CsmaCaMacHeader::getReceiverAddressForUpdate()", "tus": ["src/inet/linklayer/csmaca/CsmaCaMacHeader_m.cc"]},
+{"lines": [121, 121], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::CsmaCaMacHeader const&)"},
+{"lines": [122, 122], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::CsmaCaMacHeader&)"},
+{"lines": [149, 149], "name": "inet::CsmaCaMacAckHeader::dup() const", "runs": ["1cd201c347", "26585d4205", "720658a0a9"], "tus": ["src/inet/linklayer/csmaca/CsmaCaMacHeader_m.cc"]},
+{"lines": [154, 154], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::CsmaCaMacAckHeader const&)"},
+{"lines": [155, 155], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::CsmaCaMacAckHeader&)"},
+{"lines": [186, 186], "name": "inet::CsmaCaMacDataHeader::dup() const", "tus": ["src/inet/linklayer/csmaca/CsmaCaMacHeader_m.cc"]},
+{"lines": [197, 197], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::CsmaCaMacDataHeader const&)"},
+{"lines": [198, 198], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::CsmaCaMacDataHeader&)"},
+{"lines": [228, 228], "name": "inet::CsmaCaMacTrailer::dup() const", "tus": ["src/inet/linklayer/csmaca/CsmaCaMacHeader_m.cc"]},
+{"lines": [239, 239], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::CsmaCaMacTrailer const&)"},
+{"lines": [240, 240], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::CsmaCaMacTrailer&)"},
+{"lines": [248, 248], "name": "inet::CsmaCaMacHeader* omnetpp::fromAnyPtr<inet::CsmaCaMacHeader>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/csmaca/CsmaCaMacHeader_m.cc"]},
+{"lines": [249, 249], "name": "inet::CsmaCaMacAckHeader* omnetpp::fromAnyPtr<inet::CsmaCaMacAckHeader>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/csmaca/CsmaCaMacHeader_m.cc"]},
+{"lines": [250, 250], "name": "inet::CsmaCaMacDataHeader* omnetpp::fromAnyPtr<inet::CsmaCaMacDataHeader>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/csmaca/CsmaCaMacHeader_m.cc"]},
+{"lines": [251, 251], "name": "inet::CsmaCaMacTrailer* omnetpp::fromAnyPtr<inet::CsmaCaMacTrailer>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/csmaca/CsmaCaMacHeader_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/csmaca/CsmaCaMac.cc", "src/inet/linklayer/csmaca/CsmaCaMacHeaderSerializer.cc", "src/inet/linklayer/csmaca/CsmaCaMacHeader_m.cc", "src/inet/linklayer/csmaca/CsmaCaMacProtocolDissector.cc", "src/inet/linklayer/csmaca/CsmaCaMacProtocolPrinter.cc"]
+}

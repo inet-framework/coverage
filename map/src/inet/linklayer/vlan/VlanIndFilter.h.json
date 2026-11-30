@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [31, 31], "name": "inet::VlanIndFilter::processPacket(inet::Packet*)", "runs": ["2268bfda75", "2c862be614", "3abb013168", "3c5ba47a41", "47820b2b03", "5503cfc930", "58132152d9", "6082a1e24f", "61f8475e9b", "672cc84428", "749cae1abb", "a06900734f", "a789ca10f5", "a7bc008886", "abddccdd79", "ae7a92ddc2", "b4b433c327", "c61f6335a2", "c7485bfbae", "d5be714ce1", "d6529e6f3b", "e4ccdf068e", "f054965c17", "f2ec670fc7", "f650988f65", "fa268b51ac"], "tus": ["src/inet/linklayer/vlan/VlanIndFilter.cc"]}
+],
+"included_by": ["src/inet/linklayer/vlan/VlanIndFilter.cc"],
+"test_runs": ["c7485bfbae"]
+}

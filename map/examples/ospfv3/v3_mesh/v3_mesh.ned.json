@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ospfv3.v3_mesh.v3_mesh": ["52388a179e", "5cd1a13c39", "659825c4bf"],
+"inet.examples.ospfv3.v3_mesh.v3_mesh.Channel": ["52388a179e", "5cd1a13c39", "659825c4bf"]
+}
+}

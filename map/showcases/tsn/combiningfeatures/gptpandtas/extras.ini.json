@@ -1,0 +1,12 @@
+{
+"sections": {
+"Config Failover": ["32dc30378a", "725fe08d0f", "9017c7f9e9", "d6510b5288"],
+"Config LinkFailure": ["32dc30378a", "725fe08d0f", "9017c7f9e9", "d6510b5288"],
+"Config NormalOperation": ["32dc30378a", "725fe08d0f", "9017c7f9e9", "d6510b5288"],
+"Config Recovery": ["32dc30378a", "725fe08d0f", "9017c7f9e9", "d6510b5288"],
+"General": ["32dc30378a", "725fe08d0f", "9017c7f9e9", "d6510b5288"]
+},
+"data": {
+"read": ["32dc30378a", "725fe08d0f", "9017c7f9e9", "d6510b5288"]
+}
+}

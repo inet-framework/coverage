@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [101, 101], "name": "inet::Posture::getNumNodes() const"}
+],
+"included_by": ["src/inet/mobility/group/MoBanCoordinator.cc", "src/inet/mobility/group/MoBanLocal.cc", "src/inet/mobility/group/Posture.cc"]
+}

@@ -1,0 +1,20 @@
+{
+"functions": [
+{"lines": [26, 34], "name": "inet::SimpleVoipReceiver::TalkspurtInfo::startTalkspurt(inet::SimpleVoipPacket const*)", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]},
+{"lines": [37, 41], "name": "inet::SimpleVoipReceiver::TalkspurtInfo::checkPacket(inet::SimpleVoipPacket const*)", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]},
+{"lines": [44, 50], "name": "inet::SimpleVoipReceiver::TalkspurtInfo::addPacket(inet::SimpleVoipPacket const*)", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]},
+{"constructor_or_destructor": true, "lines": [53, 54], "name": "inet::SimpleVoipReceiver::SimpleVoipReceiver()", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]},
+{"constructor_or_destructor": true, "lines": [57, 59], "name": "inet::SimpleVoipReceiver::~SimpleVoipReceiver()", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]},
+{"lines": [62, 96], "name": "inet::SimpleVoipReceiver::initialize(int)", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]},
+{"lines": [99, 104], "name": "inet::SimpleVoipReceiver::startTalkspurt(inet::Packet*)", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]},
+{"lines": [107, 117], "name": "inet::SimpleVoipReceiver::handleMessage(omnetpp::cMessage*)", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]},
+{"lines": [120, 155], "name": "inet::SimpleVoipReceiver::socketDataArrived(inet::UdpSocket*, inet::Packet*)", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]},
+{"lines": [158, 161], "name": "inet::SimpleVoipReceiver::socketErrorArrived(inet::UdpSocket*, inet::Indication*)"},
+{"lines": [164, 284], "name": "inet::SimpleVoipReceiver::evaluateTalkspurt(bool)", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]},
+{"lines": [291, 323], "name": "inet::SimpleVoipReceiver::eModel(double, double)", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]},
+{"lines": [326, 331], "name": "inet::SimpleVoipReceiver::finish()", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

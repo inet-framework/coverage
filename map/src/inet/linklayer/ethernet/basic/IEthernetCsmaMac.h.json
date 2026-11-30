@@ -1,0 +1,4 @@
+{
+"included_by": ["src/inet/linklayer/ethernet/basic/EthernetCsmaMac.cc", "src/inet/physicallayer/wired/ethernet/EthernetCsmaPhy.cc", "src/inet/physicallayer/wired/ethernet/EthernetPlca.cc"],
+"test_runs": ["ced80834d5"]
+}

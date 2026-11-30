@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [33, 33], "name": "inet::physicallayer::ApskCode::getConvolutionalCode() const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"], "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc"]},
+{"lines": [34, 34], "name": "inet::physicallayer::ApskCode::getInterleaving() const"},
+{"lines": [35, 35], "name": "inet::physicallayer::ApskCode::getScrambling() const"}
+],
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskCode.cc", "src/inet/physicallayer/wireless/apsk/bitlevel/ApskDecoder.cc", "src/inet/physicallayer/wireless/apsk/bitlevel/ApskEncoder.cc", "src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredReceiver.cc", "src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc", "src/inet/physicallayer/wireless/apsk/packetlevel/ApskRadio.cc"]
+}

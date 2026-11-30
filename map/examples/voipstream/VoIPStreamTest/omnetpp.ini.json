@@ -1,0 +1,12 @@
+{
+"sections": {
+"Config g711_aLaw": ["0104834ccc", "21a1128532", "3a5aceabe6", "52d6fd47a8", "53ace2bc97", "75d19be994", "a066ded557", "a4fa12153a", "c9ed067735", "d41d720c9b"],
+"Config g711_muLaw": ["318f20d860", "4bed50455d", "5757f9ab5d", "5a3f898a09", "810d6d9f4f", "9b8093ac85", "9d7cf55121", "ca1a8cd262", "ed6db16647", "ee9738db40"],
+"Config g726": ["091d6817dc", "26445be012", "33a2c0c807", "3b4f6a3020", "77db230bec", "84ffc62c41", "903ca60bc9", "cb9bb1ab0f", "e3325cfadf", "fae57c71ea"],
+"Config pcm_s16le": ["297198c660", "311c7d9bab", "3893afa0f5", "51059996e9", "510f78ca69", "60e9604f94", "61d6f7dc68", "9a953f0cfd", "ad81704323", "aed6db9866"],
+"General": ["0104834ccc", "091d6817dc", "21a1128532", "26445be012", "297198c660", "311c7d9bab", "318f20d860", "33a2c0c807", "3893afa0f5", "3a5aceabe6", "3b4f6a3020", "4bed50455d", "51059996e9", "510f78ca69", "52d6fd47a8", "53ace2bc97", "5757f9ab5d", "5a3f898a09", "60e9604f94", "61d6f7dc68", "75d19be994", "77db230bec", "810d6d9f4f", "84ffc62c41", "903ca60bc9", "9a953f0cfd", "9b8093ac85", "9d7cf55121", "a066ded557", "a4fa12153a", "ad81704323", "aed6db9866", "c9ed067735", "ca1a8cd262", "cb9bb1ab0f", "d41d720c9b", "e3325cfadf", "ed6db16647", "ee9738db40", "fae57c71ea"]
+},
+"data": {
+"read": ["0104834ccc", "091d6817dc", "21a1128532", "26445be012", "297198c660", "311c7d9bab", "318f20d860", "33a2c0c807", "3893afa0f5", "3a5aceabe6", "3b4f6a3020", "4bed50455d", "51059996e9", "510f78ca69", "52d6fd47a8", "53ace2bc97", "5757f9ab5d", "5a3f898a09", "60e9604f94", "61d6f7dc68", "75d19be994", "77db230bec", "810d6d9f4f", "84ffc62c41", "903ca60bc9", "9a953f0cfd", "9b8093ac85", "9d7cf55121", "a066ded557", "a4fa12153a", "ad81704323", "aed6db9866", "c9ed067735", "ca1a8cd262", "cb9bb1ab0f", "d41d720c9b", "e3325cfadf", "ed6db16647", "ee9738db40", "fae57c71ea"]
+}
+}

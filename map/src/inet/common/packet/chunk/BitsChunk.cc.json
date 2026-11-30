@@ -1,0 +1,26 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [17, 19], "name": "inet::BitsChunk::BitsChunk()"},
+{"constructor_or_destructor": true, "lines": [22, 25], "name": "inet::BitsChunk::BitsChunk(std::vector<bool, std::allocator<bool>> const&)", "runs": ["0f27f171e1", "1f2e47b52a", "26585d4205", "418b4dbc7b", "6243b44e2d", "66a51915d2", "96bc07f7c3", "b5e862bc4b", "befe0fea74", "d3309ad18c", "d6615e79e7", "e088b9bf47"]},
+{"lines": [28, 33], "name": "inet::BitsChunk::parsimPack(omnetpp::cCommBuffer*) const"},
+{"lines": [36, 46], "name": "inet::BitsChunk::parsimUnpack(omnetpp::cCommBuffer*)"},
+{"lines": [49, 75], "name": "inet::BitsChunk::peekUnchecked(bool (*)(inet::IntrusivePtr<inet::Chunk> const&), inet::IntrusivePtr<inet::Chunk> const (*)(inet::IntrusivePtr<inet::Chunk> const&, inet::Chunk::Iterator const&, inet::u", "runs": ["0f27f171e1", "6243b44e2d", "66a51915d2", "b5e862bc4b", "d6615e79e7"]},
+{"lines": [78, 90], "name": "inet::BitsChunk::convertChunk(std::type_info const&, inet::IntrusivePtr<inet::Chunk> const&, inet::units::value<long, inet::units::units::b>, inet::units::value<long, inet::units::units::b>, int)", "runs": ["0f27f171e1", "1f2e47b52a", "26585d4205", "418b4dbc7b", "6243b44e2d", "66a51915d2", "96bc07f7c3", "befe0fea74", "d3309ad18c", "d6615e79e7", "e088b9bf47"]},
+{"lines": [93, 96], "name": "inet::BitsChunk::setBits(std::vector<bool, std::allocator<bool>> const&)"},
+{"lines": [99, 102], "name": "inet::BitsChunk::setBit(int, bool)"},
+{"lines": [105, 107], "name": "inet::BitsChunk::containsSameData(inet::Chunk const&) const"},
+{"lines": [110, 112], "name": "inet::BitsChunk::canInsertAtFront(inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["6243b44e2d", "66a51915d2", "d6615e79e7"]},
+{"lines": [115, 117], "name": "inet::BitsChunk::canInsertAtBack(inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["0f27f171e1", "6243b44e2d", "66a51915d2", "b5e862bc4b", "d6615e79e7"]},
+{"lines": [120, 122], "name": "inet::BitsChunk::canInsertAt(inet::IntrusivePtr<inet::Chunk const> const&, inet::units::value<long, inet::units::units::b>) const", "runs": ["0f27f171e1", "6243b44e2d", "66a51915d2", "b5e862bc4b", "d6615e79e7"]},
+{"lines": [125, 128], "name": "inet::BitsChunk::doInsertAtFront(inet::IntrusivePtr<inet::Chunk const> const&)"},
+{"lines": [131, 134], "name": "inet::BitsChunk::doInsertAtBack(inet::IntrusivePtr<inet::Chunk const> const&)", "runs": ["0f27f171e1"]},
+{"lines": [137, 140], "name": "inet::BitsChunk::doInsertAt(inet::IntrusivePtr<inet::Chunk const> const&, inet::units::value<long, inet::units::units::b>)"},
+{"lines": [143, 145], "name": "inet::BitsChunk::doRemoveAtFront(inet::units::value<long, inet::units::units::b>)"},
+{"lines": [148, 150], "name": "inet::BitsChunk::doRemoveAtBack(inet::units::value<long, inet::units::units::b>)"},
+{"lines": [153, 155], "name": "inet::BitsChunk::doRemoveAt(inet::units::value<long, inet::units::units::b>, inet::units::value<long, inet::units::units::b>)"},
+{"lines": [158, 166], "name": "inet::BitsChunk::printFieldsToStream(std::ostream&, int, int) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

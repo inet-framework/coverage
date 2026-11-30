@@ -1,0 +1,35 @@
+{
+"functions": [
+{"lines": [28, 37], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializeOspfHeader(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::ospfv3::Ospfv3Packet const> const&)", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [40, 57], "name": "inet::ospfv3::Ospfv3PacketSerializer::deserializeOspfHeader(inet::MemoryInputStream&, inet::IntrusivePtr<inet::ospfv3::Ospfv3Packet>&)"},
+{"lines": [62, 72], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializeOspfOptions(inet::MemoryOutputStream&, inet::ospfv3::Ospfv3Options const&)", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [75, 85], "name": "inet::ospfv3::Ospfv3PacketSerializer::deserializeOspfOptions(inet::MemoryInputStream&, inet::ospfv3::Ospfv3Options&)"},
+{"lines": [95, 103], "name": "inet::ospfv3::encodeLsType(unsigned short)", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [106, 114], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializeLsaHeader(inet::MemoryOutputStream&, inet::ospfv3::Ospfv3LsaHeader const&)", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [117, 128], "name": "inet::ospfv3::Ospfv3PacketSerializer::deserializeLsaHeader(inet::MemoryInputStream&, inet::ospfv3::Ospfv3LsaHeader&)"},
+{"lines": [138, 147], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializeFixedAddress(inet::MemoryOutputStream&, inet::L3Address const&)", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [150, 152], "name": "inet::ospfv3::Ospfv3PacketSerializer::deserializeFixedAddress(inet::MemoryInputStream&)"},
+{"lines": [159, 173], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializePrefixAddress(inet::MemoryOutputStream&, inet::L3Address const&, unsigned char)", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [176, 184], "name": "inet::ospfv3::Ospfv3PacketSerializer::deserializePrefixAddress(inet::MemoryInputStream&, unsigned char)"},
+{"lines": [189, 201], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializePrefix0(inet::MemoryOutputStream&, inet::ospfv3::Ospfv3LsaPrefix0 const&)", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [204, 216], "name": "inet::ospfv3::Ospfv3PacketSerializer::deserializePrefix0(inet::MemoryInputStream&, inet::ospfv3::Ospfv3LsaPrefix0&)"},
+{"lines": [219, 231], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializePrefixMetric(inet::MemoryOutputStream&, inet::ospfv3::Ospfv3LsaPrefixMetric const&)", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [234, 246], "name": "inet::ospfv3::Ospfv3PacketSerializer::deserializePrefixMetric(inet::MemoryInputStream&, inet::ospfv3::Ospfv3LsaPrefixMetric&)"},
+{"lines": [251, 268], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializeRouterLsa(inet::MemoryOutputStream&, inet::ospfv3::Ospfv3RouterLsa const&)", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [271, 293], "name": "inet::ospfv3::Ospfv3PacketSerializer::deserializeRouterLsa(inet::MemoryInputStream&, inet::ospfv3::Ospfv3RouterLsa&)"},
+{"lines": [296, 301], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializeNetworkLsa(inet::MemoryOutputStream&, inet::ospfv3::Ospfv3NetworkLsa const&)", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [304, 313], "name": "inet::ospfv3::Ospfv3PacketSerializer::deserializeNetworkLsa(inet::MemoryInputStream&, inet::ospfv3::Ospfv3NetworkLsa&)"},
+{"lines": [316, 320], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializeInterAreaPrefixLsa(inet::MemoryOutputStream&, inet::ospfv3::Ospfv3InterAreaPrefixLsa const&)", "runs": ["03b77962c5", "07f36bfb92", "3f20513b0e", "4929b38df7", "eafb9ba3a2", "feda60ea53"]},
+{"lines": [323, 327], "name": "inet::ospfv3::Ospfv3PacketSerializer::deserializeInterAreaPrefixLsa(inet::MemoryInputStream&, inet::ospfv3::Ospfv3InterAreaPrefixLsa&)"},
+{"lines": [330, 337], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializeLinkLsa(inet::MemoryOutputStream&, inet::ospfv3::Ospfv3LinkLsa const&)", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [340, 352], "name": "inet::ospfv3::Ospfv3PacketSerializer::deserializeLinkLsa(inet::MemoryInputStream&, inet::ospfv3::Ospfv3LinkLsa&)"},
+{"lines": [355, 362], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializeIntraAreaPrefixLsa(inet::MemoryOutputStream&, inet::ospfv3::Ospfv3IntraAreaPrefixLsa const&)", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [365, 377], "name": "inet::ospfv3::Ospfv3PacketSerializer::deserializeIntraAreaPrefixLsa(inet::MemoryInputStream&, inet::ospfv3::Ospfv3IntraAreaPrefixLsa&)"},
+{"lines": [380, 401], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializeLsa(inet::MemoryOutputStream&, inet::ospfv3::Ospfv3Lsa const&)", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [406, 465], "name": "inet::ospfv3::Ospfv3PacketSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["03b77962c5", "07f36bfb92", "2f167bcc15", "3f20513b0e", "4929b38df7", "5cd1a13c39", "9bd858397e", "a096c2c962", "d25a26dc4a", "eafb9ba3a2", "f49fd0e5d1", "feda60ea53"]},
+{"lines": [468, 652], "name": "inet::ospfv3::Ospfv3PacketSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

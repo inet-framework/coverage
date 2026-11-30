@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [24, 24], "name": "inet::physicallayer::Ieee80211OfdmInterleaverModule::numInitStages() const", "runs": ["4a2223e9c0", "887b57ec14", "d369a1cd06", "d516b225de", "d6477dae1f"], "tus": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmInterleaverModule.cc"]},
+{"lines": [26, 26], "name": "inet::physicallayer::Ieee80211OfdmInterleaverModule::handleMessage(omnetpp::cMessage*)", "tus": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmInterleaverModule.cc"]},
+{"lines": [32, 32], "name": "inet::physicallayer::Ieee80211OfdmInterleaverModule::interleave(inet::BitVector const&) const", "runs": ["d6477dae1f"], "tus": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmInterleaverModule.cc"]},
+{"lines": [33, 33], "name": "inet::physicallayer::Ieee80211OfdmInterleaverModule::deinterleave(inet::BitVector const&) const", "runs": ["d6477dae1f"], "tus": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmInterleaverModule.cc"]},
+{"lines": [34, 34], "name": "inet::physicallayer::Ieee80211OfdmInterleaverModule::getInterleaving() const", "runs": ["4a2223e9c0", "887b57ec14", "d369a1cd06", "d516b225de"], "tus": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmInterleaverModule.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmInterleaverModule.cc"]
+}

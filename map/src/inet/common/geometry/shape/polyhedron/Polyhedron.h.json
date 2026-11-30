@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [58, 58], "name": "inet::Polyhedron::getFaces() const", "runs": ["0d8504f0d8", "2b89e51d82", "61afc14f27", "7611bc01d0", "bcbc995a09"], "tus": ["src/inet/visualizer/osg/environment/PhysicalEnvironmentOsgVisualizer.cc"]},
+{"lines": [59, 59], "name": "inet::Polyhedron::getPoints() const"}
+],
+"included_by": ["src/inet/common/geometry/shape/polyhedron/Polyhedron.cc", "src/inet/environment/common/PhysicalEnvironment.cc", "src/inet/visualizer/canvas/environment/PhysicalEnvironmentCanvasVisualizer.cc", "src/inet/visualizer/osg/environment/PhysicalEnvironmentOsgVisualizer.cc"]
+}

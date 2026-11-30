@@ -1,0 +1,8 @@
+{
+"types": {
+"inet.examples.mpls.ldp.LDPTEST": ["0b430f6065", "7f0ee659df", "b81549802f"],
+"inet.examples.mpls.ldp.LDPTEST.C10": ["0b430f6065", "7f0ee659df", "b81549802f"],
+"inet.examples.mpls.ldp.LDPTEST.C15": ["0b430f6065", "7f0ee659df", "b81549802f"],
+"inet.examples.mpls.ldp.LDPTEST.C5": ["0b430f6065", "7f0ee659df", "b81549802f"]
+}
+}

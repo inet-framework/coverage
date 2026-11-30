@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [15, 17], "name": "inet::visualizer::PortFilter::setPattern(char const*)"},
+{"lines": [20, 24], "name": "inet::visualizer::PortFilter::matches(int) const"}
+]
+}

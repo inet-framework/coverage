@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [72, 72], "name": "inet::DestinationL3AddressHeader::dup() const", "tus": ["src/inet/protocolelement/selectivity/DestinationL3AddressHeader_m.cc"]},
+{"lines": [77, 77], "name": "inet::DestinationL3AddressHeader::getDestinationAddressForUpdate()", "tus": ["src/inet/protocolelement/selectivity/DestinationL3AddressHeader_m.cc"]},
+{"lines": [81, 81], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::DestinationL3AddressHeader const&)"},
+{"lines": [82, 82], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::DestinationL3AddressHeader&)"},
+{"lines": [90, 90], "name": "inet::DestinationL3AddressHeader* omnetpp::fromAnyPtr<inet::DestinationL3AddressHeader>(omnetpp::any_ptr)", "tus": ["src/inet/protocolelement/selectivity/DestinationL3AddressHeader_m.cc"]}
+],
+"included_by": ["src/inet/protocolelement/forwarding/Forwarding.cc", "src/inet/protocolelement/selectivity/DestinationL3AddressHeader_m.cc", "src/inet/protocolelement/selectivity/ReceiveAtL3Address.cc", "src/inet/protocolelement/selectivity/SendToL3Address.cc"],
+"test_runs": ["6a809d0cf4"]
+}

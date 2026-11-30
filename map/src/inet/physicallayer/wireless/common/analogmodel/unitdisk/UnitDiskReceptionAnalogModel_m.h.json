@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [55, 55], "name": "omnetpp::toAnyPtr(inet::physicallayer::UnitDiskReceptionAnalogModel const*)"},
+{"lines": [56, 56], "name": "inet::physicallayer::UnitDiskReceptionAnalogModel* omnetpp::fromAnyPtr<inet::physicallayer::UnitDiskReceptionAnalogModel>(omnetpp::any_ptr)", "tus": ["src/inet/physicallayer/wireless/common/analogmodel/unitdisk/UnitDiskReceptionAnalogModel_m.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/analogmodel/unitdisk/UnitDiskReceptionAnalogModel_m.cc"]
+}

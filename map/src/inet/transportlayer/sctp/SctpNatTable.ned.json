@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.transportlayer.sctp.SctpNatTable": ["e8d4132b27"]
+}
+}

@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [67, 67], "name": "inet::Ieee8021adPolicy::isUntaggedPort(inet::Ieee8021adPolicy::PortType)", "runs": ["00e299f9c7", "0c06face2d", "1229a98ea7", "18e60f4b10", "21bfb4d00a", "2268bfda75", "34202cbc96", "547fc65eed", "58132152d9", "61f8475e9b", "70a6caea7e", "a42ba5e7e5", "b0ecf983c1", "bf60002001", "bf70d5f3e3", "d12b37f6b5", "d4906d24e1", "e112351d70"], "tus": ["src/inet/linklayer/vlan/Ieee8021adPolicy.cc"]},
+{"lines": [85, 85], "name": "inet::Ieee8021adPolicy::supportsPacketPushing(omnetpp::cGate const*) const", "runs": ["0c06face2d", "1229a98ea7", "18e60f4b10", "2268bfda75", "34202cbc96", "547fc65eed", "58132152d9", "61f8475e9b", "b0ecf983c1", "bf70d5f3e3", "d4906d24e1"], "tus": ["src/inet/linklayer/vlan/Ieee8021adPolicy.cc"]},
+{"lines": [86, 86], "name": "inet::Ieee8021adPolicy::supportsPacketPulling(omnetpp::cGate const*) const", "runs": ["0c06face2d", "1229a98ea7", "18e60f4b10", "2268bfda75", "34202cbc96", "547fc65eed", "58132152d9", "61f8475e9b", "b0ecf983c1", "bf70d5f3e3", "d4906d24e1"], "tus": ["src/inet/linklayer/vlan/Ieee8021adPolicy.cc"]},
+{"lines": [88, 88], "name": "inet::Ieee8021adPolicy::canPushSomePacket(omnetpp::cGate const*) const", "tus": ["src/inet/linklayer/vlan/Ieee8021adPolicy.cc"]},
+{"lines": [89, 89], "name": "inet::Ieee8021adPolicy::canPushPacket(inet::Packet*, omnetpp::cGate const*) const", "tus": ["src/inet/linklayer/vlan/Ieee8021adPolicy.cc"]},
+{"lines": [92, 92], "name": "inet::Ieee8021adPolicy::pushPacketStart(inet::Packet*, omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1>>>)", "tus": ["src/inet/linklayer/vlan/Ieee8021adPolicy.cc"]},
+{"lines": [93, 93], "name": "inet::Ieee8021adPolicy::pushPacketEnd(inet::Packet*, omnetpp::cGate const*)", "tus": ["src/inet/linklayer/vlan/Ieee8021adPolicy.cc"]},
+{"lines": [94, 94], "name": "inet::Ieee8021adPolicy::pushPacketProgress(inet::Packet*, omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1>>>", "tus": ["src/inet/linklayer/vlan/Ieee8021adPolicy.cc"]}
+],
+"included_by": ["src/inet/linklayer/vlan/Ieee8021adPolicy.cc"],
+"test_runs": ["58132152d9", "61f8475e9b"]
+}

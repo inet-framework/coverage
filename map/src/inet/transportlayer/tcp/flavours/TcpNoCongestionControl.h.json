@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [32, 34], "name": "inet::tcp::TcpNoCongestionControl::createStateVariables()", "runs": ["0d27d2f188", "0ee6342f66", "2c75ba2767", "3661ffbe72", "6302516aae", "864caa9e15", "b1967d68ca", "db01f450e8", "dd15006d4b", "f10de1e444", "f74743b637", "fafc2d595d"], "tus": ["src/inet/transportlayer/tcp/flavours/TcpNoCongestionControl.cc"]}
+],
+"included_by": ["src/inet/transportlayer/tcp/flavours/TcpNoCongestionControl.cc"]
+}

@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [16, 20], "name": "inet::queueing::PacketScheduler::initialize(int)", "runs": ["5b8f905222", "6cdc2206e1", "9298d4f694", "f557944d71", "ff2ee6b4f3"]},
+{"lines": [23, 25], "name": "inet::queueing::PacketScheduler::createSchedulerFunction(char const*) const", "runs": ["5b8f905222", "6cdc2206e1", "9298d4f694", "f557944d71", "ff2ee6b4f3"]},
+{"lines": [28, 35], "name": "inet::queueing::PacketScheduler::schedulePacket() const", "runs": ["5b8f905222", "6cdc2206e1", "9298d4f694", "f557944d71", "ff2ee6b4f3"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

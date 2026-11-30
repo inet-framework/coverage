@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [18, 34], "name": "inet::ApskProtocolDissector::dissect(inet::Packet*, inet::Protocol const*, inet::ProtocolDissector::ICallback&) const", "runs": ["06d518d8f2", "0a3233f941", "120d159313", "12fee1e097", "1b4cdc2b3a", "1f545b651c", "22a881a76e", "2bacfb0354", "34156ab212", "39a05fbfad", "51fd2958e1", "5238bfc1ce", "6243aa4cfb", "6a72ef2080", "70238705ce", "746d88dcc6", "754e8d507e", "75f7aa1106", "817adce56c", "9843e74f58", "999d79a48b", "9eb0ad12dc", "a1a10c7985", "b152f05b4d", "b59c7d2be0", "b8ef0fff81", "ba204b821e", "c92922d279", "cb89e37ecf", "d142194109", "d5e9a10b2d", "d6bdb1411a", "e261ae28c1", "e3dd9b92ee", "e4cf70a651", "ff63405f0f"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

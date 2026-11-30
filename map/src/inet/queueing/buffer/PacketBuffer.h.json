@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [35, 35], "name": "inet::queueing::PacketBuffer::~PacketBuffer()", "runs": ["2f946ce691", "33ba09c508", "3c869ccb84", "61719b1f5f", "6d31b55946", "886abcf6f5", "96012fb57c", "d8188e5884"], "tus": ["src/inet/queueing/buffer/PacketBuffer.cc"]},
+{"lines": [37, 37], "name": "inet::queueing::PacketBuffer::getMaxNumPackets() const", "tus": ["src/inet/queueing/buffer/PacketBuffer.cc"]},
+{"lines": [38, 38], "name": "inet::queueing::PacketBuffer::getNumPackets() const", "runs": ["2f946ce691", "33ba09c508", "3c869ccb84", "61719b1f5f", "6d31b55946", "886abcf6f5", "96012fb57c", "d8188e5884"], "tus": ["src/inet/queueing/buffer/PacketBuffer.cc"]},
+{"lines": [40, 40], "name": "inet::queueing::PacketBuffer::getMaxTotalLength() const", "tus": ["src/inet/queueing/buffer/PacketBuffer.cc"]},
+{"lines": [44, 44], "name": "inet::queueing::PacketBuffer::isEmpty() const", "runs": ["2f946ce691", "33ba09c508", "3c869ccb84", "61719b1f5f", "6d31b55946", "886abcf6f5", "96012fb57c", "d8188e5884"], "tus": ["src/inet/queueing/buffer/PacketBuffer.cc"]},
+{"lines": [50, 50], "name": "inet::queueing::PacketBuffer::supportsPacketPushing(omnetpp::cGate const*) const", "tus": ["src/inet/queueing/buffer/PacketBuffer.cc"]},
+{"lines": [51, 51], "name": "inet::queueing::PacketBuffer::supportsPacketPulling(omnetpp::cGate const*) const", "tus": ["src/inet/queueing/buffer/PacketBuffer.cc"]}
+],
+"included_by": ["src/inet/queueing/buffer/PacketBuffer.cc"]
+}

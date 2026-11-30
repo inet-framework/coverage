@@ -1,0 +1,15 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [29, 29], "name": "inet::CLNSAddressType::CLNSAddressType()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/networklayer/contract/clns/ClnsAddressType.cc"]},
+{"constructor_or_destructor": true, "lines": [30, 30], "name": "inet::CLNSAddressType::~CLNSAddressType()", "tus": ["src/inet/networklayer/contract/clns/ClnsAddressType.cc"]},
+{"lines": [32, 32], "name": "inet::CLNSAddressType::getAddressBitLength() const", "tus": ["src/inet/networklayer/contract/clns/ClnsAddressType.cc"]},
+{"lines": [33, 33], "name": "inet::CLNSAddressType::getMaxPrefixLength() const", "tus": ["src/inet/networklayer/contract/clns/ClnsAddressType.cc"]},
+{"lines": [34, 34], "name": "inet::CLNSAddressType::getUnspecifiedAddress() const", "tus": ["src/inet/networklayer/contract/clns/ClnsAddressType.cc"]},
+{"lines": [35, 35], "name": "inet::CLNSAddressType::getBroadcastAddress() const", "tus": ["src/inet/networklayer/contract/clns/ClnsAddressType.cc"]},
+{"lines": [36, 36], "name": "inet::CLNSAddressType::getLinkLocalManetRoutersMulticastAddress() const", "tus": ["src/inet/networklayer/contract/clns/ClnsAddressType.cc"]},
+{"lines": [37, 37], "name": "inet::CLNSAddressType::getLinkLocalRIPRoutersMulticastAddress() const", "tus": ["src/inet/networklayer/contract/clns/ClnsAddressType.cc"]},
+{"lines": [38, 38], "name": "inet::CLNSAddressType::getNetworkProtocol() const", "tus": ["src/inet/networklayer/contract/clns/ClnsAddressType.cc"]},
+{"lines": [40, 40], "name": "inet::CLNSAddressType::getLinkLocalAddress(inet::NetworkInterface const*) const", "tus": ["src/inet/networklayer/contract/clns/ClnsAddressType.cc"]}
+],
+"included_by": ["src/inet/networklayer/common/L3Address.cc", "src/inet/networklayer/contract/clns/ClnsAddressType.cc"]
+}

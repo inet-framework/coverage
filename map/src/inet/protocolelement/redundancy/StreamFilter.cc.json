@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [17, 23], "name": "inet::StreamFilter::initialize(int)"},
+{"lines": [26, 33], "name": "inet::StreamFilter::getRegistrationForwardingGate(omnetpp::cGate*)"},
+{"lines": [36, 69], "name": "inet::StreamFilter::matchesPacket(inet::Packet const*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

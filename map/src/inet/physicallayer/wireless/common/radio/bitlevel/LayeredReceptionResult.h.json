@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [37, 37], "name": "inet::physicallayer::LayeredReceptionResult::getPacketModel() const", "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/LayeredReceptionResult.cc"]},
+{"lines": [38, 38], "name": "inet::physicallayer::LayeredReceptionResult::getBitModel() const", "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/LayeredReceptionResult.cc"]},
+{"lines": [39, 39], "name": "inet::physicallayer::LayeredReceptionResult::getSymbolModel() const", "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/LayeredReceptionResult.cc"]},
+{"lines": [40, 40], "name": "inet::physicallayer::LayeredReceptionResult::getSampleModel() const", "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/LayeredReceptionResult.cc"]},
+{"lines": [41, 41], "name": "inet::physicallayer::LayeredReceptionResult::getAnalogModel() const", "tus": ["src/inet/physicallayer/wireless/common/radio/bitlevel/LayeredReceptionResult.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredReceiver.cc", "src/inet/physicallayer/wireless/common/radio/bitlevel/LayeredReceptionResult.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmReceiver.cc"]
+}

@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [34, 34], "name": "inet::physicallayer::ApskEncoder::numInitStages() const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"], "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskEncoder.cc"]},
+{"lines": [42, 42], "name": "inet::physicallayer::ApskEncoder::getCode() const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"], "tus": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskEncoder.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskEncoder.cc", "src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc", "src/inet/physicallayer/wireless/apsk/packetlevel/ApskRadio.cc"]
+}

@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [18, 24], "name": "inet::queueing::TokenBucketClassifier::initialize(int)", "runs": ["4ab39f62ee", "a1c00cf9ed"]},
+{"lines": [27, 29], "name": "inet::queueing::TokenBucketClassifier::classifyPacket(inet::Packet*) const", "runs": ["4ab39f62ee", "a1c00cf9ed"]},
+{"lines": [32, 43], "name": "inet::queueing::TokenBucketClassifier::handlePacketClassified(inet::Packet*, int)", "runs": ["4ab39f62ee", "a1c00cf9ed"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

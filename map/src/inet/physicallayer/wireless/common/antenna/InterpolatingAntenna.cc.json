@@ -1,0 +1,14 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [17, 19], "name": "inet::physicallayer::InterpolatingAntenna::InterpolatingAntenna()", "runs": ["a321fef60e"]},
+{"lines": [22, 27], "name": "inet::physicallayer::InterpolatingAntenna::initialize(int)", "runs": ["a321fef60e"]},
+{"lines": [30, 35], "name": "inet::physicallayer::InterpolatingAntenna::printToStream(std::ostream&, int, int) const", "runs": ["a321fef60e"]},
+{"constructor_or_destructor": true, "instances": 2, "lines": [39, 43], "name": "inet::physicallayer::InterpolatingAntenna::AntennaGain::AntennaGain(char const*, char const*, char const*)", "runs": ["a321fef60e"]},
+{"lines": [46, 71], "name": "inet::physicallayer::InterpolatingAntenna::AntennaGain::parseMap(std::map<inet::units::value<double, inet::units::units::rad>, double, std::less<inet::units::value<double, inet::units::units::rad>>, s", "runs": ["a321fef60e"]},
+{"lines": [74, 94], "name": "inet::physicallayer::InterpolatingAntenna::AntennaGain::computeGain(std::map<inet::units::value<double, inet::units::units::rad>, double, std::less<inet::units::value<double, inet::units::units::rad>>", "runs": ["a321fef60e"]},
+{"lines": [97, 102], "name": "inet::physicallayer::InterpolatingAntenna::AntennaGain::computeGain(inet::Quaternion const&) const", "runs": ["a321fef60e"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.tutorials.ospf.TopologyChange": ["11f546f043", "130c190b32", "23142ca9be", "39114ae43c", "5f52669ae6", "6822dd2daf", "68a2b3ad46", "8680f3b396", "ad30742e7c", "ea4650fcdb", "f5a405373b", "ff6f4e24b4"],
+"inet.tutorials.ospf.TopologyChange.PppLink100M": ["11f546f043", "130c190b32", "23142ca9be", "39114ae43c", "5f52669ae6", "6822dd2daf", "68a2b3ad46", "8680f3b396", "ad30742e7c", "ea4650fcdb", "f5a405373b", "ff6f4e24b4"]
+}
+}

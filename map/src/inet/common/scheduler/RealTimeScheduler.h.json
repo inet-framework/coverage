@@ -1,0 +1,11 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [29, 29], "name": "inet::RealTimeScheduler::ICallback::~ICallback()", "runs": ["21ad30b266", "47e7975415", "798dd8ddf7", "a4fdbfef89"], "tus": ["src/inet/common/ExternalProcess.cc", "src/inet/emulation/linklayer/ethernet/ExtEthernetSocket.cc", "src/inet/emulation/linklayer/ethernet/ExtEthernetTapDevice.cc", "src/inet/emulation/networklayer/ipv4/ExtIpv4Socket.cc", "src/inet/emulation/networklayer/ipv4/ExtIpv4TunDevice.cc", "src/inet/emulation/transportlayer/udp/ExtLowerUdp.cc"]},
+{"constructor_or_destructor": true, "lines": [44, 44], "name": "inet::RealTimeScheduler::Entry::Entry(int, inet::RealTimeScheduler::ICallback*)", "runs": ["21ad30b266", "47e7975415", "798dd8ddf7", "a4fdbfef89"], "tus": ["src/inet/common/scheduler/RealTimeScheduler.cc"]},
+{"constructor_or_destructor": true, "lines": [52, 52], "name": "inet::RealTimeScheduler::BeginSimulationEvent::BeginSimulationEvent(char const*)"},
+{"lines": [53, 53], "name": "inet::RealTimeScheduler::BeginSimulationEvent::dup() const"},
+{"lines": [54, 54], "name": "inet::RealTimeScheduler::BeginSimulationEvent::getTargetObject() const"},
+{"lines": [55, 55], "name": "inet::RealTimeScheduler::BeginSimulationEvent::execute()"}
+],
+"included_by": ["src/inet/common/ExternalProcess.cc", "src/inet/common/scheduler/RealTimeScheduler.cc", "src/inet/emulation/linklayer/ethernet/ExtEthernetSocket.cc", "src/inet/emulation/linklayer/ethernet/ExtEthernetTapDevice.cc", "src/inet/emulation/networklayer/ipv4/ExtIpv4Socket.cc", "src/inet/emulation/networklayer/ipv4/ExtIpv4TunDevice.cc", "src/inet/emulation/transportlayer/udp/ExtLowerUdp.cc"]
+}

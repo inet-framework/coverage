@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [34, 34], "name": "inet::SimpleClockSynchronizer::handleStopOperation(inet::LifecycleOperation*)", "tus": ["src/inet/applications/clock/SimpleClockSynchronizer.cc"]},
+{"lines": [35, 35], "name": "inet::SimpleClockSynchronizer::handleCrashOperation(inet::LifecycleOperation*)", "tus": ["src/inet/applications/clock/SimpleClockSynchronizer.cc"]},
+{"constructor_or_destructor": true, "lines": [41, 41], "name": "inet::SimpleClockSynchronizer::~SimpleClockSynchronizer()", "runs": ["220a527a75", "2e59573daa", "3d14d0666d", "43ee33964e", "45bb9e793e", "849810352f", "b70aa8415d", "ea18b37e29"], "tus": ["src/inet/applications/clock/SimpleClockSynchronizer.cc"]}
+],
+"included_by": ["src/inet/applications/clock/SimpleClockSynchronizer.cc"]
+}

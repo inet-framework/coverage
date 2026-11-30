@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [35, 41], "name": "inet::queueing::EcnMarker::markPacket(inet::Packet*)"},
+{"lines": [44, 89], "name": "inet::queueing::EcnMarker::setEcn(inet::Packet*, inet::IpEcnCode)", "runs": ["0831c7f113", "3d994b3c2e", "4f18939306", "4fb3cee254", "551664be39", "6b2ccd8fde", "882d877cb0", "cb532287e6", "eb584df815", "f8f04b323e"]},
+{"lines": [92, 122], "name": "inet::queueing::EcnMarker::getEcn(inet::Packet const*)", "runs": ["0831c7f113", "3d994b3c2e", "4f18939306", "4fb3cee254", "551664be39", "6b2ccd8fde", "882d877cb0", "cb532287e6", "eb584df815", "f8f04b323e"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

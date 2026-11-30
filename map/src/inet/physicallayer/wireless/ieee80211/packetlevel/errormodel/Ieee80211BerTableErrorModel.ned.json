@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.physicallayer.wireless.ieee80211.packetlevel.errormodel.Ieee80211BerTableErrorModel": ["970263941d"]
+}
+}

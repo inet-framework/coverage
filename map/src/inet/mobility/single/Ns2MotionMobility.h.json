@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [53, 53], "name": "inet::Ns2MotionMobility::numInitStages() const", "tus": ["src/inet/mobility/single/Ns2MotionMobility.cc"]},
+{"lines": [72, 72], "name": "inet::Ns2MotionMobility::getMaxSpeed() const", "tus": ["src/inet/mobility/single/Ns2MotionMobility.cc"]}
+],
+"included_by": ["src/inet/mobility/single/Ns2MotionMobility.cc"]
+}

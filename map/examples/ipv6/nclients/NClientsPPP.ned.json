@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ipv6.nclients.NClientsPPP": ["6e4081b419", "74fb073b7e", "a1a447f99c", "aa77ee9421", "b09daa613c", "ce703edf18", "d273420165"],
+"inet.examples.ipv6.nclients.NClientsPPP.fiberline": ["6e4081b419", "74fb073b7e", "a1a447f99c", "aa77ee9421", "b09daa613c", "ce703edf18", "d273420165"]
+}
+}

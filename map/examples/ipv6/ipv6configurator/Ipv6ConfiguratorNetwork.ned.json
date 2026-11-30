@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.ipv6.ipv6configurator.Ipv6ConfiguratorNetwork": ["25b1960ff4", "2cb7869f29", "3abcc90dac", "6e433041a7", "757a57c501", "7df7b8b2e3", "8760191447", "92be472a58", "95c8c05dc4", "c1543d7417", "cbb661f4d7", "ecd1e10963"],
+"inet.examples.ipv6.ipv6configurator.Ipv6ConfiguratorNetwork.backbone": ["25b1960ff4", "2cb7869f29", "3abcc90dac", "6e433041a7", "757a57c501", "7df7b8b2e3", "8760191447", "92be472a58", "95c8c05dc4", "c1543d7417", "cbb661f4d7", "ecd1e10963"],
+"inet.examples.ipv6.ipv6configurator.Ipv6ConfiguratorNetwork.ethernet": ["25b1960ff4", "2cb7869f29", "3abcc90dac", "6e433041a7", "757a57c501", "7df7b8b2e3", "8760191447", "92be472a58", "95c8c05dc4", "c1543d7417", "cbb661f4d7", "ecd1e10963"]
+}
+}

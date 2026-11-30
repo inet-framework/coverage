@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [19, 26], "name": "inet::FragmentNumberHeaderBasedDefragmenter::initialize(int)", "runs": ["2328d63625", "617db6de01"]},
+{"lines": [29, 37], "name": "inet::FragmentNumberHeaderBasedDefragmenter::pushPacket(inet::Packet*, omnetpp::cGate const*)", "runs": ["2328d63625", "617db6de01"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

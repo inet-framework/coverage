@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [19, 19], "name": "inet::queueing::InProgressQueue::canPushSomePacket(omnetpp::cGate const*) const", "tus": ["src/inet/queueing/queue/InProgressQueue.cc"]}
+],
+"included_by": ["src/inet/queueing/queue/InProgressQueue.cc"]
+}

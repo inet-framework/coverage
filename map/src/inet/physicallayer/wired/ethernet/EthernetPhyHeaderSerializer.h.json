@@ -1,0 +1,8 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [27, 27], "name": "inet::physicallayer::EthernetPhyHeaderBaseSerializer::EthernetPhyHeaderBaseSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/physicallayer/wired/ethernet/EthernetPhyHeaderSerializer.cc"]},
+{"constructor_or_destructor": true, "lines": [42, 42], "name": "inet::physicallayer::EthernetPhyHeaderSerializer::EthernetPhyHeaderSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/physicallayer/wired/ethernet/EthernetPhyHeaderSerializer.cc"]},
+{"constructor_or_destructor": true, "lines": [57, 57], "name": "inet::physicallayer::EthernetFragmentPhyHeaderSerializer::EthernetFragmentPhyHeaderSerializer()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/physicallayer/wired/ethernet/EthernetPhyHeaderSerializer.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wired/ethernet/EthernetPhyHeaderSerializer.cc"]
+}

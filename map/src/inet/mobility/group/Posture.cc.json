@@ -1,0 +1,26 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [45, 60], "name": "inet::Posture::Posture(unsigned int, unsigned int)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"constructor_or_destructor": true, "lines": [63, 77], "name": "inet::Posture::~Posture()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [80, 86], "name": "inet::Posture::setPs(unsigned int, inet::Coord)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [89, 93], "name": "inet::Posture::setPostureName(char*)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [96, 102], "name": "inet::Posture::setAlphaMean(unsigned int, unsigned int, double)"},
+{"lines": [105, 111], "name": "inet::Posture::setAlphaSD(unsigned int, unsigned int, double)"},
+{"lines": [114, 120], "name": "inet::Posture::setRadius(unsigned int, double)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [123, 129], "name": "inet::Posture::setSpeed(unsigned int, double)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [132, 139], "name": "inet::Posture::setPostureSpeed(double, double)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [142, 147], "name": "inet::Posture::getPs(unsigned int)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [150, 155], "name": "inet::Posture::getAlphaMean(unsigned int, unsigned int)"},
+{"lines": [158, 163], "name": "inet::Posture::getAlphaSD(unsigned int, unsigned int)"},
+{"lines": [166, 171], "name": "inet::Posture::getRadius(unsigned int)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [174, 179], "name": "inet::Posture::getSpeed(unsigned int)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [182, 184], "name": "inet::Posture::getPostureName()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [187, 189], "name": "inet::Posture::getPostureID()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [192, 194], "name": "inet::Posture::getMaxSpeed()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [197, 199], "name": "inet::Posture::getMinSpeed()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [202, 204], "name": "inet::Posture::isMobile()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

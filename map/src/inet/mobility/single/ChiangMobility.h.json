@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [29, 29], "name": "inet::ChiangMobility::numInitStages() const", "runs": ["52c4effd0b", "7dd214d804", "933f508f10"], "tus": ["src/inet/mobility/single/ChiangMobility.cc"]},
+{"lines": [44, 44], "name": "inet::ChiangMobility::getMaxSpeed() const", "tus": ["src/inet/mobility/single/ChiangMobility.cc"]}
+],
+"included_by": ["src/inet/mobility/single/ChiangMobility.cc"]
+}

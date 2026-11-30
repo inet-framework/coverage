@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.queueing.filter.StatisticalRateLimiter": ["102fd129d1", "169c590272", "2d87c6cbf6", "2dfeb8dae7", "2fbd00e390", "330b7594c7", "3ef6de6cca", "4b52670f57", "b3c12a06e2", "e2b62f6d76"]
+}
+}

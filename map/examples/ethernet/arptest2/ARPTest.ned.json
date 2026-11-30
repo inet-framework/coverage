@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ethernet.arptest2.ARPTest": ["2eb80070e1", "4d1194fc20", "56faa11aa7"],
+"inet.examples.ethernet.arptest2.ARPTest.ethline": ["2eb80070e1", "4d1194fc20", "56faa11aa7"]
+}
+}

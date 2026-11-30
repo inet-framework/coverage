@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.inet.flatnet.FlatNet": ["2faa8f4173", "d5358a9c52", "ef63dd6831"],
+"inet.examples.inet.flatnet.FlatNet.ethernetline": ["2faa8f4173", "d5358a9c52", "ef63dd6831"],
+"inet.examples.inet.flatnet.FlatNet.fiberline": ["2faa8f4173", "d5358a9c52", "ef63dd6831"]
+}
+}

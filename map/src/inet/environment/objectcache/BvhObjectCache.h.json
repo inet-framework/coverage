@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [40, 40], "name": "inet::physicalenvironment::BvhObjectCache::numInitStages() const", "runs": ["04186befc3", "267b3ff539", "4510d2a7c4", "5ea2231923", "83f264f203", "ff7a57b25d"], "tus": ["src/inet/environment/objectcache/BvhObjectCache.cc"]}
+],
+"included_by": ["src/inet/environment/objectcache/BvhObjectCache.cc"]
+}

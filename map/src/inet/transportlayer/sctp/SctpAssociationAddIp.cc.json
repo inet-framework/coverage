@@ -1,0 +1,17 @@
+{
+"functions": [
+{"lines": [16, 155], "name": "inet::sctp::SctpAssociation::sendAsconf(char const*, bool)", "runs": ["6fa5d08017", "7b1f4c1a9c", "e8d4132b27"]},
+{"lines": [158, 175], "name": "inet::sctp::SctpAssociation::retransmitAsconf()"},
+{"lines": [178, 196], "name": "inet::sctp::SctpAssociation::sendAsconfAck(unsigned int)"},
+{"lines": [199, 205], "name": "inet::sctp::SctpAssociation::createAsconfAckChunk(unsigned int)", "runs": ["6fa5d08017", "7b1f4c1a9c", "e8d4132b27"]},
+{"lines": [208, 221], "name": "inet::sctp::SctpAssociation::createAuthChunk()", "runs": ["b621c5859d", "e8d4132b27"]},
+{"lines": [224, 255], "name": "inet::sctp::SctpAssociation::compareRandom()"},
+{"lines": [258, 272], "name": "inet::sctp::SctpAssociation::calculateAssocSharedKey()"},
+{"lines": [275, 282], "name": "inet::sctp::SctpAssociation::typeInChunkList(unsigned short)", "runs": ["b621c5859d", "e8d4132b27"]},
+{"lines": [285, 292], "name": "inet::sctp::SctpAssociation::typeInOwnChunkList(unsigned short)", "runs": ["b621c5859d", "e8d4132b27"]},
+{"lines": [295, 302], "name": "inet::sctp::SctpAssociation::createSuccessIndication(unsigned int)", "runs": ["6fa5d08017", "e8d4132b27"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

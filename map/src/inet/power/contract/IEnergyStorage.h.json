@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/power/base/CcEnergyStorageBase.cc", "src/inet/power/base/EnergyStorageBase.cc", "src/inet/power/base/EpEnergyStorageBase.cc", "src/inet/power/contract/ICcEnergyStorage.cc", "src/inet/power/contract/IEpEnergyStorage.cc", "src/inet/power/management/SimpleEpEnergyManagement.cc", "src/inet/power/storage/IdealEpEnergyStorage.cc", "src/inet/power/storage/SimpleCcBattery.cc", "src/inet/power/storage/SimpleEpEnergyStorage.cc", "src/inet/visualizer/base/EnergyStorageVisualizerBase.cc", "src/inet/visualizer/canvas/power/EnergyStorageCanvasVisualizer.cc", "src/inet/visualizer/osg/power/EnergyStorageOsgVisualizer.cc"]
+}

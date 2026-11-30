@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [21, 28], "name": "inet::Ieee802LlcDissector::dissect(inet::Packet*, inet::Protocol const*, inet::ProtocolDissector::ICallback&) const", "runs": ["01f7745a06", "0ae2e868f5", "0b14a8f637", "0c2e365b62", "0fb2c128db", "1718df44b9", "1eae4b2543", "1ed8044076", "2170d01134", "2401acbc41", "2564ca521f", "25b6fde89f", "25f91cb1e4", "279e417b86", "284dfbafc9", "2f8c41259c", "3808b80b10", "3d6052e7eb", "3f5d624080", "42554880db", "42deaf6d53", "42df6137af", "43bae8d6d8", "4452a1aaa8", "47311b2e49", "4a58762b35", "4c426c5ebe", "5179f0e648", "545e4d5079", "5989d7a547", "5ededbc471", "61f3da081d", "63c2029d4b", "6720e04fc0", "697192f37b", "6a367a0385", "724ff0449f", "7957211240", "79fa171909", "7e256c4292", "7f27b84e75", "7f7ff854d8", "834cad3e73", "876bc57683", "8a1d1cfc16", "8bcdca8235", "8f83c8a336", "962752e1d2", "97e82da597", "98c8927973", "9a495c2c59", "9fcc27483e", "a28b2dd96e", "a79d4b61f1", "aac0eff685", "adbab870c4", "af196bb84c", "af356ee715", "b2e48c7271", "b40c3a39a0", "b452019db5", "b9926d3570", "b9e632a7a2", "bb8c05bf10", "bfa59cbe0f", "c0b880ab28", "c67db033e4", "c856e1a4c6", "c8e5993c51", "cabd000ef7", "cae43bbe76", "d148f2cb11", "d596cd6f44", "d860b07ad9", "dfe029ade5", "e6267c0a50", "e7954519be", "f3815b5776", "f5f1034eda", "fcbebdd040", "ff7744c321"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

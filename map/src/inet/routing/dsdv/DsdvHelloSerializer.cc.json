@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [18, 24], "name": "inet::DsdvHelloSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["0857fd0d22", "6cc896bbb6", "81399fa790", "9ce39d35d7"]},
+{"lines": [27, 35], "name": "inet::DsdvHelloSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

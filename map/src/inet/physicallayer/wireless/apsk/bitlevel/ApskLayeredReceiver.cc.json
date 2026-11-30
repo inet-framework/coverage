@@ -1,0 +1,20 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [31, 43], "name": "inet::physicallayer::ApskLayeredReceiver::ApskLayeredReceiver()", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [46, 77], "name": "inet::physicallayer::ApskLayeredReceiver::initialize(int)", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [80, 83], "name": "inet::physicallayer::ApskLayeredReceiver::createAnalogModel(inet::physicallayer::ITransmission const*, inet::physicallayer::ISnir const*) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [86, 102], "name": "inet::physicallayer::ApskLayeredReceiver::printToStream(std::ostream&, int, int) const"},
+{"lines": [105, 112], "name": "inet::physicallayer::ApskLayeredReceiver::createSampleModel(inet::physicallayer::ITransmission const*, inet::physicallayer::ISnir const*, inet::physicallayer::IReceptionAnalogModel const*) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [115, 122], "name": "inet::physicallayer::ApskLayeredReceiver::createSymbolModel(inet::physicallayer::ITransmission const*, inet::physicallayer::ISnir const*, inet::physicallayer::IReceptionSampleModel const*) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [125, 132], "name": "inet::physicallayer::ApskLayeredReceiver::createBitModel(inet::physicallayer::ITransmission const*, inet::physicallayer::ISnir const*, inet::physicallayer::IReceptionSymbolModel const*) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [135, 142], "name": "inet::physicallayer::ApskLayeredReceiver::createPacketModel(inet::physicallayer::ITransmission const*, inet::physicallayer::ISnir const*, inet::physicallayer::IReceptionBitModel const*) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [145, 165], "name": "inet::physicallayer::ApskLayeredReceiver::computeReceptionResult(inet::physicallayer::IListening const*, inet::physicallayer::IReception const*, inet::physicallayer::IInterference const*, inet::physic", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [168, 170], "name": "inet::physicallayer::ApskLayeredReceiver::createListening(inet::physicallayer::IRadio const*, omnetpp::SimTime, omnetpp::SimTime, inet::Coord const&, inet::Coord const&) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [174, 185], "name": "inet::physicallayer::ApskLayeredReceiver::computeListeningDecision(inet::physicallayer::IListening const*, inet::physicallayer::IInterference const*) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [188, 191], "name": "inet::physicallayer::ApskLayeredReceiver::computeIsReceptionPossible(inet::physicallayer::IListening const*, inet::physicallayer::ITransmission const*) const"},
+{"lines": [196, 211], "name": "inet::physicallayer::ApskLayeredReceiver::computeIsReceptionPossible(inet::physicallayer::IListening const*, inet::physicallayer::IReception const*, inet::physicallayer::IRadioSignal::SignalPart) cons", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

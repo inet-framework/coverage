@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [32, 32], "name": "inet::AggregatorBase::isAggregating()", "runs": ["93287cd33b", "ea6ce04cd8"], "tus": ["src/inet/protocolelement/aggregation/SubpacketLengthHeaderBasedAggregator.cc", "src/inet/protocolelement/aggregation/base/AggregatorBase.cc"]},
+{"constructor_or_destructor": true, "lines": [38, 38], "name": "inet::AggregatorBase::~AggregatorBase()", "runs": ["93287cd33b", "ea6ce04cd8"], "tus": ["src/inet/protocolelement/aggregation/SubpacketLengthHeaderBasedAggregator.cc", "src/inet/protocolelement/aggregation/base/AggregatorBase.cc"]}
+],
+"included_by": ["src/inet/protocolelement/aggregation/SubpacketLengthHeaderBasedAggregator.cc", "src/inet/protocolelement/aggregation/base/AggregatorBase.cc"]
+}

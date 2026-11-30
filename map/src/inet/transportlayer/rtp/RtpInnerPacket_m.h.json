@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [105, 105], "name": "inet::rtp::doParsimPacking(omnetpp::cCommBuffer*, inet::rtp::RtpInpType const&)", "tus": ["src/inet/transportlayer/rtp/RtpInnerPacket_m.cc"]},
+{"lines": [106, 106], "name": "inet::rtp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::rtp::RtpInpType&)", "tus": ["src/inet/transportlayer/rtp/RtpInnerPacket_m.cc"]},
+{"lines": [185, 185], "name": "inet::rtp::RtpInnerPacket::dup() const", "tus": ["src/inet/transportlayer/rtp/RtpInnerPacket_m.cc"]},
+{"lines": [205, 205], "name": "inet::rtp::RtpInnerPacket::getAddressForUpdate()", "tus": ["src/inet/transportlayer/rtp/RtpInnerPacket_m.cc"]},
+{"lines": [306, 306], "name": "inet::rtp::doParsimPacking(omnetpp::cCommBuffer*, inet::rtp::RtpInnerPacket const&)"},
+{"lines": [307, 307], "name": "inet::rtp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::rtp::RtpInnerPacket&)"},
+{"lines": [316, 316], "name": "inet::rtp::RtpInnerPacket* omnetpp::fromAnyPtr<inet::rtp::RtpInnerPacket>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/rtp/RtpInnerPacket_m.cc"]}
+],
+"included_by": ["src/inet/transportlayer/rtp/Rtcp.cc", "src/inet/transportlayer/rtp/Rtp.cc", "src/inet/transportlayer/rtp/RtpInnerPacket.cc", "src/inet/transportlayer/rtp/RtpInnerPacket_m.cc", "src/inet/transportlayer/rtp/RtpPayloadReceiver.cc", "src/inet/transportlayer/rtp/RtpPayloadSender.cc", "src/inet/transportlayer/rtp/RtpProfile.cc", "src/inet/transportlayer/rtp/profiles/avprofile/RtpAvProfilePayload32Sender.cc"]
+}

@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [23, 23], "name": "inet::FacingMobility::numInitStages() const", "runs": ["10b61810a4", "23127abb87", "311a878f2b", "3b1968b695", "3f76a2bf88", "717bc2a63d", "7253779076", "88d4b609b9", "bf5ed6cc4e"], "tus": ["src/inet/mobility/single/FacingMobility.cc"]},
+{"lines": [25, 25], "name": "inet::FacingMobility::handleSelfMessage(omnetpp::cMessage*)", "tus": ["src/inet/mobility/single/FacingMobility.cc"]},
+{"lines": [29, 29], "name": "inet::FacingMobility::getCurrentPosition()", "runs": ["10b61810a4", "23127abb87", "311a878f2b", "3b1968b695", "3f76a2bf88", "717bc2a63d", "7253779076", "88d4b609b9", "bf5ed6cc4e"], "tus": ["src/inet/mobility/single/FacingMobility.cc"]},
+{"lines": [30, 30], "name": "inet::FacingMobility::getCurrentVelocity()", "runs": ["10b61810a4", "23127abb87", "311a878f2b", "3b1968b695", "3f76a2bf88", "717bc2a63d", "7253779076", "88d4b609b9", "bf5ed6cc4e"], "tus": ["src/inet/mobility/single/FacingMobility.cc"]},
+{"lines": [31, 31], "name": "inet::FacingMobility::getCurrentAcceleration()", "tus": ["src/inet/mobility/single/FacingMobility.cc"]},
+{"lines": [34, 34], "name": "inet::FacingMobility::getCurrentAngularVelocity()", "tus": ["src/inet/mobility/single/FacingMobility.cc"]},
+{"lines": [35, 35], "name": "inet::FacingMobility::getCurrentAngularAcceleration()", "tus": ["src/inet/mobility/single/FacingMobility.cc"]}
+],
+"included_by": ["src/inet/mobility/single/FacingMobility.cc"]
+}

@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [36, 36], "name": "inet::physicallayer::DimensionalTransmitterBase::GainEntry<inet::units::value<omnetpp::SimTime, inet::units::units::s>>::GainEntry(inet::math::IInterpolator<inet::units::value<omnetpp::SimTime, inet::", "runs": ["4eec539741"], "tus": ["src/inet/physicallayer/wireless/common/base/packetlevel/DimensionalTransmitterBase.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/backgroundnoise/DimensionalBackgroundNoise.cc", "src/inet/physicallayer/wireless/common/base/packetlevel/DimensionalTransmitterBase.cc"],
+"test_runs": ["0ac186418d", "4eec539741"]
+}

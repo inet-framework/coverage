@@ -1,0 +1,15 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [23, 34], "name": "inet::physicallayer::Ieee80211OfdmDecoder::Ieee80211OfdmDecoder(inet::physicallayer::Ieee80211OfdmCode const*)", "runs": ["3a313259cc", "4a2223e9c0", "4d93ad0a10", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"lines": [37, 45], "name": "inet::physicallayer::Ieee80211OfdmDecoder::printToStream(std::ostream&, int, int) const"},
+{"lines": [48, 69], "name": "inet::physicallayer::Ieee80211OfdmDecoder::decode(inet::physicallayer::IReceptionBitModel const*) const", "runs": ["3a313259cc", "4a2223e9c0", "4d93ad0a10", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"lines": [72, 88], "name": "inet::physicallayer::Ieee80211OfdmDecoder::createPacketModel(inet::BitVector const*, bool, inet::physicallayer::IScrambling const*, inet::physicallayer::IForwardErrorCorrection const*, inet::physicall", "runs": ["3a313259cc", "4a2223e9c0", "4d93ad0a10", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"lines": [91, 96], "name": "inet::physicallayer::Ieee80211OfdmDecoder::getSignalFieldRate(inet::BitVector const&) const"},
+{"lines": [99, 104], "name": "inet::physicallayer::Ieee80211OfdmDecoder::getSignalFieldLength(inet::BitVector const&) const"},
+{"lines": [107, 113], "name": "inet::physicallayer::Ieee80211OfdmDecoder::calculatePadding(unsigned int, inet::physicallayer::IModulation const*, inet::physicallayer::Ieee80211ConvolutionalCode const*) const"},
+{"constructor_or_destructor": true, "lines": [116, 120], "name": "inet::physicallayer::Ieee80211OfdmDecoder::~Ieee80211OfdmDecoder()", "runs": ["3a313259cc", "4a2223e9c0", "4d93ad0a10", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d516b225de", "d5f66b78a6", "f41f48ec85"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

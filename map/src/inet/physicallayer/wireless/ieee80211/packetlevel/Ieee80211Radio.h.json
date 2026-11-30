@@ -1,0 +1,4 @@
+{
+"included_by": ["src/inet/linklayer/ieee80211/mac/Rx.cc", "src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211PhyProtocolDissector.cc", "src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211Radio.cc", "src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211Transmitter.cc", "src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/Ieee80211BerTableErrorModel.cc", "src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/Ieee80211ErrorModelBase.cc"],
+"test_runs": ["071bc86935", "3781c4809b", "5570baefdc", "5f746ef6b7", "71b03ca8d1", "7340f4ea2f", "7fa9df3de7", "8343b1b941", "8d12857d56", "988c8d5d1c", "9b52583e6c", "a1dc9b128a", "a223f9ade0", "a946827970", "cc36984c80", "d06d76dd5e", "d2a21a5d36", "ee4859ec02"]
+}

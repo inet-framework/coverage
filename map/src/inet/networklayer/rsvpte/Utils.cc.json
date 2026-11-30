@@ -1,0 +1,15 @@
+{
+"functions": [
+{"lines": [14, 16], "name": "inet::vectorToString[abi:cxx11](std::vector<inet::Ipv4Address, std::allocator<inet::Ipv4Address>> const&)"},
+{"lines": [19, 29], "name": "inet::vectorToString[abi:cxx11](std::vector<inet::Ipv4Address, std::allocator<inet::Ipv4Address>> const&, char const*)"},
+{"lines": [32, 34], "name": "inet::vectorToString[abi:cxx11](std::vector<inet::EroObj, std::allocator<inet::EroObj>> const&)"},
+{"lines": [37, 48], "name": "inet::vectorToString[abi:cxx11](std::vector<inet::EroObj, std::allocator<inet::EroObj>> const&, char const*)"},
+{"lines": [51, 62], "name": "inet::routeToEro(std::vector<inet::Ipv4Address, std::allocator<inet::Ipv4Address>> const&)"},
+{"lines": [65, 77], "name": "inet::removeDuplicates(std::vector<int, std::allocator<int>>&)"},
+{"lines": [80, 83], "name": "inet::append(std::vector<int, std::allocator<int>>&, std::vector<int, std::allocator<int>> const&)"},
+{"lines": [86, 94], "name": "inet::getPayloadOwner(omnetpp::cPacket*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

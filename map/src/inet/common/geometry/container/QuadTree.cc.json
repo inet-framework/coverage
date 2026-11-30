@@ -1,0 +1,23 @@
+{
+"functions": [
+{"lines": [15, 33], "name": "inet::QuadTree::insert(omnetpp::cObject const*, inet::Coord const&)", "runs": ["0142b7b651", "217f8e5d7f", "8689b2740b"]},
+{"lines": [36, 42], "name": "inet::QuadTree::whichQuadrant(inet::Coord const&) const", "runs": ["0142b7b651", "217f8e5d7f", "8689b2740b"]},
+{"lines": [45, 66], "name": "inet::QuadTree::setBoundary(inet::Coord*, inet::Coord*) const", "runs": ["0142b7b651", "217f8e5d7f", "8689b2740b"]},
+{"lines": [69, 88], "name": "inet::QuadTree::splitPoints()", "runs": ["0142b7b651", "217f8e5d7f", "8689b2740b"]},
+{"lines": [91, 94], "name": "inet::QuadTree::setToLeaf()", "runs": ["0142b7b651", "217f8e5d7f", "8689b2740b"]},
+{"lines": [97, 107], "name": "inet::QuadTree::rangeQuery(inet::Coord const&, double, inet::IVisitor const*) const", "runs": ["0142b7b651", "217f8e5d7f", "8689b2740b"]},
+{"lines": [110, 122], "name": "inet::QuadTree::strictRangeQuery(inet::Coord const&, double, inet::IVisitor const*) const"},
+{"lines": [125, 128], "name": "inet::QuadTree::isInRectangleRange(inet::Coord const&) const", "runs": ["0142b7b651", "217f8e5d7f", "8689b2740b"]},
+{"lines": [131, 140], "name": "inet::QuadTree::doesIntersectWithQuadrant(inet::Coord const&, double) const", "runs": ["0142b7b651", "217f8e5d7f", "8689b2740b"]},
+{"lines": [143, 167], "name": "inet::QuadTree::remove(omnetpp::cObject const*)"},
+{"lines": [170, 185], "name": "inet::QuadTree::searchQuadrant(inet::Coord const&)"},
+{"lines": [188, 190], "name": "inet::QuadTree::hasChild() const", "runs": ["0142b7b651", "217f8e5d7f", "8689b2740b"]},
+{"lines": [193, 221], "name": "inet::QuadTree::tryToJoinChildQuadrants()"},
+{"lines": [224, 238], "name": "inet::QuadTree::move(omnetpp::cObject const*, inet::Coord const&)"},
+{"constructor_or_destructor": true, "lines": [241, 255], "name": "inet::QuadTree::QuadTree(inet::Coord const&, inet::Coord const&, unsigned int, inet::QuadTree*)", "runs": ["0142b7b651", "217f8e5d7f", "8689b2740b"]},
+{"constructor_or_destructor": true, "lines": [258, 265], "name": "inet::QuadTree::~QuadTree()", "runs": ["0142b7b651", "217f8e5d7f", "8689b2740b"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

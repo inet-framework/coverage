@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [14, 25], "name": "inet::quic::QuicMaxStreamDataFrame::QuicMaxStreamDataFrame(inet::quic::Stream*, unsigned long)", "runs": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "6c607d361e", "70021c4d73", "8307b1127f", "c97b495dfe", "db2d7489a0", "e44430a731", "ea0b9623d8"]},
+{"constructor_or_destructor": true, "lines": [28, 29], "name": "inet::quic::QuicMaxStreamDataFrame::~QuicMaxStreamDataFrame()", "runs": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "6c607d361e", "70021c4d73", "8307b1127f", "c97b495dfe", "db2d7489a0", "e44430a731", "ea0b9623d8"]},
+{"lines": [32, 35], "name": "inet::quic::QuicMaxStreamDataFrame::setHeader(inet::IntrusivePtr<inet::quic::FrameHeader const>)", "runs": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "6c607d361e", "70021c4d73", "8307b1127f", "c97b495dfe", "db2d7489a0", "e44430a731", "ea0b9623d8"]},
+{"lines": [38, 40], "name": "inet::quic::QuicMaxStreamDataFrame::onFrameLost()"},
+{"lines": [43, 50], "name": "inet::quic::QuicMaxStreamDataFrame::createHeader()", "runs": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "6c607d361e", "70021c4d73", "8307b1127f", "c97b495dfe", "db2d7489a0", "e44430a731", "ea0b9623d8"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

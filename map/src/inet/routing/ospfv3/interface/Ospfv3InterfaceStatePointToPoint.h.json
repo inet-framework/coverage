@@ -1,0 +1,8 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [22, 22], "name": "inet::ospfv3::Ospfv3InterfaceStatePointToPoint::~Ospfv3InterfaceStatePointToPoint()", "tus": ["src/inet/routing/ospfv3/interface/Ospfv3InterfaceStatePointToPoint.cc"]},
+{"lines": [24, 24], "name": "inet::ospfv3::Ospfv3InterfaceStatePointToPoint::getState() const", "tus": ["src/inet/routing/ospfv3/interface/Ospfv3InterfaceStatePointToPoint.cc"]},
+{"lines": [25, 25], "name": "inet::ospfv3::Ospfv3InterfaceStatePointToPoint::getInterfaceStateString[abi:cxx11]() const", "tus": ["src/inet/routing/ospfv3/interface/Ospfv3InterfaceStatePointToPoint.cc"]}
+],
+"included_by": ["src/inet/routing/ospfv3/interface/Ospfv3InterfaceStateDown.cc", "src/inet/routing/ospfv3/interface/Ospfv3InterfaceStatePointToPoint.cc"]
+}

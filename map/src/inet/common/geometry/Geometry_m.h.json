@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [55, 55], "name": "omnetpp::toAnyPtr(inet::Coord const*)", "tus": ["src/inet/common/geometry/Geometry_m.cc", "src/inet/environment/common/PhysicalObject_m.cc", "src/inet/physicallayer/wireless/common/base/packetlevel/ReceptionBase_m.cc", "src/inet/physicallayer/wireless/common/base/packetlevel/TransmissionBase_m.cc", "src/inet/physicallayer/wireless/common/signal/Arrival_m.cc", "src/inet/routing/gpsr/Gpsr_m.cc", "src/inet/visualizer/base/PacketDrop_m.cc"]},
+{"lines": [56, 56], "name": "inet::Coord* omnetpp::fromAnyPtr<inet::Coord>(omnetpp::any_ptr)", "tus": ["src/inet/common/geometry/Geometry_m.cc"]},
+{"lines": [57, 57], "name": "omnetpp::toAnyPtr(inet::EulerAngles const*)"},
+{"lines": [58, 58], "name": "inet::EulerAngles* omnetpp::fromAnyPtr<inet::EulerAngles>(omnetpp::any_ptr)", "tus": ["src/inet/common/geometry/Geometry_m.cc"]},
+{"lines": [59, 59], "name": "omnetpp::toAnyPtr(inet::Quaternion const*)", "tus": ["src/inet/environment/common/PhysicalObject_m.cc", "src/inet/physicallayer/wireless/common/base/packetlevel/ReceptionBase_m.cc", "src/inet/physicallayer/wireless/common/base/packetlevel/TransmissionBase_m.cc", "src/inet/physicallayer/wireless/common/signal/Arrival_m.cc"]},
+{"lines": [60, 60], "name": "inet::Quaternion* omnetpp::fromAnyPtr<inet::Quaternion>(omnetpp::any_ptr)", "tus": ["src/inet/common/geometry/Geometry_m.cc"]}
+],
+"included_by": ["src/inet/common/geometry/Geometry_m.cc", "src/inet/environment/common/PhysicalObject_m.cc", "src/inet/physicallayer/wireless/common/base/packetlevel/ReceptionBase_m.cc", "src/inet/physicallayer/wireless/common/base/packetlevel/TransmissionBase_m.cc", "src/inet/physicallayer/wireless/common/signal/Arrival_m.cc", "src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211Transmission_m.cc", "src/inet/routing/gpsr/Gpsr.cc", "src/inet/routing/gpsr/Gpsr_m.cc", "src/inet/visualizer/base/PacketDrop_m.cc"]
+}

@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [75, 75], "name": "inet::CutthroughTag::dup() const", "runs": ["2feb47b4b1", "5e5d580686", "6906c373a1", "69a11f2b72", "69f75857e1", "782ea467e2", "86dcfce915", "a784f021ea", "e0589d21a0", "e69bf84a64", "efcd02776d"], "tus": ["src/inet/protocolelement/cutthrough/CutthroughTag_m.cc"]},
+{"lines": [83, 83], "name": "inet::CutthroughTag::getTrailerChunkForUpdate()", "tus": ["src/inet/protocolelement/cutthrough/CutthroughTag_m.cc"]},
+{"lines": [87, 87], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::CutthroughTag const&)"},
+{"lines": [88, 88], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::CutthroughTag&)"},
+{"lines": [96, 96], "name": "inet::CutthroughTag* omnetpp::fromAnyPtr<inet::CutthroughTag>(omnetpp::any_ptr)", "tus": ["src/inet/protocolelement/cutthrough/CutthroughTag_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ethernet/common/PacketDirectionReverser.cc", "src/inet/linklayer/ethernet/modular/EthernetCutthroughBarrier.cc", "src/inet/linklayer/ethernet/modular/EthernetCutthroughSink.cc", "src/inet/linklayer/ethernet/modular/EthernetCutthroughSource.cc", "src/inet/linklayer/ethernet/modular/EthernetFcsChecker.cc", "src/inet/linklayer/ethernet/modular/EthernetFcsInserter.cc", "src/inet/protocolelement/cutthrough/CutthroughSink.cc", "src/inet/protocolelement/cutthrough/CutthroughSource.cc", "src/inet/protocolelement/cutthrough/CutthroughTag_m.cc"]
+}

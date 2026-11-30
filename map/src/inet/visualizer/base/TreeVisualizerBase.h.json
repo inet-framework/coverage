@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [25, 25], "name": "inet::visualizer::isEmpty(char const*)"},
+{"lines": [26, 26], "name": "inet::visualizer::isNotEmpty(char const*)"},
+{"constructor_or_destructor": true, "lines": [37, 37], "name": "inet::visualizer::TreeVisualizerBase::TreeVisualization::~TreeVisualization()", "tus": ["src/inet/visualizer/base/TreeVisualizerBase.cc", "src/inet/visualizer/canvas/base/TreeCanvasVisualizerBase.cc"]}
+],
+"included_by": ["src/inet/visualizer/base/TreeVisualizerBase.cc", "src/inet/visualizer/canvas/base/TreeCanvasVisualizerBase.cc", "src/inet/visualizer/canvas/configurator/FailureProtectionConfigurationCanvasVisualizer.cc", "src/inet/visualizer/canvas/configurator/StreamRedundancyConfigurationCanvasVisualizer.cc"]
+}

@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [47, 47], "name": "inet::VirtualTunnel::numInitStages() const", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"], "tus": ["src/inet/linklayer/virtual/VirtualTunnel.cc"]},
+{"lines": [54, 54], "name": "inet::VirtualTunnel::socketErrorArrived(inet::EthernetSocket*, inet::Indication*)", "tus": ["src/inet/linklayer/virtual/VirtualTunnel.cc"]},
+{"lines": [55, 55], "name": "inet::VirtualTunnel::socketClosed(inet::EthernetSocket*)", "tus": ["src/inet/linklayer/virtual/VirtualTunnel.cc"]},
+{"lines": [60, 60], "name": "inet::VirtualTunnel::socketErrorArrived(inet::Ieee8021qSocket*, inet::Indication*)", "tus": ["src/inet/linklayer/virtual/VirtualTunnel.cc"]},
+{"lines": [61, 61], "name": "inet::VirtualTunnel::socketClosed(inet::Ieee8021qSocket*)", "tus": ["src/inet/linklayer/virtual/VirtualTunnel.cc"]},
+{"constructor_or_destructor": true, "lines": [65, 65], "name": "inet::VirtualTunnel::~VirtualTunnel()", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"], "tus": ["src/inet/linklayer/virtual/VirtualTunnel.cc"]}
+],
+"included_by": ["src/inet/linklayer/virtual/VirtualTunnel.cc"]
+}

@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [39, 43], "name": "inet::operator<<(std::ostream&, inet::DhcpLease)", "runs": ["057b9f06e3", "0ba604fba0", "18850790d0", "1934fc64a2", "2f6b533a8a", "368dc3d93a", "4133f4189e", "425e12a152", "4ba9119b8a", "5df4c1533d", "73ce18a533", "7534dfcc62", "77d63e13c0", "7b025c8d2e", "81c7912fdb", "86ed5c7ac9", "92b9277970", "bc68b9ecac", "befd12d26f", "c21af33abd", "d03e9d3796", "d7baf105d9", "e08faedc54", "e6144ecfe6", "f89c2e3259", "fc59aa0dd6"], "tus": ["src/inet/applications/dhcp/DhcpServer.cc"]}
+],
+"included_by": ["src/inet/applications/dhcp/DhcpClient.cc", "src/inet/applications/dhcp/DhcpServer.cc"]
+}

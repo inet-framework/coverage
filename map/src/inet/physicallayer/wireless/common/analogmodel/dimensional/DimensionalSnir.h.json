@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/common/analogmodel/dimensional/DimensionalMediumAnalogModel.cc", "src/inet/physicallayer/wireless/common/analogmodel/dimensional/DimensionalSnir.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/errormodel/Ieee80211OfdmErrorModel.cc"]
+}

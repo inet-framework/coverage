@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [178, 178], "name": "inet::Ldp::numInitStages() const", "runs": ["0b430f6065", "7f0ee659df", "b81549802f"], "tus": ["src/inet/networklayer/ldp/Ldp.cc"]},
+{"lines": [203, 203], "name": "inet::Ldp::socketStatusArrived(inet::TcpSocket*, inet::TcpStatusInfo*)", "tus": ["src/inet/networklayer/ldp/Ldp.cc"]},
+{"lines": [204, 204], "name": "inet::Ldp::socketDeleted(inet::TcpSocket*)", "tus": ["src/inet/networklayer/ldp/Ldp.cc"]}
+],
+"included_by": ["src/inet/networklayer/ldp/Ldp.cc", "src/inet/networklayer/mpls/Mpls.cc"]
+}

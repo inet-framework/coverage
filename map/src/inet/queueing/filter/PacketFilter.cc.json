@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [16, 20], "name": "inet::queueing::PacketFilter::initialize(int)", "runs": ["180c7dc9ca", "20a1f95f5d", "420b5bfcda", "f3a00a2b9b"]},
+{"lines": [23, 25], "name": "inet::queueing::PacketFilter::createFilterFunction(char const*) const", "runs": ["180c7dc9ca", "20a1f95f5d", "420b5bfcda", "f3a00a2b9b"]},
+{"lines": [28, 30], "name": "inet::queueing::PacketFilter::matchesPacket(inet::Packet const*) const", "runs": ["180c7dc9ca", "20a1f95f5d", "420b5bfcda", "f3a00a2b9b"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

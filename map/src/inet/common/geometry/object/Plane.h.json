@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [32, 32], "name": "inet::Plane::getBasePoint()"},
+{"lines": [33, 33], "name": "inet::Plane::setBasePoint(inet::Coord const&)"},
+{"lines": [34, 34], "name": "inet::Plane::getNormalVector()"},
+{"lines": [35, 35], "name": "inet::Plane::setNormalVector(inet::Coord const&)"},
+{"lines": [37, 37], "name": "inet::Plane::isNil() const", "tus": ["src/inet/common/geometry/object/Plane.cc"]},
+{"lines": [38, 38], "name": "inet::Plane::isUnspecified() const", "tus": ["src/inet/common/geometry/object/Plane.cc"]}
+],
+"included_by": ["src/inet/common/geometry/object/Plane.cc", "src/inet/common/geometry/shape/Cuboid.cc", "src/inet/common/geometry/shape/Sphere.cc"]
+}

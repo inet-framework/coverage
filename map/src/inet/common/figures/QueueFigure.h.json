@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [30, 30], "name": "inet::QueueFigure::getColor() const"},
+{"lines": [31, 31], "name": "inet::QueueFigure::setColor(omnetpp::cFigure::Color)", "tus": ["src/inet/visualizer/canvas/common/QueueCanvasVisualizer.cc"]},
+{"lines": [33, 33], "name": "inet::QueueFigure::getSpacing() const"},
+{"lines": [34, 34], "name": "inet::QueueFigure::setSpacing(double)", "tus": ["src/inet/visualizer/canvas/common/QueueCanvasVisualizer.cc"]}
+],
+"included_by": ["src/inet/common/figures/QueueFigure.cc", "src/inet/visualizer/canvas/common/QueueCanvasVisualizer.cc"]
+}

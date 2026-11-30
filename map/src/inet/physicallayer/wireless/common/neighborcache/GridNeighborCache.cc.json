@@ -1,0 +1,17 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [19, 27], "name": "inet::physicallayer::GridNeighborCache::GridNeighborCache()", "runs": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"]},
+{"lines": [30, 59], "name": "inet::physicallayer::GridNeighborCache::initialize(int)", "runs": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"]},
+{"lines": [62, 68], "name": "inet::physicallayer::GridNeighborCache::handleMessage(omnetpp::cMessage*)", "runs": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"]},
+{"lines": [71, 78], "name": "inet::physicallayer::GridNeighborCache::printToStream(std::ostream&, int, int) const"},
+{"lines": [81, 89], "name": "inet::physicallayer::GridNeighborCache::fillCubeVector()", "runs": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"]},
+{"lines": [92, 109], "name": "inet::physicallayer::GridNeighborCache::addRadio(inet::physicallayer::IRadio const*)", "runs": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"]},
+{"lines": [112, 130], "name": "inet::physicallayer::GridNeighborCache::removeRadio(inet::physicallayer::IRadio const*)"},
+{"lines": [133, 138], "name": "inet::physicallayer::GridNeighborCache::sendToNeighbors(inet::physicallayer::IRadio*, inet::physicallayer::IWirelessSignal const*, double) const", "runs": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"]},
+{"lines": [141, 145], "name": "inet::physicallayer::GridNeighborCache::GridNeighborCacheVisitor::visit(omnetpp::cObject const*) const", "runs": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"]},
+{"constructor_or_destructor": true, "lines": [148, 151], "name": "inet::physicallayer::GridNeighborCache::~GridNeighborCache()", "runs": ["64b3e15f67", "8a98f4fd9a", "e31d1455c1"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

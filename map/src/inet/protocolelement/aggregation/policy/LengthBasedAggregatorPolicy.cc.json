@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [15, 22], "name": "inet::LengthBasedAggregatorPolicy::initialize(int)", "runs": ["93287cd33b", "ea6ce04cd8"]},
+{"lines": [25, 31], "name": "inet::LengthBasedAggregatorPolicy::isAggregatablePacket(inet::Packet*, std::vector<inet::Packet*, std::allocator<inet::Packet*>>&, inet::Packet*)", "runs": ["93287cd33b", "ea6ce04cd8"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

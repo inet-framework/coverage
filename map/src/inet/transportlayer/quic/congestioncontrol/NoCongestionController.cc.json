@@ -1,0 +1,14 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [14, 15], "name": "inet::quic::NoCongestionController::NoCongestionController()", "runs": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "70021c4d73", "8307b1127f", "c97b495dfe"]},
+{"constructor_or_destructor": true, "lines": [18, 19], "name": "inet::quic::NoCongestionController::~NoCongestionController()", "runs": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "70021c4d73", "8307b1127f", "c97b495dfe"]},
+{"lines": [22, 24], "name": "inet::quic::NoCongestionController::onPacketAcked(inet::quic::QuicPacket*)", "runs": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "70021c4d73", "8307b1127f", "c97b495dfe"]},
+{"lines": [27, 29], "name": "inet::quic::NoCongestionController::onPacketSent(inet::quic::QuicPacket*)", "runs": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "70021c4d73", "8307b1127f", "c97b495dfe"]},
+{"lines": [32, 34], "name": "inet::quic::NoCongestionController::onPacketsLost(std::vector<inet::quic::QuicPacket*, std::allocator<inet::quic::QuicPacket*>>*, bool)"},
+{"lines": [37, 39], "name": "inet::quic::NoCongestionController::getRemainingCongestionWindow()", "runs": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "70021c4d73", "8307b1127f", "c97b495dfe"]},
+{"lines": [42, 44], "name": "inet::quic::NoCongestionController::setAppLimited(bool)", "runs": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "70021c4d73", "8307b1127f", "c97b495dfe"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

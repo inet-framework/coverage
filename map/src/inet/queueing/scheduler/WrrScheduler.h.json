@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [37, 37], "name": "inet::queueing::WrrScheduler::getMaxNumPackets() const", "tus": ["src/inet/queueing/scheduler/WrrScheduler.cc"]},
+{"lines": [40, 40], "name": "inet::queueing::WrrScheduler::getMaxTotalLength() const", "tus": ["src/inet/queueing/scheduler/WrrScheduler.cc"]},
+{"lines": [43, 43], "name": "inet::queueing::WrrScheduler::isEmpty() const", "tus": ["src/inet/queueing/scheduler/WrrScheduler.cc"]},
+{"lines": [44, 44], "name": "inet::queueing::WrrScheduler::getPacket(int) const", "tus": ["src/inet/queueing/scheduler/WrrScheduler.cc"]},
+{"lines": [45, 45], "name": "inet::queueing::WrrScheduler::removePacket(inet::Packet*)", "tus": ["src/inet/queueing/scheduler/WrrScheduler.cc"]}
+],
+"included_by": ["src/inet/queueing/scheduler/WrrScheduler.cc"]
+}

@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [34, 34], "name": "inet::visualizer::InterfaceTableVisualizerBase::InterfaceVisualization::~InterfaceVisualization()", "tus": ["src/inet/visualizer/base/InterfaceTableVisualizerBase.cc", "src/inet/visualizer/canvas/linklayer/InterfaceTableCanvasVisualizer.cc", "src/inet/visualizer/osg/linklayer/InterfaceTableOsgVisualizer.cc"]},
+{"constructor_or_destructor": true, "lines": [42, 42], "name": "inet::visualizer::InterfaceTableVisualizerBase::DirectiveResolver::DirectiveResolver(inet::NetworkInterface const*)", "tus": ["src/inet/visualizer/base/InterfaceTableVisualizerBase.cc"]}
+],
+"included_by": ["src/inet/visualizer/base/InterfaceTableVisualizerBase.cc", "src/inet/visualizer/canvas/linklayer/InterfaceTableCanvasVisualizer.cc", "src/inet/visualizer/osg/linklayer/InterfaceTableOsgVisualizer.cc"]
+}

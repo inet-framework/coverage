@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.transportlayer.tcp.flavours.DcTcp": ["0f549818b5", "138a583c4f", "15076821e9", "186117e32e", "294bfc6549", "2b5bdea48d", "4561c9a476", "4e826feed7", "4fb3cee254", "551664be39", "58d86b8b81", "631f0c7acf", "7104ac5833", "a77947bc12", "a7a26a8263", "b19be2711b", "b4fcc712ef", "bfdb54c95a", "d813bfb2fc", "e407ff1e62", "e6c4a87bcc", "f4bd910618", "f8f04b323e", "f91e7c7d09", "fd2d00c41e"]
+}
+}

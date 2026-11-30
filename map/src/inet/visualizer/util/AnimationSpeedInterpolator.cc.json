@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [15, 18], "name": "inet::visualizer::smootherstep(double, double, double)"},
+{"lines": [21, 31], "name": "inet::visualizer::AnimationSpeedInterpolator::getCurrentAnimationSpeed() const"},
+{"lines": [34, 37], "name": "inet::visualizer::AnimationSpeedInterpolator::setCurrentAnimationSpeed(double)"},
+{"lines": [40, 44], "name": "inet::visualizer::AnimationSpeedInterpolator::setTargetAnimationSpeed(inet::visualizer::AnimationPosition::TimeType, double, double)"},
+{"lines": [47, 50], "name": "inet::visualizer::AnimationSpeedInterpolator::setAnimationSpeed(double)"}
+]
+}

@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [23, 29], "name": "inet::visualizer::DataLinkOsgVisualizer::isLinkStart(omnetpp::cModule*) const"},
+{"lines": [32, 38], "name": "inet::visualizer::DataLinkOsgVisualizer::isLinkEnd(omnetpp::cModule*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

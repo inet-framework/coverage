@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [73, 73], "name": "inet::Ieee8021qBindCommand::dup() const", "tus": ["src/inet/linklayer/ieee8021q/Ieee8021qCommand_m.cc"]},
+{"lines": [84, 84], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ieee8021qBindCommand const&)"},
+{"lines": [85, 85], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ieee8021qBindCommand&)"},
+{"lines": [93, 93], "name": "inet::Ieee8021qBindCommand* omnetpp::fromAnyPtr<inet::Ieee8021qBindCommand>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee8021q/Ieee8021qCommand_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee8021q/Ieee8021qCommand_m.cc", "src/inet/linklayer/ieee8021q/Ieee8021qSocket.cc", "src/inet/linklayer/ieee8021q/Ieee8021qSocketCommandProcessor.cc", "src/inet/linklayer/ieee8021q/Ieee8021qSocketPacketProcessor.cc"]
+}

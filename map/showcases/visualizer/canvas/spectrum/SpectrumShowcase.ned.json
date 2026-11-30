@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.showcases.visualizer.canvas.spectrum.SpectrumShowcasePowerDensityMapNetwork": ["04186befc3", "4510d2a7c4", "83f264f203"],
+"inet.showcases.visualizer.canvas.spectrum.SpectrumShowcaseSpectrumFigureSpectrogramNetwork": ["1965d2fd79", "54b85da8bb", "61794c338a", "747f4b464f", "e4bfd32022", "f103c1704e"]
+}
+}

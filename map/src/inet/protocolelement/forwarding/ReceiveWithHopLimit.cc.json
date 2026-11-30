@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [20, 26], "name": "inet::ReceiveWithHopLimit::initialize(int)", "runs": ["12735e2337", "3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f", "f20b77e60f"]},
+{"lines": [29, 33], "name": "inet::ReceiveWithHopLimit::processPacket(inet::Packet*)", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f", "f20b77e60f"]},
+{"lines": [36, 39], "name": "inet::ReceiveWithHopLimit::matchesPacket(inet::Packet const*) const", "runs": ["12735e2337", "3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f", "f20b77e60f"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

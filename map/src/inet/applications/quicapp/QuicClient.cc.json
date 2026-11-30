@@ -1,0 +1,15 @@
+{
+"functions": [
+{"lines": [17, 23], "name": "inet::QuicClient::initialize(int)", "runs": ["02e50eab22", "0ef3856ba1", "13bccf6ff3", "337b5bacf1", "360cc7a814", "625b279f90", "70e0f28370", "87a3ffd586", "ab719457f4", "c72cf00dd3", "ddd247d9c7"]},
+{"lines": [26, 40], "name": "inet::QuicClient::handleStartOperation(inet::LifecycleOperation*)", "runs": ["02e50eab22", "0ef3856ba1", "13bccf6ff3", "337b5bacf1", "360cc7a814", "625b279f90", "70e0f28370", "87a3ffd586", "ab719457f4", "c72cf00dd3", "ddd247d9c7"]},
+{"lines": [43, 45], "name": "inet::QuicClient::handleStopOperation(inet::LifecycleOperation*)"},
+{"lines": [48, 49], "name": "inet::QuicClient::handleCrashOperation(inet::LifecycleOperation*)"},
+{"lines": [52, 59], "name": "inet::QuicClient::handleMessageWhenUp(omnetpp::cMessage*)", "runs": ["02e50eab22", "0ef3856ba1", "13bccf6ff3", "337b5bacf1", "360cc7a814", "625b279f90", "70e0f28370", "87a3ffd586", "ab719457f4", "c72cf00dd3", "ddd247d9c7"]},
+{"lines": [62, 87], "name": "inet::QuicClient::socketEstablished(inet::QuicSocket*)", "runs": ["02e50eab22", "0ef3856ba1", "13bccf6ff3", "337b5bacf1", "360cc7a814", "625b279f90", "70e0f28370", "87a3ffd586", "ab719457f4", "c72cf00dd3", "ddd247d9c7"]},
+{"lines": [90, 94], "name": "inet::QuicClient::socketDataArrived(inet::QuicSocket*, inet::Packet*)"},
+{"lines": [97, 99], "name": "inet::QuicClient::socketClosed(inet::QuicSocket*)", "runs": ["02e50eab22", "0ef3856ba1", "13bccf6ff3", "337b5bacf1", "360cc7a814", "625b279f90", "70e0f28370", "87a3ffd586", "ab719457f4", "c72cf00dd3", "ddd247d9c7"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

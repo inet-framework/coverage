@@ -1,0 +1,22 @@
+{
+"functions": [
+{"lines": [78, 78], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::RsvpConstants const&)"},
+{"lines": [79, 79], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::RsvpConstants&)"},
+{"lines": [125, 125], "name": "inet::RsvpMessage::dup() const", "tus": ["src/inet/networklayer/rsvpte/RsvpPacket_m.cc"]},
+{"lines": [133, 133], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::RsvpMessage const&)"},
+{"lines": [134, 134], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::RsvpMessage&)"},
+{"lines": [166, 166], "name": "inet::RsvpPacket::dup() const", "tus": ["src/inet/networklayer/rsvpte/RsvpPacket_m.cc"]},
+{"lines": [171, 171], "name": "inet::RsvpPacket::getSessionForUpdate()", "tus": ["src/inet/networklayer/rsvpte/RsvpPacket_m.cc", "src/inet/networklayer/rsvpte/RsvpPathMsg_m.cc", "src/inet/networklayer/rsvpte/RsvpResvMsg_m.cc"]},
+{"lines": [185, 185], "name": "inet::RsvpPacket::getDestAddress()", "runs": ["46c71679c2", "47c082c46e", "4d90e237b0", "5387083431", "6dc8ca7439", "895354095f", "b212f31776", "b4bd25feb1", "b5acfebd0e", "c39973c7b2", "c9a9f73f98", "ce4f60e818", "eb27571386", "f25482939e"], "tus": ["src/inet/networklayer/rsvpte/RsvpTe.cc"]},
+{"lines": [186, 186], "name": "inet::RsvpPacket::getTunnelId()"},
+{"lines": [187, 187], "name": "inet::RsvpPacket::getExTunnelId()"},
+{"lines": [188, 188], "name": "inet::RsvpPacket::getSetupPri()"},
+{"lines": [189, 189], "name": "inet::RsvpPacket::getHoldingPri()"},
+{"lines": [191, 195], "name": "inet::RsvpPacket::isInSession(inet::SessionObj*) const", "runs": ["46c71679c2", "47c082c46e", "4d90e237b0", "5387083431", "6dc8ca7439", "895354095f", "b4bd25feb1", "b5acfebd0e", "c39973c7b2", "eb27571386"], "tus": ["src/inet/networklayer/rsvpte/RsvpTe.cc"]},
+{"lines": [199, 199], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::RsvpPacket const&)"},
+{"lines": [200, 200], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::RsvpPacket&)"},
+{"lines": [208, 208], "name": "inet::RsvpMessage* omnetpp::fromAnyPtr<inet::RsvpMessage>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/rsvpte/RsvpPacket_m.cc"]},
+{"lines": [209, 209], "name": "inet::RsvpPacket* omnetpp::fromAnyPtr<inet::RsvpPacket>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/rsvpte/RsvpPacket_m.cc"]}
+],
+"included_by": ["src/inet/networklayer/rsvpte/RsvpClassifier.cc", "src/inet/networklayer/rsvpte/RsvpHelloMsg_m.cc", "src/inet/networklayer/rsvpte/RsvpPacket_m.cc", "src/inet/networklayer/rsvpte/RsvpPathMsg_m.cc", "src/inet/networklayer/rsvpte/RsvpProtocolDissector.cc", "src/inet/networklayer/rsvpte/RsvpResvMsg_m.cc", "src/inet/networklayer/rsvpte/RsvpTe.cc"]
+}

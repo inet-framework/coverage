@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/protocolelement/transceiver/DestreamingReceiver.cc", "src/inet/protocolelement/transceiver/StreamThroughReceiver.cc", "src/inet/protocolelement/transceiver/base/StreamingReceiverBase.cc"]
+}

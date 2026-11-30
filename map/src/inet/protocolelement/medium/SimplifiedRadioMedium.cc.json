@@ -1,0 +1,15 @@
+{
+"functions": [
+{"lines": [19, 33], "name": "inet::SimplifiedRadioMedium::initialize()", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f"]},
+{"lines": [37, 60], "name": "inet::SimplifiedRadioMedium::parseRanges(char const*)", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f"]},
+{"lines": [63, 66], "name": "inet::SimplifiedRadioMedium::setGateModes()", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f"]},
+{"lines": [69, 77], "name": "inet::SimplifiedRadioMedium::setChannelModes()", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f"]},
+{"lines": [80, 87], "name": "inet::SimplifiedRadioMedium::receiveSignal(omnetpp::cComponent*, int, omnetpp::cObject*, omnetpp::cObject*)", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f"]},
+{"lines": [90, 142], "name": "inet::SimplifiedRadioMedium::handleMessage(omnetpp::cMessage*)", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f"]},
+{"lines": [145, 152], "name": "inet::SimplifiedRadioMedium::addTxInfo(long, int, long, omnetpp::SimTime)", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f"]},
+{"lines": [155, 168], "name": "inet::SimplifiedRadioMedium::findTxInfo(long, int)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

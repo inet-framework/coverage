@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/common/analogmodel/unitdisk/UnitDiskListening.cc", "src/inet/physicallayer/wireless/common/analogmodel/unitdisk/UnitDiskReceiverAnalogModel.cc"]
+}

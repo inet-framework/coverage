@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.tutorials.ospf.Freshness": ["4edbe12b06", "cf7fa870c7", "eb585c81a7"],
+"inet.tutorials.ospf.Freshness.PppLink100M": ["4edbe12b06", "cf7fa870c7", "eb585c81a7"]
+}
+}

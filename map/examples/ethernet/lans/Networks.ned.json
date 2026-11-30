@@ -1,0 +1,14 @@
+{
+"types": {
+"inet.examples.ethernet.lans.BusLAN": ["507bdc0234", "ccd2d25c7c", "de22b7b39c"],
+"inet.examples.ethernet.lans.BusLAN.C": ["507bdc0234", "ccd2d25c7c", "de22b7b39c"],
+"inet.examples.ethernet.lans.HubLAN": ["1b59c1e3ac", "3cb0219539", "5ff52d0574", "703f6c3029", "7567615575", "781a5c54c9", "bf23eabdbb", "c33b113ade", "c747de1b39"],
+"inet.examples.ethernet.lans.MixedLAN": ["307d52e5f5", "530e8ce6ca", "6e5bde7cb2", "9f179eb7a6", "abc6f3b998", "e4121f1708"],
+"inet.examples.ethernet.lans.MixedLAN.C": ["307d52e5f5", "530e8ce6ca", "6e5bde7cb2", "9f179eb7a6", "abc6f3b998", "e4121f1708"],
+"inet.examples.ethernet.lans.SwitchedDuplexLAN": ["0b11d1f07a", "3216688a18", "e6455846dd"],
+"inet.examples.ethernet.lans.SwitchedDuplexLAN.ethernetline": ["0b11d1f07a", "3216688a18", "e6455846dd"],
+"inet.examples.ethernet.lans.SwitchedLAN": ["07be0ecedc", "0d33441fa0", "2edd45e9a6", "4deefdde7d", "c14c206d8c", "fcbfaf2543"],
+"inet.examples.ethernet.lans.SwitchedLAN.C": ["07be0ecedc", "0d33441fa0", "2edd45e9a6", "4deefdde7d", "c14c206d8c", "fcbfaf2543"],
+"inet.examples.ethernet.lans.TwoHosts": ["137a04dfbb", "512c4c790d", "781a0bd213"]
+}
+}

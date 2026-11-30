@@ -1,0 +1,14 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [34, 36], "name": "inet::ExtEthernetTapDevice::~ExtEthernetTapDevice()"},
+{"lines": [39, 52], "name": "inet::ExtEthernetTapDevice::initialize(int)"},
+{"lines": [55, 83], "name": "inet::ExtEthernetTapDevice::handleMessage(omnetpp::cMessage*)"},
+{"lines": [86, 89], "name": "inet::ExtEthernetTapDevice::finish()"},
+{"lines": [92, 117], "name": "inet::ExtEthernetTapDevice::openTap(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>)"},
+{"lines": [120, 126], "name": "inet::ExtEthernetTapDevice::closeTap()"},
+{"lines": [129, 159], "name": "inet::ExtEthernetTapDevice::notify(int)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

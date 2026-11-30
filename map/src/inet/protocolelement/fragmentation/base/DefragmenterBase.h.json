@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [28, 28], "name": "inet::DefragmenterBase::isDefragmenting()", "tus": ["src/inet/protocolelement/fragmentation/FragmentNumberHeaderBasedDefragmenter.cc", "src/inet/protocolelement/fragmentation/FragmentTagBasedDefragmenter.cc", "src/inet/protocolelement/fragmentation/base/DefragmenterBase.cc"]}
+],
+"included_by": ["src/inet/protocolelement/fragmentation/FragmentNumberHeaderBasedDefragmenter.cc", "src/inet/protocolelement/fragmentation/FragmentTagBasedDefragmenter.cc", "src/inet/protocolelement/fragmentation/base/DefragmenterBase.cc"]
+}

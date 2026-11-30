@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [82, 82], "name": "inet::TcpRxTimestampInd::dup() const", "tus": ["src/inet/transportlayer/contract/tcp/TcpTimestampingTag_m.cc"]},
+{"lines": [90, 90], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::TcpRxTimestampInd const&)"},
+{"lines": [91, 91], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::TcpRxTimestampInd&)"},
+{"lines": [99, 99], "name": "inet::TcpRxTimestampInd* omnetpp::fromAnyPtr<inet::TcpRxTimestampInd>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/contract/tcp/TcpTimestampingTag_m.cc"]}
+],
+"included_by": ["src/inet/transportlayer/contract/tcp/TcpTimestampingTag_m.cc", "src/inet/transportlayer/tcp/TcpConnectionUtil.cc"]
+}

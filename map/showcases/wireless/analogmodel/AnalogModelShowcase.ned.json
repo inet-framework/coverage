@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.showcases.wireless.analogmodel.AnalogModelShowcaseDistanceNetwork": ["b3a0eddf7b", "f790dcc498", "ff1ad1358d"],
+"inet.showcases.wireless.analogmodel.AnalogModelShowcaseNoiseNetwork": ["155085613c", "295350b8a7", "fe5de23a6b"],
+"inet.showcases.wireless.analogmodel.AnalogModelShowcaseRoutingNetwork": ["62f7aeb578", "6fbb65e030", "dfa6a570ae"]
+}
+}

@@ -1,0 +1,10 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [22, 22], "name": "inet::sctp::SctpUdpHook::SctpUdpHook()", "tus": ["src/inet/transportlayer/sctp/SctpUdpHook.cc"]},
+{"lines": [26, 26], "name": "inet::sctp::SctpUdpHook::datagramForwardHook(inet::Packet*)", "tus": ["src/inet/transportlayer/sctp/SctpUdpHook.cc"]},
+{"lines": [27, 27], "name": "inet::sctp::SctpUdpHook::datagramPostRoutingHook(inet::Packet*)", "tus": ["src/inet/transportlayer/sctp/SctpUdpHook.cc"]},
+{"lines": [28, 28], "name": "inet::sctp::SctpUdpHook::datagramLocalInHook(inet::Packet*)", "tus": ["src/inet/transportlayer/sctp/SctpUdpHook.cc"]},
+{"lines": [29, 29], "name": "inet::sctp::SctpUdpHook::datagramLocalOutHook(inet::Packet*)", "tus": ["src/inet/transportlayer/sctp/SctpUdpHook.cc"]}
+],
+"included_by": ["src/inet/applications/sctpapp/SctpClient.cc", "src/inet/applications/sctpapp/SctpNatPeer.cc", "src/inet/applications/sctpapp/SctpNatServer.cc", "src/inet/applications/sctpapp/SctpPeer.cc", "src/inet/applications/sctpapp/SctpServer.cc", "src/inet/transportlayer/sctp/Sctp.cc", "src/inet/transportlayer/sctp/SctpAlg.cc", "src/inet/transportlayer/sctp/SctpAssociationAddIp.cc", "src/inet/transportlayer/sctp/SctpAssociationBase.cc", "src/inet/transportlayer/sctp/SctpAssociationEventProc.cc", "src/inet/transportlayer/sctp/SctpAssociationRcvMessage.cc", "src/inet/transportlayer/sctp/SctpAssociationSendAll.cc", "src/inet/transportlayer/sctp/SctpAssociationStreamReset.cc", "src/inet/transportlayer/sctp/SctpAssociationUtil.cc", "src/inet/transportlayer/sctp/SctpCcFunctions.cc", "src/inet/transportlayer/sctp/SctpGapList.cc", "src/inet/transportlayer/sctp/SctpHeader.cc", "src/inet/transportlayer/sctp/SctpHeaderSerializer.cc", "src/inet/transportlayer/sctp/SctpNatHook.cc", "src/inet/transportlayer/sctp/SctpNatTable.cc", "src/inet/transportlayer/sctp/SctpQueue.cc", "src/inet/transportlayer/sctp/SctpReceiveStream.cc", "src/inet/transportlayer/sctp/SctpSendStream.cc", "src/inet/transportlayer/sctp/SctpSsFunctions.cc", "src/inet/transportlayer/sctp/SctpUdpHook.cc"]
+}

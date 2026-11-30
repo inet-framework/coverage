@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [70, 70], "name": "inet::ContinuityCheckTimer::dup() const", "tus": ["src/inet/linklayer/mrp/Timers_m.cc"]},
+{"lines": [78, 78], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::ContinuityCheckTimer const&)"},
+{"lines": [79, 79], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::ContinuityCheckTimer&)"},
+{"lines": [108, 108], "name": "inet::ProcessDelayTimer::dup() const", "tus": ["src/inet/linklayer/mrp/Timers_m.cc"]},
+{"lines": [119, 119], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::ProcessDelayTimer const&)"},
+{"lines": [120, 120], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::ProcessDelayTimer&)"},
+{"lines": [128, 128], "name": "inet::ContinuityCheckTimer* omnetpp::fromAnyPtr<inet::ContinuityCheckTimer>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/mrp/Timers_m.cc"]},
+{"lines": [129, 129], "name": "inet::ProcessDelayTimer* omnetpp::fromAnyPtr<inet::ProcessDelayTimer>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/mrp/Timers_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/mrp/Mrp.cc", "src/inet/linklayer/mrp/MrpInterconnection.cc", "src/inet/linklayer/mrp/Timers_m.cc"]
+}

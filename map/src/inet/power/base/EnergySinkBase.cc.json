@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [19, 21], "name": "inet::power::EnergySinkBase::getEnergyGenerator(int) const"},
+{"lines": [24, 26], "name": "inet::power::EnergySinkBase::addEnergyGenerator(inet::power::IEnergyGenerator const*)", "runs": ["2298faa678", "2d6bca805d", "2f9eae4e89", "31688158ad", "3831d0d4c4", "645db25f31", "68a1d76dd1", "6c620bb45b", "73629b020d", "aa72321438", "f05ed33433"]},
+{"lines": [29, 35], "name": "inet::power::EnergySinkBase::removeEnergyGenerator(inet::power::IEnergyGenerator const*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,15 @@
+{
+"functions": [
+{"lines": [33, 41], "name": "inet::(anonymous namespace)::serializeEncodedUnicastAddress(inet::MemoryOutputStream&, inet::EncodedUnicastAddress const&)", "runs": ["5d2cd1a4a2", "776ff5ff36", "8eb43c1aec", "9d08544188", "9e960c1cba", "a42c1640c9", "b4038636d3", "cd533868a5", "d6d9a84991", "f982e2e2fe"]},
+{"lines": [44, 56], "name": "inet::(anonymous namespace)::serializeEncodedGroupAddress(inet::MemoryOutputStream&, inet::EncodedGroupAddress const&)", "runs": ["5d2cd1a4a2", "776ff5ff36", "8eb43c1aec", "9d08544188", "9e960c1cba", "a42c1640c9", "b4038636d3", "cd533868a5", "d6d9a84991", "f982e2e2fe"]},
+{"lines": [59, 72], "name": "inet::(anonymous namespace)::serializeEncodedSourceAddress(inet::MemoryOutputStream&, inet::EncodedSourceAddress const&)", "runs": ["5d2cd1a4a2", "776ff5ff36", "8eb43c1aec", "9d08544188", "9e960c1cba", "a42c1640c9", "b4038636d3", "cd533868a5", "d6d9a84991", "f982e2e2fe"]},
+{"lines": [78, 90], "name": "inet::(anonymous namespace)::deserializeEncodedUnicastAddress(inet::MemoryInputStream&, inet::IntrusivePtr<inet::PimPacket>, inet::EncodedUnicastAddress&)"},
+{"lines": [93, 110], "name": "inet::(anonymous namespace)::deserializeEncodedGroupAddress(inet::MemoryInputStream&, inet::IntrusivePtr<inet::PimPacket>, inet::EncodedGroupAddress&)"},
+{"lines": [113, 131], "name": "inet::(anonymous namespace)::deserializeEncodedSourceAddress(inet::MemoryInputStream&, inet::IntrusivePtr<inet::PimPacket>, inet::EncodedSourceAddress&)"},
+{"lines": [136, 253], "name": "inet::PimPacketSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["5d2cd1a4a2", "776ff5ff36", "8eb43c1aec", "9d08544188", "9e960c1cba", "a42c1640c9", "b4038636d3", "cd533868a5", "d6d9a84991", "f982e2e2fe"]},
+{"lines": [256, 435], "name": "inet::PimPacketSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ospfv2.areas.TwoNetsArea": ["5d15cb5491", "db4e6ba481", "decc72fe99"],
+"inet.examples.ospfv2.areas.TwoNetsArea.C": ["5d15cb5491", "db4e6ba481", "decc72fe99"]
+}
+}

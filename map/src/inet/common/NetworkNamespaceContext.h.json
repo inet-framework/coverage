@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/common/ExternalEnvironment.cc", "src/inet/common/ExternalProcess.cc", "src/inet/common/NetworkNamespaceContext.cc", "src/inet/emulation/common/ExtInterface.cc", "src/inet/emulation/linklayer/ethernet/ExtEthernetSocket.cc", "src/inet/emulation/linklayer/ethernet/ExtEthernetTapDevice.cc", "src/inet/emulation/networklayer/ipv4/ExtIpv4Socket.cc", "src/inet/emulation/networklayer/ipv4/ExtIpv4TunDevice.cc", "src/inet/emulation/transportlayer/udp/ExtLowerUdp.cc"]
+}

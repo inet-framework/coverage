@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [19, 25], "name": "inet::Ieee8021qTagTpidHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const"},
+{"lines": [28, 36], "name": "inet::Ieee8021qTagTpidHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"},
+{"lines": [39, 45], "name": "inet::Ieee8021qTagEpdHeaderSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["04a0c2eaca", "061a2c7bda", "0692e6a414", "08e65abb86", "09dee04497", "0c06face2d", "0e79965480", "1845a20f7d", "18e60f4b10", "2622ebf2a2", "2c862be614", "34202cbc96", "3abb013168", "47820b2b03", "5503cfc930", "5bb1e36113", "5e5d580686", "6645702d1b", "672cc84428", "69a11f2b72", "749cae1abb", "7b9a8cd79e", "806b248a71", "8a10b03da8", "9be6fdcfba", "a06900734f", "a789ca10f5", "a7bc008886", "abddccdd79", "ae7a92ddc2", "b0ecf983c1", "b4b433c327", "b6b0a6082e", "b8c09832c2", "bed9ca5b39", "c61f6335a2", "d5be714ce1", "d6529e6f3b", "dcef798045", "e21250d4ab", "e2b62f6d76", "e4ccdf068e", "eb7f41b8cb", "f74868c644", "fa268b51ac"]},
+{"lines": [48, 56], "name": "inet::Ieee8021qTagEpdHeaderSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

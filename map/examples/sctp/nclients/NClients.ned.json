@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.sctp.nclients.NClients": ["42f06d3e39", "9d3df04520", "aaf2b43a0c"],
+"inet.examples.sctp.nclients.NClients.ethernetline": ["42f06d3e39", "9d3df04520", "aaf2b43a0c"]
+}
+}

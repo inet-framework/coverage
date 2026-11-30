@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [18, 29], "name": "inet::SimpleClockSynchronizer::initialize(int)", "runs": ["220a527a75", "2e59573daa", "3d14d0666d", "43ee33964e", "45bb9e793e", "849810352f", "b70aa8415d", "ea18b37e29"]},
+{"lines": [32, 39], "name": "inet::SimpleClockSynchronizer::handleMessageWhenUp(omnetpp::cMessage*)", "runs": ["220a527a75", "2e59573daa", "3d14d0666d", "43ee33964e", "45bb9e793e", "849810352f", "b70aa8415d", "ea18b37e29"]},
+{"lines": [42, 44], "name": "inet::SimpleClockSynchronizer::handleStartOperation(inet::LifecycleOperation*)", "runs": ["220a527a75", "2e59573daa", "3d14d0666d", "43ee33964e", "45bb9e793e", "849810352f", "b70aa8415d", "ea18b37e29"]},
+{"lines": [47, 52], "name": "inet::getCurrentRelativeTickLength(inet::IClock*)", "runs": ["220a527a75", "2e59573daa", "3d14d0666d", "43ee33964e", "45bb9e793e", "849810352f", "b70aa8415d", "ea18b37e29"]},
+{"lines": [55, 62], "name": "inet::SimpleClockSynchronizer::synchronizeSlaveClock()", "runs": ["220a527a75", "2e59573daa", "3d14d0666d", "43ee33964e", "45bb9e793e", "849810352f", "b70aa8415d", "ea18b37e29"]},
+{"lines": [65, 67], "name": "inet::SimpleClockSynchronizer::scheduleSynchronizationTimer()", "runs": ["220a527a75", "2e59573daa", "3d14d0666d", "43ee33964e", "45bb9e793e", "849810352f", "b70aa8415d", "ea18b37e29"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

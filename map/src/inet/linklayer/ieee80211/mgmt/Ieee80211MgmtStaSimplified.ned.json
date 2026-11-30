@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.linklayer.ieee80211.mgmt.Ieee80211MgmtStaSimplified": ["0538a6056c", "063af970a3", "0c38b91c52", "0d4ffc9969", "0ffe1d56b3", "15aeba6d47", "1821015d9d", "19139de790", "1922562731", "1b21aa1670", "23568330dd", "24d536b1e0", "270c7e88ea", "282f50b5ac", "290c577816", "2f5f8f19dc", "38013717d6", "3bb292fd9b", "491057b038", "49a805b0b2", "61a1051c9f", "66ccbeed03", "7475551890", "87997b6364", "87df786bb9", "8a027c119f", "a02d6a15dc", "a1d6a9f631", "a8cb1dc345", "ac26a933b9", "b9fb1d763e", "cc875a59aa", "d6010d8da5", "d8647620f1", "d92bb3c8b9", "e064d59afd", "e553ebe6cd", "fee1ad97ca"]
+}
+}

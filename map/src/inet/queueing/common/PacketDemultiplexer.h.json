@@ -1,0 +1,15 @@
+{
+"functions": [
+{"lines": [33, 33], "name": "inet::queueing::PacketDemultiplexer::getProvider(omnetpp::cGate const*)", "tus": ["src/inet/queueing/common/PacketDemultiplexer.cc"]},
+{"lines": [35, 35], "name": "inet::queueing::PacketDemultiplexer::supportsPacketPushing(omnetpp::cGate const*) const", "runs": ["14dd2d8fcb", "5b7c6a4dc1", "69d56cad52", "e2edb7b33c"], "tus": ["src/inet/queueing/common/PacketDemultiplexer.cc"]},
+{"lines": [36, 36], "name": "inet::queueing::PacketDemultiplexer::supportsPacketPulling(omnetpp::cGate const*) const", "runs": ["14dd2d8fcb", "5b7c6a4dc1", "69d56cad52", "e2edb7b33c"], "tus": ["src/inet/queueing/common/PacketDemultiplexer.cc"]},
+{"lines": [38, 38], "name": "inet::queueing::PacketDemultiplexer::canPullSomePacket(omnetpp::cGate const*) const", "runs": ["14dd2d8fcb", "5b7c6a4dc1", "69d56cad52", "e2edb7b33c"], "tus": ["src/inet/queueing/common/PacketDemultiplexer.cc"]},
+{"lines": [39, 39], "name": "inet::queueing::PacketDemultiplexer::canPullPacket(omnetpp::cGate const*) const", "tus": ["src/inet/queueing/common/PacketDemultiplexer.cc"]},
+{"lines": [42, 42], "name": "inet::queueing::PacketDemultiplexer::canPullPacket(omnetpp::cGate const*, inet::queueing::IPacketFilterFunction const*) const", "tus": ["src/inet/queueing/common/PacketDemultiplexer.cc"]},
+{"lines": [43, 43], "name": "inet::queueing::PacketDemultiplexer::pullPacket(omnetpp::cGate const*, inet::queueing::IPacketFilterFunction const*)", "tus": ["src/inet/queueing/common/PacketDemultiplexer.cc"]},
+{"lines": [45, 45], "name": "inet::queueing::PacketDemultiplexer::pullPacketStart(omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1>>>)", "tus": ["src/inet/queueing/common/PacketDemultiplexer.cc"]},
+{"lines": [46, 46], "name": "inet::queueing::PacketDemultiplexer::pullPacketEnd(omnetpp::cGate const*)", "tus": ["src/inet/queueing/common/PacketDemultiplexer.cc"]},
+{"lines": [47, 47], "name": "inet::queueing::PacketDemultiplexer::pullPacketProgress(omnetpp::cGate const*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1>>>, ", "tus": ["src/inet/queueing/common/PacketDemultiplexer.cc"]}
+],
+"included_by": ["src/inet/queueing/common/PacketDemultiplexer.cc"]
+}

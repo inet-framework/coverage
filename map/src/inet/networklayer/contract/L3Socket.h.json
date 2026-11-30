@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [26, 26], "name": "inet::L3Socket::ICallback::socketDataArrived(inet::INetworkSocket*, inet::Packet*)"},
+{"lines": [32, 32], "name": "inet::L3Socket::ICallback::socketClosed(inet::INetworkSocket*)"},
+{"constructor_or_destructor": true, "lines": [50, 50], "name": "inet::L3Socket::~L3Socket()", "runs": ["000b776673", "0836661232", "160d65dd80", "1972758822", "2189497f8e", "26b0b2d5a7", "2a8e6b7967", "2ff4a909fb", "3a483f3d42", "493e3752a5", "56cc3bd0a4", "578272db7e", "59c35270c6", "63bb34be7a", "66ab73490e", "6813a63747", "82f6c096cd", "91598134d4", "958cdcc9dd", "96b2a6fab9", "9a1d6bead3", "aee860acb5", "b0c5de41cc", "b9314f511e", "bce8207719", "c51a6473b3", "c67c229626", "c7ac59859a", "cea7affb2a", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b", "f5202d7954"], "tus": ["src/inet/networklayer/contract/L3Socket.cc"]},
+{"lines": [56, 56], "name": "inet::L3Socket::setOutputGate(omnetpp::cGate*)"},
+{"lines": [59, 59], "name": "inet::L3Socket::getUserData() const"},
+{"lines": [60, 60], "name": "inet::L3Socket::setUserData(void*)"},
+{"lines": [62, 62], "name": "inet::L3Socket::getSocketId() const", "runs": ["000b776673", "0836661232", "160d65dd80", "1972758822", "2189497f8e", "26b0b2d5a7", "2a8e6b7967", "2ff4a909fb", "3a483f3d42", "493e3752a5", "56cc3bd0a4", "578272db7e", "59c35270c6", "63bb34be7a", "66ab73490e", "6813a63747", "82f6c096cd", "91598134d4", "958cdcc9dd", "96b2a6fab9", "9a1d6bead3", "aee860acb5", "b0c5de41cc", "b9314f511e", "bce8207719", "c51a6473b3", "c67c229626", "c7ac59859a", "cea7affb2a", "e61bd0cb94", "e8bbc7fb1d", "ec17fcbd5b", "f5202d7954"], "tus": ["src/inet/networklayer/contract/L3Socket.cc"]},
+{"lines": [63, 63], "name": "inet::L3Socket::getNetworkProtocol() const", "tus": ["src/inet/networklayer/contract/L3Socket.cc"]},
+{"lines": [74, 74], "name": "inet::L3Socket::isOpen() const", "tus": ["src/inet/networklayer/contract/L3Socket.cc"]}
+],
+"included_by": ["src/inet/applications/pingapp/PingApp.cc", "src/inet/networklayer/contract/L3Socket.cc"]
+}

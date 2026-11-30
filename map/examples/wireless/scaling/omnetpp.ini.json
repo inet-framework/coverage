@@ -1,0 +1,12 @@
+{
+"sections": {
+"Config AbstractAckingMac": ["0fca83a942", "1354be0eca", "1e8cee8974", "29f6158f84", "76e9d551f0", "8479f1acd8", "8b0294d2fb", "c1aec1d487", "e2cd18a9b2"],
+"Config DimensionalRadioMedium": ["0fca83a942", "8b0294d2fb", "e2cd18a9b2"],
+"Config ScalarRadioMedium": ["29f6158f84", "8479f1acd8", "c1aec1d487"],
+"Config UnitDiskRadioMedium": ["1354be0eca", "1e8cee8974", "76e9d551f0"],
+"General": ["0fca83a942", "1354be0eca", "1e8cee8974", "29f6158f84", "76e9d551f0", "8479f1acd8", "8b0294d2fb", "c1aec1d487", "e2cd18a9b2"]
+},
+"data": {
+"read": ["0fca83a942", "1354be0eca", "1e8cee8974", "29f6158f84", "76e9d551f0", "8479f1acd8", "8b0294d2fb", "c1aec1d487", "e2cd18a9b2"]
+}
+}

@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [13, 18], "name": "inet::TrailFigure::TrailFigure(int, bool, char const*)"},
+{"lines": [21, 39], "name": "inet::TrailFigure::addFigure(omnetpp::cFigure*)"}
+]
+}

@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [18, 22], "name": "inet::queueing::LabelFilter::initialize(int)", "runs": ["0692e6a414", "09757451ba", "11d944a288", "366cf93a39", "3d0fd609cd", "412f4a00e5", "4dbe739524", "736620f53f", "7395c27d37", "a80e681d40", "bbcc3c95e4", "dcef798045", "fa7fc9280e", "fc0700d5c5", "fec7603391"]},
+{"lines": [25, 28], "name": "inet::queueing::LabelFilter::handleParameterChange(char const*)"},
+{"lines": [31, 38], "name": "inet::queueing::LabelFilter::getRegistrationForwardingGate(omnetpp::cGate*)", "runs": ["0692e6a414", "09757451ba", "366cf93a39", "3d0fd609cd", "412f4a00e5", "4dbe739524", "7395c27d37", "a80e681d40", "dcef798045", "fc0700d5c5", "fec7603391"]},
+{"lines": [41, 52], "name": "inet::queueing::LabelFilter::matchesPacket(inet::Packet const*) const", "runs": ["0692e6a414", "09757451ba", "11d944a288", "366cf93a39", "3d0fd609cd", "412f4a00e5", "4dbe739524", "736620f53f", "7395c27d37", "a80e681d40", "bbcc3c95e4", "dcef798045", "fa7fc9280e", "fc0700d5c5", "fec7603391"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

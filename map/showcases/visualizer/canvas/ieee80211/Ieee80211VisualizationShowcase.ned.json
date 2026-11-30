@@ -1,0 +1,8 @@
+{
+"types": {
+"inet.showcases.visualizer.canvas.ieee80211.Ieee80211VisualizationAdvancedFeaturesShowcase": ["2986ed9cea", "3caf4a3464", "ec356d1dc2"],
+"inet.showcases.visualizer.canvas.ieee80211.Ieee80211VisualizationDisplayingAssociationsShowcase": ["65d2e54269", "6e53dad013", "9346bc7eb9"],
+"inet.showcases.visualizer.canvas.ieee80211.Ieee80211VisualizationSignalLevelsShowcase": ["1a9fb65908", "5565407073", "a4000d2327"],
+"inet.showcases.visualizer.canvas.ieee80211.Ieee80211VisualizationVisualizingHandoverShowcase": ["12a9653d0e", "17aac4c53a", "d75353bd49"]
+}
+}

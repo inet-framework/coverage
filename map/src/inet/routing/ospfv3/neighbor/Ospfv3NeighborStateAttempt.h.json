@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [19, 19], "name": "inet::ospfv3::Ospfv3NeighborStateAttempt::getState() const", "tus": ["src/inet/routing/ospfv3/neighbor/Ospfv3NeighborStateAttempt.cc"]},
+{"lines": [20, 20], "name": "inet::ospfv3::Ospfv3NeighborStateAttempt::getNeighborStateString[abi:cxx11]()", "tus": ["src/inet/routing/ospfv3/neighbor/Ospfv3NeighborStateAttempt.cc"]},
+{"constructor_or_destructor": true, "lines": [21, 21], "name": "inet::ospfv3::Ospfv3NeighborStateAttempt::~Ospfv3NeighborStateAttempt()", "tus": ["src/inet/routing/ospfv3/neighbor/Ospfv3NeighborStateAttempt.cc"]}
+],
+"included_by": ["src/inet/routing/ospfv3/neighbor/Ospfv3NeighborStateAttempt.cc", "src/inet/routing/ospfv3/neighbor/Ospfv3NeighborStateDown.cc"]
+}

@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [28, 30], "name": "inet::quic::QuicMaxStreamDataFrame::setStream(inet::quic::Stream*)", "runs": ["21269efe99", "220c58aaec", "4d069786df", "6a5f73d221", "6bca5e53bc", "6c607d361e", "70021c4d73", "8307b1127f", "c97b495dfe", "db2d7489a0", "e44430a731", "ea0b9623d8"], "tus": ["src/inet/transportlayer/quic/packet/QuicMaxStreamDataFrame.cc"]}
+],
+"included_by": ["src/inet/transportlayer/quic/flowcontroller/StreamFlowControlResponder.cc", "src/inet/transportlayer/quic/packet/QuicMaxStreamDataFrame.cc"]
+}

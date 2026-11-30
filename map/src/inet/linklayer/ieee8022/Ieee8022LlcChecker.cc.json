@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [21, 27], "name": "inet::Ieee8022LlcChecker::initialize(int)"},
+{"lines": [30, 34], "name": "inet::Ieee8022LlcChecker::matchesPacket(inet::Packet const*) const"},
+{"lines": [37, 40], "name": "inet::Ieee8022LlcChecker::dropPacket(inet::Packet*)"},
+{"lines": [43, 52], "name": "inet::Ieee8022LlcChecker::processPacket(inet::Packet*)"},
+{"lines": [55, 58], "name": "inet::Ieee8022LlcChecker::getProtocol(inet::IntrusivePtr<inet::Ieee8022LlcHeader const> const&)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

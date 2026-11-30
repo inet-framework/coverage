@@ -1,0 +1,22 @@
+{
+"functions": [
+{"lines": [71, 71], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::PacketEventKind const&)"},
+{"lines": [72, 72], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::PacketEventKind&)"},
+{"lines": [112, 112], "name": "inet::PacketEvent::dup() const", "runs": ["0f87ef16e0", "62146a5b0b", "70e6de9e15", "84c3f26147", "886405fc97"], "tus": ["src/inet/common/PacketEventTag_m.cc"]},
+{"lines": [139, 139], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::PacketEvent const&)"},
+{"lines": [140, 140], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::PacketEvent&)"},
+{"lines": [167, 167], "name": "inet::PacketTransmittedEvent::dup() const", "tus": ["src/inet/common/PacketEventTag_m.cc"]},
+{"lines": [175, 175], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::PacketTransmittedEvent const&)"},
+{"lines": [176, 176], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::PacketTransmittedEvent&)"},
+{"lines": [204, 204], "name": "inet::PacketEventTag::dup() const", "runs": ["62146a5b0b"], "tus": ["src/inet/common/PacketEventTag_m.cc"]},
+{"lines": [211, 211], "name": "inet::PacketEventTag::getPacketEventsForUpdate(unsigned long)", "tus": ["src/inet/common/PacketEventTag_m.cc"]},
+{"lines": [214, 214], "name": "inet::PacketEventTag::insertPacketEvents(inet::PacketEvent*)"},
+{"lines": [219, 219], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::PacketEventTag const&)"},
+{"lines": [220, 220], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::PacketEventTag&)"},
+{"lines": [228, 228], "name": "inet::PacketEvent* omnetpp::fromAnyPtr<inet::PacketEvent>(omnetpp::any_ptr)", "tus": ["src/inet/common/PacketEventTag_m.cc"]},
+{"lines": [229, 229], "name": "inet::PacketTransmittedEvent* omnetpp::fromAnyPtr<inet::PacketTransmittedEvent>(omnetpp::any_ptr)", "tus": ["src/inet/common/PacketEventTag_m.cc"]},
+{"lines": [230, 230], "name": "inet::PacketEventTag* omnetpp::fromAnyPtr<inet::PacketEventTag>(omnetpp::any_ptr)", "tus": ["src/inet/common/PacketEventTag_m.cc"]}
+],
+"included_by": ["src/inet/common/PacketEventTag.cc", "src/inet/common/PacketEventTag_m.cc", "src/inet/linklayer/ethernet/basic/EthernetMacPhy.cc", "src/inet/physicallayer/wired/common/WireJunction.cc", "src/inet/physicallayer/wired/ethernet/EthernetCsmaPhy.cc", "src/inet/physicallayer/wired/ethernet/EthernetPlca.cc", "src/inet/protocolelement/medium/SimplifiedRadioMedium.cc", "src/inet/protocolelement/transceiver/base/PacketTransmitterBase.cc", "src/inet/queueing/base/PacketDelayerBase.cc", "src/inet/queueing/flow/FlowMeasurementRecorder.cc", "src/inet/queueing/flow/FlowMeasurementStarter.cc", "src/inet/queueing/queue/PacketQueue.cc", "src/inet/queueing/server/PacketServer.cc"],
+"test_runs": ["0f87ef16e0", "62146a5b0b", "70e6de9e15", "84c3f26147", "886405fc97"]
+}

@@ -1,0 +1,25 @@
+{
+"functions": [
+{"lines": [70, 70], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::GpsrForwardingMode const&)", "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]},
+{"lines": [71, 71], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::GpsrForwardingMode&)", "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]},
+{"lines": [90, 90], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::GpsrPlanarizationMode const&)"},
+{"lines": [91, 91], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::GpsrPlanarizationMode&)"},
+{"lines": [124, 124], "name": "inet::GpsrBeacon::dup() const", "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]},
+{"lines": [129, 129], "name": "inet::GpsrBeacon::getAddressForUpdate()", "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]},
+{"lines": [133, 133], "name": "inet::GpsrBeacon::getPositionForUpdate()", "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]},
+{"lines": [137, 137], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::GpsrBeacon const&)"},
+{"lines": [138, 138], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::GpsrBeacon&)"},
+{"lines": [183, 183], "name": "inet::GpsrOption::dup() const", "runs": ["039ef1b4d9", "04bf2311f3", "0836661232", "0908cab0ea", "160d65dd80", "18491887cf", "32f2b5c23b", "3a483f3d42", "493e3752a5", "49596a77e4", "4aada252bc", "781a3937da", "7b0281ad9f", "82f6c096cd", "887aa327fa", "96b2a6fab9", "a2ca84497e", "a6ac20f32d", "aee860acb5", "b7f2007381", "cea7affb2a", "d8e8a44f09", "daf1a3fbf2", "e36ecec245", "f5202d7954", "f566550d12", "f84c61f422"], "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]},
+{"lines": [191, 191], "name": "inet::GpsrOption::getDestinationPositionForUpdate()", "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]},
+{"lines": [195, 195], "name": "inet::GpsrOption::getPerimeterRoutingStartPositionForUpdate()", "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]},
+{"lines": [199, 199], "name": "inet::GpsrOption::getPerimeterRoutingForwardPositionForUpdate()", "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]},
+{"lines": [203, 203], "name": "inet::GpsrOption::getCurrentFaceFirstSenderAddressForUpdate()", "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]},
+{"lines": [207, 207], "name": "inet::GpsrOption::getCurrentFaceFirstReceiverAddressForUpdate()", "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]},
+{"lines": [211, 211], "name": "inet::GpsrOption::getSenderAddressForUpdate()", "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]},
+{"lines": [215, 215], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::GpsrOption const&)"},
+{"lines": [216, 216], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::GpsrOption&)"},
+{"lines": [224, 224], "name": "inet::GpsrBeacon* omnetpp::fromAnyPtr<inet::GpsrBeacon>(omnetpp::any_ptr)", "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]},
+{"lines": [225, 225], "name": "inet::GpsrOption* omnetpp::fromAnyPtr<inet::GpsrOption>(omnetpp::any_ptr)", "tus": ["src/inet/routing/gpsr/Gpsr_m.cc"]}
+],
+"included_by": ["src/inet/routing/gpsr/Gpsr.cc", "src/inet/routing/gpsr/Gpsr_m.cc"]
+}

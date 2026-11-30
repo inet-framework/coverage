@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [19, 25], "name": "inet::SubpacketLengthHeaderBasedDeaggregator::initialize(int)", "runs": ["ea6ce04cd8"]},
+{"lines": [28, 40], "name": "inet::SubpacketLengthHeaderBasedDeaggregator::deaggregatePacket(inet::Packet*)", "runs": ["ea6ce04cd8"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

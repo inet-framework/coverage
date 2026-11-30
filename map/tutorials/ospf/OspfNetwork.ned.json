@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.tutorials.ospf.OspfNetwork": ["085cd746ab", "127cbe6b5b", "410385c616", "7859a45e8f", "97d58b7b9e", "b3855a04a9", "b95c1451a7", "ca211859ea", "caac0814a6", "cc7a0ae34a", "d284150500", "f64173bc9f"],
+"inet.tutorials.ospf.OspfNetwork.PppLink100M": ["085cd746ab", "127cbe6b5b", "410385c616", "7859a45e8f", "97d58b7b9e", "b3855a04a9", "b95c1451a7", "ca211859ea", "caac0814a6", "cc7a0ae34a", "d284150500", "f64173bc9f"],
+"inet.tutorials.ospf.OspfNetwork.PppLink10M": ["085cd746ab", "127cbe6b5b", "410385c616", "7859a45e8f", "97d58b7b9e", "b3855a04a9", "b95c1451a7", "ca211859ea", "caac0814a6", "cc7a0ae34a", "d284150500", "f64173bc9f"]
+}
+}

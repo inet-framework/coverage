@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [78, 80], "name": "inet::Flooding::Bcast::Bcast(unsigned long, inet::L3Address const&, omnetpp::SimTime const&)", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"], "tus": ["src/inet/networklayer/flooding/Flooding.cc"]},
+{"constructor_or_destructor": true, "lines": [106, 106], "name": "inet::Flooding::Flooding()", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"], "tus": ["src/inet/networklayer/flooding/Flooding.cc"]},
+{"lines": [109, 109], "name": "inet::Flooding::numInitStages() const", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"], "tus": ["src/inet/networklayer/flooding/Flooding.cc"]},
+{"lines": [115, 115], "name": "inet::Flooding::getProtocol() const", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"], "tus": ["src/inet/networklayer/flooding/Flooding.cc"]},
+{"lines": [148, 148], "name": "inet::Flooding::handleStartOperation(inet::LifecycleOperation*)", "runs": ["59c35270c6", "66ab73490e", "b9314f511e"], "tus": ["src/inet/networklayer/flooding/Flooding.cc"]},
+{"lines": [149, 149], "name": "inet::Flooding::handleStopOperation(inet::LifecycleOperation*)", "tus": ["src/inet/networklayer/flooding/Flooding.cc"]},
+{"lines": [150, 150], "name": "inet::Flooding::handleCrashOperation(inet::LifecycleOperation*)", "tus": ["src/inet/networklayer/flooding/Flooding.cc"]}
+],
+"included_by": ["src/inet/networklayer/flooding/Flooding.cc"]
+}

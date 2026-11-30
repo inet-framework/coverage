@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [19, 26], "name": "inet::ReceiveWithLifetime::initialize(int)", "runs": ["ba1135d4da", "eebddf4c25"]},
+{"lines": [29, 31], "name": "inet::ReceiveWithLifetime::processPacket(inet::Packet*)", "runs": ["eebddf4c25"]},
+{"lines": [34, 37], "name": "inet::ReceiveWithLifetime::matchesPacket(inet::Packet const*) const", "runs": ["ba1135d4da", "eebddf4c25"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,15 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [22, 22], "name": "inet::MacAddressType::MacAddressType()", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}, "tus": ["src/inet/linklayer/common/MacAddressType.cc"]},
+{"constructor_or_destructor": true, "lines": [23, 23], "name": "inet::MacAddressType::~MacAddressType()", "tus": ["src/inet/linklayer/common/MacAddressType.cc"]},
+{"lines": [25, 25], "name": "inet::MacAddressType::getAddressBitLength() const", "tus": ["src/inet/linklayer/common/MacAddressType.cc"]},
+{"lines": [26, 26], "name": "inet::MacAddressType::getMaxPrefixLength() const", "tus": ["src/inet/linklayer/common/MacAddressType.cc"]},
+{"lines": [27, 27], "name": "inet::MacAddressType::getUnspecifiedAddress() const", "tus": ["src/inet/linklayer/common/MacAddressType.cc"]},
+{"lines": [28, 28], "name": "inet::MacAddressType::getBroadcastAddress() const", "tus": ["src/inet/linklayer/common/MacAddressType.cc"]},
+{"lines": [29, 29], "name": "inet::MacAddressType::getLinkLocalManetRoutersMulticastAddress() const", "tus": ["src/inet/linklayer/common/MacAddressType.cc"]},
+{"lines": [30, 30], "name": "inet::MacAddressType::getLinkLocalRIPRoutersMulticastAddress() const", "tus": ["src/inet/linklayer/common/MacAddressType.cc"]},
+{"lines": [31, 31], "name": "inet::MacAddressType::getNetworkProtocol() const", "tus": ["src/inet/linklayer/common/MacAddressType.cc"]},
+{"lines": [32, 32], "name": "inet::MacAddressType::getLinkLocalAddress(inet::NetworkInterface const*) const", "tus": ["src/inet/linklayer/common/MacAddressType.cc"]}
+],
+"included_by": ["src/inet/linklayer/common/MacAddressType.cc", "src/inet/networklayer/common/L3Address.cc"]
+}

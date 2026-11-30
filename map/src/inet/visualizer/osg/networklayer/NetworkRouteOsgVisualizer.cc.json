@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [29, 36], "name": "inet::visualizer::NetworkRouteOsgVisualizer::isPathStart(omnetpp::cModule*) const"},
+{"lines": [39, 46], "name": "inet::visualizer::NetworkRouteOsgVisualizer::isPathEnd(omnetpp::cModule*) const"},
+{"lines": [49, 61], "name": "inet::visualizer::NetworkRouteOsgVisualizer::isPathElement(omnetpp::cModule*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

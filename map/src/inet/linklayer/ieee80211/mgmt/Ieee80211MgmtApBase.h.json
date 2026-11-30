@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [39, 39], "name": "inet::ieee80211::Ieee80211MgmtApBase::numInitStages() const", "tus": ["src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtApBase.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee80211/mac/Ds.cc", "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtAp.cc", "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtApBase.cc", "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtApSimplified.cc", "src/inet/visualizer/base/Ieee80211VisualizerBase.cc"],
+"test_runs": ["063af970a3", "0d4ffc9969", "2d72f72703", "2f5f8f19dc", "30d4893d3c", "491057b038", "49a805b0b2", "71b03ca8d1", "8568fe7b82", "8c579a31a7", "988c8d5d1c", "a223f9ade0", "a4608ca489", "a946827970", "b9fb1d763e", "d3ae5ac221"]
+}

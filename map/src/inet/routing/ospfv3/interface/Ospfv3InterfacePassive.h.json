@@ -1,0 +1,8 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [19, 19], "name": "inet::ospfv3::Ospfv3InterfacePassive::~Ospfv3InterfacePassive()", "runs": ["3f20513b0e", "a647805884", "a905e0057d"], "tus": ["src/inet/routing/ospfv3/interface/Ospfv3InterfacePassive.cc"]},
+{"lines": [21, 21], "name": "inet::ospfv3::Ospfv3InterfacePassive::getState() const", "runs": ["3f20513b0e", "a647805884", "a905e0057d"], "tus": ["src/inet/routing/ospfv3/interface/Ospfv3InterfacePassive.cc"]},
+{"lines": [22, 22], "name": "inet::ospfv3::Ospfv3InterfacePassive::getInterfaceStateString[abi:cxx11]() const", "tus": ["src/inet/routing/ospfv3/interface/Ospfv3InterfacePassive.cc"]}
+],
+"included_by": ["src/inet/routing/ospfv3/interface/Ospfv3InterfacePassive.cc", "src/inet/routing/ospfv3/interface/Ospfv3InterfaceStateDown.cc"]
+}

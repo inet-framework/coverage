@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [46, 46], "name": "inet::Ipv4FlatNetworkConfigurator::numInitStages() const", "tus": ["src/inet/networklayer/configurator/ipv4/Ipv4FlatNetworkConfigurator.cc"]}
+],
+"included_by": ["src/inet/networklayer/configurator/ipv4/Ipv4FlatNetworkConfigurator.cc"]
+}

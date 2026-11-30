@@ -1,0 +1,24 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [55, 68], "name": "inet::MoBanCoordinator::MoBanCoordinator()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"constructor_or_destructor": true, "lines": [71, 76], "name": "inet::MoBanCoordinator::~MoBanCoordinator()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [79, 116], "name": "inet::MoBanCoordinator::initialize(int)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [119, 121], "name": "inet::MoBanCoordinator::setInitialPosition()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [130, 180], "name": "inet::MoBanCoordinator::setTargetPosition()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [192, 218], "name": "inet::MoBanCoordinator::selectPosture()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [225, 227], "name": "inet::MoBanCoordinator::selectDuration()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [235, 247], "name": "inet::MoBanCoordinator::selectDestination()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [255, 257], "name": "inet::MoBanCoordinator::selectSpeed()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [263, 273], "name": "inet::MoBanCoordinator::isInsideWorld(inet::Coord)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [279, 285], "name": "inet::MoBanCoordinator::publishToNodes()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [288, 290], "name": "inet::MoBanCoordinator::finish()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [297, 344], "name": "inet::MoBanCoordinator::readMobilityPatternFile()"},
+{"lines": [354, 433], "name": "inet::MoBanCoordinator::readPostureSpecificationFile()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [443, 716], "name": "inet::MoBanCoordinator::readConfigurationFile()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [719, 729], "name": "inet::MoBanCoordinator::collectLocalModules(omnetpp::cModule*)", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]},
+{"lines": [732, 747], "name": "inet::MoBanCoordinator::computeMaxSpeed()", "runs": ["22fd0849b3", "31ba22df30", "71f37ec091", "78a5d9984f", "8f02adefa0", "ed631671b5"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

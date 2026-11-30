@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [16, 18], "name": "inet::physicallayer::CommunicationLog::open()"},
+{"lines": [21, 23], "name": "inet::physicallayer::CommunicationLog::close()"},
+{"lines": [26, 33], "name": "inet::physicallayer::CommunicationLog::writeTransmission(inet::physicallayer::IRadio const*, inet::physicallayer::IWirelessSignal const*)"},
+{"lines": [36, 44], "name": "inet::physicallayer::CommunicationLog::writeReception(inet::physicallayer::IRadio const*, inet::physicallayer::IWirelessSignal const*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

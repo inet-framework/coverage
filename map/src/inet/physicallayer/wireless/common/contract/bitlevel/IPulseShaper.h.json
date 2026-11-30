@@ -1,0 +1,4 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc", "src/inet/physicallayer/wireless/apsk/packetlevel/ApskRadio.cc", "src/inet/physicallayer/wireless/common/radio/bitlevel/PulseShaper.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmTransmitter.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmRadio.cc"],
+"test_runs": ["071bc86935"]
+}

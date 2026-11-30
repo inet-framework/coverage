@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.quic.link_utilization.bottleneck": ["28fe71425b", "5b618a356b", "751c3f43a0", "8659d8ff76", "d4d5198430", "fe3d678e38"],
+"inet.examples.quic.link_utilization.bottleneck.bottleneck": ["28fe71425b", "5b618a356b", "751c3f43a0", "8659d8ff76", "d4d5198430", "fe3d678e38"],
+"inet.examples.quic.link_utilization.bottleneck.etherline": ["28fe71425b", "5b618a356b", "751c3f43a0", "8659d8ff76", "d4d5198430", "fe3d678e38"]
+}
+}

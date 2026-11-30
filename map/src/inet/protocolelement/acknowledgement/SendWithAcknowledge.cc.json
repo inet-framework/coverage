@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [21, 35], "name": "inet::SendWithAcknowledge::initialize(int)", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "8c7fe733d2", "ac48930b06", "b75e44546f", "d69c6fdd9f"]},
+{"lines": [43, 66], "name": "inet::SendWithAcknowledge::pushPacket(inet::Packet*, omnetpp::cGate const*)", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "8c7fe733d2", "ac48930b06", "b75e44546f", "d69c6fdd9f"]},
+{"lines": [69, 82], "name": "inet::SendWithAcknowledge::processAcknowledgement(inet::Packet*)", "runs": ["3536cde2a9", "6da5f93da9", "70ac89f617", "8c7fe733d2", "ac48930b06", "b75e44546f"]},
+{"lines": [85, 100], "name": "inet::SendWithAcknowledge::handleMessage(omnetpp::cMessage*)", "runs": ["3536cde2a9", "70ac89f617", "8c7fe733d2", "ac48930b06", "b75e44546f"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.transportlayer.sctp.SctpNatHook": ["e8d4132b27"]
+}
+}

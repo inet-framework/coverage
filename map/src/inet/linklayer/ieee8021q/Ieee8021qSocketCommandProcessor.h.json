@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [28, 28], "name": "inet::Ieee8021qSocketCommandProcessor::processPacket(inet::Packet*)", "runs": ["a7bc008886", "b4b433c327", "c61f6335a2"], "tus": ["src/inet/linklayer/ieee8021q/Ieee8021qSocketCommandProcessor.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee8021q/Ieee8021qSocketCommandProcessor.cc"]
+}

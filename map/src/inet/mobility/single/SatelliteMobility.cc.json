@@ -1,0 +1,16 @@
+{
+"functions": [
+{"lines": [29, 35], "name": "(anonymous namespace)::trim(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> const&)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [38, 41], "name": "(anonymous namespace)::isElementLine(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> const&, char)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [47, 90], "name": "(anonymous namespace)::parseTleData(char const*, gravconsttype)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [99, 139], "name": "inet::SatelliteMobility::initialize(int)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [142, 168], "name": "inet::SatelliteMobility::loadTleRecord()", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [171, 181], "name": "inet::SatelliteMobility::computeScenePosition(double, inet::GeoCoord&)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [184, 201], "name": "inet::SatelliteMobility::setInitialPosition()", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [204, 214], "name": "inet::SatelliteMobility::move()", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [217, 246], "name": "inet::SatelliteMobility::orient()", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [20, 32], "name": "inet::physicallayer::ShortcutPhyHeaderSerializer::serialize(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&, inet::units::value<long, inet::units::units::b>, inet::units::value", "runs": ["befe0fea74"]},
+{"lines": [35, 54], "name": "inet::physicallayer::ShortcutPhyHeaderSerializer::deserialize(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

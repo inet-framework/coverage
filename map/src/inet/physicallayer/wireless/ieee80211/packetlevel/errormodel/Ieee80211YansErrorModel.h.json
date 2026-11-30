@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [66, 66], "name": "inet::physicallayer::Ieee80211YansErrorModel::printToStream(std::ostream&, int, int) const", "tus": ["src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/Ieee80211YansErrorModel.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/ieee80211/packetlevel/errormodel/Ieee80211YansErrorModel.cc"]
+}

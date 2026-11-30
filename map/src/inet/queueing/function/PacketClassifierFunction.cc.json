@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [16, 19], "name": "inet::queueing::classifyPacketByData(inet::Packet*)", "runs": ["2e53f12889", "30874fdc87", "523f5d0913", "56959a1918", "9a8cb2f80e", "bf7b2b091a", "d116131901", "ee6bc2ee6f", "fdc186fc53"]},
+{"lines": [24, 31], "name": "inet::queueing::classifyPacketAsCharacterOrEnter(inet::Packet*)", "runs": ["0d280e466a", "12fa49e3a1", "f81477dd28"]},
+{"lines": [36, 39], "name": "inet::queueing::classifyPacketByUserPriorityReq(inet::Packet*)"},
+{"lines": [44, 47], "name": "inet::queueing::classifyPacketByUserPriorityInd(inet::Packet*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

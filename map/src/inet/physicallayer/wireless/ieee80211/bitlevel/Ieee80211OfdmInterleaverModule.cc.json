@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [17, 24], "name": "inet::physicallayer::Ieee80211OfdmInterleaverModule::initialize(int)", "runs": ["4a2223e9c0", "887b57ec14", "d369a1cd06", "d516b225de", "d6477dae1f"]},
+{"lines": [27, 29], "name": "inet::physicallayer::Ieee80211OfdmInterleaverModule::printToStream(std::ostream&, int, int) const"},
+{"constructor_or_destructor": true, "lines": [32, 35], "name": "inet::physicallayer::Ieee80211OfdmInterleaverModule::~Ieee80211OfdmInterleaverModule()", "runs": ["4a2223e9c0", "887b57ec14", "d369a1cd06", "d516b225de", "d6477dae1f"]}
+],
+"tu_runs": {
+"except": ["01c8f55302", "0571940bbd", "059962573b", "0b78d99b78", "0db604f125", "0f507a0a4b", "0fc5947f1a", "19475b5a71", "199256e8d4", "1b14b1976b", "1d45563e6d", "20960caf9a", "229d50e415", "23d4a58f37", "24efc63d1d", "2728277d7f", "2c413652c7", "2e2b191418", "306b875279", "35741a647a", "3808710d73", "3a99606cde", "434fff4853", "4429e01233", "4430c1ecf7", "4f37a6c751", "4fd26c7f76", "5b23996efd", "6153bb220b", "671c8aad1f", "6b79500609", "6ea7271d7a", "7037948596", "7718dfb3c7", "77e90760a5", "78a0774ea9", "7945fe23d4", "8134e0a3c8", "81e1acbf80", "862f9d2ac5", "904eec2814", "94ae1b8e7e", "971ca7c424", "9b83a2bcbb", "b12a7eb5fe", "b3c823fcab", "bb4cf58f55", "c17d5f761a", "c7712c8883", "c973c9c1c1", "cbefca2359", "cc0442dbbc", "ce97e4c0a1", "d0936d6a2e", "d877b1e1dc", "d970a07631", "e9e08f4fb0", "f5e5587e97", "fa3105b132", "fbbb78d11e", "fd75fc0170", "fefd9899a5"]
+}
+}

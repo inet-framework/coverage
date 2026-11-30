@@ -1,0 +1,20 @@
+{
+"functions": [
+{"lines": [22, 48], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::visibilityRing(inet::GeoCoord const&, double, double, int)", "runs": ["904eec2814"]},
+{"lines": [51, 83], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::initialize(int)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [86, 91], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::preDelete(omnetpp::cComponent*)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [94, 97], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::subscribe()"},
+{"lines": [100, 106], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::unsubscribe()"},
+{"lines": [109, 112], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::getNodeVisualization(inet::IMobility const*) const"},
+{"lines": [115, 125], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::createNodeVisualization(inet::IMobility*)"},
+{"lines": [128, 135], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::removeNodeVisualization(inet::visualizer::GeoHorizonCanvasVisualizer::NodeVisualization const*)"},
+{"lines": [138, 146], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::removeAllNodeVisualizations()"},
+{"lines": [149, 154], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::refreshDisplay() const"},
+{"lines": [157, 168], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::refreshNode(inet::visualizer::GeoHorizonCanvasVisualizer::NodeVisualization*) const"},
+{"lines": [172, 207], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::rebuildPolygons(omnetpp::cGroupFigure*, std::vector<inet::GeoCoord, std::allocator<inet::GeoCoord>> const&, double, omnetpp::cFigure::Color const&, omnetp"},
+{"lines": [210, 229], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::receiveSignal(omnetpp::cComponent*, int, omnetpp::cObject*, omnetpp::cObject*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

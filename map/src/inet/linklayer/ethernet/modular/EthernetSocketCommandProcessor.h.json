@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [28, 28], "name": "inet::EthernetSocketCommandProcessor::processPacket(inet::Packet*)", "runs": ["565e9d6b5a"], "tus": ["src/inet/linklayer/ethernet/modular/EthernetSocketCommandProcessor.cc"]}
+],
+"included_by": ["src/inet/linklayer/ethernet/modular/EthernetSocketCommandProcessor.cc"]
+}

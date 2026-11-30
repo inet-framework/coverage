@@ -1,0 +1,14 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [19, 22], "name": "inet::tcp::TcpTahoe::TcpTahoe()", "runs": ["041b116f81", "1709c61931", "261510afac", "5869ab7526", "66478c88fb", "66b76fc580", "876f12346c", "9a5b90a908", "af762bf656", "bca57d9a2c", "c2a653602f", "cc259d9a6d", "dd8b9a53d6", "e5d194130e", "e7de37859d", "f016462ac6"]},
+{"lines": [25, 29], "name": "inet::tcp::TcpTahoe::initializeAlgorithm()", "runs": ["041b116f81", "1709c61931", "261510afac", "5869ab7526", "66478c88fb", "66b76fc580", "876f12346c", "9a5b90a908", "af762bf656", "bca57d9a2c", "c2a653602f", "cc259d9a6d", "dd8b9a53d6", "e5d194130e", "e7de37859d", "f016462ac6"]},
+{"lines": [32, 38], "name": "inet::tcp::TcpTahoe::established(bool)", "runs": ["041b116f81", "1709c61931", "261510afac", "5869ab7526", "66478c88fb", "66b76fc580", "876f12346c", "9a5b90a908", "af762bf656", "bca57d9a2c", "c2a653602f", "cc259d9a6d", "e5d194130e", "e7de37859d", "f016462ac6"]},
+{"lines": [41, 53], "name": "inet::tcp::TcpTahoe::processRexmitTimer(inet::tcp::TcpEventCode&)", "runs": ["041b116f81", "66478c88fb", "66b76fc580", "876f12346c", "bca57d9a2c"]},
+{"lines": [56, 105], "name": "inet::tcp::TcpTahoe::receivedAckForUnackedData(unsigned int)", "runs": ["041b116f81", "1709c61931", "261510afac", "5869ab7526", "66478c88fb", "66b76fc580", "876f12346c", "9a5b90a908", "af762bf656", "bca57d9a2c", "c2a653602f", "cc259d9a6d", "e5d194130e", "e7de37859d", "f016462ac6"]},
+{"lines": [108, 126], "name": "inet::tcp::TcpTahoe::receivedDuplicateAck()", "runs": ["041b116f81", "1709c61931", "261510afac", "5869ab7526", "66478c88fb", "66b76fc580", "876f12346c", "9a5b90a908", "af762bf656", "bca57d9a2c", "c2a653602f", "cc259d9a6d", "e5d194130e", "e7de37859d", "f016462ac6"]},
+{"lines": [129, 139], "name": "inet::tcp::TcpTahoe::resetToSlowStart(unsigned int)", "runs": ["041b116f81", "1709c61931", "261510afac", "5869ab7526", "66478c88fb", "66b76fc580", "876f12346c", "9a5b90a908", "af762bf656", "bca57d9a2c", "c2a653602f", "cc259d9a6d", "e5d194130e", "e7de37859d", "f016462ac6"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

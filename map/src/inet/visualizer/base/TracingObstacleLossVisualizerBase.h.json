@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [27, 27], "name": "inet::visualizer::TracingObstacleLossVisualizerBase::ObstacleLossVisualization::ObstacleLossVisualization()", "tus": ["src/inet/visualizer/canvas/physicallayer/TracingObstacleLossCanvasVisualizer.cc", "src/inet/visualizer/osg/physicallayer/TracingObstacleLossOsgVisualizer.cc"]},
+{"constructor_or_destructor": true, "lines": [28, 28], "name": "inet::visualizer::TracingObstacleLossVisualizerBase::ObstacleLossVisualization::~ObstacleLossVisualization()", "tus": ["src/inet/visualizer/canvas/physicallayer/TracingObstacleLossCanvasVisualizer.cc", "src/inet/visualizer/osg/physicallayer/TracingObstacleLossOsgVisualizer.cc"]}
+],
+"included_by": ["src/inet/visualizer/base/TracingObstacleLossVisualizerBase.cc", "src/inet/visualizer/canvas/physicallayer/TracingObstacleLossCanvasVisualizer.cc", "src/inet/visualizer/osg/physicallayer/TracingObstacleLossOsgVisualizer.cc"]
+}

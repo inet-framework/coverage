@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [18, 39], "name": "inet::queueing::OrdinalBasedDropper::initialize(int)", "runs": ["0227d1e321", "649950b0eb", "6cde3fed89", "9bcb99ddfb", "b75e44546f", "c89ce29685"]},
+{"lines": [42, 44], "name": "inet::queueing::OrdinalBasedDropper::matchesPacket(inet::Packet const*) const", "runs": ["0227d1e321", "649950b0eb", "6cde3fed89", "9bcb99ddfb", "b75e44546f", "c89ce29685"]},
+{"lines": [47, 55], "name": "inet::queueing::OrdinalBasedDropper::handlePacketFiltered(inet::Packet*, bool)", "runs": ["0227d1e321", "649950b0eb", "6cde3fed89", "9bcb99ddfb", "b75e44546f", "c89ce29685"]},
+{"lines": [58, 64], "name": "inet::queueing::OrdinalBasedDropper::dropPacket(inet::Packet*)", "runs": ["0227d1e321", "649950b0eb", "6cde3fed89", "9bcb99ddfb", "b75e44546f", "c89ce29685"]},
+{"lines": [67, 95], "name": "inet::queueing::OrdinalBasedDropper::parseVector(char const*)", "runs": ["0227d1e321", "649950b0eb", "6cde3fed89", "9bcb99ddfb", "b75e44546f", "c89ce29685"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

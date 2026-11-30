@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [79, 79], "name": "inet::physicallayer::UwbIrStochasticPathLoss::computeRange(inet::units::value<double, inet::units::compose<inet::units::units::m, inet::units::pow<inet::units::units::s, -1, 1>>>, inet::units::value<d", "tus": ["src/inet/physicallayer/wireless/common/pathloss/UwbIrStochasticPathLoss.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/pathloss/UwbIrStochasticPathLoss.cc"]
+}

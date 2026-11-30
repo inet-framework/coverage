@@ -1,0 +1,8 @@
+{
+"types": {
+"inet.showcases.visualizer.canvas.networkpathactivity.NetworkPathComplexShowcase": ["06009e3e6f", "c9b67fdb88", "de359b9cbb"],
+"inet.showcases.visualizer.canvas.networkpathactivity.NetworkPathMobileShowcase": ["2cdc4b9739", "9f3e8f4518", "d8bd76f0db"],
+"inet.showcases.visualizer.canvas.networkpathactivity.NetworkPathRIPShowcase": ["40767a103d", "5de49a44a8", "83d0ec354b"],
+"inet.showcases.visualizer.canvas.networkpathactivity.NetworkPathSimpleShowcase": ["075d18fbe2", "1f9861db0e", "b2ee4e2f0e"]
+}
+}

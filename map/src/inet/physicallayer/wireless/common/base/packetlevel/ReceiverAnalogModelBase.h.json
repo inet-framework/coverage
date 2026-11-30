@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/common/analogmodel/dimensional/DimensionalReceiverAnalogModel.cc", "src/inet/physicallayer/wireless/common/analogmodel/scalar/ScalarReceiverAnalogModel.cc", "src/inet/physicallayer/wireless/common/analogmodel/unitdisk/UnitDiskReceiverAnalogModel.cc", "src/inet/physicallayer/wireless/common/base/packetlevel/ReceiverAnalogModelBase.cc"]
+}

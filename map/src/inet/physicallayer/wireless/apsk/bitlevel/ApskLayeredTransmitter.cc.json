@@ -1,0 +1,16 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [26, 36], "name": "inet::physicallayer::ApskLayeredTransmitter::ApskLayeredTransmitter()", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [39, 70], "name": "inet::physicallayer::ApskLayeredTransmitter::initialize(int)", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [73, 87], "name": "inet::physicallayer::ApskLayeredTransmitter::printToStream(std::ostream&, int, int) const"},
+{"lines": [90, 92], "name": "inet::physicallayer::ApskLayeredTransmitter::createPacketModel(inet::Packet const*) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [95, 117], "name": "inet::physicallayer::ApskLayeredTransmitter::createBitModel(inet::physicallayer::ITransmissionPacketModel const*) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [120, 125], "name": "inet::physicallayer::ApskLayeredTransmitter::createSymbolModel(inet::physicallayer::ITransmissionBitModel const*) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [128, 133], "name": "inet::physicallayer::ApskLayeredTransmitter::createSampleModel(inet::physicallayer::ITransmissionSymbolModel const*) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [136, 147], "name": "inet::physicallayer::ApskLayeredTransmitter::createAnalogModel(inet::physicallayer::ITransmissionPacketModel const*, inet::physicallayer::ITransmissionBitModel const*, inet::physicallayer::ITransmissi", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]},
+{"lines": [150, 182], "name": "inet::physicallayer::ApskLayeredTransmitter::createTransmission(inet::physicallayer::IRadio const*, inet::Packet const*, omnetpp::SimTime) const", "runs": ["5db24178c5", "a5bcb9bbef", "ff32233413"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

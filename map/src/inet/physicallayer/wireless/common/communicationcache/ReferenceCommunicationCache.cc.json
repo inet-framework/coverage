@@ -1,0 +1,23 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [18, 29], "name": "inet::physicallayer::ReferenceCommunicationCache::~ReferenceCommunicationCache()", "runs": ["0fd1d0a464", "a077db7616", "c4bc85dcf9"]},
+{"lines": [32, 34], "name": "inet::physicallayer::ReferenceCommunicationCache::getRadioCacheEntry(inet::physicallayer::IRadio const*)", "runs": ["0fd1d0a464", "a077db7616", "c4bc85dcf9"]},
+{"lines": [37, 41], "name": "inet::physicallayer::ReferenceCommunicationCache::getTransmissionCacheEntry(inet::physicallayer::ITransmission const*)", "runs": ["0fd1d0a464", "a077db7616", "c4bc85dcf9"]},
+{"lines": [44, 51], "name": "inet::physicallayer::ReferenceCommunicationCache::getReceptionCacheEntry(inet::physicallayer::IRadio const*, inet::physicallayer::ITransmission const*)", "runs": ["0fd1d0a464", "a077db7616", "c4bc85dcf9"]},
+{"lines": [54, 60], "name": "inet::physicallayer::ReferenceCommunicationCache::addRadio(inet::physicallayer::IRadio const*)", "runs": ["0fd1d0a464", "a077db7616", "c4bc85dcf9"]},
+{"lines": [63, 65], "name": "inet::physicallayer::ReferenceCommunicationCache::removeRadio(inet::physicallayer::IRadio const*)"},
+{"lines": [68, 73], "name": "inet::physicallayer::ReferenceCommunicationCache::getRadio(int) const", "runs": ["0fd1d0a464", "a077db7616", "c4bc85dcf9"]},
+{"lines": [76, 79], "name": "inet::physicallayer::ReferenceCommunicationCache::mapRadios(std::function<void (inet::physicallayer::IRadio const*)>) const", "runs": ["0fd1d0a464", "a077db7616", "c4bc85dcf9"]},
+{"lines": [82, 84], "name": "inet::physicallayer::ReferenceCommunicationCache::getNumRadios() const"},
+{"lines": [87, 94], "name": "inet::physicallayer::ReferenceCommunicationCache::addTransmission(inet::physicallayer::ITransmission const*)", "runs": ["0fd1d0a464", "a077db7616", "c4bc85dcf9"]},
+{"lines": [97, 99], "name": "inet::physicallayer::ReferenceCommunicationCache::removeTransmission(inet::physicallayer::ITransmission const*)"},
+{"lines": [102, 107], "name": "inet::physicallayer::ReferenceCommunicationCache::getTransmission(int) const"},
+{"lines": [110, 113], "name": "inet::physicallayer::ReferenceCommunicationCache::mapTransmissions(std::function<void (inet::physicallayer::ITransmission const*)>) const", "runs": ["0fd1d0a464", "a077db7616", "c4bc85dcf9"]},
+{"lines": [116, 118], "name": "inet::physicallayer::ReferenceCommunicationCache::getNumTransmissions() const", "runs": ["0fd1d0a464", "a077db7616", "c4bc85dcf9"]},
+{"lines": [121, 123], "name": "inet::physicallayer::ReferenceCommunicationCache::removeNonInterferingTransmissions(std::function<void (inet::physicallayer::ITransmission const*)>)", "runs": ["0fd1d0a464", "a077db7616", "c4bc85dcf9"]},
+{"lines": [126, 137], "name": "inet::physicallayer::ReferenceCommunicationCache::computeInterferingTransmissions(inet::physicallayer::IRadio const*, omnetpp::SimTime, omnetpp::SimTime)", "runs": ["0fd1d0a464", "a077db7616", "c4bc85dcf9"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

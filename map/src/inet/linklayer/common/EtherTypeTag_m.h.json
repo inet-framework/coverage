@@ -1,0 +1,18 @@
+{
+"functions": [
+{"lines": [79, 79], "name": "inet::EtherTypeTagBase::dup() const", "tus": ["src/inet/linklayer/common/EtherTypeTag_m.cc"]},
+{"lines": [87, 87], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::EtherTypeTagBase const&)"},
+{"lines": [88, 88], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::EtherTypeTagBase&)"},
+{"lines": [118, 118], "name": "inet::EtherTypeReq::dup() const", "runs": ["6c148a84ec"], "tus": ["src/inet/linklayer/common/EtherTypeTag_m.cc"]},
+{"lines": [123, 123], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::EtherTypeReq const&)"},
+{"lines": [124, 124], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::EtherTypeReq&)"},
+{"lines": [154, 154], "name": "inet::EtherTypeInd::dup() const", "tus": ["src/inet/linklayer/common/EtherTypeTag_m.cc"]},
+{"lines": [159, 159], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::EtherTypeInd const&)"},
+{"lines": [160, 160], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::EtherTypeInd&)"},
+{"lines": [168, 168], "name": "inet::EtherTypeTagBase* omnetpp::fromAnyPtr<inet::EtherTypeTagBase>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/common/EtherTypeTag_m.cc"]},
+{"lines": [169, 169], "name": "inet::EtherTypeReq* omnetpp::fromAnyPtr<inet::EtherTypeReq>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/common/EtherTypeTag_m.cc"]},
+{"lines": [170, 170], "name": "inet::EtherTypeInd* omnetpp::fromAnyPtr<inet::EtherTypeInd>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/common/EtherTypeTag_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/base/MacRelayUnitBase.cc", "src/inet/linklayer/common/EtherTypeTag_m.cc", "src/inet/linklayer/ethernet/common/PacketDirectionReverser.cc", "src/inet/linklayer/ethernet/modular/EthernetMacHeaderChecker.cc", "src/inet/linklayer/ethernet/modular/EthernetMacHeaderInserter.cc", "src/inet/linklayer/ieee8021q/Ieee8021qTagEpdHeaderChecker.cc", "src/inet/linklayer/ieee8021q/Ieee8021qTagEpdHeaderInserter.cc"],
+"test_runs": ["ff35734a71"]
+}

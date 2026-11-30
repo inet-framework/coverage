@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [20, 26], "name": "inet::Ieee8022LlcInserter::initialize(int)"},
+{"lines": [29, 47], "name": "inet::Ieee8022LlcInserter::processPacket(inet::Packet*)"},
+{"lines": [50, 53], "name": "inet::Ieee8022LlcInserter::getProtocol(inet::IntrusivePtr<inet::Ieee8022LlcHeader const> const&)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

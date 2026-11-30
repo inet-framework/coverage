@@ -1,0 +1,15 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [25, 32], "name": "inet::Ns2MotionMobility::Ns2MotionMobility()"},
+{"lines": [35, 42], "name": "inet::Ns2MotionMobility::computeMaxSpeed()"},
+{"constructor_or_destructor": true, "lines": [45, 48], "name": "inet::Ns2MotionMobility::~Ns2MotionMobility()"},
+{"lines": [51, 118], "name": "inet::Ns2MotionMobility::parseFile(char const*)"},
+{"lines": [121, 139], "name": "inet::Ns2MotionMobility::initialize(int)"},
+{"lines": [142, 145], "name": "inet::Ns2MotionMobility::setInitialPosition()"},
+{"lines": [148, 188], "name": "inet::Ns2MotionMobility::setTargetPosition()"},
+{"lines": [191, 194], "name": "inet::Ns2MotionMobility::move()"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

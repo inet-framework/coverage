@@ -1,0 +1,3 @@
+{
+"included_by": ["src/3rdparty/sgp4/SGP4.cc", "src/inet/mobility/single/SatelliteMobility.cc"]
+}

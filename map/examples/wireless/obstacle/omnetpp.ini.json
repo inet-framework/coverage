@@ -1,0 +1,11 @@
+{
+"sections": {
+"Config Indoor": ["496a920d23", "4d23b1da20", "6551f85c89"],
+"Config Orbit": ["9382e3b2f6", "d793095189", "e56a8ef73d"],
+"Config Outdoor": ["04b4f942a6", "d20b2cc36f", "d8a82b3733"],
+"General": ["04b4f942a6", "496a920d23", "4d23b1da20", "6551f85c89", "9382e3b2f6", "d20b2cc36f", "d793095189", "d8a82b3733", "e56a8ef73d"]
+},
+"data": {
+"read": ["04b4f942a6", "496a920d23", "4d23b1da20", "6551f85c89", "9382e3b2f6", "d20b2cc36f", "d793095189", "d8a82b3733", "e56a8ef73d"]
+}
+}

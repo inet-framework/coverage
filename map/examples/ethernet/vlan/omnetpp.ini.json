@@ -1,0 +1,15 @@
+{
+"sections": {
+"Config AbstractVlan": ["2c862be614", "3abb013168", "47820b2b03", "749cae1abb", "a06900734f", "a789ca10f5", "a7bc008886", "abddccdd79", "ae7a92ddc2", "b4b433c327", "c61f6335a2", "d5be714ce1", "d6529e6f3b", "e4ccdf068e", "fa268b51ac"],
+"Config Asymmetric": ["2c862be614", "749cae1abb", "a06900734f"],
+"Config BetweenHosts": ["47820b2b03", "d5be714ce1", "fa268b51ac"],
+"Config BetweenSwitches": ["3abb013168", "abddccdd79", "e4ccdf068e"],
+"Config DoubleTagged": ["a789ca10f5", "ae7a92ddc2", "d6529e6f3b"],
+"Config NoVlan": ["65dfd541b8", "8896159e43", "aeef5ade08"],
+"Config VirtualInterface": ["a7bc008886", "b4b433c327", "c61f6335a2"],
+"General": ["2c862be614", "3abb013168", "47820b2b03", "65dfd541b8", "749cae1abb", "8896159e43", "a06900734f", "a789ca10f5", "a7bc008886", "abddccdd79", "ae7a92ddc2", "aeef5ade08", "b4b433c327", "c61f6335a2", "d5be714ce1", "d6529e6f3b", "e4ccdf068e", "fa268b51ac"]
+},
+"data": {
+"read": ["2c862be614", "3abb013168", "47820b2b03", "65dfd541b8", "749cae1abb", "8896159e43", "a06900734f", "a789ca10f5", "a7bc008886", "abddccdd79", "ae7a92ddc2", "aeef5ade08", "b4b433c327", "c61f6335a2", "d5be714ce1", "d6529e6f3b", "e4ccdf068e", "fa268b51ac"]
+}
+}

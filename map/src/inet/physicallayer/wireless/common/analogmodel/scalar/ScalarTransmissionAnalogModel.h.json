@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredTransmitter.cc", "src/inet/physicallayer/wireless/apsk/bitlevel/errormodel/ApskLayeredErrorModel.cc", "src/inet/physicallayer/wireless/common/analogmodel/scalar/ScalarMediumAnalogModel.cc", "src/inet/physicallayer/wireless/common/analogmodel/scalar/ScalarSnir.cc", "src/inet/physicallayer/wireless/common/analogmodel/scalar/ScalarTransmissionAnalogModel.cc", "src/inet/physicallayer/wireless/common/analogmodel/scalar/ScalarTransmitterAnalogModel.cc", "src/inet/physicallayer/wireless/common/radio/bitlevel/DigitalAnalogConverter.cc", "src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211Transmitter.cc"]
+}

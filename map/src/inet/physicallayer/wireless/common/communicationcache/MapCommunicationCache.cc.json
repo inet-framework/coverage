@@ -1,0 +1,22 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [18, 21], "name": "inet::physicallayer::MapCommunicationCache::~MapCommunicationCache()", "runs": ["135f244043", "385673863e", "5b010f55f3"]},
+{"lines": [24, 26], "name": "inet::physicallayer::MapCommunicationCache::getRadioCacheEntry(inet::physicallayer::IRadio const*)", "runs": ["135f244043", "385673863e", "5b010f55f3"]},
+{"lines": [29, 31], "name": "inet::physicallayer::MapCommunicationCache::getTransmissionCacheEntry(inet::physicallayer::ITransmission const*)", "runs": ["135f244043", "385673863e", "5b010f55f3"]},
+{"lines": [34, 38], "name": "inet::physicallayer::MapCommunicationCache::getReceptionCacheEntry(inet::physicallayer::IRadio const*, inet::physicallayer::ITransmission const*)", "runs": ["135f244043", "385673863e", "5b010f55f3"]},
+{"lines": [41, 44], "name": "inet::physicallayer::MapCommunicationCache::addRadio(inet::physicallayer::IRadio const*)", "runs": ["135f244043", "385673863e", "5b010f55f3"]},
+{"lines": [47, 60], "name": "inet::physicallayer::MapCommunicationCache::removeRadio(inet::physicallayer::IRadio const*)"},
+{"lines": [63, 66], "name": "inet::physicallayer::MapCommunicationCache::getRadio(int) const", "runs": ["135f244043", "385673863e", "5b010f55f3"]},
+{"lines": [69, 72], "name": "inet::physicallayer::MapCommunicationCache::mapRadios(std::function<void (inet::physicallayer::IRadio const*)>) const", "runs": ["135f244043", "385673863e", "5b010f55f3"]},
+{"lines": [75, 77], "name": "inet::physicallayer::MapCommunicationCache::getNumRadios() const"},
+{"lines": [80, 84], "name": "inet::physicallayer::MapCommunicationCache::addTransmission(inet::physicallayer::ITransmission const*)", "runs": ["135f244043", "385673863e", "5b010f55f3"]},
+{"lines": [87, 107], "name": "inet::physicallayer::MapCommunicationCache::removeTransmission(inet::physicallayer::ITransmission const*)"},
+{"lines": [110, 113], "name": "inet::physicallayer::MapCommunicationCache::getTransmission(int) const"},
+{"lines": [116, 119], "name": "inet::physicallayer::MapCommunicationCache::mapTransmissions(std::function<void (inet::physicallayer::ITransmission const*)>) const", "runs": ["135f244043", "385673863e", "5b010f55f3"]},
+{"lines": [122, 124], "name": "inet::physicallayer::MapCommunicationCache::getNumTransmissions() const", "runs": ["135f244043", "385673863e", "5b010f55f3"]},
+{"lines": [127, 156], "name": "inet::physicallayer::MapCommunicationCache::removeNonInterferingTransmissions(std::function<void (inet::physicallayer::ITransmission const*)>)", "runs": ["135f244043", "385673863e", "5b010f55f3"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

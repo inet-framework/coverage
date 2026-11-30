@@ -1,0 +1,15 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [29, 37], "name": "inet::physicallayer::UwbIrStochasticPathLoss::UwbIrStochasticPathLoss()"},
+{"lines": [40, 45], "name": "inet::physicallayer::UwbIrStochasticPathLoss::simtruncnormal(double, double, double, int) const"},
+{"lines": [48, 57], "name": "inet::physicallayer::UwbIrStochasticPathLoss::initialize(int)"},
+{"lines": [60, 70], "name": "inet::physicallayer::UwbIrStochasticPathLoss::printToStream(std::ostream&, int, int) const"},
+{"lines": [73, 75], "name": "inet::physicallayer::UwbIrStochasticPathLoss::getFDPathLoss(inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::units::m>) const"},
+{"lines": [78, 81], "name": "inet::physicallayer::UwbIrStochasticPathLoss::getNarrowBandFreeSpacePathLoss(inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::units::"},
+{"lines": [84, 92], "name": "inet::physicallayer::UwbIrStochasticPathLoss::getGhassemzadehPathLoss(double, double, inet::units::value<double, inet::units::units::m>) const"},
+{"lines": [95, 103], "name": "inet::physicallayer::UwbIrStochasticPathLoss::computeDistancePathLoss(inet::units::value<double, inet::units::compose<inet::units::units::m, inet::units::pow<inet::units::units::s, -1, 1>>>, inet::uni"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

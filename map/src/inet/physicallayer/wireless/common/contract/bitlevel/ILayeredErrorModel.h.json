@@ -1,0 +1,4 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/apsk/bitlevel/ApskLayeredReceiver.cc", "src/inet/physicallayer/wireless/apsk/bitlevel/errormodel/ApskLayeredErrorModel.cc", "src/inet/physicallayer/wireless/common/base/bitlevel/LayeredErrorModelBase.cc", "src/inet/physicallayer/wireless/common/errormodel/bitlevel/StochasticLayeredErrorModel.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmReceiver.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmRadio.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/errormodel/Ieee80211OfdmErrorModel.cc"],
+"test_runs": ["071bc86935"]
+}

@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.showcases.visualizer.canvas.statistic.StatisticVisualizationPacketErrorRateShowcase": ["4031a4dfac", "7f6bab0c5f", "b5b29c8263"],
+"inet.showcases.visualizer.canvas.statistic.StatisticVisualizationPingRttShowcase": ["6de16388f0", "9b67d42182", "e2d456d3a3"]
+}
+}

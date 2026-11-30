@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [15, 21], "name": "inet::StreamThroughReceiver::initialize(int)", "runs": ["2feb47b4b1", "5e5d580686", "6906c373a1", "69a11f2b72", "69f75857e1", "782ea467e2", "86dcfce915", "8ef0878e77", "a784f021ea", "e0589d21a0", "e69bf84a64", "efcd02776d"]},
+{"lines": [24, 40], "name": "inet::StreamThroughReceiver::handleMessageWhenUp(omnetpp::cMessage*)", "runs": ["2feb47b4b1", "5e5d580686", "6906c373a1", "69a11f2b72", "69f75857e1", "782ea467e2", "86dcfce915", "8ef0878e77", "a784f021ea", "e0589d21a0", "e69bf84a64", "efcd02776d"]},
+{"lines": [43, 52], "name": "inet::StreamThroughReceiver::receivePacketStart(omnetpp::cPacket*, omnetpp::cGate*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1", "runs": ["2feb47b4b1", "5e5d580686", "6906c373a1", "69a11f2b72", "69f75857e1", "782ea467e2", "86dcfce915", "8ef0878e77", "a784f021ea", "e0589d21a0", "e69bf84a64", "efcd02776d"]},
+{"lines": [55, 67], "name": "inet::StreamThroughReceiver::receivePacketProgress(omnetpp::cPacket*, omnetpp::cGate*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1"},
+{"lines": [70, 88], "name": "inet::StreamThroughReceiver::receivePacketEnd(omnetpp::cPacket*, omnetpp::cGate*, inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1>>", "runs": ["2feb47b4b1", "5e5d580686", "6906c373a1", "69a11f2b72", "69f75857e1", "782ea467e2", "86dcfce915", "8ef0878e77", "a784f021ea", "e0589d21a0", "e69bf84a64", "efcd02776d"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

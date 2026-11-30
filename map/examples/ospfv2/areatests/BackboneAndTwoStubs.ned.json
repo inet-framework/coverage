@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ospfv2.areatests.OSPF_BackboneAndTwoStubsTest": ["9ad134b2dd", "cbe69d0ca3", "fd853bd7f2"],
+"inet.examples.ospfv2.areatests.OSPF_BackboneAndTwoStubsTest.C": ["9ad134b2dd", "cbe69d0ca3", "fd853bd7f2"]
+}
+}

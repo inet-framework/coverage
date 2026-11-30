@@ -1,0 +1,15 @@
+{
+"functions": [
+{"lines": [20, 27], "name": "inet::needsQuotes(char const*)"},
+{"lines": [30, 54], "name": "inet::quoteString(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> const&)"},
+{"lines": [57, 60], "name": "inet::defaultRecurseIntoMessageFields(omnetpp::any_ptr, omnetpp::cClassDescriptor*, int, omnetpp::any_ptr, omnetpp::any_ptr*, int)"},
+{"constructor_or_destructor": true, "lines": [66, 72], "name": "inet::ObjectPrinter::ObjectPrinter(inet::ObjectPrinterRecursionControl (*)(omnetpp::any_ptr, omnetpp::cClassDescriptor*, int, omnetpp::any_ptr, omnetpp::any_ptr*, int), std::vector<omnetpp::cMatchExpr"},
+{"constructor_or_destructor": true, "lines": [75, 111], "name": "inet::ObjectPrinter::ObjectPrinter(inet::ObjectPrinterRecursionControl (*)(omnetpp::any_ptr, omnetpp::cClassDescriptor*, int, omnetpp::any_ptr, omnetpp::any_ptr*, int), char const*, int)"},
+{"constructor_or_destructor": true, "lines": [114, 121], "name": "inet::ObjectPrinter::~ObjectPrinter()"},
+{"lines": [124, 130], "name": "inet::ObjectPrinter::printObjectToStream(std::ostream&, omnetpp::cObject*)"},
+{"lines": [133, 137], "name": "inet::ObjectPrinter::printObjectToString[abi:cxx11](omnetpp::cObject*)"},
+{"lines": [140, 228], "name": "inet::ObjectPrinter::printObjectToStream(std::ostream&, omnetpp::any_ptr, omnetpp::cClassDescriptor*, omnetpp::any_ptr*, int)"},
+{"lines": [231, 235], "name": "inet::ObjectPrinter::printIndent(std::ostream&, int)"},
+{"lines": [238, 257], "name": "inet::ObjectPrinter::matchesObjectField(omnetpp::cObject*, int)"}
+]
+}

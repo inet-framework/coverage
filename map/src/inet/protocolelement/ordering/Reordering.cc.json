@@ -1,0 +1,10 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [19, 22], "name": "inet::Reordering::~Reordering()", "runs": ["377b01e99b", "518a7cf6cb", "5cc2e3554d", "a880ab23cf"]},
+{"lines": [25, 32], "name": "inet::Reordering::initialize(int)", "runs": ["377b01e99b", "518a7cf6cb", "5cc2e3554d", "a880ab23cf"]},
+{"lines": [35, 51], "name": "inet::Reordering::pushPacket(inet::Packet*, omnetpp::cGate const*)", "runs": ["377b01e99b", "5cc2e3554d", "a880ab23cf"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

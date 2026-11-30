@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config EnablingVisualization": ["7939197da8", "986b630d7e", "ce9ab980da"],
+"Config Filtering": ["180cacd92a", "799dd3c56a", "cf69594d07"],
+"Config Mobile": ["0f7c2bd86a", "3031c92de6", "832faef522"]
+},
+"data": {
+"read": ["0f7c2bd86a", "180cacd92a", "3031c92de6", "7939197da8", "799dd3c56a", "832faef522", "986b630d7e", "ce9ab980da", "cf69594d07"]
+}
+}

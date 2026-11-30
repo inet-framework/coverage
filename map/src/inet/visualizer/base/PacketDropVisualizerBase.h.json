@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [36, 36], "name": "inet::visualizer::PacketDrop::getPacket_() const", "tus": ["src/inet/visualizer/base/PacketDropVisualizerBase.cc", "src/inet/visualizer/base/PacketDrop_m.cc"]},
+{"lines": [40, 40], "name": "inet::visualizer::PacketDrop::getPosition() const", "tus": ["src/inet/visualizer/base/PacketDrop_m.cc", "src/inet/visualizer/canvas/common/PacketDropCanvasVisualizer.cc", "src/inet/visualizer/osg/common/PacketDropOsgVisualizer.cc"]}
+],
+"included_by": ["src/inet/visualizer/base/PacketDropVisualizerBase.cc", "src/inet/visualizer/base/PacketDrop_m.cc", "src/inet/visualizer/canvas/common/PacketDropCanvasVisualizer.cc", "src/inet/visualizer/osg/common/PacketDropOsgVisualizer.cc"]
+}

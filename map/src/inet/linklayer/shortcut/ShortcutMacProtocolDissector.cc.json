@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [18, 24], "name": "inet::ShortcutMacProtocolDissector::dissect(inet::Packet*, inet::Protocol const*, inet::ProtocolDissector::ICallback&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

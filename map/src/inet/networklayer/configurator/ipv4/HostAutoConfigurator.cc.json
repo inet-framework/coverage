@@ -1,0 +1,15 @@
+{
+"functions": [
+{"lines": [25, 30], "name": "inet::HostAutoConfigurator::initialize(int)", "runs": ["24c89db32f", "74cfde6476", "d6432cbe5b", "d70ddc7866", "e809be21a3", "fde6901d84"]},
+{"lines": [33, 34], "name": "inet::HostAutoConfigurator::finish()", "runs": ["24c89db32f", "74cfde6476", "d6432cbe5b", "d70ddc7866", "e809be21a3", "fde6901d84"]},
+{"lines": [37, 38], "name": "inet::HostAutoConfigurator::handleMessageWhenUp(omnetpp::cMessage*)"},
+{"lines": [41, 47], "name": "inet::HostAutoConfigurator::getUniqeAddressFor(inet::Ipv4Address)", "runs": ["24c89db32f", "74cfde6476", "d6432cbe5b", "d70ddc7866", "e809be21a3", "fde6901d84"]},
+{"lines": [50, 109], "name": "inet::HostAutoConfigurator::setupNetworkLayer()", "runs": ["24c89db32f", "74cfde6476", "d6432cbe5b", "d70ddc7866", "e809be21a3", "fde6901d84"]},
+{"lines": [112, 119], "name": "inet::HostAutoConfigurator::handleStartOperation(inet::LifecycleOperation*)", "runs": ["24c89db32f", "74cfde6476", "d6432cbe5b", "d70ddc7866", "e809be21a3", "fde6901d84"]},
+{"lines": [122, 123], "name": "inet::HostAutoConfigurator::handleStopOperation(inet::LifecycleOperation*)"},
+{"lines": [126, 127], "name": "inet::HostAutoConfigurator::handleCrashOperation(inet::LifecycleOperation*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

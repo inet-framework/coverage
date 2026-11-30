@@ -1,0 +1,9 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [14, 18], "name": "inet::physicallayer::ScalarAnalogDigitalConverter::ScalarAnalogDigitalConverter()"},
+{"lines": [21, 25], "name": "inet::physicallayer::ScalarAnalogDigitalConverter::convertAnalogToDigital(inet::physicallayer::IReceptionAnalogModel const*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

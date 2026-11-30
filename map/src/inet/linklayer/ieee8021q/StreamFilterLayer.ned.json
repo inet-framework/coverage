@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.linklayer.ieee8021q.StreamFilterLayer": ["01aa649a09", "03d550e2b8", "04a0c2eaca", "0692e6a414", "07ee281a98", "09757451ba", "0e79965480", "18b33aa72a", "2622ebf2a2", "2b3ac6c003", "2d87c6cbf6", "2f45b35734", "366cf93a39", "3d0fd609cd", "3dde3bd959", "3ef6de6cca", "412f4a00e5", "4b52670f57", "4dbe739524", "58ae7a8bac", "6e55c73b45", "7395c27d37", "7483b652e7", "88b383122b", "9d512efdf4", "a4f2b691a4", "a80e681d40", "bed9ca5b39", "dcef798045", "e2b62f6d76", "e7e63ad827", "eb7f41b8cb", "efa85f7167", "fc0700d5c5", "fe1f37012d", "fec7603391"]
+}
+}

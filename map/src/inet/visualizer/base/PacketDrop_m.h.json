@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [61, 61], "name": "inet::visualizer::PacketDrop* omnetpp::fromAnyPtr<inet::visualizer::PacketDrop>(omnetpp::any_ptr)", "tus": ["src/inet/visualizer/base/PacketDrop_m.cc"]}
+],
+"included_by": ["src/inet/visualizer/base/PacketDrop_m.cc"]
+}

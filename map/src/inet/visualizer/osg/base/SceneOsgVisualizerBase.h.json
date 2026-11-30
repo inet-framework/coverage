@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/visualizer/osg/base/SceneOsgVisualizerBase.cc", "src/inet/visualizer/osg/scene/SceneOsgEarthVisualizer.cc", "src/inet/visualizer/osg/scene/SceneOsgVisualizer.cc"]
+}

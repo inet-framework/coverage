@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [74, 74], "name": "inet::ieee80211::Ieee80211DataSequenceTag::dup() const", "tus": ["src/inet/linklayer/ieee80211/mac/Ieee80211DataSequenceTag_m.cc"]},
+{"lines": [82, 82], "name": "inet::ieee80211::doParsimPacking(omnetpp::cCommBuffer*, inet::ieee80211::Ieee80211DataSequenceTag const&)"},
+{"lines": [83, 83], "name": "inet::ieee80211::doParsimUnpacking(omnetpp::cCommBuffer*, inet::ieee80211::Ieee80211DataSequenceTag&)"},
+{"lines": [92, 92], "name": "inet::ieee80211::Ieee80211DataSequenceTag* omnetpp::fromAnyPtr<inet::ieee80211::Ieee80211DataSequenceTag>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee80211/mac/Ieee80211DataSequenceTag_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee80211/mac/Ieee80211DataSequenceTag_m.cc", "src/inet/linklayer/ieee80211/mac/blockack/OriginatorBlockAckAgreementHandler.cc", "src/inet/linklayer/ieee80211/mac/coordinationfunction/Hcf.cc", "src/inet/linklayer/ieee80211/mac/framesequence/FrameSequenceContext.cc", "src/inet/linklayer/ieee80211/mac/originator/OriginatorQosMacDataService.cc"],
+"test_runs": ["62146a5b0b", "63d67eaa66", "91c27167c9", "b4ddf5eba0", "cc36984c80"]
+}

@@ -1,0 +1,13 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [22, 24], "name": "inet::physicallayer::Ieee80211BerTableErrorModel::Ieee80211BerTableErrorModel()", "runs": ["970263941d"]},
+{"constructor_or_destructor": true, "lines": [27, 29], "name": "inet::physicallayer::Ieee80211BerTableErrorModel::~Ieee80211BerTableErrorModel()", "runs": ["970263941d"]},
+{"lines": [32, 56], "name": "inet::physicallayer::Ieee80211BerTableErrorModel::initialize(int)", "runs": ["970263941d"]},
+{"lines": [59, 66], "name": "inet::physicallayer::Ieee80211BerTableErrorModel::computePacketErrorRate(inet::physicallayer::ISnir const*, inet::physicallayer::IRadioSignal::SignalPart) const", "runs": ["970263941d"]},
+{"lines": [69, 72], "name": "inet::physicallayer::Ieee80211BerTableErrorModel::computeBitErrorRate(inet::physicallayer::ISnir const*, inet::physicallayer::IRadioSignal::SignalPart) const", "runs": ["970263941d"]},
+{"lines": [75, 78], "name": "inet::physicallayer::Ieee80211BerTableErrorModel::computeSymbolErrorRate(inet::physicallayer::ISnir const*, inet::physicallayer::IRadioSignal::SignalPart) const", "runs": ["970263941d"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

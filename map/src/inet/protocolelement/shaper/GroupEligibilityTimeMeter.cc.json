@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [19, 26], "name": "inet::GroupEligibilityTimeMeter::initialize(int)"},
+{"lines": [29, 67], "name": "inet::GroupEligibilityTimeMeter::meterPacket(inet::Packet*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

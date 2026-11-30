@@ -1,0 +1,13 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [22, 24], "name": "inet::rtp::RtpPayloadReceiver::~RtpPayloadReceiver()", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [27, 39], "name": "inet::rtp::RtpPayloadReceiver::initialize()", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [42, 53], "name": "inet::rtp::RtpPayloadReceiver::handleMessage(omnetpp::cMessage*)", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [56, 59], "name": "inet::rtp::RtpPayloadReceiver::processRtpPacket(inet::Packet*)"},
+{"lines": [62, 64], "name": "inet::rtp::RtpPayloadReceiver::openOutputFile(char const*)", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]},
+{"lines": [67, 72], "name": "inet::rtp::RtpPayloadReceiver::closeOutputFile()", "runs": ["03a43a1448", "0ea27841b1", "328536a7c4", "3abd93a088", "619819647b", "7a2b5a694a", "8c9a86aa6d", "9d09abd360", "a56de17d6e", "b5ab76b7c6", "cd62859d6e", "ea9fa67a77"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

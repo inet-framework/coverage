@@ -1,0 +1,18 @@
+{
+"functions": [
+{"lines": [47, 115], "name": "inet::WiseRoute::initialize(int)", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"]},
+{"constructor_or_destructor": true, "lines": [118, 120], "name": "inet::WiseRoute::~WiseRoute()", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"]},
+{"lines": [123, 150], "name": "inet::WiseRoute::handleSelfMessage(omnetpp::cMessage*)"},
+{"lines": [153, 248], "name": "inet::WiseRoute::handleLowerPacket(inet::Packet*)", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"]},
+{"lines": [251, 306], "name": "inet::WiseRoute::handleUpperPacket(inet::Packet*)", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"]},
+{"lines": [309, 323], "name": "inet::WiseRoute::finish()", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"]},
+{"lines": [326, 360], "name": "inet::WiseRoute::updateRouteTable(inet::L3Address const&, inet::L3Address const&, double, double)"},
+{"lines": [363, 378], "name": "inet::WiseRoute::decapsulate(inet::Packet*)", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"]},
+{"lines": [381, 399], "name": "inet::WiseRoute::updateFloodTable(bool, inet::L3Address const&, inet::L3Address const&, unsigned long)", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"]},
+{"lines": [402, 409], "name": "inet::WiseRoute::getRoute(inet::L3Address const&, bool) const", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"]},
+{"lines": [415, 419], "name": "inet::WiseRoute::setDownControlInfo(inet::Packet*, inet::MacAddress const&)", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

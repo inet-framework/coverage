@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/emulation/common/ExtInterface.cc", "src/inet/networklayer/ipv4/Ipv4HeaderSerializer.cc", "src/inet/transportlayer/sctp/SctpHeaderSerializer.cc", "src/inet/transportlayer/tcp_common/TcpHeaderSerializer.cc"]
+}

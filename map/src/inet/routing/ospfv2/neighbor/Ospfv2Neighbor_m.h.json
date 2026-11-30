@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [59, 59], "name": "inet::ospfv2::Neighbor* omnetpp::fromAnyPtr<inet::ospfv2::Neighbor>(omnetpp::any_ptr)", "tus": ["src/inet/routing/ospfv2/neighbor/Ospfv2Neighbor_m.cc"]}
+],
+"included_by": ["src/inet/routing/ospfv2/interface/Ospfv2Interface_m.cc", "src/inet/routing/ospfv2/neighbor/Ospfv2Neighbor_m.cc"]
+}

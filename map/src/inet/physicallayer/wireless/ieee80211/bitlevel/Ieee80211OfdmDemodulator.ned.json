@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.physicallayer.wireless.ieee80211.bitlevel.Ieee80211OfdmDemodulator": ["4a2223e9c0", "887b57ec14", "d369a1cd06", "d516b225de"]
+}
+}

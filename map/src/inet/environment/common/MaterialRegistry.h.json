@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/environment/common/MaterialRegistry.cc", "src/inet/environment/common/PhysicalEnvironment.cc", "src/inet/environment/objectcache/BvhObjectCache.cc", "src/inet/environment/objectcache/GridObjectCache.cc", "src/inet/visualizer/osg/environment/PhysicalEnvironmentOsgVisualizer.cc"]
+}

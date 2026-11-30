@@ -1,0 +1,5 @@
+{
+"functions": [
+{"lines": [24, 28], "name": "inet::ipsec::SecurityPolicy::str[abi:cxx11]() const"}
+]
+}

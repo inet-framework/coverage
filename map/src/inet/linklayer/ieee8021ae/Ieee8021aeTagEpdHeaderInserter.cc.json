@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [21, 25], "name": "inet::Ieee8021aeTagEpdHeaderInserter::initialize(int)"},
+{"lines": [28, 44], "name": "inet::Ieee8021aeTagEpdHeaderInserter::processPacket(inet::Packet*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

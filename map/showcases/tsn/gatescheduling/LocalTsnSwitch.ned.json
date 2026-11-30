@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.showcases.tsn.gatescheduling.TsnSwitch1": ["08e65abb86", "40ac33a678", "69a11f2b72", "69f75857e1", "7ed5086841", "8a10b03da8", "a3b126bf1d", "cd3769faca", "d8c763bd9e", "e0589d21a0", "fb06b88a99"],
+"inet.showcases.tsn.gatescheduling.TsnSwitch2": ["08e65abb86", "40ac33a678", "69a11f2b72", "69f75857e1", "7ed5086841", "8a10b03da8", "a3b126bf1d", "cd3769faca", "d8c763bd9e", "e0589d21a0", "fb06b88a99"]
+}
+}

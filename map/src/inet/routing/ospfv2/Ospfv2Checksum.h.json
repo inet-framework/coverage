@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/routing/ospfv2/Ospfv2Checksum.cc", "src/inet/routing/ospfv2/interface/Ospfv2Interface.cc", "src/inet/routing/ospfv2/messagehandler/LinkStateUpdateHandler.cc", "src/inet/routing/ospfv2/neighbor/Ospfv2Neighbor.cc", "src/inet/routing/ospfv2/router/Ospfv2Area.cc"]
+}

@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [18, 31], "name": "inet::queueing::SignalBasedTokenGenerator::initialize(int)", "runs": ["044502dbaf", "124d156e19", "2e53f12889", "30874fdc87", "310f096233", "523f5d0913", "56959a1918", "9a8cb2f80e", "b8e9e84b1c", "caac5a5622", "e63d3030bb", "f48473acb0", "fdc186fc53"]},
+{"lines": [34, 39], "name": "inet::queueing::SignalBasedTokenGenerator::generateTokens()", "runs": ["044502dbaf", "124d156e19", "2e53f12889", "30874fdc87", "310f096233", "523f5d0913", "56959a1918", "9a8cb2f80e", "b8e9e84b1c", "caac5a5622", "e63d3030bb", "f48473acb0", "fdc186fc53"]},
+{"lines": [42, 46], "name": "inet::queueing::SignalBasedTokenGenerator::receiveSignal(omnetpp::cComponent*, int, long, omnetpp::cObject*)"},
+{"lines": [49, 53], "name": "inet::queueing::SignalBasedTokenGenerator::receiveSignal(omnetpp::cComponent*, int, double, omnetpp::cObject*)", "runs": ["124d156e19", "2e53f12889", "30874fdc87", "523f5d0913", "56959a1918", "9a8cb2f80e", "caac5a5622", "e63d3030bb", "f48473acb0", "fdc186fc53"]},
+{"lines": [56, 60], "name": "inet::queueing::SignalBasedTokenGenerator::receiveSignal(omnetpp::cComponent*, int, omnetpp::cObject*, omnetpp::cObject*)", "runs": ["044502dbaf", "310f096233", "b8e9e84b1c"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

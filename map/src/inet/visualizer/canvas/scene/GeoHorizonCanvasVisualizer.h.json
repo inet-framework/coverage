@@ -1,0 +1,7 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [42, 42], "name": "inet::visualizer::GeoHorizonCanvasVisualizer::NodeVisualization::NodeVisualization(inet::IMobility*)", "tus": ["src/inet/visualizer/canvas/scene/GeoHorizonCanvasVisualizer.cc"]}
+],
+"included_by": ["src/inet/visualizer/canvas/scene/GeoHorizonCanvasVisualizer.cc"],
+"test_runs": ["904eec2814"]
+}

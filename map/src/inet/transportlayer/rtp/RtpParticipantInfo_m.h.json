@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [121, 121], "name": "inet::rtp::RtpParticipantInfo_Base::dup() const", "tus": ["src/inet/transportlayer/rtp/RtpParticipantInfo_m.cc"]},
+{"lines": [129, 129], "name": "inet::rtp::RtpParticipantInfo_Base::getAddressForUpdate()", "tus": ["src/inet/transportlayer/rtp/RtpParticipantInfo.cc", "src/inet/transportlayer/rtp/RtpParticipantInfo_m.cc", "src/inet/transportlayer/rtp/RtpReceiverInfo.cc", "src/inet/transportlayer/rtp/RtpSenderInfo.cc"]},
+{"lines": [146, 146], "name": "inet::rtp::RtpParticipantInfo_Base* omnetpp::fromAnyPtr<inet::rtp::RtpParticipantInfo_Base>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/rtp/RtpParticipantInfo_m.cc"]}
+],
+"included_by": ["src/inet/transportlayer/rtp/Rtcp.cc", "src/inet/transportlayer/rtp/RtpParticipantInfo.cc", "src/inet/transportlayer/rtp/RtpParticipantInfo_m.cc", "src/inet/transportlayer/rtp/RtpReceiverInfo.cc", "src/inet/transportlayer/rtp/RtpSenderInfo.cc"]
+}

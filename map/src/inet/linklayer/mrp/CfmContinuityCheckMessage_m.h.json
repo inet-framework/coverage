@@ -1,0 +1,26 @@
+{
+"functions": [
+{"lines": [83, 83], "name": "inet::CfmTlvBase::dup() const", "tus": ["src/inet/linklayer/mrp/CfmContinuityCheckMessage_m.cc"]},
+{"lines": [91, 91], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::CfmTlvBase const&)"},
+{"lines": [92, 92], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::CfmTlvBase&)"},
+{"lines": [120, 120], "name": "inet::CfmEndTlv::dup() const", "tus": ["src/inet/linklayer/mrp/CfmContinuityCheckMessage_m.cc"]},
+{"lines": [125, 125], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::CfmEndTlv const&)"},
+{"lines": [126, 126], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::CfmEndTlv&)"},
+{"lines": [159, 159], "name": "inet::CfmTlvRaw::dup() const", "tus": ["src/inet/linklayer/mrp/CfmContinuityCheckMessage_m.cc"]},
+{"lines": [171, 171], "name": "inet::CfmTlvRaw::insertBytes(unsigned char)"},
+{"lines": [176, 176], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::CfmTlvRaw const&)"},
+{"lines": [177, 177], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::CfmTlvRaw&)"},
+{"lines": [212, 212], "name": "inet::CfmMessage::dup() const", "tus": ["src/inet/linklayer/mrp/CfmContinuityCheckMessage_m.cc"]},
+{"lines": [229, 229], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::CfmMessage const&)"},
+{"lines": [230, 230], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::CfmMessage&)"},
+{"lines": [281, 281], "name": "inet::CfmContinuityCheckMessage::dup() const", "tus": ["src/inet/linklayer/mrp/CfmContinuityCheckMessage_m.cc"]},
+{"lines": [304, 304], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::CfmContinuityCheckMessage const&)"},
+{"lines": [305, 305], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::CfmContinuityCheckMessage&)"},
+{"lines": [313, 313], "name": "inet::CfmTlvBase* omnetpp::fromAnyPtr<inet::CfmTlvBase>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/mrp/CfmContinuityCheckMessage_m.cc"]},
+{"lines": [314, 314], "name": "inet::CfmEndTlv* omnetpp::fromAnyPtr<inet::CfmEndTlv>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/mrp/CfmContinuityCheckMessage_m.cc"]},
+{"lines": [315, 315], "name": "inet::CfmTlvRaw* omnetpp::fromAnyPtr<inet::CfmTlvRaw>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/mrp/CfmContinuityCheckMessage_m.cc"]},
+{"lines": [316, 316], "name": "inet::CfmMessage* omnetpp::fromAnyPtr<inet::CfmMessage>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/mrp/CfmContinuityCheckMessage_m.cc"]},
+{"lines": [317, 317], "name": "inet::CfmContinuityCheckMessage* omnetpp::fromAnyPtr<inet::CfmContinuityCheckMessage>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/mrp/CfmContinuityCheckMessage_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/mrp/CfmContinuityCheckMessageSerializer.cc", "src/inet/linklayer/mrp/CfmContinuityCheckMessage_m.cc", "src/inet/linklayer/mrp/CfmProtocolDissector.cc", "src/inet/linklayer/mrp/Mrp.cc", "src/inet/linklayer/mrp/MrpInterconnection.cc", "src/inet/linklayer/mrp/MrpRelay.cc"]
+}

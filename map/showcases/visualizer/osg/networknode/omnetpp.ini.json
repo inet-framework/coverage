@@ -1,0 +1,13 @@
+{
+"sections": {
+"Config AddingMovement": ["577841c4af", "70c125e2ef", "881ec3b917", "91486e250a", "afbe9ba7d4", "bdf5d8a7ae"],
+"Config Basic3D": ["00fea0c157", "17dda684f7", "577841c4af", "70c125e2ef", "75e5985236", "881ec3b917", "91486e250a", "afbe9ba7d4", "bb18175ee4", "bdf5d8a7ae", "cc775f869f", "cdc663347c"],
+"Config BoxmanRotated": ["577841c4af", "afbe9ba7d4", "bdf5d8a7ae"],
+"Config Canvas": ["82b3929cb2", "cd63dae6c9", "ea35eecce9"],
+"Config Using3DModels": ["17dda684f7", "577841c4af", "70c125e2ef", "881ec3b917", "91486e250a", "afbe9ba7d4", "bb18175ee4", "bdf5d8a7ae", "cdc663347c"],
+"General": ["00fea0c157", "17dda684f7", "577841c4af", "70c125e2ef", "75e5985236", "82b3929cb2", "881ec3b917", "91486e250a", "afbe9ba7d4", "bb18175ee4", "bdf5d8a7ae", "cc775f869f", "cd63dae6c9", "cdc663347c", "ea35eecce9"]
+},
+"data": {
+"read": ["00fea0c157", "17dda684f7", "577841c4af", "70c125e2ef", "75e5985236", "82b3929cb2", "881ec3b917", "91486e250a", "afbe9ba7d4", "bb18175ee4", "bdf5d8a7ae", "cc775f869f", "cd63dae6c9", "cdc663347c", "ea35eecce9"]
+}
+}

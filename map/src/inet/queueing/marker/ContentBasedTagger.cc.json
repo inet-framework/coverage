@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [16, 20], "name": "inet::queueing::ContentBasedTagger::initialize(int)", "runs": ["87c65a95c6", "d87d956ec8", "fd53ee6e33"]},
+{"lines": [23, 26], "name": "inet::queueing::ContentBasedTagger::markPacket(inet::Packet*)", "runs": ["87c65a95c6", "d87d956ec8", "fd53ee6e33"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

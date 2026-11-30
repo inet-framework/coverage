@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [114, 114], "name": "inet::Pmipv6::numInitStages() const", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"], "tus": ["src/inet/networklayer/pmipv6/Pmipv6.cc"]},
+{"lines": [120, 120], "name": "inet::Pmipv6::isInitializeStage(int) const", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"], "tus": ["src/inet/networklayer/pmipv6/Pmipv6.cc"]},
+{"lines": [121, 121], "name": "inet::Pmipv6::isModuleStartStage(int) const", "tus": ["src/inet/networklayer/pmipv6/Pmipv6.cc"]},
+{"lines": [122, 122], "name": "inet::Pmipv6::isModuleStopStage(int) const", "tus": ["src/inet/networklayer/pmipv6/Pmipv6.cc"]},
+{"lines": [123, 123], "name": "inet::Pmipv6::handleStartOperation(inet::LifecycleOperation*)", "runs": ["28e42761cd", "73f77f1fde", "9d84207d02", "a19e7c80e4"], "tus": ["src/inet/networklayer/pmipv6/Pmipv6.cc"]}
+],
+"included_by": ["src/inet/networklayer/pmipv6/Pmipv6.cc"]
+}

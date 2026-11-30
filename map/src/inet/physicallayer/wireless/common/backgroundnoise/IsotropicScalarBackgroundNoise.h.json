@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [29, 29], "name": "inet::physicallayer::IsotropicScalarBackgroundNoise::getPower() const", "tus": ["src/inet/physicallayer/wireless/common/backgroundnoise/IsotropicScalarBackgroundNoise.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/backgroundnoise/IsotropicScalarBackgroundNoise.cc"]
+}

@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [16, 33], "name": "inet::queueing::schedulePacketByData(std::vector<inet::queueing::IPassivePacketSource*, std::allocator<inet::queueing::IPassivePacketSource*>> const&)", "runs": ["5b8f905222", "6cdc2206e1", "ff2ee6b4f3"]},
+{"lines": [38, 52], "name": "inet::queueing::schedulePacketByUserPriority(std::vector<inet::queueing::IPassivePacketSource*, std::allocator<inet::queueing::IPassivePacketSource*>> const&)"},
+{"lines": [57, 73], "name": "inet::queueing::schedulePacketByPacketLength(std::vector<inet::queueing::IPassivePacketSource*, std::allocator<inet::queueing::IPassivePacketSource*>> const&)", "runs": ["9298d4f694"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [20, 31], "name": "inet::AdaptiveProbabilisticBroadcast::initialize(int)", "runs": ["9a1d6bead3", "c7ac59859a", "e8bbc7fb1d"]},
+{"lines": [34, 40], "name": "inet::AdaptiveProbabilisticBroadcast::handleLowerPacket(inet::Packet*)", "runs": ["9a1d6bead3", "c7ac59859a", "e8bbc7fb1d"]},
+{"lines": [43, 79], "name": "inet::AdaptiveProbabilisticBroadcast::updateNeighMap(inet::ProbabilisticBroadcastHeader const*)", "runs": ["9a1d6bead3", "c7ac59859a", "e8bbc7fb1d"]},
+{"lines": [82, 95], "name": "inet::AdaptiveProbabilisticBroadcast::handleSelfMessage(omnetpp::cMessage*)", "runs": ["9a1d6bead3", "c7ac59859a", "e8bbc7fb1d"]},
+{"lines": [98, 124], "name": "inet::AdaptiveProbabilisticBroadcast::updateBeta()", "runs": ["9a1d6bead3", "c7ac59859a", "e8bbc7fb1d"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

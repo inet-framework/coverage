@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/common/figures/TrailFigure.cc", "src/inet/mobility/base/MobilityBase.cc", "src/inet/visualizer/canvas/mobility/MobilityCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc", "src/inet/visualizer/canvas/scene/GeoSkyViewCanvasVisualizer.cc"]
+}

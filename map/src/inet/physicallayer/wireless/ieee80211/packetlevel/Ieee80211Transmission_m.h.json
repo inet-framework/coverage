@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [61, 61], "name": "inet::physicallayer::Ieee80211Transmission* omnetpp::fromAnyPtr<inet::physicallayer::Ieee80211Transmission>(omnetpp::any_ptr)", "tus": ["src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211Transmission_m.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211Transmission_m.cc"]
+}

@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.examples.diffserv.simple_.DiffservNetwork": ["0b256e60c1", "31c5544d72", "3eb24bb194", "c135185013", "c391f0871e", "cc36805574", "d2fee92907", "e6063bd9c2", "f8177ded10"],
+"inet.examples.diffserv.simple_.DiffservNetwork.dialup": ["0b256e60c1", "31c5544d72", "3eb24bb194", "c135185013", "c391f0871e", "cc36805574", "d2fee92907", "e6063bd9c2", "f8177ded10"],
+"inet.examples.diffserv.simple_.DiffservNetwork.ethernetline": ["0b256e60c1", "31c5544d72", "3eb24bb194", "c135185013", "c391f0871e", "cc36805574", "d2fee92907", "e6063bd9c2", "f8177ded10"]
+}
+}

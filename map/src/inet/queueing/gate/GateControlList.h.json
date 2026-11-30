@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [29, 29], "name": "inet::queueing::GateControlList::numInitStages() const", "tus": ["src/inet/queueing/gate/GateControlList.cc"]}
+],
+"included_by": ["src/inet/queueing/gate/GateControlList.cc"]
+}

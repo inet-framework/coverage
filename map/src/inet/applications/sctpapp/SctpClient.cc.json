@@ -1,0 +1,30 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [35, 58], "name": "inet::SctpClient::SctpClient()", "runs": ["1eabea02a7", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b4a49f162e", "b621c5859d", "d273420165", "e88c88becc", "ebd2253bc8", "f5cf481de6"]},
+{"constructor_or_destructor": true, "lines": [61, 65], "name": "inet::SctpClient::~SctpClient()", "runs": ["1eabea02a7", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b4a49f162e", "b621c5859d", "d273420165", "e88c88becc", "ebd2253bc8", "f5cf481de6"]},
+{"lines": [68, 134], "name": "inet::SctpClient::initialize(int)", "runs": ["1eabea02a7", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b4a49f162e", "b621c5859d", "d273420165", "e88c88becc", "ebd2253bc8", "f5cf481de6"]},
+{"lines": [137, 144], "name": "inet::SctpClient::handleMessage(omnetpp::cMessage*)", "runs": ["1eabea02a7", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b4a49f162e", "b621c5859d", "d273420165", "e88c88becc", "ebd2253bc8", "f5cf481de6"]},
+{"lines": [147, 187], "name": "inet::SctpClient::connect()", "runs": ["1eabea02a7", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b4a49f162e", "b621c5859d", "d273420165", "e88c88becc", "ebd2253bc8", "f5cf481de6"]},
+{"lines": [190, 192], "name": "inet::SctpClient::close()"},
+{"lines": [196, 275], "name": "inet::SctpClient::socketEstablished(inet::SctpSocket*, unsigned long)", "runs": ["1eabea02a7", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b4a49f162e", "b621c5859d", "d273420165", "e88c88becc", "ebd2253bc8", "f5cf481de6"]},
+{"lines": [278, 284], "name": "inet::SctpClient::sendQueueRequest()", "runs": ["1eabea02a7", "2fdcba915b", "5c7260e289", "6fa5d08017", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "a29fbb9060", "b4a49f162e", "e88c88becc", "f5cf481de6"]},
+{"lines": [287, 309], "name": "inet::SctpClient::sendRequestArrived(inet::SctpSocket*)", "runs": ["1eabea02a7", "2fdcba915b", "5c7260e289", "6fa5d08017", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "a29fbb9060", "b4a49f162e", "e88c88becc", "f5cf481de6"]},
+{"lines": [312, 341], "name": "inet::SctpClient::socketDataArrived(inet::SctpSocket*, inet::Packet*, bool)", "runs": ["e88c88becc"]},
+{"lines": [344, 390], "name": "inet::SctpClient::sendRequest(bool)", "runs": ["1eabea02a7", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b4a49f162e", "b621c5859d", "d273420165", "e88c88becc", "ebd2253bc8", "f5cf481de6"]},
+{"lines": [393, 462], "name": "inet::SctpClient::handleTimer(omnetpp::cMessage*)", "runs": ["1eabea02a7", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b4a49f162e", "b621c5859d", "d273420165", "e88c88becc", "ebd2253bc8", "f5cf481de6"]},
+{"lines": [465, 475], "name": "inet::SctpClient::socketDataNotificationArrived(inet::SctpSocket*, inet::Message*)", "runs": ["e88c88becc"]},
+{"lines": [478, 485], "name": "inet::SctpClient::shutdownReceivedArrived(inet::SctpSocket*)", "runs": ["e88c88becc"]},
+{"lines": [488, 494], "name": "inet::SctpClient::socketPeerClosed(inet::SctpSocket*)", "runs": ["e88c88becc"]},
+{"lines": [497, 506], "name": "inet::SctpClient::socketClosed(inet::SctpSocket*)", "runs": ["1eabea02a7", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b621c5859d", "d273420165", "e88c88becc", "ebd2253bc8", "f5cf481de6"]},
+{"lines": [509, 516], "name": "inet::SctpClient::socketFailure(inet::SctpSocket*, int)"},
+{"lines": [519, 533], "name": "inet::SctpClient::socketStatusArrived(inet::SctpSocket*, inet::SctpStatusReq*)", "runs": ["a58a69bd21"]},
+{"lines": [536, 555], "name": "inet::SctpClient::setPrimaryPath(char const*)"},
+{"lines": [558, 570], "name": "inet::SctpClient::sendStreamResetNotification()", "runs": ["e88c88becc"]},
+{"lines": [573, 575], "name": "inet::SctpClient::msgAbandonedArrived(inet::SctpSocket*)", "runs": ["5c7260e289", "f5cf481de6"]},
+{"lines": [578, 605], "name": "inet::SctpClient::sendqueueAbatedArrived(inet::SctpSocket*, unsigned long)"},
+{"lines": [608, 613], "name": "inet::SctpClient::finish()", "runs": ["1eabea02a7", "2fdcba915b", "3184a546c8", "42f06d3e39", "520cd075ff", "5c7260e289", "6fa5d08017", "7b1f4c1a9c", "93d16b4618", "993736a3ce", "9d3df04520", "a29fbb9060", "a58a69bd21", "aa77ee9421", "aaf2b43a0c", "b09daa613c", "b4a49f162e", "b621c5859d", "d273420165", "e88c88becc", "ebd2253bc8", "f5cf481de6"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/common/base/packetlevel/TracingObstacleLossBase.cc", "src/inet/physicallayer/wireless/common/contract/packetlevel/ITracingObstacleLoss.cc", "src/inet/physicallayer/wireless/common/obstacleloss/DielectricObstacleLoss.cc", "src/inet/physicallayer/wireless/common/obstacleloss/IdealObstacleLoss.cc", "src/inet/visualizer/base/TracingObstacleLossVisualizerBase.cc", "src/inet/visualizer/canvas/physicallayer/TracingObstacleLossCanvasVisualizer.cc", "src/inet/visualizer/osg/physicallayer/TracingObstacleLossOsgVisualizer.cc"]
+}

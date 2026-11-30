@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ospfv3.multiple_areas_FINAL.multiple_areas2": ["03b77962c5", "07f36bfb92", "4b182a8b79", "a3b44e2cf0", "b725da0e73", "baa14475b7", "c22f1f5d9b", "eafb9ba3a2", "fa4fedf6c6"],
+"inet.examples.ospfv3.multiple_areas_FINAL.multiple_areas2.Channel": ["03b77962c5", "07f36bfb92", "4b182a8b79", "a3b44e2cf0", "b725da0e73", "baa14475b7", "c22f1f5d9b", "eafb9ba3a2", "fa4fedf6c6"]
+}
+}

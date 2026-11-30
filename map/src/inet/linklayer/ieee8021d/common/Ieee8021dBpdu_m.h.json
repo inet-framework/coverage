@@ -1,0 +1,25 @@
+{
+"functions": [
+{"lines": [61, 61], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::BpduProtocolIdentifier const&)", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]},
+{"lines": [62, 62], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::BpduProtocolIdentifier&)", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]},
+{"lines": [81, 81], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::BpduProtocolVersionIdentifier const&)", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]},
+{"lines": [82, 82], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::BpduProtocolVersionIdentifier&)", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]},
+{"lines": [101, 101], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::BpduType const&)", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]},
+{"lines": [102, 102], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::BpduType&)", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]},
+{"lines": [137, 137], "name": "inet::BpduBase::dup() const", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]},
+{"lines": [151, 151], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::BpduBase const&)"},
+{"lines": [152, 152], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::BpduBase&)"},
+{"lines": [181, 181], "name": "inet::BpduTcn::dup() const", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]},
+{"lines": [186, 186], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::BpduTcn const&)"},
+{"lines": [187, 187], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::BpduTcn&)"},
+{"lines": [252, 252], "name": "inet::BpduCfg::dup() const", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]},
+{"lines": [272, 272], "name": "inet::BpduCfg::getRootAddressForUpdate()", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]},
+{"lines": [282, 282], "name": "inet::BpduCfg::getBridgeAddressForUpdate()", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]},
+{"lines": [304, 304], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::BpduCfg const&)"},
+{"lines": [305, 305], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::BpduCfg&)"},
+{"lines": [313, 313], "name": "inet::BpduBase* omnetpp::fromAnyPtr<inet::BpduBase>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]},
+{"lines": [314, 314], "name": "inet::BpduTcn* omnetpp::fromAnyPtr<inet::BpduTcn>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]},
+{"lines": [315, 315], "name": "inet::BpduCfg* omnetpp::fromAnyPtr<inet::BpduCfg>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee8021d/common/Ieee8021dBpduSerializer.cc", "src/inet/linklayer/ieee8021d/common/Ieee8021dBpdu_m.cc", "src/inet/linklayer/ieee8021d/rstp/Rstp.cc", "src/inet/linklayer/ieee8021d/stp/Stp.cc", "src/inet/linklayer/ieee8021d/stp/StpProtocolDissector.cc", "src/inet/linklayer/ieee8021d/tester/StpTester.cc"]
+}

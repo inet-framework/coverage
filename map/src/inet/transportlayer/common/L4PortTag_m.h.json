@@ -1,0 +1,18 @@
+{
+"functions": [
+{"lines": [73, 73], "name": "inet::L4PortTagBase::dup() const", "tus": ["src/inet/transportlayer/common/L4PortTag_m.cc"]},
+{"lines": [84, 84], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::L4PortTagBase const&)"},
+{"lines": [85, 85], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::L4PortTagBase&)"},
+{"lines": [113, 113], "name": "inet::L4PortReq::dup() const", "tus": ["src/inet/transportlayer/common/L4PortTag_m.cc"]},
+{"lines": [118, 118], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::L4PortReq const&)"},
+{"lines": [119, 119], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::L4PortReq&)"},
+{"lines": [147, 147], "name": "inet::L4PortInd::dup() const", "tus": ["src/inet/transportlayer/common/L4PortTag_m.cc"]},
+{"lines": [152, 152], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::L4PortInd const&)"},
+{"lines": [153, 153], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::L4PortInd&)"},
+{"lines": [161, 161], "name": "inet::L4PortTagBase* omnetpp::fromAnyPtr<inet::L4PortTagBase>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/common/L4PortTag_m.cc"]},
+{"lines": [162, 162], "name": "inet::L4PortReq* omnetpp::fromAnyPtr<inet::L4PortReq>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/common/L4PortTag_m.cc"]},
+{"lines": [163, 163], "name": "inet::L4PortInd* omnetpp::fromAnyPtr<inet::L4PortInd>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/common/L4PortTag_m.cc"]}
+],
+"included_by": ["src/inet/applications/udpapp/UdpEchoApp.cc", "src/inet/applications/udpapp/UdpVideoStreamServer.cc", "src/inet/applications/voipstream/VoipStreamReceiver.cc", "src/inet/emulation/transportlayer/udp/ExtLowerUdp.cc", "src/inet/protocolelement/selectivity/ReceiveFromPort.cc", "src/inet/routing/aodv/Aodv.cc", "src/inet/routing/rip/Rip.cc", "src/inet/transportlayer/common/L4PortTag_m.cc", "src/inet/transportlayer/contract/udp/UdpSocket.cc", "src/inet/transportlayer/quic/UdpSocket.cc", "src/inet/transportlayer/udp/Udp.cc"],
+"test_runs": ["08d09238c5", "0dcd3196fb", "0e0e97ab3a", "140ae6ea7e", "229f6992db", "375d1ebffe", "3947d1893f", "3db6da3344", "41891b4bd7", "4251c04451", "4efeecf050", "504a427955", "51065840fe", "617a3a1459", "6c0c5f4c5d", "6cfaf48b8c", "727f19e327", "7b8148533d", "807d2d1d10", "81dab7491f", "84158af014", "95eaac1045", "961897acec", "9633dbde30", "986813bf1e", "9b36456f96", "9c4a197a80", "a024ad60be", "a19ab59198", "a2da9dc507", "ac9bd46e6e", "b4ff6ff8c2", "bb84675328", "c16733750b", "c23432e71a", "c396f5fdb2", "c9269fc008", "c9df3d7c93", "caab9ae19b", "cb4809bc66", "cf94388138", "d7becc9be8", "dd4e0203d4", "e033ece060", "f2b691b1dd", "f3ccf6ed39", "f40c5098b8", "f5f09af26c", "f77c52310d", "f87309ba29", "f883a8346f", "f974e6ac33", "ffff67339c"]
+}

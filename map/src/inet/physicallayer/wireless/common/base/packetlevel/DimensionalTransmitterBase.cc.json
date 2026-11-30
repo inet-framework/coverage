@@ -1,0 +1,15 @@
+{
+"functions": [
+{"lines": [21, 30], "name": "inet::physicallayer::DimensionalTransmitterBase::initialize(int)"},
+{"instances": 2, "lines": [34, 84], "name": "std::vector<inet::physicallayer::DimensionalTransmitterBase::GainEntry<inet::units::value<omnetpp::SimTime, inet::units::units::s>>, std::allocator<inet::physicallayer::DimensionalTransmitterBase::Gai", "runs": ["4eec539741"]},
+{"lines": [87, 96], "name": "inet::physicallayer::DimensionalTransmitterBase::parseTimeGains(char const*)", "runs": ["0ac186418d", "4eec539741"]},
+{"lines": [99, 108], "name": "inet::physicallayer::DimensionalTransmitterBase::parseFrequencyGains(char const*)", "runs": ["4eec539741"]},
+{"lines": [111, 115], "name": "inet::physicallayer::DimensionalTransmitterBase::printToStream(std::ostream&, int, int) const"},
+{"instances": 2, "lines": [119, 140], "name": "inet::IntrusivePtr<inet::math::IFunction<double, inet::math::Domain<inet::units::value<omnetpp::SimTime, inet::units::units::s>>> const> const inet::physicallayer::DimensionalTransmitterBase::normaliz", "runs": ["4eec539741"]},
+{"lines": [143, 202], "name": "inet::physicallayer::DimensionalTransmitterBase::createGainFunction(omnetpp::SimTime, omnetpp::SimTime, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<d", "runs": ["4eec539741"]},
+{"lines": [205, 232], "name": "inet::physicallayer::DimensionalTransmitterBase::createPowerFunction(omnetpp::SimTime, omnetpp::SimTime, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<", "runs": ["0ac186418d", "4eec539741"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmReceiver.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmTransmitter.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmDecoder.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmEncoder.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmModulator.cc", "src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211OfdmCode.cc", "src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211OfdmMode.cc"]
+}

@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [46, 46], "name": "inet::physicallayer::Ieee80211OfdmDecoder::getCode() const"}
+],
+"included_by": ["src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmReceiver.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmDecoder.cc", "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmDecoderModule.cc"]
+}

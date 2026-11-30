@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [44, 44], "name": "inet::QuicDiscardServer::socketSendQueueFull(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicDiscardServer.cc"]},
+{"lines": [45, 45], "name": "inet::QuicDiscardServer::socketSendQueueDrain(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicDiscardServer.cc"]},
+{"lines": [46, 46], "name": "inet::QuicDiscardServer::socketMsgRejected(inet::QuicSocket*)", "tus": ["src/inet/applications/quicapp/QuicDiscardServer.cc"]}
+],
+"included_by": ["src/inet/applications/quicapp/QuicDiscardServer.cc"],
+"test_runs": ["ac469690c1"]
+}

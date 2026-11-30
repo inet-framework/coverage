@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [72, 72], "name": "inet::NetPerfMeterTransmitTimer::dup() const", "tus": ["src/inet/applications/netperfmeter/NetPerfMeter_m.cc"]},
+{"lines": [80, 80], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::NetPerfMeterTransmitTimer const&)"},
+{"lines": [81, 81], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::NetPerfMeterTransmitTimer&)"},
+{"lines": [106, 106], "name": "inet::NetPerfMeterDataMessage::dup() const", "tus": ["src/inet/applications/netperfmeter/NetPerfMeter_m.cc"]},
+{"lines": [111, 111], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::NetPerfMeterDataMessage const&)"},
+{"lines": [112, 112], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::NetPerfMeterDataMessage&)"},
+{"lines": [120, 120], "name": "inet::NetPerfMeterTransmitTimer* omnetpp::fromAnyPtr<inet::NetPerfMeterTransmitTimer>(omnetpp::any_ptr)", "tus": ["src/inet/applications/netperfmeter/NetPerfMeter_m.cc"]},
+{"lines": [121, 121], "name": "inet::NetPerfMeterDataMessage* omnetpp::fromAnyPtr<inet::NetPerfMeterDataMessage>(omnetpp::any_ptr)", "tus": ["src/inet/applications/netperfmeter/NetPerfMeter_m.cc"]}
+],
+"included_by": ["src/inet/applications/netperfmeter/NetPerfMeter.cc", "src/inet/applications/netperfmeter/NetPerfMeter_m.cc"]
+}

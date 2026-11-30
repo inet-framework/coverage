@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [19, 34], "name": "inet::NextHopProtocolPrinter::print(inet::IntrusivePtr<inet::Chunk const> const&, inet::Protocol const*, omnetpp::cMessagePrinter::Options const*, inet::ProtocolPrinter::Context&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,20 @@
+{
+"functions": [
+{"lines": [33, 39], "name": "inet::physicallayer::Ieee80211YansErrorModel::getBpskBer(double, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::compose<inet::units"},
+{"lines": [42, 50], "name": "inet::physicallayer::Ieee80211YansErrorModel::getQamBer(double, unsigned int, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::compos"},
+{"lines": [53, 60], "name": "inet::physicallayer::Ieee80211YansErrorModel::factorial(unsigned int) const"},
+{"lines": [63, 66], "name": "inet::physicallayer::Ieee80211YansErrorModel::binomialCoefficient(unsigned int, double, unsigned int) const"},
+{"lines": [69, 79], "name": "inet::physicallayer::Ieee80211YansErrorModel::calculatePdOdd(double, unsigned int) const"},
+{"lines": [82, 94], "name": "inet::physicallayer::Ieee80211YansErrorModel::calculatePdEven(double, unsigned int) const"},
+{"lines": [97, 106], "name": "inet::physicallayer::Ieee80211YansErrorModel::calculatePd(double, unsigned int) const"},
+{"lines": [109, 119], "name": "inet::physicallayer::Ieee80211YansErrorModel::getFecBpskBer(double, double, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::compose<"},
+{"lines": [122, 136], "name": "inet::physicallayer::Ieee80211YansErrorModel::getFecQamBer(double, unsigned int, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::com"},
+{"lines": [139, 174], "name": "inet::physicallayer::Ieee80211YansErrorModel::getOFDMAndERPOFDMChunkSuccessRate(inet::physicallayer::ApskModulationBase const*, inet::physicallayer::ConvolutionalCode const*, unsigned int, inet::units"},
+{"lines": [177, 189], "name": "inet::physicallayer::Ieee80211YansErrorModel::getDSSSAndHrDSSSChunkSuccessRate(inet::units::value<double, inet::units::compose<inet::units::units::b, inet::units::pow<inet::units::units::s, -1, 1>>>, "},
+{"lines": [192, 236], "name": "inet::physicallayer::Ieee80211YansErrorModel::getHeaderSuccessRate(inet::physicallayer::IIeee80211Mode const*, unsigned int, double) const"},
+{"lines": [239, 274], "name": "inet::physicallayer::Ieee80211YansErrorModel::getDataSuccessRate(inet::physicallayer::IIeee80211Mode const*, unsigned int, double) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

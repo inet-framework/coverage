@@ -1,0 +1,22 @@
+{
+"functions": [
+{"lines": [65, 65], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::WiseRouteMsgType const&)", "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [66, 66], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::WiseRouteMsgType&)", "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [111, 111], "name": "inet::WiseRouteHeader::dup() const", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"], "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [116, 116], "name": "inet::WiseRouteHeader::getSrcAddrForUpdate()", "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [120, 120], "name": "inet::WiseRouteHeader::getDestAddrForUpdate()", "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [139, 139], "name": "inet::WiseRouteHeader::getFinalDestAddrForUpdate()", "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [143, 143], "name": "inet::WiseRouteHeader::getInitialSrcAddrForUpdate()", "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [151, 151], "name": "inet::WiseRouteHeader::getSourceAddress() const", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"], "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [152, 152], "name": "inet::WiseRouteHeader::setSourceAddress(inet::L3Address const&)", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"], "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [153, 153], "name": "inet::WiseRouteHeader::getDestinationAddress() const", "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [154, 154], "name": "inet::WiseRouteHeader::setDestinationAddress(inet::L3Address const&)", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"], "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [155, 155], "name": "inet::WiseRouteHeader::getProtocol() const", "runs": ["000b776673", "6813a63747", "ec17fcbd5b"], "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [156, 156], "name": "inet::WiseRouteHeader::setProtocol(inet::Protocol const*)", "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [157, 157], "name": "inet::WiseRouteHeader::isFragment() const", "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]},
+{"lines": [160, 160], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::WiseRouteHeader const&)"},
+{"lines": [161, 161], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::WiseRouteHeader&)"},
+{"lines": [169, 169], "name": "inet::WiseRouteHeader* omnetpp::fromAnyPtr<inet::WiseRouteHeader>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc"]}
+],
+"included_by": ["src/inet/networklayer/wiseroute/WiseRoute.cc", "src/inet/networklayer/wiseroute/WiseRouteHeader_m.cc", "src/inet/networklayer/wiseroute/WiseRouteProtocolDissector.cc", "src/inet/networklayer/wiseroute/WiseRouteProtocolPrinter.cc"]
+}

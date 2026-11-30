@@ -1,0 +1,6 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [29, 29], "name": "inet::visualizer::MobilityVisualizerBase::MobilityVisualization::~MobilityVisualization()", "tus": ["src/inet/visualizer/base/MobilityVisualizerBase.cc", "src/inet/visualizer/canvas/mobility/MobilityCanvasVisualizer.cc", "src/inet/visualizer/osg/mobility/MobilityOsgVisualizer.cc"]}
+],
+"included_by": ["src/inet/mobility/base/MobilityBase.cc", "src/inet/visualizer/base/MobilityVisualizerBase.cc", "src/inet/visualizer/canvas/mobility/MobilityCanvasVisualizer.cc", "src/inet/visualizer/osg/mobility/MobilityOsgVisualizer.cc"]
+}

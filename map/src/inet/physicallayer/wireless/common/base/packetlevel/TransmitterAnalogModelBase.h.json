@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/common/analogmodel/dimensional/DimensionalTransmitterAnalogModel.cc", "src/inet/physicallayer/wireless/common/analogmodel/scalar/ScalarMediumAnalogModel.cc", "src/inet/physicallayer/wireless/common/analogmodel/scalar/ScalarTransmitterAnalogModel.cc", "src/inet/physicallayer/wireless/common/analogmodel/unitdisk/UnitDiskTransmitterAnalogModel.cc", "src/inet/physicallayer/wireless/common/base/packetlevel/TransmitterAnalogModelBase.cc", "src/inet/physicallayer/wireless/generic/GenericRadio.cc", "src/inet/physicallayer/wireless/generic/GenericTransmitter.cc", "src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211Transmitter.cc"]
+}

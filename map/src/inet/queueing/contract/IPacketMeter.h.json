@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/common/clock/ClockUserModuleMixinImpl.cc", "src/inet/protocolelement/shaper/EligibilityTimeMeter.cc", "src/inet/protocolelement/shaper/GroupEligibilityTimeMeter.cc", "src/inet/queueing/base/PacketMeterBase.cc", "src/inet/queueing/meter/ExponentialRateMeter.cc", "src/inet/queueing/meter/MultiTokenBucketMeter.cc", "src/inet/queueing/meter/SlidingWindowRateMeter.cc", "src/inet/queueing/meter/TokenBucketMeter.cc"]
+}

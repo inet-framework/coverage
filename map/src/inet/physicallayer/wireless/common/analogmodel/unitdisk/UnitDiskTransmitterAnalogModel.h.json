@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [29, 29], "name": "inet::physicallayer::UnitDiskTransmitterAnalogModel::getCommunicationRange() const", "runs": ["0142b7b651", "217f8e5d7f", "64b3e15f67", "6a517ceafa", "6eba390a2d", "7eec4d0ad6", "8689b2740b", "8a98f4fd9a", "e31d1455c1"], "tus": ["src/inet/physicallayer/wireless/common/analogmodel/unitdisk/UnitDiskTransmitterAnalogModel.cc"]},
+{"lines": [30, 30], "name": "inet::physicallayer::UnitDiskTransmitterAnalogModel::getInterferenceRange() const", "tus": ["src/inet/physicallayer/wireless/common/analogmodel/unitdisk/UnitDiskTransmitterAnalogModel.cc"]},
+{"lines": [31, 31], "name": "inet::physicallayer::UnitDiskTransmitterAnalogModel::getDetectionRange() const", "tus": ["src/inet/physicallayer/wireless/common/analogmodel/unitdisk/UnitDiskTransmitterAnalogModel.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/analogmodel/unitdisk/UnitDiskTransmitterAnalogModel.cc", "src/inet/physicallayer/wireless/generic/GenericRadio.cc", "src/inet/physicallayer/wireless/generic/GenericTransmitter.cc"]
+}

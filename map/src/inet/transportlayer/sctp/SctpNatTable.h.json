@@ -1,0 +1,23 @@
+{
+"functions": [
+{"lines": [36, 36], "name": "inet::sctp::SctpNatEntry::setLocalAddress(inet::L3Address)", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc"]},
+{"lines": [37, 37], "name": "inet::sctp::SctpNatEntry::setGlobalAddress(inet::L3Address)", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc"]},
+{"lines": [38, 38], "name": "inet::sctp::SctpNatEntry::setNattedAddress(inet::L3Address)", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc"]},
+{"lines": [39, 39], "name": "inet::sctp::SctpNatEntry::setLocalPort(unsigned short)", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc"]},
+{"lines": [40, 40], "name": "inet::sctp::SctpNatEntry::setGlobalPort(unsigned short)", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc"]},
+{"lines": [41, 41], "name": "inet::sctp::SctpNatEntry::setNattedPort(unsigned short)", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc"]},
+{"lines": [42, 42], "name": "inet::sctp::SctpNatEntry::setGlobalVTag(unsigned int)", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc"]},
+{"lines": [43, 43], "name": "inet::sctp::SctpNatEntry::setLocalVTag(unsigned int)", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc"]},
+{"lines": [44, 44], "name": "inet::sctp::SctpNatEntry::setEntryNumber(unsigned int)"},
+{"lines": [46, 46], "name": "inet::sctp::SctpNatEntry::getLocalAddress()", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc", "src/inet/transportlayer/sctp/SctpNatTable.cc"]},
+{"lines": [47, 47], "name": "inet::sctp::SctpNatEntry::getGlobalAddress()", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc", "src/inet/transportlayer/sctp/SctpNatTable.cc"]},
+{"lines": [48, 48], "name": "inet::sctp::SctpNatEntry::getNattedAddress()", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatTable.cc"]},
+{"lines": [49, 49], "name": "inet::sctp::SctpNatEntry::getLocalPort()", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc", "src/inet/transportlayer/sctp/SctpNatTable.cc"]},
+{"lines": [50, 50], "name": "inet::sctp::SctpNatEntry::getGlobalPort()", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc", "src/inet/transportlayer/sctp/SctpNatTable.cc"]},
+{"lines": [51, 51], "name": "inet::sctp::SctpNatEntry::getNattedPort()", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc", "src/inet/transportlayer/sctp/SctpNatTable.cc"]},
+{"lines": [52, 52], "name": "inet::sctp::SctpNatEntry::getGlobalVTag()", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc", "src/inet/transportlayer/sctp/SctpNatTable.cc"]},
+{"lines": [53, 53], "name": "inet::sctp::SctpNatEntry::getLocalVTag()", "runs": ["e8d4132b27"], "tus": ["src/inet/transportlayer/sctp/SctpNatHook.cc", "src/inet/transportlayer/sctp/SctpNatTable.cc"]},
+{"lines": [86, 86], "name": "inet::sctp::SctpNatTable::getNextEntryNumber()"}
+],
+"included_by": ["src/inet/applications/sctpapp/SctpNatServer.cc", "src/inet/transportlayer/sctp/SctpNatHook.cc", "src/inet/transportlayer/sctp/SctpNatTable.cc"]
+}

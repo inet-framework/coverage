@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [48, 48], "name": "inet::physicallayer::SuiPathLoss::computeRange(inet::units::value<double, inet::units::compose<inet::units::units::m, inet::units::pow<inet::units::units::s, -1, 1>>>, inet::units::value<double, inet:", "tus": ["src/inet/physicallayer/wireless/common/pathloss/SuiPathLoss.cc"]}
+],
+"included_by": ["src/inet/physicallayer/wireless/common/pathloss/SuiPathLoss.cc"]
+}

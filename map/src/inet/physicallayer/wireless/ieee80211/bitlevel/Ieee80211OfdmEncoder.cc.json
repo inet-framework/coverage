@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [27, 35], "name": "inet::physicallayer::Ieee80211OfdmEncoder::printToStream(std::ostream&, int, int) const"},
+{"lines": [38, 71], "name": "inet::physicallayer::Ieee80211OfdmEncoder::encode(inet::physicallayer::ITransmissionPacketModel const*) const", "runs": ["28ca26c824", "3a313259cc", "4a2223e9c0", "4d93ad0a10", "5eb09dfa04", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d371921d1e", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"constructor_or_destructor": true, "lines": [74, 85], "name": "inet::physicallayer::Ieee80211OfdmEncoder::Ieee80211OfdmEncoder(inet::physicallayer::Ieee80211OfdmCode const*)", "runs": ["28ca26c824", "3a313259cc", "4a2223e9c0", "4d93ad0a10", "5eb09dfa04", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d371921d1e", "d516b225de", "d5f66b78a6", "f41f48ec85"]},
+{"constructor_or_destructor": true, "lines": [88, 92], "name": "inet::physicallayer::Ieee80211OfdmEncoder::~Ieee80211OfdmEncoder()", "runs": ["28ca26c824", "3a313259cc", "4a2223e9c0", "4d93ad0a10", "5eb09dfa04", "6af946abb9", "78cb9e834f", "8420ce5ad8", "887b57ec14", "a55917242f", "d369a1cd06", "d371921d1e", "d516b225de", "d5f66b78a6", "f41f48ec85"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [20, 27], "name": "inet::SendWithHopLimit::initialize(int)", "runs": ["12735e2337", "3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f", "f20b77e60f"]},
+{"lines": [30, 36], "name": "inet::SendWithHopLimit::processPacket(inet::Packet*)", "runs": ["12735e2337", "3536cde2a9", "6da5f93da9", "70ac89f617", "ac48930b06", "d69c6fdd9f", "f20b77e60f"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

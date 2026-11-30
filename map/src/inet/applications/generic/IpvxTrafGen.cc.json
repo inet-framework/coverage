@@ -1,0 +1,22 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [27, 28], "name": "inet::IpvxTrafGen::IpvxTrafGen()", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"]},
+{"constructor_or_destructor": true, "lines": [31, 37], "name": "inet::IpvxTrafGen::~IpvxTrafGen()", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"]},
+{"lines": [40, 73], "name": "inet::IpvxTrafGen::initialize(int)", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"]},
+{"lines": [76, 79], "name": "inet::IpvxTrafGen::startApp()", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"]},
+{"lines": [82, 114], "name": "inet::IpvxTrafGen::handleMessageWhenUp(omnetpp::cMessage*)", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"]},
+{"lines": [117, 129], "name": "inet::IpvxTrafGen::scheduleNextPacket(omnetpp::SimTime)", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"]},
+{"lines": [132, 134], "name": "inet::IpvxTrafGen::cancelNextPacket()", "runs": ["b0b28e91e5"]},
+{"lines": [137, 139], "name": "inet::IpvxTrafGen::isEnabled()", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"]},
+{"lines": [142, 145], "name": "inet::IpvxTrafGen::chooseDestAddr()", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"]},
+{"lines": [148, 168], "name": "inet::IpvxTrafGen::sendPacket()", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"]},
+{"lines": [171, 191], "name": "inet::IpvxTrafGen::printPacket(inet::Packet*)", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"]},
+{"lines": [194, 200], "name": "inet::IpvxTrafGen::processPacket(inet::Packet*)"},
+{"lines": [203, 205], "name": "inet::IpvxTrafGen::handleStartOperation(inet::LifecycleOperation*)", "runs": ["1cf329d065", "8a8121554e", "b0b28e91e5", "d1aebbf089"]},
+{"lines": [208, 210], "name": "inet::IpvxTrafGen::handleStopOperation(inet::LifecycleOperation*)", "runs": ["b0b28e91e5"]},
+{"lines": [213, 215], "name": "inet::IpvxTrafGen::handleCrashOperation(inet::LifecycleOperation*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

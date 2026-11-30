@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config invalidClientTokenString": ["0bd22e0bd7", "8861687e5c", "d779edaed5"],
+"Config sendInvalidToken": ["57c5006903", "a6ca6dd3d1", "f07e6a5043"],
+"General": ["0bd22e0bd7", "20dd759586", "57c5006903", "65b8e9f736", "8861687e5c", "a6ca6dd3d1", "d54f5581bd", "d779edaed5", "f07e6a5043"]
+},
+"data": {
+"read": ["0bd22e0bd7", "20dd759586", "57c5006903", "65b8e9f736", "8861687e5c", "a6ca6dd3d1", "d54f5581bd", "d779edaed5", "f07e6a5043"]
+}
+}

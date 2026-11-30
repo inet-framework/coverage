@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [70, 70], "name": "inet::SctpNatServer::numInitStages() const", "tus": ["src/inet/applications/sctpapp/SctpNatServer.cc"]}
+],
+"included_by": ["src/inet/applications/sctpapp/SctpNatServer.cc"]
+}

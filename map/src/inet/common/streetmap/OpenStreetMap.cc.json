@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [15, 20], "name": "inet::osm::Tags::get(char const*) const"},
+{"constructor_or_destructor": true, "lines": [23, 25], "name": "inet::osm::OpenStreetMap::~OpenStreetMap()"},
+{"constructor_or_destructor": true, "lines": [28, 35], "name": "inet::osm::OpenStreetMap::OpenStreetMap(inet::osm::OpenStreetMap&&)"},
+{"lines": [38, 46], "name": "inet::osm::OpenStreetMap::releaseAllocations()"},
+{"lines": [49, 59], "name": "inet::osm::OpenStreetMap::operator=(inet::osm::OpenStreetMap&&)"},
+{"lines": [62, 64], "name": "inet::osm::parseDouble(char const*)"},
+{"lines": [67, 69], "name": "inet::osm::parseId(char const*)"},
+{"lines": [72, 79], "name": "inet::osm::OpenStreetMap::getPooled(char const*)"},
+{"lines": [82, 88], "name": "inet::osm::OpenStreetMap::parseTags(omnetpp::cXMLElement*, inet::osm::Tags&)"},
+{"lines": [91, 193], "name": "inet::osm::OpenStreetMap::from(omnetpp::cXMLElement*)"}
+]
+}

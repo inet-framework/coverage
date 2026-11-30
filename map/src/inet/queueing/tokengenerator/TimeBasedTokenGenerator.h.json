@@ -1,0 +1,8 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [35, 35], "name": "inet::queueing::TimeBasedTokenGenerator::~TimeBasedTokenGenerator()", "runs": ["03123ed3be", "08c2c7d236", "0d174a8113", "397496cb91", "3af379898f", "5451b217f8", "bb5a595b01", "c88812eead", "ff73c9b214"], "tus": ["src/inet/queueing/tokengenerator/TimeBasedTokenGenerator.cc"]},
+{"lines": [37, 37], "name": "inet::queueing::TimeBasedTokenGenerator::supportsPacketPushing(omnetpp::cGate const*) const", "tus": ["src/inet/queueing/tokengenerator/TimeBasedTokenGenerator.cc"]},
+{"lines": [38, 38], "name": "inet::queueing::TimeBasedTokenGenerator::supportsPacketPulling(omnetpp::cGate const*) const", "tus": ["src/inet/queueing/tokengenerator/TimeBasedTokenGenerator.cc"]}
+],
+"included_by": ["src/inet/queueing/tokengenerator/TimeBasedTokenGenerator.cc"]
+}

@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [18, 25], "name": "inet::CutthroughSink::endStreaming()", "runs": ["6906c373a1"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

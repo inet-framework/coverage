@@ -1,0 +1,29 @@
+{
+"functions": [
+{"lines": [23, 67], "name": "inet::Polyhedron::buildConvexHull()", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]},
+{"lines": [70, 74], "name": "inet::Polyhedron::areCollinear(inet::PolyhedronPoint const*, inet::PolyhedronPoint const*, inet::PolyhedronPoint const*) const", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]},
+{"lines": [77, 81], "name": "inet::Polyhedron::areCoplanar(inet::PolyhedronPoint const*, inet::PolyhedronPoint const*, inet::PolyhedronPoint const*, inet::PolyhedronPoint const*) const", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]},
+{"lines": [84, 123], "name": "inet::Polyhedron::createInitialTetrahedron()", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]},
+{"lines": [126, 147], "name": "inet::Polyhedron::generateAndAddTetrahedronFaces(std::vector<inet::PolyhedronPoint*, std::allocator<inet::PolyhedronPoint*>> const&)", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]},
+{"lines": [150, 152], "name": "inet::Polyhedron::addFace(inet::PolyhedronFace*)", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]},
+{"lines": [155, 169], "name": "inet::Polyhedron::computeHorizonEdges(std::vector<inet::PolyhedronFace*, std::allocator<inet::PolyhedronFace*>> const&) const", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc"]},
+{"lines": [172, 182], "name": "inet::Polyhedron::initializeConflictGraph()", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]},
+{"lines": [185, 189], "name": "inet::Polyhedron::areCoplanar(inet::PolyhedronFace const*, inet::PolyhedronFace const*) const", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc"]},
+{"lines": [192, 219], "name": "inet::Polyhedron::mergeFaces(inet::PolyhedronFace*, inet::PolyhedronFace*, inet::PolyhedronPoint*)", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "b20476fcfc"]},
+{"lines": [222, 241], "name": "inet::Polyhedron::setContlictListForNewFace(inet::PolyhedronFace*, inet::PolyhedronFace const*, inet::PolyhedronFace const*)", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc"]},
+{"lines": [244, 255], "name": "inet::Polyhedron::cleanConflictGraph(std::vector<inet::PolyhedronFace*, std::allocator<inet::PolyhedronFace*>> const&)", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc"]},
+{"constructor_or_destructor": true, "lines": [258, 264], "name": "inet::Polyhedron::Polyhedron(std::vector<inet::Coord, std::allocator<inet::Coord>> const&)", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]},
+{"lines": [267, 270], "name": "inet::Polyhedron::purgeConflictFaces(std::vector<inet::PolyhedronFace*, std::allocator<inet::PolyhedronFace*>> const&)", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc"]},
+{"lines": [273, 285], "name": "inet::Polyhedron::computeOutwardNormalVector(inet::PolyhedronFace const*) const", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]},
+{"lines": [288, 300], "name": "inet::Polyhedron::connectFaces(inet::PolyhedronFace*)", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]},
+{"lines": [303, 314], "name": "inet::Polyhedron::purgeWrappedFaces()", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]},
+{"lines": [317, 326], "name": "inet::Polyhedron::computeBoundingBoxSize() const"},
+{"lines": [329, 379], "name": "inet::Polyhedron::computeIntersection(inet::LineSegment const&, inet::Coord&, inet::Coord&, inet::Coord&, inet::Coord&) const", "runs": ["37d6281d07", "3aee19cdec", "b20476fcfc"]},
+{"lines": [382, 394], "name": "inet::Polyhedron::computeVisibleFaces(std::vector<std::vector<inet::Coord, std::allocator<inet::Coord>>, std::allocator<std::vector<inet::Coord, std::allocator<inet::Coord>>>>&, inet::RotationMatrix c"},
+{"lines": [397, 401], "name": "inet::Polyhedron::isVisibleFromView(inet::PolyhedronFace const*, inet::RotationMatrix const&, inet::RotationMatrix const&) const"},
+{"constructor_or_destructor": true, "lines": [404, 409], "name": "inet::Polyhedron::~Polyhedron()", "runs": ["0d8504f0d8", "2b89e51d82", "37d6281d07", "3aee19cdec", "61afc14f27", "7611bc01d0", "b20476fcfc", "bcbc995a09"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

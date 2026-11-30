@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [17, 34], "name": "inet::rtp::RtpMpegPacketSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["0ea27841b1", "328536a7c4", "8c9a86aa6d", "9d09abd360"]},
+{"lines": [37, 55], "name": "inet::rtp::RtpMpegPacketSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,25 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [46, 46], "name": "inet::JsonWriter::JsonWriter()", "runs": ["011cc94de8", "296be0bda3", "33f3b57499", "34bb031197", "35824511ae", "387aebb545", "41f53da3f8", "5df7ceef70", "a0fc3c9df8", "a5f9301429", "eb20c180c6"], "tus": ["src/inet/queueing/flow/FlowMeasurementRecorder.cc"]},
+{"constructor_or_destructor": true, "lines": [48, 48], "name": "inet::JsonWriter::JsonWriter(char const*, std::_Ios_Openmode)"},
+{"constructor_or_destructor": true, "lines": [49, 49], "name": "inet::JsonWriter::JsonWriter(std::ostream&)"},
+{"lines": [51, 51], "name": "inet::JsonWriter::setOut(std::ostream&)"},
+{"lines": [56, 56], "name": "inet::JsonWriter::setPrecision(int)"},
+{"lines": [57, 57], "name": "inet::JsonWriter::getPrecision() const"},
+{"lines": [58, 58], "name": "inet::JsonWriter::setIndentSize(int)"},
+{"lines": [59, 59], "name": "inet::JsonWriter::getIndentSize() const"},
+{"lines": [61, 61], "name": "inet::JsonWriter::setTrueString(char const*)"},
+{"lines": [62, 62], "name": "inet::JsonWriter::getTrueString() const"},
+{"lines": [63, 63], "name": "inet::JsonWriter::setFalseString(char const*)"},
+{"lines": [64, 64], "name": "inet::JsonWriter::getFalseString() const"},
+{"lines": [65, 65], "name": "inet::JsonWriter::setNanString(char const*)"},
+{"lines": [66, 66], "name": "inet::JsonWriter::getNanString() const"},
+{"lines": [67, 67], "name": "inet::JsonWriter::setInfString(char const*)"},
+{"lines": [68, 68], "name": "inet::JsonWriter::getInfString() const"},
+{"lines": [69, 69], "name": "inet::JsonWriter::setNegInfString(char const*)"},
+{"lines": [70, 70], "name": "inet::JsonWriter::getNegInfString() const"},
+{"lines": [75, 75], "name": "inet::JsonWriter::openObject(char const*, bool)"},
+{"lines": [81, 81], "name": "inet::JsonWriter::openArray(char const*, bool)", "tus": ["src/inet/queueing/flow/FlowMeasurementRecorder.cc"]}
+],
+"included_by": ["src/inet/common/JsonWriter.cc", "src/inet/queueing/flow/FlowMeasurementRecorder.cc"]
+}

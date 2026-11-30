@@ -1,0 +1,12 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [19, 21], "name": "inet::physicallayer::AxiallySymmetricAntenna::AxiallySymmetricAntenna()", "runs": ["04186befc3", "25784c16b9", "4510d2a7c4", "58d0b428d9", "72c61efc5d", "83f264f203", "afc6f173e8"]},
+{"lines": [24, 30], "name": "inet::physicallayer::AxiallySymmetricAntenna::initialize(int)", "runs": ["04186befc3", "25784c16b9", "4510d2a7c4", "58d0b428d9", "72c61efc5d", "83f264f203", "afc6f173e8"]},
+{"lines": [33, 36], "name": "inet::physicallayer::AxiallySymmetricAntenna::printToStream(std::ostream&, int, int) const"},
+{"constructor_or_destructor": true, "instances": 2, "lines": [41, 61], "name": "inet::physicallayer::AxiallySymmetricAntenna::AntennaGain::AntennaGain(char const*, double, char const*)", "runs": ["04186befc3", "25784c16b9", "4510d2a7c4", "58d0b428d9", "72c61efc5d", "83f264f203", "afc6f173e8"]},
+{"lines": [64, 86], "name": "inet::physicallayer::AxiallySymmetricAntenna::AntennaGain::computeGain(inet::Quaternion const&) const", "runs": ["04186befc3", "25784c16b9", "4510d2a7c4", "58d0b428d9", "72c61efc5d", "83f264f203", "afc6f173e8"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

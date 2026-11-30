@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [20, 34], "name": "inet::Ieee8021aeTagEpdHeaderChecker::processPacket(inet::Packet*)"},
+{"lines": [37, 40], "name": "inet::Ieee8021aeTagEpdHeaderChecker::dropPacket(inet::Packet*)"},
+{"lines": [43, 50], "name": "inet::Ieee8021aeTagEpdHeaderChecker::matchesPacket(inet::Packet const*) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

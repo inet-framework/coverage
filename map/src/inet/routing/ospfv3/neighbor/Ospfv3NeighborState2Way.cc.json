@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [21, 56], "name": "inet::ospfv3::Ospfv3NeighborState2Way::processEvent(inet::ospfv3::Ospfv3Neighbor*, inet::ospfv3::Ospfv3Neighbor::Ospfv3NeighborEventType)", "runs": ["03b77962c5", "07f36bfb92", "17d790480e", "4b182a8b79", "a04e20195e", "a3b44e2cf0", "b725da0e73", "baa14475b7", "c22f1f5d9b", "d5ccd41992", "eafb9ba3a2", "f49fd0e5d1", "fa4fedf6c6"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

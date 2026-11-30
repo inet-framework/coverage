@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [46, 46], "name": "inet::power::SimpleEpEnergyManagement::getEnergyStorage() const", "tus": ["src/inet/power/management/SimpleEpEnergyManagement.cc"]}
+],
+"included_by": ["src/inet/power/management/SimpleEpEnergyManagement.cc"]
+}

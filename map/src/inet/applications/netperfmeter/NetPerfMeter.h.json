@@ -1,0 +1,12 @@
+{
+"functions": [
+{"lines": [44, 44], "name": "inet::NetPerfMeter::numInitStages() const", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"], "tus": ["src/inet/applications/netperfmeter/NetPerfMeter.cc"]},
+{"constructor_or_destructor": true, "lines": [139, 139], "name": "inet::NetPerfMeter::SenderStatistics::SenderStatistics()", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"], "tus": ["src/inet/applications/netperfmeter/NetPerfMeter.cc"]},
+{"lines": [141, 141], "name": "inet::NetPerfMeter::SenderStatistics::reset()", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"], "tus": ["src/inet/applications/netperfmeter/NetPerfMeter.cc"]},
+{"constructor_or_destructor": true, "lines": [149, 152], "name": "inet::NetPerfMeter::ReceiverStatistics::ReceiverStatistics()", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"], "tus": ["src/inet/applications/netperfmeter/NetPerfMeter.cc"]},
+{"lines": [154, 158], "name": "inet::NetPerfMeter::ReceiverStatistics::reset()", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"], "tus": ["src/inet/applications/netperfmeter/NetPerfMeter.cc"]},
+{"lines": [168, 172], "name": "inet::NetPerfMeter::getSenderStatistics(unsigned int)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"], "tus": ["src/inet/applications/netperfmeter/NetPerfMeter.cc"]},
+{"lines": [174, 178], "name": "inet::NetPerfMeter::getReceiverStatistics(unsigned int)", "runs": ["000f56d8b6", "1700bd8505", "1f0bd36277", "428b10b724", "68436f7b59", "74c75646dd", "8cb97f906a", "a82a669c25", "de6a1b4d92", "e41a37b34f", "efadb9651f", "f7751fd300"], "tus": ["src/inet/applications/netperfmeter/NetPerfMeter.cc"]}
+],
+"included_by": ["src/inet/applications/netperfmeter/NetPerfMeter.cc"]
+}

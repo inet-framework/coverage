@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [31, 31], "name": "inet::AnsimMobility::numInitStages() const", "runs": ["2e3dfa0212", "9674ee5b2b", "a998b203d3"], "tus": ["src/inet/mobility/single/AnsimMobility.cc"]},
+{"lines": [53, 53], "name": "inet::AnsimMobility::getMaxSpeed() const", "tus": ["src/inet/mobility/single/AnsimMobility.cc"]}
+],
+"included_by": ["src/inet/mobility/single/AnsimMobility.cc"]
+}

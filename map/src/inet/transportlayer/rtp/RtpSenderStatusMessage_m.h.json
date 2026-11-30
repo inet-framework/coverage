@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [72, 72], "name": "inet::rtp::doParsimPacking(omnetpp::cCommBuffer*, inet::rtp::RtpSenderStatus const&)", "tus": ["src/inet/transportlayer/rtp/RtpInterfacePacket_m.cc", "src/inet/transportlayer/rtp/RtpSenderStatusMessage_m.cc"]},
+{"lines": [73, 73], "name": "inet::rtp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::rtp::RtpSenderStatus&)", "tus": ["src/inet/transportlayer/rtp/RtpInterfacePacket_m.cc", "src/inet/transportlayer/rtp/RtpSenderStatusMessage_m.cc"]},
+{"lines": [102, 102], "name": "inet::rtp::RtpSenderStatusMessage::dup() const", "tus": ["src/inet/transportlayer/rtp/RtpSenderStatusMessage_m.cc"]},
+{"lines": [113, 113], "name": "inet::rtp::doParsimPacking(omnetpp::cCommBuffer*, inet::rtp::RtpSenderStatusMessage const&)"},
+{"lines": [114, 114], "name": "inet::rtp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::rtp::RtpSenderStatusMessage&)"},
+{"lines": [123, 123], "name": "inet::rtp::RtpSenderStatusMessage* omnetpp::fromAnyPtr<inet::rtp::RtpSenderStatusMessage>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/rtp/RtpSenderStatusMessage_m.cc"]}
+],
+"included_by": ["src/inet/applications/rtpapp/RtpApplication.cc", "src/inet/transportlayer/rtp/Rtcp.cc", "src/inet/transportlayer/rtp/Rtp.cc", "src/inet/transportlayer/rtp/RtpInnerPacket.cc", "src/inet/transportlayer/rtp/RtpInnerPacket_m.cc", "src/inet/transportlayer/rtp/RtpInterfacePacket_m.cc", "src/inet/transportlayer/rtp/RtpPayloadReceiver.cc", "src/inet/transportlayer/rtp/RtpPayloadSender.cc", "src/inet/transportlayer/rtp/RtpProfile.cc", "src/inet/transportlayer/rtp/RtpSenderStatusMessage_m.cc", "src/inet/transportlayer/rtp/profiles/avprofile/RtpAvProfilePayload32Sender.cc"]
+}

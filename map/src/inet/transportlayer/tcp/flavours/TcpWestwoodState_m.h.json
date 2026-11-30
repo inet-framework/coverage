@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [69, 69], "name": "inet::tcp::doParsimPacking(omnetpp::cCommBuffer*, inet::tcp::TcpWestwoodStateVariables const&)"},
+{"lines": [70, 70], "name": "inet::tcp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::tcp::TcpWestwoodStateVariables&)"}
+],
+"included_by": ["src/inet/transportlayer/tcp/flavours/TcpWestwood.cc", "src/inet/transportlayer/tcp/flavours/TcpWestwoodState_m.cc"],
+"test_runs": ["b53dac8a02"]
+}

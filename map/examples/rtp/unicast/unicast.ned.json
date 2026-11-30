@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.rtp.unicast.RTPNetwork": ["619819647b", "9d09abd360", "b5ab76b7c6"],
+"inet.examples.rtp.unicast.RTPNetwork.ethernet": ["619819647b", "9d09abd360", "b5ab76b7c6"]
+}
+}

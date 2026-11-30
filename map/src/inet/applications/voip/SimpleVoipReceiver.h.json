@@ -1,0 +1,10 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [56, 56], "name": "inet::SimpleVoipReceiver::TalkspurtInfo::TalkspurtInfo()", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"], "tus": ["src/inet/applications/voip/SimpleVoipReceiver.cc"]},
+{"lines": [58, 58], "name": "inet::SimpleVoipReceiver::TalkspurtInfo::finishTalkspurt()", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"], "tus": ["src/inet/applications/voip/SimpleVoipReceiver.cc"]},
+{"lines": [61, 61], "name": "inet::SimpleVoipReceiver::TalkspurtInfo::isActive()", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"], "tus": ["src/inet/applications/voip/SimpleVoipReceiver.cc"]},
+{"lines": [90, 90], "name": "inet::SimpleVoipReceiver::numInitStages() const", "runs": ["083642f105", "3e296a1c88", "49432f7282", "6b68a0a4ca", "c7b549e4f0", "d138dae9a3", "d1feb018e4", "eb1af7526b", "fbf25e1d86"], "tus": ["src/inet/applications/voip/SimpleVoipReceiver.cc"]},
+{"lines": [98, 98], "name": "inet::SimpleVoipReceiver::socketClosed(inet::UdpSocket*)", "tus": ["src/inet/applications/voip/SimpleVoipReceiver.cc"]}
+],
+"included_by": ["src/inet/applications/voip/SimpleVoipReceiver.cc"]
+}

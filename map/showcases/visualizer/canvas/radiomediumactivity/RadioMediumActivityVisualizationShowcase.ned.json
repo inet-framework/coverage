@@ -1,0 +1,7 @@
+{
+"types": {
+"inet.showcases.visualizer.canvas.radiomediumactivity.MediumActivityDisplayingSignalsTransmissionsReceptionsShowcase": ["03a391e024", "7845d03e74", "cb43d1347f"],
+"inet.showcases.visualizer.canvas.radiomediumactivity.MediumActivityInterferingSignalsShowcase": ["138f150413", "21de6103d6", "ae5a1dbf41"],
+"inet.showcases.visualizer.canvas.radiomediumactivity.MediumActivityMultipleNodesShowcase": ["027342de89", "5cca934d7a", "c68c06596f"]
+}
+}

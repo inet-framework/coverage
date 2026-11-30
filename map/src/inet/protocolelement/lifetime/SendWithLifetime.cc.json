@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [20, 26], "name": "inet::SendWithLifetime::initialize(int)", "runs": ["ba1135d4da", "eebddf4c25"]},
+{"lines": [29, 34], "name": "inet::SendWithLifetime::processPacket(inet::Packet*)", "runs": ["ba1135d4da", "eebddf4c25"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

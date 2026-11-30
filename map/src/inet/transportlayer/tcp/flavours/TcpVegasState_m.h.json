@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [81, 81], "name": "inet::tcp::doParsimPacking(omnetpp::cCommBuffer*, inet::tcp::TcpVegasStateVariables const&)"},
+{"lines": [82, 82], "name": "inet::tcp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::tcp::TcpVegasStateVariables&)"}
+],
+"included_by": ["src/inet/transportlayer/tcp/flavours/TcpVegas.cc", "src/inet/transportlayer/tcp/flavours/TcpVegasState_m.cc"]
+}

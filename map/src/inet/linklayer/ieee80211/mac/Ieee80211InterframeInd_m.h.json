@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [72, 72], "name": "inet::ieee80211::Ieee80211InterframeInd::dup() const", "tus": ["src/inet/linklayer/ieee80211/mac/Ieee80211InterframeInd_m.cc"]},
+{"lines": [80, 80], "name": "inet::ieee80211::doParsimPacking(omnetpp::cCommBuffer*, inet::ieee80211::Ieee80211InterframeInd const&)"},
+{"lines": [81, 81], "name": "inet::ieee80211::doParsimUnpacking(omnetpp::cCommBuffer*, inet::ieee80211::Ieee80211InterframeInd&)"},
+{"lines": [90, 90], "name": "inet::ieee80211::Ieee80211InterframeInd* omnetpp::fromAnyPtr<inet::ieee80211::Ieee80211InterframeInd>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee80211/mac/Ieee80211InterframeInd_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/ieee80211/mac/Ieee80211InterframeInd_m.cc", "src/inet/linklayer/ieee80211/mac/Rx.cc", "src/inet/linklayer/ieee80211/mac/coordinationfunction/Hcf.cc"],
+"test_runs": ["9b52583e6c", "d06d76dd5e"]
+}

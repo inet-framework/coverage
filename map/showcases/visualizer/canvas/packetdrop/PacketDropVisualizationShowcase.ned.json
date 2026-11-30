@@ -1,0 +1,9 @@
+{
+"types": {
+"inet.showcases.visualizer.canvas.packetdrop.PacketDropArpResolutionFailedShowcase": ["400ccd81af", "8f1e4a5b46", "96a81fb1e1"],
+"inet.showcases.visualizer.canvas.packetdrop.PacketDropInterfaceNotConnectedShowcase": ["1167021c75", "b3e94bfc25", "e295692982"],
+"inet.showcases.visualizer.canvas.packetdrop.PacketDropMacRetryLimitReachedShowcase": ["353545ce29", "41489ecc00", "b3732ddab7"],
+"inet.showcases.visualizer.canvas.packetdrop.PacketDropNoRouteToDestinationShowcase": ["03f5259632", "28183c8381", "827640c35c"],
+"inet.showcases.visualizer.canvas.packetdrop.PacketDropQueueOverflowShowcase": ["266bd095e6", "6767a403b0", "68db8e75d3"]
+}
+}

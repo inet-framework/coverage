@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/linklayer/ethernet/modular/EthernetFcsChecker.cc", "src/inet/linklayer/ethernet/modular/EthernetFragmentFcsChecker.cc", "src/inet/protocolelement/checksum/ChecksumHeaderChecker.cc", "src/inet/protocolelement/checksum/base/ChecksumCheckerBase.cc"]
+}

@@ -1,0 +1,10 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [15, 18], "name": "inet::physicallayer::MqamModulationBase::MqamModulationBase(double, std::vector<inet::physicallayer::ApskSymbol, std::allocator<inet::physicallayer::ApskSymbol>> const*)", "runs": {"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]}},
+{"lines": [21, 30], "name": "inet::physicallayer::MqamModulationBase::calculateSER(double, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::compose<inet::units::u", "runs": ["19cab492e7", "1cd201c347", "1f2e47b52a", "26585d4205", "36f0f067db", "3a313259cc", "4a2223e9c0", "6243b44e2d", "66a51915d2", "6af946abb9", "720658a0a9", "8420ce5ad8", "bdee8053df", "d369a1cd06", "d516b225de", "d6615e79e7", "e088b9bf47", "f0ad8fefae", "f41f48ec85"]},
+{"lines": [33, 39], "name": "inet::physicallayer::MqamModulationBase::calculateBER(double, inet::units::value<double, inet::units::pow<inet::units::units::s, -1, 1>>, inet::units::value<double, inet::units::compose<inet::units::u", "runs": ["19cab492e7", "1cd201c347", "1f2e47b52a", "26585d4205", "36f0f067db", "6243b44e2d", "66a51915d2", "720658a0a9", "bdee8053df", "d6615e79e7", "e088b9bf47", "f0ad8fefae"]}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

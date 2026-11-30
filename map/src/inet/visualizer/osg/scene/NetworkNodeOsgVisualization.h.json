@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [46, 46], "name": "inet::visualizer::NetworkNodeOsgVisualization::getMainPart()", "tus": ["src/inet/visualizer/osg/scene/NetworkNodeOsgVisualization.cc"]},
+{"lines": [48, 48], "name": "inet::visualizer::NetworkNodeOsgVisualization::getNumAnnotations() const", "tus": ["src/inet/visualizer/osg/scene/NetworkNodeOsgVisualization.cc"]}
+],
+"included_by": ["src/inet/visualizer/osg/base/SceneOsgVisualizerBase.cc", "src/inet/visualizer/osg/common/GateScheduleOsgVisualizer.cc", "src/inet/visualizer/osg/common/InfoOsgVisualizer.cc", "src/inet/visualizer/osg/common/QueueOsgVisualizer.cc", "src/inet/visualizer/osg/common/StatisticOsgVisualizer.cc", "src/inet/visualizer/osg/linklayer/Ieee80211OsgVisualizer.cc", "src/inet/visualizer/osg/linklayer/InterfaceTableOsgVisualizer.cc", "src/inet/visualizer/osg/mobility/MobilityOsgVisualizer.cc", "src/inet/visualizer/osg/physicallayer/MediumOsgVisualizer.cc", "src/inet/visualizer/osg/physicallayer/RadioOsgVisualizer.cc", "src/inet/visualizer/osg/power/EnergyStorageOsgVisualizer.cc", "src/inet/visualizer/osg/scene/NetworkNodeOsgVisualization.cc", "src/inet/visualizer/osg/scene/NetworkNodeOsgVisualizer.cc", "src/inet/visualizer/osg/scene/SceneOsgEarthVisualizer.cc", "src/inet/visualizer/osg/transportlayer/TransportConnectionOsgVisualizer.cc"]
+}

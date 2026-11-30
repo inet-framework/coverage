@@ -1,0 +1,13 @@
+{
+"functions": [
+{"lines": [88, 88], "name": "inet::rtp::SenderReport::dup() const", "tus": ["src/inet/transportlayer/rtp/Reports_m.cc"]},
+{"lines": [117, 117], "name": "inet::rtp::doParsimPacking(omnetpp::cCommBuffer*, inet::rtp::SenderReport const&)", "tus": ["src/inet/transportlayer/rtp/RtcpPacket_m.cc"]},
+{"lines": [118, 118], "name": "inet::rtp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::rtp::SenderReport&)", "tus": ["src/inet/transportlayer/rtp/RtcpPacket_m.cc"]},
+{"lines": [175, 175], "name": "inet::rtp::ReceptionReport::dup() const", "tus": ["src/inet/transportlayer/rtp/Reports_m.cc"]},
+{"lines": [213, 213], "name": "inet::rtp::doParsimPacking(omnetpp::cCommBuffer*, inet::rtp::ReceptionReport const&)"},
+{"lines": [214, 214], "name": "inet::rtp::doParsimUnpacking(omnetpp::cCommBuffer*, inet::rtp::ReceptionReport&)"},
+{"lines": [223, 223], "name": "inet::rtp::SenderReport* omnetpp::fromAnyPtr<inet::rtp::SenderReport>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/rtp/Reports_m.cc"]},
+{"lines": [224, 224], "name": "inet::rtp::ReceptionReport* omnetpp::fromAnyPtr<inet::rtp::ReceptionReport>(omnetpp::any_ptr)", "tus": ["src/inet/transportlayer/rtp/Reports_m.cc"]}
+],
+"included_by": ["src/inet/transportlayer/rtp/Reports.cc", "src/inet/transportlayer/rtp/Reports_m.cc", "src/inet/transportlayer/rtp/Rtcp.cc", "src/inet/transportlayer/rtp/RtcpPacket.cc", "src/inet/transportlayer/rtp/RtcpPacketSerializer.cc", "src/inet/transportlayer/rtp/RtcpPacket_m.cc", "src/inet/transportlayer/rtp/RtcpProtocolDissector.cc", "src/inet/transportlayer/rtp/RtpParticipantInfo.cc", "src/inet/transportlayer/rtp/RtpReceiverInfo.cc", "src/inet/transportlayer/rtp/RtpSenderInfo.cc"]
+}

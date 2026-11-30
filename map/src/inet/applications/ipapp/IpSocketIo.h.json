@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [26, 26], "name": "inet::IpSocketIo::numInitStages() const", "tus": ["src/inet/applications/ipapp/IpSocketIo.cc"]}
+],
+"included_by": ["src/inet/applications/ipapp/IpSocketIo.cc"]
+}

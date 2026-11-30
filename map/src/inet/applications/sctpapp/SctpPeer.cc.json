@@ -1,0 +1,30 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [34, 59], "name": "inet::SctpPeer::SctpPeer()"},
+{"constructor_or_destructor": true, "lines": [62, 81], "name": "inet::SctpPeer::~SctpPeer()"},
+{"lines": [84, 150], "name": "inet::SctpPeer::initialize(int)"},
+{"lines": [153, 160], "name": "inet::SctpPeer::sendOrSchedule(omnetpp::cMessage*)"},
+{"lines": [163, 187], "name": "inet::SctpPeer::generateAndSend()"},
+{"lines": [190, 222], "name": "inet::SctpPeer::connect()"},
+{"lines": [225, 446], "name": "inet::SctpPeer::handleMessage(omnetpp::cMessage*)"},
+{"lines": [449, 484], "name": "inet::SctpPeer::handleTimer(omnetpp::cMessage*)"},
+{"lines": [487, 497], "name": "inet::SctpPeer::socketDataNotificationArrived(inet::SctpSocket*, inet::Message*)"},
+{"lines": [500, 507], "name": "inet::SctpPeer::socketPeerClosed(inet::SctpSocket*)"},
+{"lines": [510, 514], "name": "inet::SctpPeer::socketClosed(inet::SctpSocket*)"},
+{"lines": [517, 524], "name": "inet::SctpPeer::socketFailure(inet::SctpSocket*, int)"},
+{"lines": [527, 540], "name": "inet::SctpPeer::socketStatusArrived(inet::SctpSocket*, inet::SctpStatusReq*)"},
+{"lines": [543, 545], "name": "inet::SctpPeer::setStatusString(char const*)"},
+{"lines": [548, 572], "name": "inet::SctpPeer::sendRequest(bool)"},
+{"lines": [575, 627], "name": "inet::SctpPeer::socketEstablished(inet::SctpSocket*, unsigned long)"},
+{"lines": [630, 636], "name": "inet::SctpPeer::sendQueueRequest()"},
+{"lines": [639, 653], "name": "inet::SctpPeer::sendRequestArrived(inet::SctpSocket*)"},
+{"lines": [656, 689], "name": "inet::SctpPeer::socketDataArrived(inet::SctpSocket*, inet::Packet*, bool)"},
+{"lines": [692, 699], "name": "inet::SctpPeer::shutdownReceivedArrived(inet::SctpSocket*)"},
+{"lines": [702, 704], "name": "inet::SctpPeer::msgAbandonedArrived(inet::SctpSocket*)"},
+{"lines": [707, 709], "name": "inet::SctpPeer::sendqueueFullArrived(inet::SctpSocket*)"},
+{"lines": [712, 721], "name": "inet::SctpPeer::finish()"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,10 @@
+{
+"functions": [
+{"lines": [21, 33], "name": "inet::physicallayer::EthernetFragmentPhyHeaderChecker::matchesPacket(inet::Packet const*) const", "runs": ["0b8d07df43", "31f0b871d2", "331620bc1b", "43352b566c", "71379fc243", "72e8cba564", "8b684303d4", "8e6fe34193", "c6bf7001a3", "cd9d6513ce", "e21250d4ab"]},
+{"lines": [36, 57], "name": "inet::physicallayer::EthernetFragmentPhyHeaderChecker::processPacket(inet::Packet*)", "runs": ["0b8d07df43", "31f0b871d2", "331620bc1b", "43352b566c", "71379fc243", "72e8cba564", "8b684303d4", "8e6fe34193", "c6bf7001a3", "cd9d6513ce", "e21250d4ab"]},
+{"lines": [60, 62], "name": "inet::physicallayer::EthernetFragmentPhyHeaderChecker::dropPacket(inet::Packet*)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

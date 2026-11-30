@@ -1,0 +1,11 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "instances": 2, "lines": [33, 33], "name": "inet::SpatialGrid::Triplet<int>::Triplet()", "runs": ["0c4a912cc4", "4ec0307d99", "64b3e15f67", "8a98f4fd9a", "e31d1455c1", "eaa88ae623"], "tus": ["src/inet/common/geometry/container/SpatialGrid.cc"]},
+{"constructor_or_destructor": true, "instances": 2, "lines": [35, 35], "name": "inet::SpatialGrid::Triplet<double>::Triplet(double, double, double)", "runs": ["0c4a912cc4", "4ec0307d99", "64b3e15f67", "8a98f4fd9a", "e31d1455c1", "eaa88ae623"], "tus": ["src/inet/common/geometry/container/SpatialGrid.cc"]},
+{"instances": 2, "lines": [37, 45], "name": "inet::SpatialGrid::Triplet<int>::operator[](int)", "runs": ["0c4a912cc4", "4ec0307d99", "64b3e15f67", "8a98f4fd9a", "e31d1455c1", "eaa88ae623"], "tus": ["src/inet/common/geometry/container/SpatialGrid.cc"]},
+{"instances": 2, "lines": [48, 56], "name": "inet::SpatialGrid::Triplet<int>::operator[](int) const", "runs": ["0c4a912cc4", "4ec0307d99", "64b3e15f67", "8a98f4fd9a", "e31d1455c1", "eaa88ae623"], "tus": ["src/inet/common/geometry/container/SpatialGrid.cc"]},
+{"lines": [74, 74], "name": "inet::SpatialGrid::LineSegmentIterator::getMatrixIndices() const", "runs": ["0c4a912cc4", "4ec0307d99", "eaa88ae623"], "tus": ["src/inet/common/geometry/container/SpatialGrid.cc"]},
+{"lines": [75, 75], "name": "inet::SpatialGrid::LineSegmentIterator::end() const", "runs": ["0c4a912cc4", "4ec0307d99", "eaa88ae623"], "tus": ["src/inet/common/geometry/container/SpatialGrid.cc"]}
+],
+"included_by": ["src/inet/common/geometry/container/SpatialGrid.cc", "src/inet/environment/objectcache/GridObjectCache.cc", "src/inet/physicallayer/wireless/common/neighborcache/GridNeighborCache.cc"]
+}

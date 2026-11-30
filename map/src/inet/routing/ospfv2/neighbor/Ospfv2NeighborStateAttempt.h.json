@@ -1,0 +1,6 @@
+{
+"functions": [
+{"lines": [20, 20], "name": "inet::ospfv2::NeighborStateAttempt::getState() const", "tus": ["src/inet/routing/ospfv2/neighbor/Ospfv2NeighborStateAttempt.cc"]}
+],
+"included_by": ["src/inet/routing/ospfv2/neighbor/Ospfv2NeighborStateAttempt.cc", "src/inet/routing/ospfv2/neighbor/Ospfv2NeighborStateDown.cc"]
+}

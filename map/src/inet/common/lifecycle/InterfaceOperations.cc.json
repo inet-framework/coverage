@@ -1,0 +1,8 @@
+{
+"functions": [
+{"lines": [20, 37], "name": "inet::InterfaceOperationBase::initialize(omnetpp::cModule*, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>, std::__cxx11::basic_string<char, std::char_traits<c"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,20 @@
+{
+"functions": [
+{"lines": [82, 82], "name": "inet::Mipv6InterfaceData::getHomeAgentAddress() const", "runs": ["0697f72682", "0c393cd944", "336c7eaca9", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "919307054a", "998d5dfee5", "a18f784d74", "b209cfcabc", "b36d7bea00", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b", "f3591f3e97"], "tus": ["src/inet/networklayer/mipv6/Mipv6.cc"]},
+{"lines": [83, 83], "name": "inet::Mipv6InterfaceData::getMNHomeAddress() const", "runs": ["0697f72682", "0c393cd944", "336c7eaca9", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "919307054a", "998d5dfee5", "a18f784d74", "a19e7c80e4", "b209cfcabc", "b36d7bea00", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b", "f3591f3e97"], "tus": ["src/inet/networklayer/ipv6/Ipv6.cc", "src/inet/networklayer/ipv6/Ipv6RoutingTable.cc", "src/inet/networklayer/mipv6/Mipv6.cc"]},
+{"lines": [84, 84], "name": "inet::Mipv6InterfaceData::getMnPrefix() const"},
+{"lines": [96, 96], "name": "inet::Mipv6InterfaceData::_getInitialBindAckTimeout() const", "runs": ["0697f72682", "0c393cd944", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "7f5fcfc9cb", "919307054a", "998d5dfee5", "a18f784d74", "b209cfcabc", "b36d7bea00", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b", "f3591f3e97"], "tus": ["src/inet/networklayer/mipv6/Mipv6.cc"]},
+{"lines": [97, 97], "name": "inet::Mipv6InterfaceData::_getMaxBindAckTimeout() const", "runs": ["0697f72682", "0c393cd944", "336c7eaca9", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "919307054a", "998d5dfee5", "a18f784d74", "b209cfcabc", "b36d7bea00", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b", "f3591f3e97"], "tus": ["src/inet/networklayer/mipv6/Mipv6.cc"]},
+{"lines": [98, 98], "name": "inet::Mipv6InterfaceData::_getInitialBindAckTimeoutFirst() const", "runs": ["0697f72682", "0c393cd944", "336c7eaca9", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "7f5fcfc9cb", "8c9b53e4cc", "8cf53729e7", "919307054a", "998d5dfee5", "a18f784d74", "b209cfcabc", "b36d7bea00", "bf3f24aa83", "dc69120e0e", "e170cb70ff", "e3f99ea73b", "f3591f3e97"], "tus": ["src/inet/networklayer/mipv6/Mipv6.cc"]},
+{"lines": [99, 99], "name": "inet::Mipv6InterfaceData::_getMaxRrBindingLifeTime() const"},
+{"lines": [100, 100], "name": "inet::Mipv6InterfaceData::_getMaxHaBindingLifeTime() const"},
+{"lines": [101, 101], "name": "inet::Mipv6InterfaceData::_getMaxTokenLifeTime() const", "runs": ["0697f72682", "44382f5e7d", "5a05efa18a", "632f30766d", "64e22452f7", "7f5fcfc9cb", "919307054a", "998d5dfee5", "a18f784d74", "b209cfcabc", "bf3f24aa83", "dc69120e0e", "e170cb70ff"], "tus": ["src/inet/networklayer/mipv6/BindingUpdateList.cc", "src/inet/networklayer/mipv6/Mipv6.cc"]},
+{"lines": [106, 106], "name": "inet::Mipv6InterfaceData::_setInitialBindAckTimeout(omnetpp::SimTime)", "tus": ["src/inet/networklayer/ipv6/Mipv6InterfaceData.cc"]},
+{"lines": [107, 107], "name": "inet::Mipv6InterfaceData::_setMaxBindAckTimeout(omnetpp::SimTime)", "tus": ["src/inet/networklayer/ipv6/Mipv6InterfaceData.cc"]},
+{"lines": [108, 108], "name": "inet::Mipv6InterfaceData::_setInitialBindAckTimeoutFirst(omnetpp::SimTime)", "tus": ["src/inet/networklayer/ipv6/Mipv6InterfaceData.cc"]},
+{"lines": [109, 109], "name": "inet::Mipv6InterfaceData::_setMaxRrBindingLifeTime(unsigned int)", "tus": ["src/inet/networklayer/ipv6/Mipv6InterfaceData.cc"]},
+{"lines": [110, 110], "name": "inet::Mipv6InterfaceData::_setMaxHaBindingLifeTime(unsigned int)", "tus": ["src/inet/networklayer/ipv6/Mipv6InterfaceData.cc"]},
+{"lines": [111, 111], "name": "inet::Mipv6InterfaceData::_setMaxTokenLifeTime(unsigned int)", "tus": ["src/inet/networklayer/ipv6/Mipv6InterfaceData.cc"]}
+],
+"included_by": ["src/inet/networklayer/icmpv6/Ipv6NeighbourDiscovery.cc", "src/inet/networklayer/ipv6/Ipv6.cc", "src/inet/networklayer/ipv6/Ipv6RoutingTable.cc", "src/inet/networklayer/ipv6/Mipv6InterfaceData.cc", "src/inet/networklayer/mipv6/BindingUpdateList.cc", "src/inet/networklayer/mipv6/Mipv6.cc"]
+}

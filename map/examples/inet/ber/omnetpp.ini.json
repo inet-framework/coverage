@@ -1,0 +1,10 @@
+{
+"sections": {
+"Config ber-flavour-experiment": ["6eebda70cf", "a94e7a541a", "f64160078c"],
+"Config ber-sack-experiment": ["38525ffd19", "48caf329c4", "948215e9af"],
+"General": ["38525ffd19", "48caf329c4", "6eebda70cf", "948215e9af", "a94e7a541a", "f64160078c"]
+},
+"data": {
+"read": ["38525ffd19", "48caf329c4", "6eebda70cf", "948215e9af", "a94e7a541a", "f64160078c"]
+}
+}

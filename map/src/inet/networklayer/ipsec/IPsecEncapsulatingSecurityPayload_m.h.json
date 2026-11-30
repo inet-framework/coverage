@@ -1,0 +1,14 @@
+{
+"functions": [
+{"lines": [86, 86], "name": "inet::ipsec::IPsecEspHeader::dup() const", "tus": ["src/inet/networklayer/ipsec/IPsecEncapsulatingSecurityPayload_m.cc"]},
+{"lines": [100, 100], "name": "inet::ipsec::doParsimPacking(omnetpp::cCommBuffer*, inet::ipsec::IPsecEspHeader const&)"},
+{"lines": [101, 101], "name": "inet::ipsec::doParsimUnpacking(omnetpp::cCommBuffer*, inet::ipsec::IPsecEspHeader&)"},
+{"lines": [134, 134], "name": "inet::ipsec::IPsecEspTrailer::dup() const", "runs": ["029efcdc07", "08d09238c5", "10b7366b97", "1b9e83b9e9", "218b8de02b", "229f6992db", "301c3d0c46", "35ea2d1788", "375d1ebffe", "384fb617d8", "41891b4bd7", "4efeecf050", "67350d742b", "6cfaf48b8c", "6f18dee06c", "7026b9d362", "95eaac1045", "961897acec", "9c40b46094", "9c4a197a80", "a024ad60be", "a689ab0398", "ac9bd46e6e", "b4ff6ff8c2", "c16733750b", "c9269fc008", "cf94388138", "dd4e0203d4", "f87309ba29", "f974e6ac33", "fd1ed9ab81"], "tus": ["src/inet/networklayer/ipsec/IPsecEncapsulatingSecurityPayload_m.cc"]},
+{"lines": [145, 145], "name": "inet::ipsec::doParsimPacking(omnetpp::cCommBuffer*, inet::ipsec::IPsecEspTrailer const&)"},
+{"lines": [146, 146], "name": "inet::ipsec::doParsimUnpacking(omnetpp::cCommBuffer*, inet::ipsec::IPsecEspTrailer&)"},
+{"lines": [155, 155], "name": "inet::ipsec::IPsecEspHeader* omnetpp::fromAnyPtr<inet::ipsec::IPsecEspHeader>(omnetpp::any_ptr)", "runs": ["029efcdc07", "08d09238c5", "0e0e97ab3a", "229f6992db", "375d1ebffe", "41891b4bd7", "4efeecf050", "6cfaf48b8c", "95eaac1045", "961897acec", "9c4a197a80", "a024ad60be", "ac9bd46e6e", "b4ff6ff8c2", "c16733750b", "c9269fc008", "cf94388138", "dd4e0203d4", "f87309ba29", "f974e6ac33"], "tus": ["src/inet/networklayer/ipsec/IPsecEncapsulatingSecurityPayload_m.cc"]},
+{"lines": [156, 156], "name": "inet::ipsec::IPsecEspTrailer* omnetpp::fromAnyPtr<inet::ipsec::IPsecEspTrailer>(omnetpp::any_ptr)", "tus": ["src/inet/networklayer/ipsec/IPsecEncapsulatingSecurityPayload_m.cc"]}
+],
+"included_by": ["src/inet/networklayer/ipsec/IPsec.cc", "src/inet/networklayer/ipsec/IPsecEncapsulatingSecurityPayload_m.cc", "src/inet/networklayer/ipsec/IpSecProtocolDissector.cc", "src/inet/networklayer/ipsec/IpSecProtocolPrinter.cc"],
+"test_runs": ["08d09238c5", "0dcd3196fb", "0e0e97ab3a", "229f6992db", "375d1ebffe", "3947d1893f", "41891b4bd7", "4efeecf050", "504a427955", "51065840fe", "6cfaf48b8c", "807d2d1d10", "95eaac1045", "961897acec", "9b36456f96", "9c4a197a80", "a024ad60be", "a19ab59198", "ac9bd46e6e", "b4ff6ff8c2", "bb84675328", "c16733750b", "c23432e71a", "c396f5fdb2", "c9269fc008", "cf94388138", "d7becc9be8", "dd4e0203d4", "f5f09af26c", "f87309ba29", "f974e6ac33"]
+}

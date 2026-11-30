@@ -1,0 +1,5 @@
+{
+"types": {
+"inet.physicallayer.wireless.common.medium.ScalarRadioMedium": ["0acc0aa88e", "0ca447478c", "25124270c7", "2bc5a83fab", "37d282f309", "397eefe477", "3b85edee37", "40e455f4cd", "41356c3d33", "4a6b02ceaf", "5548539468", "5973025f35", "6dc96fde18", "6e74edf2cc", "76e5dc1fc5", "795933d64b", "8a191be2f9", "8d053add76", "a42b5d0a47", "a8e856930a", "af2c8917bc", "b025f3af3e", "bf685cd9ea", "c159592d6b", "c4e76b03b3", "d497e33155", "d70800294c", "e21a191d58", "e7c2f00f99", "e960974d19", "eab154361f", "ed32f285a8", "f307d9517a", "f38dbcb475", "f9451b8b4e"]
+}
+}

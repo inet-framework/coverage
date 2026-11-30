@@ -1,0 +1,3 @@
+{
+"included_by": ["src/inet/physicallayer/wireless/common/medium/CommunicationLog.cc", "src/inet/physicallayer/wireless/common/medium/RadioMedium.cc", "src/inet/physicallayer/wireless/common/neighborcache/GridNeighborCache.cc", "src/inet/physicallayer/wireless/common/neighborcache/NeighborListNeighborCache.cc", "src/inet/physicallayer/wireless/common/neighborcache/QuadTreeNeighborCache.cc", "src/inet/physicallayer/wireless/common/radio/packetlevel/Radio.cc", "src/inet/physicallayer/wireless/noise/NoiseSource.cc"]
+}

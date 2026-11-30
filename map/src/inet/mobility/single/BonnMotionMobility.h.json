@@ -1,0 +1,7 @@
+{
+"functions": [
+{"lines": [33, 33], "name": "inet::BonnMotionMobility::numInitStages() const", "runs": ["1e9cd03df4", "3170c71eed", "3495325561", "409dcada31", "4becae2ec4", "5617fe8c0e", "6ae7ae006f", "8f22c257bf", "f126ed0de1"], "tus": ["src/inet/mobility/single/BonnMotionMobility.cc"]},
+{"lines": [50, 50], "name": "inet::BonnMotionMobility::getMaxSpeed() const", "tus": ["src/inet/mobility/single/BonnMotionMobility.cc"]}
+],
+"included_by": ["src/inet/mobility/single/BonnMotionMobility.cc"]
+}

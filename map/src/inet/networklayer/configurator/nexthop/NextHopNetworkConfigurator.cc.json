@@ -1,0 +1,11 @@
+{
+"functions": [
+{"lines": [18, 36], "name": "inet::NextHopNetworkConfigurator::initialize(int)", "runs": ["1972758822", "2a8e6b7967", "63bb34be7a"]},
+{"lines": [41, 43], "name": "inet::NextHopNetworkConfigurator::findRoutingTable(inet::L3NetworkConfiguratorBase::Node*)", "runs": ["1972758822", "2a8e6b7967", "63bb34be7a"]},
+{"lines": [46, 113], "name": "inet::NextHopNetworkConfigurator::addStaticRoutes(inet::L3NetworkConfiguratorBase::Topology&)", "runs": ["1972758822", "2a8e6b7967", "63bb34be7a"]},
+{"lines": [116, 126], "name": "inet::NextHopNetworkConfigurator::dumpRoutes(inet::L3NetworkConfiguratorBase::Topology&)"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [71, 71], "name": "inet::ShortcutMacHeader::dup() const", "tus": ["src/inet/linklayer/shortcut/ShortcutMacHeader_m.cc"]},
+{"lines": [79, 79], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::ShortcutMacHeader const&)"},
+{"lines": [80, 80], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::ShortcutMacHeader&)"},
+{"lines": [88, 88], "name": "inet::ShortcutMacHeader* omnetpp::fromAnyPtr<inet::ShortcutMacHeader>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/shortcut/ShortcutMacHeader_m.cc"]}
+],
+"included_by": ["src/inet/linklayer/shortcut/ShortcutMac.cc", "src/inet/linklayer/shortcut/ShortcutMacHeaderSerializer.cc", "src/inet/linklayer/shortcut/ShortcutMacHeader_m.cc", "src/inet/linklayer/shortcut/ShortcutMacProtocolDissector.cc"]
+}

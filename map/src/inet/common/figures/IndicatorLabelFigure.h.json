@@ -1,0 +1,9 @@
+{
+"functions": [
+{"constructor_or_destructor": true, "lines": [28, 28], "name": "inet::IndicatorLabelFigure::IndicatorLabelFigure(char const*)", "tus": ["src/inet/common/figures/IndicatorLabelFigure.cc"]},
+{"lines": [29, 29], "name": "inet::IndicatorLabelFigure::getSize() const", "tus": ["src/inet/common/figures/IndicatorLabelFigure.cc"]},
+{"lines": [31, 31], "name": "inet::IndicatorLabelFigure::getTextFormat() const", "tus": ["src/inet/common/figures/IndicatorLabelFigure.cc"]},
+{"lines": [32, 32], "name": "inet::IndicatorLabelFigure::setTextFormat(char const*)", "tus": ["src/inet/common/figures/IndicatorLabelFigure.cc"]}
+],
+"included_by": ["src/inet/common/figures/IndicatorLabelFigure.cc"]
+}

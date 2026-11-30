@@ -1,0 +1,9 @@
+{
+"functions": [
+{"lines": [18, 24], "name": "inet::MplsPacketSerializer::serializeFields(inet::MemoryOutputStream&, inet::IntrusivePtr<inet::Chunk const> const&) const", "runs": ["140ae6ea7e", "3db6da3344", "4251c04451", "617a3a1459", "6c0c5f4c5d", "727f19e327", "7b8148533d", "84158af014", "a2da9dc507", "c9df3d7c93", "caab9ae19b", "e033ece060", "f2b691b1dd", "f3ccf6ed39", "f40c5098b8", "f77c52310d", "f883a8346f", "ffff67339c"]},
+{"lines": [27, 34], "name": "inet::MplsPacketSerializer::deserializeFields(inet::MemoryInputStream&, std::type_info const&) const"}
+],
+"tu_runs": {
+"except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]
+}
+}

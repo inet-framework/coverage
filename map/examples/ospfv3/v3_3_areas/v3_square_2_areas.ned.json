@@ -1,0 +1,6 @@
+{
+"types": {
+"inet.examples.ospfv3.v3_3_areas.v3_3_areas": ["4929b38df7", "8e849f7783", "a079ac7954"],
+"inet.examples.ospfv3.v3_3_areas.v3_3_areas.Channel": ["4929b38df7", "8e849f7783", "a079ac7954"]
+}
+}
