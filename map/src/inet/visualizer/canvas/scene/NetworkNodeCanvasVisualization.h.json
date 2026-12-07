@@ -1,8 +1,8 @@
 {
 "functions": [
-{"lines": [54, 54], "name": "inet::visualizer::NetworkNodeCanvasVisualization::getImageFigure()", "tus": ["src/inet/visualizer/canvas/scene/NetworkNodeCanvasVisualization.cc"]},
-{"lines": [58, 58], "name": "inet::visualizer::NetworkNodeCanvasVisualization::getSubmoduleBounds() const", "tus": ["src/inet/visualizer/canvas/scene/NetworkNodeCanvasVisualization.cc"]},
-{"lines": [60, 60], "name": "inet::visualizer::NetworkNodeCanvasVisualization::getNumAnnotations() const", "tus": ["src/inet/visualizer/canvas/scene/NetworkNodeCanvasVisualization.cc"]}
+{"lines": [54, 54], "name": "inet::visualizer::NetworkNodeCanvasVisualization::getImageFigure()", "runs": ["375f6113b2", "62e5621e17", "90386abede"], "tus": ["src/inet/visualizer/canvas/scene/NetworkNodeCanvasVisualization.cc"]},
+{"lines": [58, 58], "name": "inet::visualizer::NetworkNodeCanvasVisualization::getSubmoduleBounds() const", "runs": ["375f6113b2", "62e5621e17", "90386abede"], "tus": ["src/inet/visualizer/canvas/scene/NetworkNodeCanvasVisualization.cc"]},
+{"lines": [60, 60], "name": "inet::visualizer::NetworkNodeCanvasVisualization::getNumAnnotations() const", "runs": ["375f6113b2", "62e5621e17", "90386abede"], "tus": ["src/inet/visualizer/canvas/scene/NetworkNodeCanvasVisualization.cc"]}
 ],
 "included_by": ["src/inet/visualizer/canvas/common/GateScheduleCanvasVisualizer.cc", "src/inet/visualizer/canvas/common/InfoCanvasVisualizer.cc", "src/inet/visualizer/canvas/common/QueueCanvasVisualizer.cc", "src/inet/visualizer/canvas/common/StatisticCanvasVisualizer.cc", "src/inet/visualizer/canvas/linklayer/Ieee80211CanvasVisualizer.cc", "src/inet/visualizer/canvas/linklayer/InterfaceTableCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/RadioCanvasVisualizer.cc", "src/inet/visualizer/canvas/power/EnergyStorageCanvasVisualizer.cc", "src/inet/visualizer/canvas/scene/NetworkNodeCanvasVisualization.cc", "src/inet/visualizer/canvas/scene/NetworkNodeCanvasVisualizer.cc", "src/inet/visualizer/canvas/transportlayer/TransportConnectionCanvasVisualizer.cc"]
 }

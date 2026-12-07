@@ -1,12 +1,12 @@
 {
 "sections": {
 "Config Fragmentation": ["5b2d5cf047", "ba90652062", "f10edca22c"],
-"Config MacNonQos": ["5862f47a47", "593bf1b89f", "7123c487fa", "758da09104", "a48d04616a", "bcb7844bd8", "c988e05460"],
-"Config MacQos": ["5862f47a47", "a48d04616a", "bcb7844bd8", "c988e05460"],
+"Config MacNonQos": ["5862f47a47", "593bf1b89f", "7123c487fa", "758da09104", "bcb7844bd8", "c988e05460"],
+"Config MacQos": ["5862f47a47", "bcb7844bd8", "c988e05460"],
 "Config MsduAggregation": ["5b069c90e8", "98837be87f", "c8941426e7"],
-"General": ["5862f47a47", "593bf1b89f", "5b069c90e8", "5b2d5cf047", "7123c487fa", "758da09104", "98837be87f", "a48d04616a", "ba90652062", "bcb7844bd8", "c8941426e7", "c988e05460", "f10edca22c"]
+"General": ["5862f47a47", "593bf1b89f", "5b069c90e8", "5b2d5cf047", "7123c487fa", "758da09104", "98837be87f", "ba90652062", "bcb7844bd8", "c8941426e7", "c988e05460", "f10edca22c"]
 },
 "data": {
-"read": ["5862f47a47", "593bf1b89f", "5b069c90e8", "5b2d5cf047", "7123c487fa", "758da09104", "98837be87f", "a48d04616a", "ba90652062", "bcb7844bd8", "c8941426e7", "c988e05460", "f10edca22c"]
+"read": ["5862f47a47", "593bf1b89f", "5b069c90e8", "5b2d5cf047", "7123c487fa", "758da09104", "98837be87f", "ba90652062", "bcb7844bd8", "c8941426e7", "c988e05460", "f10edca22c"]
 }
 }

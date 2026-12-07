@@ -1,8 +1,8 @@
 {
 "types": {
-"inet.common.geometry.common.IGeographicCoordinateSystem": ["450a953359", "56d25ee799", "5ae8ca2b38", "6482974a89", "6b46b8140d", "6f0ac980bf", "73307f2810", "79eb405cbd", "820ea98a1b", "8a0d433d29", "8b48b06629", "b7dae67565", "c6cbb3ac7f", "cfe8964531", "d129f12d12", "da9e03b909"],
+"inet.common.geometry.common.IGeographicCoordinateSystem": ["450a953359", "56d25ee799", "5ae8ca2b38", "6482974a89", "6b46b8140d", "6f0ac980bf", "73307f2810", "79eb405cbd", "820ea98a1b", "8a0d433d29", "8b48b06629", "9528e069c5", "b7dae67565", "c6cbb3ac7f", "cfe8964531", "d129f12d12", "da9e03b909"],
 "inet.common.geometry.common.SimpleGeographicCoordinateSystem": ["450a953359", "56d25ee799", "6482974a89", "6b46b8140d", "79eb405cbd", "820ea98a1b", "8a0d433d29", "b7dae67565", "c6cbb3ac7f", "cfe8964531", "d129f12d12", "da9e03b909"],
 "inet.common.geometry.common.Wgs84AnchoredGeographicCoordinateSystem": ["6f0ac980bf", "73307f2810", "8b48b06629"],
-"inet.common.geometry.common.Wgs84EcefGeographicCoordinateSystem": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]
+"inet.common.geometry.common.Wgs84EcefGeographicCoordinateSystem": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629", "9528e069c5"]
 }
 }

@@ -1,6 +1,6 @@
 {
 "functions": [
-{"lines": [33, 33], "name": "inet::visualizer::NetworkNodeCanvasVisualizer::destroyNetworkNodeVisualization(inet::visualizer::NetworkNodeVisualizerBase::NetworkNodeVisualization*)", "tus": ["src/inet/visualizer/canvas/scene/NetworkNodeCanvasVisualizer.cc"]}
+{"lines": [33, 33], "name": "inet::visualizer::NetworkNodeCanvasVisualizer::destroyNetworkNodeVisualization(inet::visualizer::NetworkNodeVisualizerBase::NetworkNodeVisualization*)", "runs": ["90386abede"], "tus": ["src/inet/visualizer/canvas/scene/NetworkNodeCanvasVisualizer.cc"]}
 ],
 "included_by": ["src/inet/visualizer/canvas/common/GateScheduleCanvasVisualizer.cc", "src/inet/visualizer/canvas/common/InfoCanvasVisualizer.cc", "src/inet/visualizer/canvas/common/QueueCanvasVisualizer.cc", "src/inet/visualizer/canvas/common/StatisticCanvasVisualizer.cc", "src/inet/visualizer/canvas/linklayer/Ieee80211CanvasVisualizer.cc", "src/inet/visualizer/canvas/linklayer/InterfaceTableCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/MediumCanvasVisualizer.cc", "src/inet/visualizer/canvas/physicallayer/RadioCanvasVisualizer.cc", "src/inet/visualizer/canvas/power/EnergyStorageCanvasVisualizer.cc", "src/inet/visualizer/canvas/scene/NetworkNodeCanvasVisualizer.cc", "src/inet/visualizer/canvas/transportlayer/TransportConnectionCanvasVisualizer.cc"]
 }

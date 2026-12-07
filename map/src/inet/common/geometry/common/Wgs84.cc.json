@@ -1,7 +1,7 @@
 {
 "functions": [
-{"lines": [17, 28], "name": "inet::wgs84::geodeticToEcef(inet::GeoCoord const&)", "runs": ["5ae8ca2b38", "6153bb220b", "6f0ac980bf", "73307f2810", "8b48b06629", "fa3105b132"]},
-{"lines": [31, 53], "name": "inet::wgs84::ecefToGeodetic(inet::Coord const&)", "runs": ["5ae8ca2b38", "6153bb220b", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [17, 28], "name": "inet::wgs84::geodeticToEcef(inet::GeoCoord const&)", "runs": ["5ae8ca2b38", "6153bb220b", "6f0ac980bf", "73307f2810", "8b48b06629", "9528e069c5", "fa3105b132"]},
+{"lines": [31, 53], "name": "inet::wgs84::ecefToGeodetic(inet::Coord const&)", "runs": ["5ae8ca2b38", "6153bb220b", "6f0ac980bf", "73307f2810", "8b48b06629", "9528e069c5"]},
 {"lines": [56, 63], "name": "inet::wgs84::julianDateFromUtc(int, int, int, int, int, double)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
 {"lines": [66, 78], "name": "inet::wgs84::gmst(double)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
 {"lines": [81, 88], "name": "inet::wgs84::eciTemeToEcef(inet::Coord const&, double)", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},

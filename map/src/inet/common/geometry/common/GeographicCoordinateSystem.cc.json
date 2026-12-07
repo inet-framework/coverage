@@ -4,8 +4,8 @@
 {"lines": [34, 38], "name": "inet::SimpleGeographicCoordinateSystem::computeSceneCoordinate(inet::GeoCoord const&) const", "runs": ["56d25ee799", "6482974a89", "6b46b8140d", "820ea98a1b", "8a0d433d29", "d129f12d12"]},
 {"lines": [41, 45], "name": "inet::SimpleGeographicCoordinateSystem::computeGeographicCoordinate(inet::Coord const&) const", "runs": ["56d25ee799", "6482974a89", "6b46b8140d", "820ea98a1b", "8a0d433d29", "d129f12d12"]},
 {"lines": [50, 54], "name": "inet::Wgs84EcefGeographicCoordinateSystem::getScenePosition() const"},
-{"lines": [57, 59], "name": "inet::Wgs84EcefGeographicCoordinateSystem::computeSceneCoordinate(inet::GeoCoord const&) const", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
-{"lines": [62, 64], "name": "inet::Wgs84EcefGeographicCoordinateSystem::computeGeographicCoordinate(inet::Coord const&) const", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629"]},
+{"lines": [57, 59], "name": "inet::Wgs84EcefGeographicCoordinateSystem::computeSceneCoordinate(inet::GeoCoord const&) const", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629", "9528e069c5"]},
+{"lines": [62, 64], "name": "inet::Wgs84EcefGeographicCoordinateSystem::computeGeographicCoordinate(inet::Coord const&) const", "runs": ["5ae8ca2b38", "6f0ac980bf", "73307f2810", "8b48b06629", "9528e069c5"]},
 {"lines": [69, 93], "name": "inet::Wgs84AnchoredGeographicCoordinateSystem::initialize(int)", "runs": ["6f0ac980bf", "73307f2810", "8b48b06629"]},
 {"lines": [99, 103], "name": "inet::Wgs84AnchoredGeographicCoordinateSystem::computeSceneCoordinate(inet::GeoCoord const&) const"},
 {"lines": [106, 110], "name": "inet::Wgs84AnchoredGeographicCoordinateSystem::computeGeographicCoordinate(inet::Coord const&) const"}

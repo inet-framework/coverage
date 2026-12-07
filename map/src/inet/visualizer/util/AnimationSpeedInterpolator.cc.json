@@ -2,8 +2,9 @@
 "functions": [
 {"lines": [15, 18], "name": "inet::visualizer::smootherstep(double, double, double)"},
 {"lines": [21, 31], "name": "inet::visualizer::AnimationSpeedInterpolator::getCurrentAnimationSpeed() const"},
-{"lines": [34, 37], "name": "inet::visualizer::AnimationSpeedInterpolator::setCurrentAnimationSpeed(double)"},
-{"lines": [40, 44], "name": "inet::visualizer::AnimationSpeedInterpolator::setTargetAnimationSpeed(inet::visualizer::AnimationPosition::TimeType, double, double)"},
+{"lines": [34, 37], "name": "inet::visualizer::AnimationSpeedInterpolator::setCurrentAnimationSpeed(double)", "runs": ["375f6113b2", "62e5621e17", "90386abede"]},
+{"lines": [40, 44], "name": "inet::visualizer::AnimationSpeedInterpolator::setTargetAnimationSpeed(inet::visualizer::AnimationPosition::TimeType, double, double)", "runs": ["375f6113b2", "62e5621e17", "90386abede"]},
 {"lines": [47, 50], "name": "inet::visualizer::AnimationSpeedInterpolator::setAnimationSpeed(double)"}
-]
+],
+"tu_runs": ["375f6113b2", "62e5621e17", "90386abede"]
 }

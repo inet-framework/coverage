@@ -1,7 +1,0 @@
-{
-"types": {
-"inet.tutorials.protocol.Network90": ["2c413652c7", "3a99606cde"],
-"inet.tutorials.protocol.ReceiverHost": ["2c413652c7", "3a99606cde"],
-"inet.tutorials.protocol.SenderHost": ["2c413652c7", "3a99606cde"]
-}
-}

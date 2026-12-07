@@ -1,6 +1,6 @@
 {
 "functions": [
-{"constructor_or_destructor": true, "lines": [38, 38], "name": "inet::visualizer::TransportConnectionVisualizerBase::TransportConnectionVisualization::~TransportConnectionVisualization()", "tus": ["src/inet/visualizer/base/TransportConnectionVisualizerBase.cc", "src/inet/visualizer/canvas/transportlayer/TransportConnectionCanvasVisualizer.cc", "src/inet/visualizer/osg/transportlayer/TransportConnectionOsgVisualizer.cc"]}
+{"constructor_or_destructor": true, "lines": [40, 40], "name": "inet::visualizer::TransportConnectionVisualizerBase::TransportConnectionVisualization::~TransportConnectionVisualization()", "runs": ["375f6113b2", "62e5621e17", "90386abede"], "tus": ["src/inet/visualizer/base/TransportConnectionVisualizerBase.cc", "src/inet/visualizer/canvas/transportlayer/TransportConnectionCanvasVisualizer.cc", "src/inet/visualizer/osg/transportlayer/TransportConnectionOsgVisualizer.cc"]}
 ],
 "included_by": ["src/inet/visualizer/base/TransportConnectionVisualizerBase.cc", "src/inet/visualizer/canvas/transportlayer/TransportConnectionCanvasVisualizer.cc", "src/inet/visualizer/osg/transportlayer/TransportConnectionOsgVisualizer.cc"]
 }

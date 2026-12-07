@@ -1,6 +1,6 @@
 {
 "functions": [
-{"lines": [18, 22], "name": "inet::visualizer::LineManager::getCanvasLineManager(omnetpp::cCanvas const*)"},
+{"lines": [18, 22], "name": "inet::visualizer::LineManager::getCanvasLineManager(omnetpp::cCanvas const*)", "runs": ["375f6113b2", "62e5621e17", "90386abede"]},
 {"lines": [25, 29], "name": "inet::visualizer::LineManager::getOsgLineManager(omnetpp::cCanvas const*)"},
 {"lines": [32, 36], "name": "inet::visualizer::LineManager::compareModuleLines(inet::visualizer::LineManager::ModuleLine const*, inet::visualizer::LineManager::ModuleLine const*)"},
 {"lines": [39, 43], "name": "inet::visualizer::LineManager::compareModulePaths(std::pair<inet::visualizer::LineManager::ModulePath const*, int>, std::pair<inet::visualizer::LineManager::ModulePath const*, int>)"},

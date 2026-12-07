@@ -1,5 +1,5 @@
 {
 "types": {
-"inet.tests.ethernet.HostsWithHub": ["014bf67f58", "0f004850c1", "0f12a9dfb3", "0fd9334f40", "180b701cfe", "19028563dd", "27e5d7f756", "3b9aaed0ff", "444a35688d", "54bea8c90e", "5b64b89809", "671f6e875d", "687945f9ed", "a45fb1f126", "a51f084664", "a6ef8c27ca", "a6efb7029a", "b6a797c2c3", "bfea74e3ae", "c1385473f1", "d7e1f3c8af", "ddefcbd009", "df5e0bdfaa", "e18fa50c70", "e2845ff3a8", "e3397edd32", "f024dd0e42", "f578d46f3b"]
+"inet.tests.ethernet.HostsWithHub": ["014bf67f58", "0f12a9dfb3", "0fd9334f40", "3b9aaed0ff", "a45fb1f126", "e2845ff3a8"]
 }
 }

@@ -1,5 +1,5 @@
 {
 "types": {
-"inet.physicallayer.wireless.ieee80211.packetlevel.Ieee80211ScalarRadio": ["970263941d", "9b52583e6c", "d06d76dd5e"]
+"inet.physicallayer.wireless.ieee80211.packetlevel.Ieee80211ScalarRadio": ["970263941d", "9b52583e6c", "d06d76dd5e", "d54ab1cdb0"]
 }
 }

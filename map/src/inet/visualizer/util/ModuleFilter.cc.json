@@ -1,6 +1,7 @@
 {
 "functions": [
-{"lines": [15, 17], "name": "inet::visualizer::ModuleFilter::setPattern(char const*)"},
-{"lines": [20, 23], "name": "inet::visualizer::ModuleFilter::matches(omnetpp::cModule const*) const"}
-]
+{"lines": [15, 17], "name": "inet::visualizer::ModuleFilter::setPattern(char const*)", "runs": ["375f6113b2", "62e5621e17", "90386abede", "9528e069c5"]},
+{"lines": [20, 23], "name": "inet::visualizer::ModuleFilter::matches(omnetpp::cModule const*) const", "runs": ["375f6113b2", "62e5621e17", "90386abede", "9528e069c5"]}
+],
+"tu_runs": ["375f6113b2", "62e5621e17", "90386abede", "9528e069c5"]
 }
