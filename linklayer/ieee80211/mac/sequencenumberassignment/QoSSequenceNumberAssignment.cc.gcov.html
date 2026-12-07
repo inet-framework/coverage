@@ -1,0 +1,158 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>LCOV - inet - linklayer/ieee80211/mac/sequencenumberassignment/QoSSequenceNumberAssignment.cc</title>
+  <link rel="stylesheet" type="text/css" href="../../../../gcov.css">
+</head>
+
+<body>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="title">LCOV - code coverage report</td></tr>
+            <tr><td class="ruler"><img src="../../../../glass.png" width=3 height=3 alt=""></td></tr>
+
+            <tr>
+              <td width="100%">
+                <table cellpadding=1 border=0 width="100%">
+          <tr>
+            <td width="10%" class="headerItem">Current view:</td>
+            <td width="10%" class="headerValue"><a href="../../../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory linklayer/ieee80211/mac/sequencenumberassignment">linklayer/ieee80211/mac/sequencenumberassignment</a> - QoSSequenceNumberAssignment.cc<span style="font-size: 80%;"> (source / <a href="QoSSequenceNumberAssignment.cc.func-c.html" title="Click to go to function table">functions</a>)</span></td>
+            <td width="5%"></td>
+            <td width="5%"></td>
+            <td width="5%" class="headerCovTableHead">Coverage</td>
+            <td width="5%" class="headerCovTableHead" title="Covered + Uncovered code">Total</td>
+            <td width="5%" class="headerCovTableHead" title="Exercised code only">Hit</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test:</td>
+            <td class="headerValue">inet</td>
+            <td></td>
+            <td class="headerItem">Lines:</td>
+            <td class="headerCovTableEntryMed">83.3&nbsp;%</td>
+            <td class="headerCovTableEntry">48</td>
+            <td class="headerCovTableEntry">40</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test Date:</td>
+            <td class="headerValue">2026-12-07 00:36:55</td>
+            <td></td>
+            <td class="headerItem">Functions:</td>
+            <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
+            <td class="headerCovTableEntry">3</td>
+            <td class="headerCovTableEntry">3</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td class="headerItem">Branches:</td>
+            <td class="headerCovTableEntryMed">75.0&nbsp;%</td>
+            <td class="headerCovTableEntry">24</td>
+            <td class="headerCovTableEntry">18</td>
+          </tr>
+                  <tr><td><img src="../../../../glass.png" width=3 height=3 alt=""></td></tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr><td class="ruler"><img src="../../../../glass.png" width=3 height=3 alt=""></td></tr>
+          </table>
+
+          <table cellpadding=0 cellspacing=0 border=0>
+            <tr>
+              <td><br></td>
+            </tr>
+            <tr>
+              <td>
+<pre class="sourceHeading">             Branch data     Line data    Source code</pre>
+<pre class="source">
+<span id="L1"><span class="lineNum">       1</span>                 :             : //</span>
+<span id="L2"><span class="lineNum">       2</span>                 :             : // Copyright (C) 2016 OpenSim Ltd.</span>
+<span id="L3"><span class="lineNum">       3</span>                 :             : //</span>
+<span id="L4"><span class="lineNum">       4</span>                 :             : // SPDX-License-Identifier: LGPL-3.0-or-later</span>
+<span id="L5"><span class="lineNum">       5</span>                 :             : //</span>
+<span id="L6"><span class="lineNum">       6</span>                 :             : </span>
+<span id="L7"><span class="lineNum">       7</span>                 :             : </span>
+<span id="L8"><span class="lineNum">       8</span>                 :             : #include &quot;inet/linklayer/ieee80211/mac/sequencenumberassignment/QoSSequenceNumberAssignment.h&quot;</span>
+<span id="L9"><span class="lineNum">       9</span>                 :             : </span>
+<span id="L10"><span class="lineNum">      10</span>                 :             : namespace inet {</span>
+<span id="L11"><span class="lineNum">      11</span>                 :             : namespace ieee80211 {</span>
+<span id="L12"><span class="lineNum">      12</span>                 :             : </span>
+<span id="L13"><span class="lineNum">      13</span>                 :             : SequenceNumberCyclic QoSSequenceNumberAssignment::getNextSequenceNumber(MacAddress peer, Tid tid) const</span>
+<span id="L14"><span class="lineNum">      14</span>                 :<span class="tlaGNC">     3470561 : {</span></span>
+<span id="L15"><span class="lineNum">      15</span>                 :<span class="tlaGNC">     3470561 :     auto it = lastSentSeqNums.find({peer, tid});</span></span>
+<span id="L16"><span class="lineNum">      16</span>         [<span class="tlaGBC" title="Branch 0 was taken 492 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3470069 times"> + </span>]:<span class="tlaGNC">     3470561 :     return it == lastSentSeqNums.end() ? SequenceNumberCyclic(0) : it-&gt;second + 1;</span></span>
+<span id="L17"><span class="lineNum">      17</span>                 :<span class="tlaGNC">     3470561 : }</span></span>
+<span id="L18"><span class="lineNum">      18</span>                 :             : </span>
+<span id="L19"><span class="lineNum">      19</span>                 :             : QoSSequenceNumberAssignment::CacheType QoSSequenceNumberAssignment::getCacheType(const Ptr&lt;const Ieee80211DataOrMgmtHeader&gt;&amp; header, bool incoming)</span>
+<span id="L20"><span class="lineNum">      20</span>                 :<span class="tlaGNC">     1174990 : {</span></span>
+<span id="L21"><span class="lineNum">      21</span>                 :<span class="tlaGNC">     1174990 :     bool isTimePriorityFrame = false; // TODO</span></span>
+<span id="L22"><span class="lineNum">      22</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 1174990 times"> + </span>]:<span class="tlaGNC">     1174990 :     const MacAddress&amp; address = incoming ? header-&gt;getTransmitterAddress() : header-&gt;getReceiverAddress();</span></span>
+<span id="L23"><span class="lineNum">      23</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 1174990 times"> + </span>]:<span class="tlaGNC">     1174990 :     if (isTimePriorityFrame)</span></span>
+<span id="L24"><span class="lineNum">      24</span>                 :<span class="tlaUNC">           0 :         return TIME_PRIORITY;</span></span>
+<span id="L25"><span class="lineNum">      25</span> [<span class="tlaGBC" title="Branch 0 was taken 39986 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 1135004 times"> + </span>][<span class="tlaGBC" title="Branch &quot;2&quot; was taken 52 times"> + </span><span class="tlaGBC" title="Branch &quot;3&quot; was taken 1134952 times"> + </span>]:<span class="tlaGNC">     1174990 :     else if (header-&gt;getType() != ST_DATA_WITH_QOS || address.isMulticast())</span></span>
+<span id="L26"><span class="lineNum">      26</span>                 :<span class="tlaGNC">       40038 :         return SHARED;</span></span>
+<span id="L27"><span class="lineNum">      27</span>                 :<span class="tlaGNC">     1134952 :     else</span></span>
+<span id="L28"><span class="lineNum">      28</span>                 :<span class="tlaGNC">     1134952 :         return DATA;</span></span>
+<span id="L29"><span class="lineNum">      29</span>                 :<span class="tlaGNC">     1174990 : }</span></span>
+<span id="L30"><span class="lineNum">      30</span>                 :             : </span>
+<span id="L31"><span class="lineNum">      31</span>                 :             : void QoSSequenceNumberAssignment::assignSequenceNumber(const Ptr&lt;Ieee80211DataOrMgmtHeader&gt;&amp; header)</span>
+<span id="L32"><span class="lineNum">      32</span>                 :<span class="tlaGNC">     1174990 : {</span></span>
+<span id="L33"><span class="lineNum">      33</span>                 :<span class="tlaGNC">     1174990 :     CacheType type = getCacheType(header, false);</span></span>
+<span id="L34"><span class="lineNum">      34</span>                 :<span class="tlaGNC">     1174990 :     SequenceNumberCyclic seqNum;</span></span>
+<span id="L35"><span class="lineNum">      35</span>                 :<span class="tlaGNC">     1174990 :     MacAddress address = header-&gt;getReceiverAddress();</span></span>
+<span id="L36"><span class="lineNum">      36</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 1174990 times"> + </span>]:<span class="tlaGNC">     1174990 :     if (type == TIME_PRIORITY) {</span></span>
+<span id="L37"><span class="lineNum">      37</span>                 :             :         // Error in spec?</span>
+<span id="L38"><span class="lineNum">      38</span>                 :             :         // &quot;QoS STA may use values from additional modulo-4096 counters per &lt;Address 1, TID&gt; for sequence numbers assigned to</span>
+<span id="L39"><span class="lineNum">      39</span>                 :             :         // time priority management frames.&quot; 9.3.2.10 Duplicate detection and recovery, But management frames don't have QoS Control field.</span>
+<span id="L40"><span class="lineNum">      40</span>                 :<span class="tlaUNC">           0 :         auto it = lastSentTimePrioritySeqNums.find(address);</span></span>
+<span id="L41"><span class="lineNum">      41</span>         [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span>]:<span class="tlaUNC">           0 :         if (it == lastSentTimePrioritySeqNums.end())</span></span>
+<span id="L42"><span class="lineNum">      42</span>                 :<span class="tlaUNC">           0 :             lastSentTimePrioritySeqNums[address] = seqNum = SequenceNumberCyclic(0);</span></span>
+<span id="L43"><span class="lineNum">      43</span>                 :<span class="tlaUNC">           0 :         else</span></span>
+<span id="L44"><span class="lineNum">      44</span>                 :<span class="tlaUNC">           0 :             it-&gt;second = seqNum = it-&gt;second + 1;</span></span>
+<span id="L45"><span class="lineNum">      45</span>                 :<span class="tlaUNC">           0 :     }</span></span>
+<span id="L46"><span class="lineNum">      46</span>         [<span class="tlaGBC" title="Branch 0 was taken 40038 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 1134952 times"> + </span>]:<span class="tlaGNC">     1174990 :     if (type == SHARED) {</span></span>
+<span id="L47"><span class="lineNum">      47</span>                 :<span class="tlaGNC">       40038 :         auto it = lastSentSharedSeqNums.find(address);</span></span>
+<span id="L48"><span class="lineNum">      48</span>         [<span class="tlaGBC" title="Branch 0 was taken 1456 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 38582 times"> + </span>]:<span class="tlaGNC">       40038 :         if (it == lastSentSharedSeqNums.end())</span></span>
+<span id="L49"><span class="lineNum">      49</span>                 :<span class="tlaGNC">        1456 :             lastSentSharedSeqNums[address] = seqNum = lastSentSharedCounterSeqNum;</span></span>
+<span id="L50"><span class="lineNum">      50</span>                 :<span class="tlaGNC">       38582 :         else {</span></span>
+<span id="L51"><span class="lineNum">      51</span>         [<span class="tlaGBC" title="Branch 0 was taken 34442 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 4140 times"> + </span>]:<span class="tlaGNC">       38582 :             if (it-&gt;second == lastSentSharedCounterSeqNum)</span></span>
+<span id="L52"><span class="lineNum">      52</span>                 :<span class="tlaGNC">       34442 :                 lastSentSharedCounterSeqNum = lastSentSharedCounterSeqNum + 1; // make it different from the last sequence number sent to that RA (spec: &quot;add 2&quot;)</span></span>
+<span id="L53"><span class="lineNum">      53</span>                 :<span class="tlaGNC">       38582 :             it-&gt;second = seqNum = lastSentSharedCounterSeqNum;</span></span>
+<span id="L54"><span class="lineNum">      54</span>                 :<span class="tlaGNC">       38582 :         }</span></span>
+<span id="L55"><span class="lineNum">      55</span>                 :<span class="tlaGNC">       40038 :     }</span></span>
+<span id="L56"><span class="lineNum">      56</span>         [<span class="tlaGBC" title="Branch 0 was taken 1134952 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">     1134952 :     else if (type == DATA) {</span></span>
+<span id="L57"><span class="lineNum">      57</span>                 :<span class="tlaGNC">     1134952 :         const Ptr&lt;const Ieee80211DataHeader&gt;&amp; qosDataHeader = dynamicPtrCast&lt;const Ieee80211DataHeader&gt;(header);</span></span>
+<span id="L58"><span class="lineNum">      58</span>                 :<span class="tlaGNC">     1134952 :         Key key(header-&gt;getReceiverAddress(), qosDataHeader-&gt;getTid());</span></span>
+<span id="L59"><span class="lineNum">      59</span>                 :<span class="tlaGNC">     1134952 :         auto it = lastSentSeqNums.find(key);</span></span>
+<span id="L60"><span class="lineNum">      60</span>         [<span class="tlaGBC" title="Branch 0 was taken 828 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 1134124 times"> + </span>]:<span class="tlaGNC">     1134952 :         if (it == lastSentSeqNums.end())</span></span>
+<span id="L61"><span class="lineNum">      61</span>                 :<span class="tlaGNC">         828 :             lastSentSeqNums[key] = seqNum = SequenceNumberCyclic(0);</span></span>
+<span id="L62"><span class="lineNum">      62</span>                 :<span class="tlaGNC">     1134124 :         else</span></span>
+<span id="L63"><span class="lineNum">      63</span>                 :<span class="tlaGNC">     1134124 :             it-&gt;second = seqNum = it-&gt;second + 1;</span></span>
+<span id="L64"><span class="lineNum">      64</span>                 :<span class="tlaGNC">     1134952 :     }</span></span>
+<span id="L65"><span class="lineNum">      65</span>                 :<span class="tlaUNC">           0 :     else</span></span>
+<span id="L66"><span class="lineNum">      66</span>                 :<span class="tlaGNC">     1134952 :         ASSERT(false);</span></span>
+<span id="L67"><span class="lineNum">      67</span>                 :             : </span>
+<span id="L68"><span class="lineNum">      68</span>                 :<span class="tlaGNC">     1174990 :     header-&gt;setSequenceNumber(seqNum);</span></span>
+<span id="L69"><span class="lineNum">      69</span>                 :<span class="tlaGNC">     1174990 : }</span></span>
+<span id="L70"><span class="lineNum">      70</span>                 :             : </span>
+<span id="L71"><span class="lineNum">      71</span>                 :             : } /* namespace ieee80211 */</span>
+<span id="L72"><span class="lineNum">      72</span>                 :             : } /* namespace inet */</span>
+<span id="L73"><span class="lineNum">      73</span>                 :             : </span>
+        </pre>
+              </td>
+            </tr>
+          </table>
+          <br>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="ruler"><img src="../../../../glass.png" width=3 height=3 alt=""></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com//linux-test-project/lcov" target="_parent">LCOV version 2.0-1</a></td></tr>
+          </table>
+          <br>
+
+</body>
+</html>

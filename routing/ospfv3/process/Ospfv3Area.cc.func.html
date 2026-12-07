@@ -1,0 +1,661 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>LCOV - inet - routing/ospfv3/process/Ospfv3Area.cc - functions</title>
+  <link rel="stylesheet" type="text/css" href="../../../gcov.css">
+</head>
+
+<body>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="title">LCOV - code coverage report</td></tr>
+            <tr><td class="ruler"><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+
+            <tr>
+              <td width="100%">
+                <table cellpadding=1 border=0 width="100%">
+          <tr>
+            <td width="10%" class="headerItem">Current view:</td>
+            <td width="10%" class="headerValue"><a href="../../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory routing/ospfv3/process">routing/ospfv3/process</a> - Ospfv3Area.cc<span style="font-size: 80%;"> (<a href="Ospfv3Area.cc.gcov.html" title="Click to go to source detail">source</a> / functions)</span></td>
+            <td width="5%"></td>
+            <td width="5%"></td>
+            <td width="5%" class="headerCovTableHead">Coverage</td>
+            <td width="5%" class="headerCovTableHead" title="Covered + Uncovered code">Total</td>
+            <td width="5%" class="headerCovTableHead" title="Exercised code only">Hit</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test:</td>
+            <td class="headerValue">inet</td>
+            <td></td>
+            <td class="headerItem">Lines:</td>
+            <td class="headerCovTableEntryLo">69.4&nbsp;%</td>
+            <td class="headerCovTableEntry">2878</td>
+            <td class="headerCovTableEntry">1998</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test Date:</td>
+            <td class="headerValue">2026-12-07 00:36:55</td>
+            <td></td>
+            <td class="headerItem">Functions:</td>
+            <td class="headerCovTableEntryMed">81.9&nbsp;%</td>
+            <td class="headerCovTableEntry">72</td>
+            <td class="headerCovTableEntry">59</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td class="headerItem">Branches:</td>
+            <td class="headerCovTableEntryLo">59.8&nbsp;%</td>
+            <td class="headerCovTableEntry">1568</td>
+            <td class="headerCovTableEntry">938</td>
+          </tr>
+                  <tr><td><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr><td class="ruler"><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+          </table>
+
+          <center>
+          <table cellpadding=1 cellspacing=1 border=0>
+            <tr><td><br></td></tr>
+            <tr>
+              <td class="tableHead">Function Name <span  title="Click to sort table by function name" class="tableHeadSort"><img src="../../../glass.png" width=10 height=14 alt="Sort by function name" title="Click to sort table by function name" border=0></span></td>
+              
+              <td class="tableHead">Hit count <span  title="Click to sort table by function hit count" class="tableHeadSort"><a href="Ospfv3Area.cc.func-c.html"><img src="../../../updown.png" width=10 height=14 alt="Sort by function hit count" title="Click to sort table by function hit count" border=0></a></span></td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1327">inet::ospfv3::Ospfv3Area::InterAreaPrefixLSAAlreadyExists(inet::ospfv3::Ospfv3InterAreaPrefixLsa const*)</a></td>
+              
+              <td class="coverFnHi">1622</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1551">inet::ospfv3::Ospfv3Area::IntraAreaPrefixLSAAlreadyExists(inet::ospfv3::Ospfv3IntraAreaPrefixLsa const*)</a></td>
+              
+              <td class="coverFnHi">2472</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L15">inet::ospfv3::Ospfv3Area::Ospfv3Area(inet::Ipv4Address, inet::ospfv3::Ospfv3Instance*, inet::ospfv3::Ospfv3AreaType)</a></td>
+              
+              <td class="coverFnHi">332</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1917">inet::ospfv3::Ospfv3Area::addAddressRange(inet::ospfv3::Ipv4AddressRange, bool)</a></td>
+              
+              <td class="coverFnHi">156</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1863">inet::ospfv3::Ospfv3Area::addAddressRange(inet::ospfv3::Ipv6AddressRange, bool)</a></td>
+              
+              <td class="coverFnHi">898</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L107">inet::ospfv3::Ospfv3Area::addInterface(inet::ospfv3::Ospfv3Interface*)</a></td>
+              
+              <td class="coverFnHi">482</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L2406">inet::ospfv3::Ospfv3Area::addRouterEntry(inet::ospfv3::RouterLSA*, inet::ospfv3::LSAKeyType, std::vector&lt;inet::ospfv3::Ospfv3RoutingTableEntry*, std::allocator&lt;inet::ospfv3::Ospfv3RoutingTableEntry*&gt; &gt;&amp;, std::vector&lt;inet::ospfv3::Ospfv3Ipv4RoutingTableEntry*, std::allocator&lt;inet::ospfv3::Ospfv3Ipv4RoutingTableEntry*&gt; &gt;&amp;)</a></td>
+              
+              <td class="coverFnHi">7868</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L159">inet::ospfv3::Ospfv3Area::ageDatabase()</a></td>
+              
+              <td class="coverFnHi">161050</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L2661">inet::ospfv3::Ospfv3Area::calculateInterAreaRoutes(std::vector&lt;inet::ospfv3::Ospfv3RoutingTableEntry*, std::allocator&lt;inet::ospfv3::Ospfv3RoutingTableEntry*&gt; &gt;&amp;, std::vector&lt;inet::ospfv3::Ospfv3Ipv4RoutingTableEntry*, std::allocator&lt;inet::ospfv3::Ospfv3Ipv4RoutingTableEntry*&gt; &gt;&amp;)</a></td>
+              
+              <td class="coverFnHi">5523</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L3070">inet::ospfv3::Ospfv3Area::calculateNextHops(inet::ospfv3::Ospfv3Lsa*, inet::ospfv3::Ospfv3Lsa*) const</a></td>
+              
+              <td class="coverFnHi">12742</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1970">inet::ospfv3::Ospfv3Area::calculateShortestPathTree(std::vector&lt;inet::ospfv3::Ospfv3RoutingTableEntry*, std::allocator&lt;inet::ospfv3::Ospfv3RoutingTableEntry*&gt; &gt;&amp;, std::vector&lt;inet::ospfv3::Ospfv3Ipv4RoutingTableEntry*, std::allocator&lt;inet::ospfv3::Ospfv3Ipv4RoutingTableEntry*&gt; &gt;&amp;)</a></td>
+              
+              <td class="coverFnHi">7571</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L2636">inet::ospfv3::Ospfv3Area::createRoutingTableEntryFromInterAreaPrefixLSA(inet::ospfv3::InterAreaPrefixLSA const&amp;, unsigned short, inet::ospfv3::Ospfv3Ipv4RoutingTableEntry const&amp;) const</a></td>
+              
+              <td class="coverFnHi">255</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L2605">inet::ospfv3::Ospfv3Area::createRoutingTableEntryFromInterAreaPrefixLSA(inet::ospfv3::InterAreaPrefixLSA const&amp;, unsigned short, inet::ospfv3::Ospfv3RoutingTableEntry const&amp;) const</a></td>
+              
+              <td class="coverFnHi">6286</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L3477">inet::ospfv3::Ospfv3Area::debugDump()</a></td>
+              
+              <td class="coverFnHi">332</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L874">inet::ospfv3::Ospfv3Area::deleteRouterLSA(int)</a></td>
+              
+              <td class="coverFnHi">493</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L3483">inet::ospfv3::Ospfv3Area::detailedInfo[abi:cxx11]() const</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1340">inet::ospfv3::Ospfv3Area::findInterAreaPrefixLSAbyAddress(inet::L3Address, int)</a></td>
+              
+              <td class="coverFnHi">152</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1779">inet::ospfv3::Ospfv3Area::findIntraAreaPrefixByAddress(inet::L3Address, int)</a></td>
+              
+              <td class="coverFnHi">132</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1790">inet::ospfv3::Ospfv3Area::findIntraAreaPrefixLSAByReference(inet::ospfv3::LSAKeyType)</a></td>
+              
+              <td class="coverFnHi">14932</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L140">inet::ospfv3::Ospfv3Area::findLSA(inet::ospfv3::LSAKeyType)</a></td>
+              
+              <td class="coverFnHi">2480</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1088">inet::ospfv3::Ospfv3Area::findNetworkLSA(unsigned int, inet::Ipv4Address)</a></td>
+              
+              <td class="coverFnHi">14035</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1098">inet::ospfv3::Ospfv3Area::findNetworkLSAByLSID(inet::Ipv4Address)</a></td>
+              
+              <td class="coverFnHi">100</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L953">inet::ospfv3::Ospfv3Area::findRouterLSA(inet::Ipv4Address)</a></td>
+              
+              <td class="coverFnHi">18534</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L963">inet::ospfv3::Ospfv3Area::findRouterLSAByID(inet::Ipv4Address)</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L2541">inet::ospfv3::Ospfv3Area::findSameOrWorseCostRoute(std::vector&lt;inet::ospfv3::Ospfv3Ipv4RoutingTableEntry*, std::allocator&lt;inet::ospfv3::Ospfv3Ipv4RoutingTableEntry*&gt; &gt; const&amp;, inet::ospfv3::InterAreaPrefixLSA const&amp;, unsigned short, bool&amp;, std::__cxx11::list&lt;inet::ospfv3::Ospfv3Ipv4RoutingTableEntry*, std::allocator&lt;inet::ospfv3::Ospfv3Ipv4RoutingTableEntry*&gt; &gt;&amp;) const</a></td>
+              
+              <td class="coverFnHi">255</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L2480">inet::ospfv3::Ospfv3Area::findSameOrWorseCostRoute(std::vector&lt;inet::ospfv3::Ospfv3RoutingTableEntry*, std::allocator&lt;inet::ospfv3::Ospfv3RoutingTableEntry*&gt; &gt; const&amp;, inet::ospfv3::InterAreaPrefixLSA const&amp;, unsigned short, bool&amp;, std::__cxx11::list&lt;inet::ospfv3::Ospfv3RoutingTableEntry*, std::allocator&lt;inet::ospfv3::Ospfv3RoutingTableEntry*&gt; &gt;&amp;) const</a></td>
+              
+              <td class="coverFnHi">6478</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L114">inet::ospfv3::Ospfv3Area::findVirtualLink(inet::Ipv4Address)</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L899">inet::ospfv3::Ospfv3Area::floodLSA(inet::ospfv3::Ospfv3Lsa const*, inet::ospfv3::Ospfv3Interface*, inet::ospfv3::Ospfv3Neighbor*)</a></td>
+              
+              <td class="coverFnHi">11499</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L84">inet::ospfv3::Ospfv3Area::getInterfaceById(int)</a></td>
+              
+              <td class="coverFnHi">69985</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L127">inet::ospfv3::Ospfv3Area::getInterfaceByIndex(inet::Ipv4Address)</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L101">inet::ospfv3::Ospfv3Area::getInterfaceByIndex(int)</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1800">inet::ospfv3::Ospfv3Area::getLSAbyKey(inet::ospfv3::LSAKeyType)</a></td>
+              
+              <td class="coverFnHi">38180</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L90">inet::ospfv3::Ospfv3Area::getNetworkLSAInterface(inet::Ipv4Address)</a></td>
+              
+              <td class="coverFnHi">190571</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1015">inet::ospfv3::Ospfv3Area::getNetworkLSAbyKey(inet::ospfv3::LSAKeyType)</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1764">inet::ospfv3::Ospfv3Area::getNewIntraAreaPrefixLinkStateID()</a></td>
+              
+              <td class="coverFnHi">983</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1080">inet::ospfv3::Ospfv3Area::getNewNetworkLinkStateID()</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L151">inet::ospfv3::Ospfv3Area::getNewRouterLinkStateID()</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L789">inet::ospfv3::Ospfv3Area::getRouterLSAbyKey(inet::ospfv3::LSAKeyType)</a></td>
+              
+              <td class="coverFnHi">970</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1959">inet::ospfv3::Ospfv3Area::hasAddressRange(inet::ospfv3::Ipv4AddressRange) const</a></td>
+              
+              <td class="coverFnHi">760</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1905">inet::ospfv3::Ospfv3Area::hasAddressRange(inet::ospfv3::Ipv6AddressRange) const</a></td>
+              
+              <td class="coverFnHi">29805</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L914">inet::ospfv3::Ospfv3Area::hasAnyNeighborInStates(int) const</a></td>
+              
+              <td class="coverFnHi">589</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L924">inet::ospfv3::Ospfv3Area::hasAnyPassiveInterface() const</a></td>
+              
+              <td class="coverFnHi">986</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L79">inet::ospfv3::Ospfv3Area::hasInterface(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;)</a></td>
+              
+              <td class="coverFnHi">482</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L3002">inet::ospfv3::Ospfv3Area::hasLink(inet::ospfv3::Ospfv3Lsa*, inet::ospfv3::Ospfv3Lsa*) const</a></td>
+              
+              <td class="coverFnHi">27419</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L55">inet::ospfv3::Ospfv3Area::init()</a></td>
+              
+              <td class="coverFnHi">332</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1253">inet::ospfv3::Ospfv3Area::installInterAreaPrefixLSA(inet::ospfv3::Ospfv3InterAreaPrefixLsa const*)</a></td>
+              
+              <td class="coverFnHi">3144</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1586">inet::ospfv3::Ospfv3Area::installIntraAreaPrefixLSA(inet::ospfv3::Ospfv3IntraAreaPrefixLsa const*)</a></td>
+              
+              <td class="coverFnHi">2881</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1025">inet::ospfv3::Ospfv3Area::installNetworkLSA(inet::ospfv3::Ospfv3NetworkLsa const*)</a></td>
+              
+              <td class="coverFnHi">754</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L800">inet::ospfv3::Ospfv3Area::installRouterLSA(inet::ospfv3::Ospfv3RouterLsa const*)</a></td>
+              
+              <td class="coverFnHi">4579</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1308">inet::ospfv3::Ospfv3Area::interAreaPrefixLSADiffersFrom(inet::ospfv3::Ospfv3InterAreaPrefixLsa*, inet::ospfv3::Ospfv3InterAreaPrefixLsa const*)</a></td>
+              
+              <td class="coverFnHi">1148</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1724">inet::ospfv3::Ospfv3Area::intraAreaPrefixLSADiffersFrom(inet::ospfv3::Ospfv3IntraAreaPrefixLsa*, inet::ospfv3::Ospfv3IntraAreaPrefixLsa const*)</a></td>
+              
+              <td class="coverFnHi">728</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L942">inet::ospfv3::Ospfv3Area::isOnAnyRetransmissionList(inet::ospfv3::LSAKeyType) const</a></td>
+              
+              <td class="coverFnHi">1447</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1053">inet::ospfv3::Ospfv3Area::networkLSADiffersFrom(inet::ospfv3::Ospfv3NetworkLsa*, inet::ospfv3::Ospfv3NetworkLsa const*)</a></td>
+              
+              <td class="coverFnHi">208</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L3058">inet::ospfv3::Ospfv3Area::nextHopAlreadyExists(std::vector&lt;inet::ospfv3::NextHop, std::allocator&lt;inet::ospfv3::NextHop&gt; &gt;*, inet::ospfv3::NextHop) const</a></td>
+              
+              <td class="coverFnHi">14128</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1213">inet::ospfv3::Ospfv3Area::originateDefaultInterAreaPrefixLSA(inet::ospfv3::Ospfv3Area*)</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1109">inet::ospfv3::Ospfv3Area::originateInterAreaPrefixLSA(inet::ospfv3::Ospfv3IntraAreaPrefixLsa*, inet::ospfv3::Ospfv3Area*, bool)</a></td>
+              
+              <td class="coverFnHi">769</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1167">inet::ospfv3::Ospfv3Area::originateInterAreaPrefixLSA(inet::ospfv3::Ospfv3Lsa const*, inet::ospfv3::Ospfv3Area*)</a></td>
+              
+              <td class="coverFnHi">630</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1351">inet::ospfv3::Ospfv3Area::originateIntraAreaPrefixLSA()</a></td>
+              
+              <td class="coverFnHi">791</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1467">inet::ospfv3::Ospfv3Area::originateNetIntraAreaPrefixLSA(inet::ospfv3::NetworkLSA*, inet::ospfv3::Ospfv3Interface*, bool)</a></td>
+              
+              <td class="coverFnHi">192</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L974">inet::ospfv3::Ospfv3Area::originateNetworkLSA(inet::ospfv3::Ospfv3Interface*)</a></td>
+              
+              <td class="coverFnHi">466</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L656">inet::ospfv3::Ospfv3Area::originateRouterLSA()</a></td>
+              
+              <td class="coverFnHi">2240</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L3349">inet::ospfv3::Ospfv3Area::recheckInterAreaPrefixLSAs(std::vector&lt;inet::ospfv3::Ospfv3Ipv4RoutingTableEntry*, std::allocator&lt;inet::ospfv3::Ospfv3Ipv4RoutingTableEntry*&gt; &gt;&amp;)</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L3220">inet::ospfv3::Ospfv3Area::recheckInterAreaPrefixLSAs(std::vector&lt;inet::ospfv3::Ospfv3RoutingTableEntry*, std::allocator&lt;inet::ospfv3::Ospfv3RoutingTableEntry*&gt; &gt;&amp;)</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L934">inet::ospfv3::Ospfv3Area::removeFromAllRetransmissionLists(inet::ospfv3::LSAKeyType)</a></td>
+              
+              <td class="coverFnHi">9546</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L757">inet::ospfv3::Ospfv3Area::routerLSAAlreadyExists(inet::ospfv3::RouterLSA*)</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L835">inet::ospfv3::Ospfv3Area::routerLSADiffersFrom(inet::ospfv3::Ospfv3RouterLsa*, inet::ospfv3::Ospfv3RouterLsa const*)</a></td>
+              
+              <td class="coverFnHi">3776</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1772">inet::ospfv3::Ospfv3Area::subtractIntraAreaPrefixLinkStateID()</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1299">inet::ospfv3::Ospfv3Area::updateInterAreaPrefixLSA(inet::ospfv3::InterAreaPrefixLSA*, inet::ospfv3::Ospfv3InterAreaPrefixLsa const*)</a></td>
+              
+              <td class="coverFnHi">1036</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1710">inet::ospfv3::Ospfv3Area::updateIntraAreaPrefixLSA(inet::ospfv3::IntraAreaPrefixLSA*, inet::ospfv3::Ospfv3IntraAreaPrefixLsa const*)</a></td>
+              
+              <td class="coverFnHi">728</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L1044">inet::ospfv3::Ospfv3Area::updateNetworkLSA(inet::ospfv3::NetworkLSA*, inet::ospfv3::Ospfv3NetworkLsa const*)</a></td>
+              
+              <td class="coverFnHi">208</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L820">inet::ospfv3::Ospfv3Area::updateRouterLSA(inet::ospfv3::RouterLSA*, inet::ospfv3::Ospfv3RouterLsa const*)</a></td>
+              
+              <td class="coverFnHi">3776</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="Ospfv3Area.cc.gcov.html#L26">inet::ospfv3::Ospfv3Area::~Ospfv3Area()</a></td>
+              
+              <td class="coverFnHi">332</td>
+              
+              
+              
+            </tr>
+          </table>
+          <br>
+          </center>
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="ruler"><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com//linux-test-project/lcov" target="_parent">LCOV version 2.0-1</a></td></tr>
+          </table>
+          <br>
+
+</body>
+</html>
