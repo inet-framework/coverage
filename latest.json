@@ -2,16 +2,16 @@
  "areas": {
   "src/inet/applications": {
    "branches": {
-    "found": 3626,
-    "hit": 1924
+    "found": 3630,
+    "hit": 1934
    },
    "functions": {
     "found": 834,
-    "hit": 619
+    "hit": 620
    },
    "lines": {
-    "found": 10868,
-    "hit": 7294
+    "found": 10874,
+    "hit": 7314
    }
   },
   "src/inet/clock": {
@@ -30,16 +30,16 @@
   },
   "src/inet/common": {
    "branches": {
-    "found": 8286,
-    "hit": 4441
+    "found": 8288,
+    "hit": 4450
    },
    "functions": {
-    "found": 21244,
-    "hit": 13848
+    "found": 21289,
+    "hit": 13908
    },
    "lines": {
-    "found": 22637,
-    "hit": 13686
+    "found": 22643,
+    "hit": 13724
    }
   },
   "src/inet/emulation": {
@@ -52,7 +52,7 @@
     "hit": 0
    },
    "lines": {
-    "found": 832,
+    "found": 831,
     "hit": 0
    }
   },
@@ -72,30 +72,30 @@
   },
   "src/inet/linklayer": {
    "branches": {
-    "found": 14958,
-    "hit": 10822
+    "found": 16536,
+    "hit": 12091
    },
    "functions": {
-    "found": 3032,
-    "hit": 2506
+    "found": 3135,
+    "hit": 2607
    },
    "lines": {
-    "found": 33372,
-    "hit": 26549
+    "found": 34927,
+    "hit": 28020
    }
   },
   "src/inet/mobility": {
    "branches": {
-    "found": 1450,
-    "hit": 836
+    "found": 1452,
+    "hit": 839
    },
    "functions": {
     "found": 322,
     "hit": 245
    },
    "lines": {
-    "found": 3563,
-    "hit": 2633
+    "found": 3562,
+    "hit": 2638
    }
   },
   "src/inet/networklayer": {
@@ -142,16 +142,16 @@
   },
   "src/inet/physicallayer": {
    "branches": {
-    "found": 7070,
-    "hit": 4043
+    "found": 7098,
+    "hit": 4064
    },
    "functions": {
-    "found": 3125,
-    "hit": 2174
+    "found": 3128,
+    "hit": 2181
    },
    "lines": {
-    "found": 17135,
-    "hit": 12701
+    "found": 17210,
+    "hit": 12787
    }
   },
   "src/inet/power": {
@@ -206,46 +206,46 @@
     "hit": 2221
    },
    "lines": {
-    "found": 33742,
-    "hit": 24326
+    "found": 33744,
+    "hit": 24328
    }
   },
   "src/inet/transportlayer": {
    "branches": {
-    "found": 15210,
-    "hit": 9960
+    "found": 15424,
+    "hit": 10132
    },
    "functions": {
-    "found": 2461,
-    "hit": 1976
+    "found": 2476,
+    "hit": 1990
    },
    "lines": {
-    "found": 35566,
-    "hit": 25461
+    "found": 35834,
+    "hit": 25672
    }
   },
   "src/inet/visualizer": {
    "branches": {
     "found": 3584,
-    "hit": 660
+    "hit": 677
    },
    "functions": {
     "found": 913,
-    "hit": 217
+    "hit": 221
    },
    "lines": {
     "found": 10129,
-    "hit": 2045
+    "hit": 2135
    }
   }
  },
  "change": {
-  "branches": 3.6896,
-  "functions": 0.4797,
-  "lines": 0.9178
+  "branches": 0.4117,
+  "functions": 0.1798,
+  "lines": 0.2756
  },
- "commit": "f3fad51f97e1fc174a26e04909e71271b7880283",
- "date": "2026-12-06T21:30:13Z",
+ "commit": "7705125585a7c598817b67360877233e0090e23c",
+ "date": "2026-12-11T14:40:06Z",
  "files": {
   "src/inet/applications/base/ApplicationBase.cc": {
    "branches": {
@@ -725,16 +725,16 @@
   },
   "src/inet/applications/pingapp/PingApp.cc": {
    "branches": {
-    "found": 156,
-    "hit": 131
+    "found": 160,
+    "hit": 135
    },
    "functions": {
     "found": 20,
     "hit": 20
    },
    "lines": {
-    "found": 406,
-    "hit": 373
+    "found": 412,
+    "hit": 379
    }
   },
   "src/inet/applications/pingapp/PingApp.h": {
@@ -1146,15 +1146,15 @@
   "src/inet/applications/tcpapp/TcpEchoApp.cc": {
    "branches": {
     "found": 28,
-    "hit": 16
+    "hit": 22
    },
    "functions": {
     "found": 16,
-    "hit": 15
+    "hit": 16
    },
    "lines": {
     "found": 140,
-    "hit": 117
+    "hit": 131
    }
   },
   "src/inet/applications/tcpapp/TcpEchoApp.h": {
@@ -2237,30 +2237,30 @@
   },
   "src/inet/common/BitVector.cc": {
    "branches": {
-    "found": 64,
-    "hit": 31
+    "found": 52,
+    "hit": 21
    },
    "functions": {
-    "found": 20,
-    "hit": 14
+    "found": 16,
+    "hit": 10
    },
    "lines": {
-    "found": 148,
-    "hit": 86
+    "found": 120,
+    "hit": 60
    }
   },
   "src/inet/common/BitVector.h": {
    "branches": {
-    "found": 0,
-    "hit": 0
+    "found": 10,
+    "hit": 8
    },
    "functions": {
-    "found": 6,
-    "hit": 5
+    "found": 10,
+    "hit": 9
    },
    "lines": {
-    "found": 7,
-    "hit": 6
+    "found": 33,
+    "hit": 30
    }
   },
   "src/inet/common/Cable.cc": {
@@ -2311,8 +2311,8 @@
     "hit": 6
    },
    "functions": {
-    "found": 430,
-    "hit": 423
+    "found": 431,
+    "hit": 424
    },
    "lines": {
     "found": 22,
@@ -2574,7 +2574,7 @@
   "src/inet/common/INETUtils.cc": {
    "branches": {
     "found": 56,
-    "hit": 33
+    "hit": 35
    },
    "functions": {
     "found": 22,
@@ -2634,11 +2634,11 @@
    },
    "functions": {
     "found": 28,
-    "hit": 13
+    "hit": 14
    },
    "lines": {
     "found": 89,
-    "hit": 49
+    "hit": 50
    }
   },
   "src/inet/common/IVisitor.h": {
@@ -2745,8 +2745,8 @@
     "hit": 10
    },
    "functions": {
-    "found": 8064,
-    "hit": 6414
+    "found": 8086,
+    "hit": 6441
    },
    "lines": {
     "found": 87,
@@ -3263,8 +3263,8 @@
     "hit": 1
    },
    "functions": {
-    "found": 1639,
-    "hit": 1321
+    "found": 1647,
+    "hit": 1331
    },
    "lines": {
     "found": 17,
@@ -3315,16 +3315,16 @@
   },
   "src/inet/common/ResultRecorders.cc": {
    "branches": {
-    "found": 28,
-    "hit": 21
+    "found": 32,
+    "hit": 24
    },
    "functions": {
-    "found": 24,
-    "hit": 11
+    "found": 25,
+    "hit": 12
    },
    "lines": {
-    "found": 139,
-    "hit": 83
+    "found": 147,
+    "hit": 90
    }
   },
   "src/inet/common/ResultRecorders.h": {
@@ -4352,7 +4352,7 @@
   "src/inet/common/geometry/common/CanvasProjection.cc": {
    "branches": {
     "found": 80,
-    "hit": 58
+    "hit": 59
    },
    "functions": {
     "found": 18,
@@ -4408,15 +4408,15 @@
   "src/inet/common/geometry/common/EquirectangularProjection.cc": {
    "branches": {
     "found": 34,
-    "hit": 9
+    "hit": 14
    },
    "functions": {
     "found": 9,
-    "hit": 3
+    "hit": 7
    },
    "lines": {
     "found": 104,
-    "hit": 53
+    "hit": 79
    }
   },
   "src/inet/common/geometry/common/EquirectangularProjection.h": {
@@ -4426,11 +4426,11 @@
    },
    "functions": {
     "found": 8,
-    "hit": 2
+    "hit": 7
    },
    "lines": {
     "found": 8,
-    "hit": 2
+    "hit": 7
    }
   },
   "src/inet/common/geometry/common/EulerAngles.h": {
@@ -4495,7 +4495,7 @@
     "hit": 6
    },
    "functions": {
-    "found": 10,
+    "found": 11,
     "hit": 9
    },
    "lines": {
@@ -5475,8 +5475,8 @@
     "hit": 36
    },
    "functions": {
-    "found": 816,
-    "hit": 652
+    "found": 818,
+    "hit": 654
    },
    "lines": {
     "found": 455,
@@ -5685,12 +5685,12 @@
     "hit": 63
    },
    "functions": {
-    "found": 1151,
-    "hit": 683
+    "found": 1161,
+    "hit": 692
    },
    "lines": {
     "found": 203,
-    "hit": 148
+    "hit": 149
    }
   },
   "src/inet/common/packet/chunk/EmptyChunk.cc": {
@@ -6725,7 +6725,7 @@
     "hit": 0
    },
    "lines": {
-    "found": 173,
+    "found": 172,
     "hit": 0
    }
   },
@@ -7222,7 +7222,7 @@
   "src/inet/linklayer/common/QosClassifier.cc": {
    "branches": {
     "found": 62,
-    "hit": 34
+    "hit": 36
    },
    "functions": {
     "found": 7,
@@ -7230,7 +7230,7 @@
    },
    "lines": {
     "found": 131,
-    "hit": 95
+    "hit": 99
    }
   },
   "src/inet/linklayer/common/QosClassifier.h": {
@@ -8636,7 +8636,7 @@
   "src/inet/linklayer/ieee80211/mac/Rx.cc": {
    "branches": {
     "found": 286,
-    "hit": 222
+    "hit": 221
    },
    "functions": {
     "found": 27,
@@ -8705,16 +8705,16 @@
   },
   "src/inet/linklayer/ieee80211/mac/aggregation/BasicMsduAggregationPolicy.cc": {
    "branches": {
-    "found": 32,
-    "hit": 30
+    "found": 48,
+    "hit": 42
    },
    "functions": {
-    "found": 4,
-    "hit": 4
+    "found": 6,
+    "hit": 6
    },
    "lines": {
-    "found": 60,
-    "hit": 59
+    "found": 90,
+    "hit": 87
    }
   },
   "src/inet/linklayer/ieee80211/mac/aggregation/MpduAggregation.cc": {
@@ -8751,12 +8751,12 @@
     "hit": 32
    },
    "functions": {
-    "found": 3,
-    "hit": 3
+    "found": 4,
+    "hit": 4
    },
    "lines": {
-    "found": 84,
-    "hit": 84
+    "found": 88,
+    "hit": 88
    }
   },
   "src/inet/linklayer/ieee80211/mac/aggregation/MsduDeaggregation.cc": {
@@ -8776,7 +8776,7 @@
   "src/inet/linklayer/ieee80211/mac/blockack/BlockAckRecord.cc": {
    "branches": {
     "found": 36,
-    "hit": 34
+    "hit": 33
    },
    "functions": {
     "found": 11,
@@ -8808,11 +8808,11 @@
    },
    "functions": {
     "found": 34,
-    "hit": 27
+    "hit": 28
    },
    "lines": {
     "found": 57,
-    "hit": 50
+    "hit": 51
    }
   },
   "src/inet/linklayer/ieee80211/mac/blockack/OriginatorBlockAckAgreementHandler.cc": {
@@ -8916,7 +8916,7 @@
   "src/inet/linklayer/ieee80211/mac/blockack/RecipientBlockAckAgreementHandler.cc": {
    "branches": {
     "found": 48,
-    "hit": 29
+    "hit": 30
    },
    "functions": {
     "found": 17,
@@ -8985,22 +8985,22 @@
   },
   "src/inet/linklayer/ieee80211/mac/blockackreordering/BlockAckReordering.cc": {
    "branches": {
-    "found": 132,
-    "hit": 96
+    "found": 156,
+    "hit": 118
    },
    "functions": {
-    "found": 17,
-    "hit": 14
+    "found": 19,
+    "hit": 16
    },
    "lines": {
-    "found": 228,
-    "hit": 178
+    "found": 257,
+    "hit": 206
    }
   },
   "src/inet/linklayer/ieee80211/mac/blockackreordering/ReceiveBuffer.cc": {
    "branches": {
-    "found": 26,
-    "hit": 21
+    "found": 28,
+    "hit": 23
    },
    "functions": {
     "found": 5,
@@ -9028,7 +9028,7 @@
   "src/inet/linklayer/ieee80211/mac/channelaccess/Dcaf.cc": {
    "branches": {
     "found": 18,
-    "hit": 15
+    "hit": 16
    },
    "functions": {
     "found": 9,
@@ -9097,16 +9097,16 @@
   },
   "src/inet/linklayer/ieee80211/mac/channelaccess/Edcaf.h": {
    "branches": {
-    "found": 0,
-    "hit": 0
+    "found": 2,
+    "hit": 2
    },
    "functions": {
-    "found": 13,
-    "hit": 13
+    "found": 18,
+    "hit": 18
    },
    "lines": {
-    "found": 13,
-    "hit": 13
+    "found": 21,
+    "hit": 21
    }
   },
   "src/inet/linklayer/ieee80211/mac/channelaccess/Hcca.cc": {
@@ -9577,12 +9577,12 @@
     "hit": 0
    },
    "functions": {
-    "found": 1,
-    "hit": 1
+    "found": 2,
+    "hit": 2
    },
    "lines": {
-    "found": 1,
-    "hit": 1
+    "found": 2,
+    "hit": 2
    }
   },
   "src/inet/linklayer/ieee80211/mac/contract/IMsduDeaggregation.h": {
@@ -9670,6 +9670,20 @@
    }
   },
   "src/inet/linklayer/ieee80211/mac/contract/IOriginatorQoSAckPolicy.h": {
+   "branches": {
+    "found": 0,
+    "hit": 0
+   },
+   "functions": {
+    "found": 4,
+    "hit": 4
+   },
+   "lines": {
+    "found": 4,
+    "hit": 4
+   }
+  },
+  "src/inet/linklayer/ieee80211/mac/contract/IOriginatorQosMacDataService.h": {
    "branches": {
     "found": 0,
     "hit": 0
@@ -9885,12 +9899,12 @@
     "hit": 0
    },
    "functions": {
-    "found": 1,
-    "hit": 1
+    "found": 2,
+    "hit": 2
    },
    "lines": {
-    "found": 1,
-    "hit": 1
+    "found": 2,
+    "hit": 2
    }
   },
   "src/inet/linklayer/ieee80211/mac/contract/IRtsProcedure.h": {
@@ -9993,16 +10007,16 @@
   },
   "src/inet/linklayer/ieee80211/mac/coordinationfunction/Hcf.cc": {
    "branches": {
-    "found": 1642,
-    "hit": 1381
+    "found": 2620,
+    "hit": 2181
    },
    "functions": {
-    "found": 90,
-    "hit": 86
+    "found": 133,
+    "hit": 127
    },
    "lines": {
-    "found": 2194,
-    "hit": 2012
+    "found": 3224,
+    "hit": 2985
    }
   },
   "src/inet/linklayer/ieee80211/mac/coordinationfunction/Hcf.h": {
@@ -10092,7 +10106,7 @@
   "src/inet/linklayer/ieee80211/mac/fragmentation/BasicReassembly.cc": {
    "branches": {
     "found": 44,
-    "hit": 35
+    "hit": 34
    },
    "functions": {
     "found": 3,
@@ -10100,7 +10114,7 @@
    },
    "lines": {
     "found": 71,
-    "hit": 63
+    "hit": 61
    }
   },
   "src/inet/linklayer/ieee80211/mac/fragmentation/BasicReassembly.h": {
@@ -10161,30 +10175,30 @@
   },
   "src/inet/linklayer/ieee80211/mac/framesequence/FrameSequenceContext.cc": {
    "branches": {
-    "found": 70,
-    "hit": 57
+    "found": 110,
+    "hit": 89
    },
    "functions": {
-    "found": 15,
-    "hit": 15
+    "found": 18,
+    "hit": 18
    },
    "lines": {
-    "found": 84,
-    "hit": 81
+    "found": 107,
+    "hit": 103
    }
   },
   "src/inet/linklayer/ieee80211/mac/framesequence/FrameSequenceContext.h": {
    "branches": {
-    "found": 4,
-    "hit": 3
+    "found": 10,
+    "hit": 8
    },
    "functions": {
-    "found": 13,
-    "hit": 12
+    "found": 14,
+    "hit": 13
    },
    "lines": {
-    "found": 19,
-    "hit": 18
+    "found": 20,
+    "hit": 19
    }
   },
   "src/inet/linklayer/ieee80211/mac/framesequence/FrameSequenceHandler.cc": {
@@ -10221,12 +10235,12 @@
     "hit": 2
    },
    "functions": {
-    "found": 17,
-    "hit": 17
+    "found": 18,
+    "hit": 18
    },
    "lines": {
-    "found": 23,
-    "hit": 23
+    "found": 24,
+    "hit": 24
    }
   },
   "src/inet/linklayer/ieee80211/mac/framesequence/GenericFrameSequences.cc": {
@@ -10259,16 +10273,16 @@
   },
   "src/inet/linklayer/ieee80211/mac/framesequence/HcfFs.cc": {
    "branches": {
-    "found": 74,
-    "hit": 72
+    "found": 114,
+    "hit": 109
    },
    "functions": {
     "found": 6,
     "hit": 6
    },
    "lines": {
-    "found": 79,
-    "hit": 77
+    "found": 97,
+    "hit": 94
    }
   },
   "src/inet/linklayer/ieee80211/mac/framesequence/HcfFs.h": {
@@ -10329,8 +10343,8 @@
   },
   "src/inet/linklayer/ieee80211/mac/framesequence/PrimitiveFrameSequences.cc": {
    "branches": {
-    "found": 232,
-    "hit": 173
+    "found": 234,
+    "hit": 170
    },
    "functions": {
     "found": 33,
@@ -10357,16 +10371,16 @@
   },
   "src/inet/linklayer/ieee80211/mac/framesequence/TxOpFs.cc": {
    "branches": {
-    "found": 14,
-    "hit": 13
+    "found": 52,
+    "hit": 49
    },
    "functions": {
     "found": 5,
     "hit": 5
    },
    "lines": {
-    "found": 52,
-    "hit": 50
+    "found": 74,
+    "hit": 72
    }
   },
   "src/inet/linklayer/ieee80211/mac/framesequence/TxOpFs.h": {
@@ -10539,16 +10553,16 @@
   },
   "src/inet/linklayer/ieee80211/mac/originator/OriginatorQosAckPolicy.cc": {
    "branches": {
-    "found": 76,
-    "hit": 67
+    "found": 150,
+    "hit": 134
    },
    "functions": {
-    "found": 11,
-    "hit": 11
+    "found": 17,
+    "hit": 17
    },
    "lines": {
-    "found": 94,
-    "hit": 93
+    "found": 159,
+    "hit": 158
    }
   },
   "src/inet/linklayer/ieee80211/mac/originator/OriginatorQosAckPolicy.h": {
@@ -10557,26 +10571,26 @@
     "hit": 0
    },
    "functions": {
-    "found": 1,
-    "hit": 1
+    "found": 2,
+    "hit": 2
    },
    "lines": {
-    "found": 1,
-    "hit": 1
+    "found": 2,
+    "hit": 2
    }
   },
   "src/inet/linklayer/ieee80211/mac/originator/OriginatorQosMacDataService.cc": {
    "branches": {
-    "found": 224,
-    "hit": 166
+    "found": 310,
+    "hit": 229
    },
    "functions": {
-    "found": 18,
-    "hit": 17
+    "found": 28,
+    "hit": 27
    },
    "lines": {
-    "found": 282,
-    "hit": 267
+    "found": 385,
+    "hit": 364
    }
   },
   "src/inet/linklayer/ieee80211/mac/originator/OriginatorQosMacDataService.h": {
@@ -10585,26 +10599,26 @@
     "hit": 0
    },
    "functions": {
-    "found": 4,
-    "hit": 4
+    "found": 5,
+    "hit": 5
    },
    "lines": {
-    "found": 10,
-    "hit": 10
+    "found": 11,
+    "hit": 11
    }
   },
   "src/inet/linklayer/ieee80211/mac/originator/QosAckHandler.cc": {
    "branches": {
-    "found": 168,
-    "hit": 114
+    "found": 192,
+    "hit": 132
    },
    "functions": {
     "found": 24,
     "hit": 17
    },
    "lines": {
-    "found": 271,
-    "hit": 215
+    "found": 298,
+    "hit": 242
    }
   },
   "src/inet/linklayer/ieee80211/mac/originator/QosAckHandler.h": {
@@ -10623,16 +10637,16 @@
   },
   "src/inet/linklayer/ieee80211/mac/originator/QosRecoveryProcedure.cc": {
    "branches": {
-    "found": 16,
-    "hit": 14
+    "found": 10,
+    "hit": 7
    },
    "functions": {
-    "found": 16,
-    "hit": 14
+    "found": 18,
+    "hit": 16
    },
    "lines": {
-    "found": 82,
-    "hit": 76
+    "found": 79,
+    "hit": 71
    }
   },
   "src/inet/linklayer/ieee80211/mac/originator/QosRecoveryProcedure.h": {
@@ -10642,25 +10656,25 @@
    },
    "functions": {
     "found": 3,
-    "hit": 1
+    "hit": 2
    },
    "lines": {
     "found": 3,
-    "hit": 1
+    "hit": 2
    }
   },
   "src/inet/linklayer/ieee80211/mac/originator/QosRtsPolicy.cc": {
    "branches": {
-    "found": 12,
-    "hit": 9
+    "found": 16,
+    "hit": 13
    },
    "functions": {
-    "found": 3,
-    "hit": 3
+    "found": 4,
+    "hit": 4
    },
    "lines": {
-    "found": 19,
-    "hit": 16
+    "found": 23,
+    "hit": 20
    }
   },
   "src/inet/linklayer/ieee80211/mac/originator/QosRtsPolicy.h": {
@@ -10721,16 +10735,16 @@
   },
   "src/inet/linklayer/ieee80211/mac/originator/TxopProcedure.cc": {
    "branches": {
-    "found": 50,
-    "hit": 44
+    "found": 56,
+    "hit": 48
    },
    "functions": {
-    "found": 14,
-    "hit": 14
+    "found": 16,
+    "hit": 16
    },
    "lines": {
-    "found": 98,
-    "hit": 91
+    "found": 107,
+    "hit": 100
    }
   },
   "src/inet/linklayer/ieee80211/mac/originator/TxopProcedure.h": {
@@ -10739,12 +10753,12 @@
     "hit": 0
    },
    "functions": {
-    "found": 3,
-    "hit": 3
+    "found": 4,
+    "hit": 4
    },
    "lines": {
-    "found": 3,
-    "hit": 3
+    "found": 4,
+    "hit": 4
    }
   },
   "src/inet/linklayer/ieee80211/mac/protectionmechanism/OriginatorProtectionMechanism.cc": {
@@ -10778,7 +10792,7 @@
   "src/inet/linklayer/ieee80211/mac/protectionmechanism/SingleProtectionMechanism.cc": {
    "branches": {
     "found": 78,
-    "hit": 65
+    "hit": 64
    },
    "functions": {
     "found": 8,
@@ -10805,30 +10819,30 @@
   },
   "src/inet/linklayer/ieee80211/mac/queue/InProgressFrames.cc": {
    "branches": {
-    "found": 68,
-    "hit": 61
+    "found": 78,
+    "hit": 69
    },
    "functions": {
-    "found": 20,
-    "hit": 18
+    "found": 24,
+    "hit": 22
    },
    "lines": {
-    "found": 160,
-    "hit": 146
+    "found": 179,
+    "hit": 165
    }
   },
   "src/inet/linklayer/ieee80211/mac/queue/InProgressFrames.h": {
    "branches": {
-    "found": 0,
-    "hit": 0
+    "found": 6,
+    "hit": 5
    },
    "functions": {
-    "found": 6,
-    "hit": 6
+    "found": 12,
+    "hit": 12
    },
    "lines": {
-    "found": 6,
-    "hit": 6
+    "found": 16,
+    "hit": 16
    }
   },
   "src/inet/linklayer/ieee80211/mac/queue/PendingQueue.cc": {
@@ -10931,30 +10945,30 @@
   },
   "src/inet/linklayer/ieee80211/mac/rateselection/Ieee80211PeerModeSelection.cc": {
    "branches": {
-    "found": 108,
-    "hit": 78
+    "found": 268,
+    "hit": 189
    },
    "functions": {
-    "found": 7,
-    "hit": 7
+    "found": 11,
+    "hit": 10
    },
    "lines": {
-    "found": 104,
-    "hit": 81
+    "found": 213,
+    "hit": 179
    }
   },
   "src/inet/linklayer/ieee80211/mac/rateselection/QosRateSelection.cc": {
    "branches": {
-    "found": 224,
-    "hit": 176
+    "found": 236,
+    "hit": 175
    },
    "functions": {
     "found": 17,
-    "hit": 16
+    "hit": 15
    },
    "lines": {
-    "found": 242,
-    "hit": 206
+    "found": 236,
+    "hit": 198
    }
   },
   "src/inet/linklayer/ieee80211/mac/rateselection/QosRateSelection.h": {
@@ -10973,16 +10987,16 @@
   },
   "src/inet/linklayer/ieee80211/mac/rateselection/RateSelection.cc": {
    "branches": {
-    "found": 84,
-    "hit": 73
+    "found": 106,
+    "hit": 93
    },
    "functions": {
-    "found": 14,
-    "hit": 13
+    "found": 15,
+    "hit": 14
    },
    "lines": {
-    "found": 134,
-    "hit": 115
+    "found": 144,
+    "hit": 124
    }
   },
   "src/inet/linklayer/ieee80211/mac/rateselection/RateSelection.h": {
@@ -11155,16 +11169,16 @@
   },
   "src/inet/linklayer/ieee80211/mac/recipient/RecipientQosMacDataService.cc": {
    "branches": {
-    "found": 98,
-    "hit": 84
+    "found": 102,
+    "hit": 88
    },
    "functions": {
     "found": 10,
     "hit": 10
    },
    "lines": {
-    "found": 201,
-    "hit": 184
+    "found": 202,
+    "hit": 185
    }
   },
   "src/inet/linklayer/ieee80211/mac/sequencenumberassignment/LegacySequenceNumberAssignment.cc": {
@@ -11212,7 +11226,7 @@
   "src/inet/linklayer/ieee80211/mgmt/Ieee80211AgentSta.cc": {
    "branches": {
     "found": 72,
-    "hit": 58
+    "hit": 60
    },
    "functions": {
     "found": 18,
@@ -11295,16 +11309,16 @@
   },
   "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtAp.cc": {
    "branches": {
-    "found": 190,
-    "hit": 158
+    "found": 202,
+    "hit": 168
    },
    "functions": {
     "found": 27,
     "hit": 22
    },
    "lines": {
-    "found": 460,
-    "hit": 413
+    "found": 477,
+    "hit": 426
    }
   },
   "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtAp.h": {
@@ -11379,16 +11393,16 @@
   },
   "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtBase.cc": {
    "branches": {
-    "found": 66,
-    "hit": 55
+    "found": 68,
+    "hit": 56
    },
    "functions": {
     "found": 14,
     "hit": 13
    },
    "lines": {
-    "found": 168,
-    "hit": 153
+    "found": 170,
+    "hit": 154
    }
   },
   "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtBase.h": {
@@ -11407,16 +11421,16 @@
   },
   "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtFrameSerializer.cc": {
    "branches": {
-    "found": 394,
-    "hit": 298
+    "found": 408,
+    "hit": 315
    },
    "functions": {
     "found": 33,
     "hit": 33
    },
    "lines": {
-    "found": 672,
-    "hit": 619
+    "found": 683,
+    "hit": 631
    }
   },
   "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtFrameSerializer.h": {
@@ -11464,15 +11478,15 @@
   "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtSta.cc": {
    "branches": {
     "found": 386,
-    "hit": 300
+    "hit": 299
    },
    "functions": {
     "found": 55,
     "hit": 49
    },
    "lines": {
-    "found": 964,
-    "hit": 817
+    "found": 966,
+    "hit": 818
    }
   },
   "src/inet/linklayer/ieee80211/mgmt/Ieee80211MgmtSta.h": {
@@ -11534,7 +11548,7 @@
   "src/inet/linklayer/ieee80211/mib/Ieee80211Mib.cc": {
    "branches": {
     "found": 238,
-    "hit": 178
+    "hit": 179
    },
    "functions": {
     "found": 32,
@@ -11542,7 +11556,7 @@
    },
    "lines": {
     "found": 385,
-    "hit": 355
+    "hit": 356
    }
   },
   "src/inet/linklayer/ieee80211/mib/Ieee80211Mib.h": {
@@ -12850,7 +12864,7 @@
   "src/inet/linklayer/ppp/Ppp.cc": {
    "branches": {
     "found": 112,
-    "hit": 65
+    "hit": 63
    },
    "functions": {
     "found": 19,
@@ -14109,16 +14123,16 @@
   },
   "src/inet/mobility/static/StationaryMobility.cc": {
    "branches": {
-    "found": 8,
-    "hit": 5
+    "found": 10,
+    "hit": 8
    },
    "functions": {
     "found": 3,
     "hit": 3
    },
    "lines": {
-    "found": 37,
-    "hit": 31
+    "found": 36,
+    "hit": 36
    }
   },
   "src/inet/networklayer/arp/ipv4/Arp.cc": {
@@ -19388,15 +19402,15 @@
   "src/inet/physicallayer/wireless/common/base/packetlevel/FlatRadioBase.cc": {
    "branches": {
     "found": 6,
-    "hit": 4
+    "hit": 3
    },
    "functions": {
     "found": 5,
-    "hit": 4
+    "hit": 3
    },
    "lines": {
     "found": 24,
-    "hit": 19
+    "hit": 13
    }
   },
   "src/inet/physicallayer/wireless/common/base/packetlevel/FlatReceiverBase.cc": {
@@ -19448,11 +19462,11 @@
    },
    "functions": {
     "found": 7,
-    "hit": 3
+    "hit": 2
    },
    "lines": {
     "found": 7,
-    "hit": 3
+    "hit": 2
    }
   },
   "src/inet/physicallayer/wireless/common/base/packetlevel/GfskModulationBase.cc": {
@@ -21907,16 +21921,16 @@
   },
   "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmTransmitter.cc": {
    "branches": {
-    "found": 132,
-    "hit": 51
+    "found": 138,
+    "hit": 56
    },
    "functions": {
     "found": 15,
     "hit": 14
    },
    "lines": {
-    "found": 247,
-    "hit": 196
+    "found": 259,
+    "hit": 208
    }
   },
   "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211LayeredOfdmTransmitter.h": {
@@ -22000,7 +22014,7 @@
    },
    "lines": {
     "found": 9,
-    "hit": 1
+    "hit": 3
    }
   },
   "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmDemodulator.cc": {
@@ -22061,16 +22075,16 @@
   },
   "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmEncoder.cc": {
    "branches": {
-    "found": 34,
-    "hit": 9
+    "found": 44,
+    "hit": 16
    },
    "functions": {
-    "found": 4,
-    "hit": 3
+    "found": 5,
+    "hit": 4
    },
    "lines": {
-    "found": 60,
-    "hit": 45
+    "found": 72,
+    "hit": 54
    }
   },
   "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmEncoder.h": {
@@ -22093,12 +22107,12 @@
     "hit": 8
    },
    "functions": {
-    "found": 3,
-    "hit": 3
+    "found": 4,
+    "hit": 4
    },
    "lines": {
-    "found": 21,
-    "hit": 21
+    "found": 24,
+    "hit": 24
    }
   },
   "src/inet/physicallayer/wireless/ieee80211/bitlevel/Ieee80211OfdmEncoderModule.h": {
@@ -22584,11 +22598,11 @@
    },
    "functions": {
     "found": 3,
-    "hit": 2
+    "hit": 3
    },
    "lines": {
     "found": 21,
-    "hit": 18
+    "hit": 21
    }
   },
   "src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211HtCode.h": {
@@ -22608,15 +22622,15 @@
   "src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211HtMode.cc": {
    "branches": {
     "found": 76,
-    "hit": 59
+    "hit": 58
    },
    "functions": {
     "found": 194,
-    "hit": 101
+    "hit": 103
    },
    "lines": {
     "found": 420,
-    "hit": 288
+    "hit": 297
    }
   },
   "src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211HtMode.h": {
@@ -22626,11 +22640,11 @@
    },
    "functions": {
     "found": 86,
-    "hit": 71
+    "hit": 73
    },
    "lines": {
     "found": 88,
-    "hit": 73
+    "hit": 75
    }
   },
   "src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211IrMode.cc": {
@@ -22692,15 +22706,15 @@
   "src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211ModeSet.cc": {
    "branches": {
     "found": 142,
-    "hit": 102
+    "hit": 98
    },
    "functions": {
     "found": 25,
-    "hit": 23
+    "hit": 22
    },
    "lines": {
     "found": 729,
-    "hit": 687
+    "hit": 680
    }
   },
   "src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211ModeSet.h": {
@@ -22748,7 +22762,7 @@
   "src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211OfdmMode.cc": {
    "branches": {
     "found": 134,
-    "hit": 66
+    "hit": 68
    },
    "functions": {
     "found": 26,
@@ -22756,7 +22770,7 @@
    },
    "lines": {
     "found": 232,
-    "hit": 149
+    "hit": 153
    }
   },
   "src/inet/physicallayer/wireless/ieee80211/mode/Ieee80211OfdmMode.h": {
@@ -22873,16 +22887,16 @@
   },
   "src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211PhyHeaderSerializer.cc": {
    "branches": {
-    "found": 0,
-    "hit": 0
-   },
-   "functions": {
-    "found": 18,
+    "found": 10,
     "hit": 8
    },
+   "functions": {
+    "found": 19,
+    "hit": 11
+   },
    "lines": {
-    "found": 129,
-    "hit": 73
+    "found": 172,
+    "hit": 122
    }
   },
   "src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211PhyHeaderSerializer.h": {
@@ -22929,16 +22943,16 @@
   },
   "src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211Radio.cc": {
    "branches": {
-    "found": 174,
-    "hit": 109
+    "found": 176,
+    "hit": 113
    },
    "functions": {
     "found": 15,
     "hit": 15
    },
    "lines": {
-    "found": 308,
-    "hit": 229
+    "found": 313,
+    "hit": 236
    }
   },
   "src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211RadioChannelChangedDetails.h": {
@@ -22958,7 +22972,7 @@
   "src/inet/physicallayer/wireless/ieee80211/packetlevel/Ieee80211Receiver.cc": {
    "branches": {
     "found": 54,
-    "hit": 37
+    "hit": 38
    },
    "functions": {
     "found": 11,
@@ -28145,8 +28159,8 @@
     "hit": 65
    },
    "lines": {
-    "found": 1131,
-    "hit": 975
+    "found": 1132,
+    "hit": 976
    }
   },
   "src/inet/routing/bgpv4/BgpRouter.h": {
@@ -29895,8 +29909,8 @@
     "hit": 15
    },
    "lines": {
-    "found": 545,
-    "hit": 204
+    "found": 546,
+    "hit": 205
    }
   },
   "src/inet/routing/ospfv3/Ospfv3PacketSerializer.h": {
@@ -32961,7 +32975,7 @@
     "hit": 34
    },
    "lines": {
-    "found": 170,
+    "found": 169,
     "hit": 124
    }
   },
@@ -33381,8 +33395,8 @@
     "hit": 0
    },
    "lines": {
-    "found": 16,
-    "hit": 12
+    "found": 15,
+    "hit": 8
    }
   },
   "src/inet/transportlayer/tcp/ITcpRecovery.h": {
@@ -33391,12 +33405,12 @@
     "hit": 0
    },
    "functions": {
-    "found": 1,
-    "hit": 1
+    "found": 2,
+    "hit": 2
    },
    "lines": {
-    "found": 1,
-    "hit": 1
+    "found": 2,
+    "hit": 2
    }
   },
   "src/inet/transportlayer/tcp/Tcp.cc": {
@@ -33409,8 +33423,8 @@
     "hit": 53
    },
    "lines": {
-    "found": 681,
-    "hit": 579
+    "found": 682,
+    "hit": 580
    }
   },
   "src/inet/transportlayer/tcp/Tcp.h": {
@@ -33433,11 +33447,11 @@
     "hit": 5
    },
    "functions": {
-    "found": 19,
+    "found": 20,
     "hit": 11
    },
    "lines": {
-    "found": 43,
+    "found": 44,
     "hit": 35
    }
   },
@@ -33485,22 +33499,22 @@
   },
   "src/inet/transportlayer/tcp/TcpConnectionRcvSegment.cc": {
    "branches": {
-    "found": 786,
-    "hit": 692
+    "found": 792,
+    "hit": 700
    },
    "functions": {
     "found": 17,
     "hit": 16
    },
    "lines": {
-    "found": 1025,
-    "hit": 948
+    "found": 1034,
+    "hit": 957
    }
   },
   "src/inet/transportlayer/tcp/TcpConnectionSackUtil.cc": {
    "branches": {
     "found": 72,
-    "hit": 65
+    "hit": 66
    },
    "functions": {
     "found": 2,
@@ -33513,22 +33527,22 @@
   },
   "src/inet/transportlayer/tcp/TcpConnectionUtil.cc": {
    "branches": {
-    "found": 2002,
-    "hit": 1717
+    "found": 2098,
+    "hit": 1786
    },
    "functions": {
-    "found": 118,
-    "hit": 117
+    "found": 124,
+    "hit": 123
    },
    "lines": {
-    "found": 2527,
-    "hit": 2433
+    "found": 2659,
+    "hit": 2532
    }
   },
   "src/inet/transportlayer/tcp/TcpReceiveQueue.cc": {
    "branches": {
     "found": 48,
-    "hit": 42
+    "hit": 43
    },
    "functions": {
     "found": 15,
@@ -33555,16 +33569,16 @@
   },
   "src/inet/transportlayer/tcp/TcpSackRexmitQueue.cc": {
    "branches": {
-    "found": 248,
-    "hit": 207
+    "found": 264,
+    "hit": 223
    },
    "functions": {
-    "found": 31,
-    "hit": 30
+    "found": 32,
+    "hit": 31
    },
    "lines": {
-    "found": 411,
-    "hit": 373
+    "found": 430,
+    "hit": 387
    }
   },
   "src/inet/transportlayer/tcp/TcpSackRexmitQueue.h": {
@@ -33696,7 +33710,7 @@
   "src/inet/transportlayer/tcp/flavours/Rfc5681Recovery.cc": {
    "branches": {
     "found": 32,
-    "hit": 30
+    "hit": 29
    },
    "functions": {
     "found": 5,
@@ -33724,7 +33738,7 @@
   "src/inet/transportlayer/tcp/flavours/Rfc6582Recovery.cc": {
    "branches": {
     "found": 14,
-    "hit": 12
+    "hit": 13
    },
    "functions": {
     "found": 5,
@@ -33751,16 +33765,16 @@
   },
   "src/inet/transportlayer/tcp/flavours/Rfc6675Recovery.cc": {
    "branches": {
-    "found": 500,
-    "hit": 437
+    "found": 572,
+    "hit": 493
    },
    "functions": {
-    "found": 34,
-    "hit": 34
+    "found": 38,
+    "hit": 38
    },
    "lines": {
-    "found": 632,
-    "hit": 609
+    "found": 715,
+    "hit": 681
    }
   },
   "src/inet/transportlayer/tcp/flavours/Rfc6675Recovery.h": {
@@ -33779,16 +33793,16 @@
   },
   "src/inet/transportlayer/tcp/flavours/TcpAlgorithmBase.cc": {
    "branches": {
-    "found": 434,
-    "hit": 373
+    "found": 442,
+    "hit": 380
    },
    "functions": {
-    "found": 56,
-    "hit": 55
+    "found": 58,
+    "hit": 57
    },
    "lines": {
-    "found": 721,
-    "hit": 681
+    "found": 736,
+    "hit": 695
    }
   },
   "src/inet/transportlayer/tcp/flavours/TcpAlgorithmBase.h": {
@@ -33807,16 +33821,16 @@
   },
   "src/inet/transportlayer/tcp/flavours/TcpClassicAlgorithmBase.cc": {
    "branches": {
-    "found": 56,
-    "hit": 49
+    "found": 64,
+    "hit": 58
    },
    "functions": {
     "found": 20,
     "hit": 18
    },
    "lines": {
-    "found": 151,
-    "hit": 141
+    "found": 155,
+    "hit": 145
    }
   },
   "src/inet/transportlayer/tcp/flavours/TcpClassicAlgorithmBase.h": {
@@ -33835,16 +33849,16 @@
   },
   "src/inet/transportlayer/tcp/flavours/TcpCubic.cc": {
    "branches": {
-    "found": 138,
-    "hit": 132
+    "found": 146,
+    "hit": 140
    },
    "functions": {
     "found": 19,
     "hit": 19
    },
    "lines": {
-    "found": 257,
-    "hit": 256
+    "found": 262,
+    "hit": 261
    }
   },
   "src/inet/transportlayer/tcp/flavours/TcpCubic.h": {
@@ -33948,7 +33962,7 @@
   "src/inet/transportlayer/tcp/flavours/TcpSegmentTransmitInfoList.cc": {
    "branches": {
     "found": 44,
-    "hit": 40
+    "hit": 41
    },
    "functions": {
     "found": 4,
@@ -33976,7 +33990,7 @@
   "src/inet/transportlayer/tcp/flavours/TcpTahoe.cc": {
    "branches": {
     "found": 16,
-    "hit": 14
+    "hit": 13
    },
    "functions": {
     "found": 7,
@@ -34004,7 +34018,7 @@
   "src/inet/transportlayer/tcp/flavours/TcpVegas.cc": {
    "branches": {
     "found": 98,
-    "hit": 87
+    "hit": 86
    },
    "functions": {
     "found": 9,
@@ -34032,7 +34046,7 @@
   "src/inet/transportlayer/tcp/flavours/TcpWestwood.cc": {
    "branches": {
     "found": 58,
-    "hit": 45
+    "hit": 44
    },
    "functions": {
     "found": 10,
@@ -34116,7 +34130,7 @@
   "src/inet/transportlayer/tcp_common/TcpHeaderSerializer.cc": {
    "branches": {
     "found": 154,
-    "hit": 116
+    "hit": 115
    },
    "functions": {
     "found": 4,
@@ -34124,7 +34138,7 @@
    },
    "lines": {
     "found": 308,
-    "hit": 234
+    "hit": 230
    }
   },
   "src/inet/transportlayer/tcp_common/TcpHeaderSerializer.h": {
@@ -35404,15 +35418,15 @@
   "src/inet/visualizer/canvas/scene/GeoMapCanvasVisualizer.cc": {
    "branches": {
     "found": 36,
-    "hit": 1
+    "hit": 18
    },
    "functions": {
     "found": 7,
-    "hit": 1
+    "hit": 5
    },
    "lines": {
     "found": 141,
-    "hit": 3
+    "hit": 93
    }
   },
   "src/inet/visualizer/canvas/scene/GeoSkyViewCanvasVisualizer.cc": {
@@ -36273,157 +36287,157 @@
  "suites": {
   "chart": {
    "branches": {
-    "found": 87224,
-    "hit": 14125
+    "found": 89052,
+    "hit": 14930
    },
    "functions": {
-    "found": 39794,
-    "hit": 11377
+    "found": 39960,
+    "hit": 11601
    },
    "lines": {
-    "found": 212780,
-    "hit": 44230
+    "found": 214690,
+    "hit": 45550
    }
   },
   "fingerprint": {
    "branches": {
-    "found": 87224,
-    "hit": 43455
+    "found": 89052,
+    "hit": 44643
    },
    "functions": {
-    "found": 39794,
-    "hit": 23968
+    "found": 39960,
+    "hit": 24184
    },
    "lines": {
-    "found": 212780,
-    "hit": 125925
+    "found": 214690,
+    "hit": 127587
    }
   },
   "module": {
    "branches": {
-    "found": 87224,
-    "hit": 36410
+    "found": 89052,
+    "hit": 37561
    },
    "functions": {
-    "found": 39782,
-    "hit": 18615
+    "found": 39947,
+    "hit": 18771
    },
    "lines": {
-    "found": 212768,
-    "hit": 98701
+    "found": 214677,
+    "hit": 100225
    }
   },
   "packet": {
    "branches": {
-    "found": 87224,
+    "found": 89052,
     "hit": 903
    },
    "functions": {
-    "found": 39789,
-    "hit": 1432
+    "found": 39955,
+    "hit": 1433
    },
    "lines": {
-    "found": 212761,
+    "found": 214671,
     "hit": 2841
    }
   },
   "protocol": {
    "branches": {
-    "found": 87224,
-    "hit": 22535
+    "found": 89052,
+    "hit": 24245
    },
    "functions": {
-    "found": 39791,
-    "hit": 13906
+    "found": 39956,
+    "hit": 14226
    },
    "lines": {
-    "found": 212777,
-    "hit": 60428
+    "found": 214680,
+    "hit": 62804
    }
   },
   "queueing": {
    "branches": {
-    "found": 87224,
+    "found": 89052,
     "hit": 1450
    },
    "functions": {
-    "found": 39794,
-    "hit": 1798
+    "found": 39960,
+    "hit": 1799
    },
    "lines": {
-    "found": 212780,
+    "found": 214690,
     "hit": 5192
    }
   },
   "smoke": {
    "branches": {
-    "found": 87224,
-    "hit": 42699
+    "found": 89052,
+    "hit": 43824
    },
    "functions": {
-    "found": 39794,
-    "hit": 23688
+    "found": 39960,
+    "hit": 23903
    },
    "lines": {
-    "found": 212780,
-    "hit": 124071
+    "found": 214690,
+    "hit": 125642
    }
   },
   "statistical": {
    "branches": {
-    "found": 87224,
-    "hit": 43242
+    "found": 89052,
+    "hit": 44359
    },
    "functions": {
-    "found": 39794,
-    "hit": 23780
+    "found": 39960,
+    "hit": 23991
    },
    "lines": {
-    "found": 212780,
-    "hit": 125374
+    "found": 214690,
+    "hit": 126935
    }
   },
   "unit": {
    "branches": {
-    "found": 87224,
-    "hit": 5877
+    "found": 89052,
+    "hit": 6078
    },
    "functions": {
-    "found": 39785,
-    "hit": 6206
+    "found": 39951,
+    "hit": 6323
    },
    "lines": {
-    "found": 212756,
-    "hit": 17240
+    "found": 214666,
+    "hit": 17539
    }
   },
   "validation": {
    "branches": {
-    "found": 87224,
+    "found": 89052,
     "hit": 4634
    },
    "functions": {
-    "found": 39794,
-    "hit": 4660
+    "found": 39960,
+    "hit": 4661
    },
    "lines": {
-    "found": 212780,
+    "found": 214690,
     "hit": 15055
    }
   }
  },
  "totals": {
   "branches": {
-   "found": 87224,
-   "hit": 54128
+   "found": 89052,
+   "hit": 55629
   },
   "functions": {
-   "found": 39794,
-   "hit": 27605
+   "found": 39960,
+   "hit": 27792
   },
   "lines": {
-   "found": 212780,
-   "hit": 148314
+   "found": 214690,
+   "hit": 150237
   }
  }
 }

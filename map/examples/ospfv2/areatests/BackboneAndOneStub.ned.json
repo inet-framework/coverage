@@ -1,6 +1,6 @@
 {
 "types": {
-"inet.examples.ospfv2.areatests.OSPF_BackboneAndOneStubTest": ["029a8300ff", "8cf2496acc", "ae77518c8b"],
-"inet.examples.ospfv2.areatests.OSPF_BackboneAndOneStubTest.C": ["029a8300ff", "8cf2496acc", "ae77518c8b"]
+"inet.examples.ospfv2.areatests.OSPF_BackboneAndOneStubTest": ["8cf2496acc", "ae77518c8b", "e3d328e0d9"],
+"inet.examples.ospfv2.areatests.OSPF_BackboneAndOneStubTest.C": ["8cf2496acc", "ae77518c8b", "e3d328e0d9"]
 }
 }
