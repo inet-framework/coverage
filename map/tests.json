@@ -30675,8 +30675,14 @@
   "module:tests/module/IPvXTrafGen_lifecycle.test": [
    "b0b28e91e5"
   ],
+  "module:tests/module/Ieee80211AdhocMsduAggregation_1.test": [
+   "77aface70d"
+  ],
   "module:tests/module/Ieee80211AgentStaReassociation_1.test": [
    "8a2d542e74"
+  ],
+  "module:tests/module/Ieee80211AmsduNormalAck_1.test": [
+   "640fbbdb2f"
   ],
   "module:tests/module/Ieee80211BasicBlockAckAirtimeBound_1.test": [
    "14600733b9"
@@ -30819,8 +30825,14 @@
   "module:tests/module/Ieee80211HtAssociation_1.test": [
    "7fa9df3de7"
   ],
+  "module:tests/module/Ieee80211HtResponseAndGroupMode_1.test": [
+   "2b5dea7c57"
+  ],
   "module:tests/module/Ieee80211HtVhtTransmissionTiming_1.test": [
    "b54b691e82"
+  ],
+  "module:tests/module/Ieee80211MalformedMsduReceive_1.test": [
+   "9d3e8d0e06"
   ],
   "module:tests/module/Ieee80211MaxTransmissionDuration_1.test": [
    "352579c9a3"
@@ -30881,6 +30893,9 @@
   ],
   "module:tests/module/Ieee80211PacketDomainTagBoundary_1.test": [
    "5eb09dfa04"
+  ],
+  "module:tests/module/Ieee80211PlcpHeader_1.test": [
+   "67c8ae7a9a"
   ],
   "module:tests/module/Ieee80211PreparedCancellation_1.test": [
    "b29eedc68b"
@@ -31029,6 +31044,12 @@
   "module:tests/module/Ieee8021qTagTpid_pcp_1.test": [
    "67b8c81ed8"
   ],
+  "module:tests/module/Ieee8022LlcLayer_interface_table.test": [
+   "9c87060587"
+  ],
+  "module:tests/module/InterfaceTableModule_relative_path.test": [
+   "2df930c1e0"
+  ],
   "module:tests/module/InterfaceTable_deleted_interface_1.test": [
    "413653f64f"
   ],
@@ -31119,6 +31140,9 @@
   "module:tests/module/InterpolatingAntenna.test": [
    "a321fef60e"
   ],
+  "module:tests/module/IpApp_interface_table.test": [
+   "eab2d7e892"
+  ],
   "module:tests/module/Ipv4_route_cidr_conflict.test": [
    "66ad3a43b8"
   ],
@@ -31139,6 +31163,9 @@
   ],
   "module:tests/module/Lan80211MobilityIndependence_1.test": [
    "f1273eea1a"
+  ],
+  "module:tests/module/LayeredEthernetInterface_interface_table.test": [
+   "463dbc9cc0"
   ],
   "module:tests/module/LogFormatting_auto.test": [
    "c2f1e22786"
@@ -31254,6 +31281,9 @@
   "module:tests/module/MrpRelay_vlan_1.test": [
    "3c5ba47a41"
   ],
+  "module:tests/module/MultiDomainGptp_relative_path.test": [
+   "6133b2318d"
+  ],
   "module:tests/module/NeighborCache_Grid.test": [
    "09d61f5676"
   ],
@@ -31289,6 +31319,9 @@
   ],
   "module:tests/module/PacketGate_1.test": [
    "dc1b0e6b37"
+  ],
+  "module:tests/module/PacketTagger_interfaceName.test": [
+   "44d2ffb8ca"
   ],
   "module:tests/module/PcapRecorderRadiotap_1.test": [
    "51a3dcd183"
@@ -31328,6 +31361,9 @@
   ],
   "module:tests/module/PriorityScheduler_1.test": [
    "372fdda5d6"
+  ],
+  "module:tests/module/ProtocolElementServices_interface_table.test": [
+   "bbf3586234"
   ],
   "module:tests/module/QuicOrderedPayload_1.test": [
    "a655451fdd"
@@ -31413,6 +31449,21 @@
   "module:tests/module/StationaryMobility_1.test": [
    "b10d168605"
   ],
+  "module:tests/module/StreamDecoder_1.test": [
+   "93db59bac0"
+  ],
+  "module:tests/module/StreamRedundancyConfigurator_1.test": [
+   "8df5b22c72"
+  ],
+  "module:tests/module/StreamRedundancyConfigurator_2.test": [
+   "eecf723ede"
+  ],
+  "module:tests/module/StreamRedundancyConfigurator_3.test": [
+   "b3c7be62dc"
+  ],
+  "module:tests/module/StreamRedundancyConfigurator_4.test": [
+   "db1e0b5a50"
+  ],
   "module:tests/module/TransportConnectionVisualizer_1.test": [
    "62e5621e17"
   ],
@@ -31445,6 +31496,9 @@
   ],
   "module:tests/module/UDP_ttl_ipv6.test": [
    "7bf77aa306"
+  ],
+  "module:tests/module/UdpSocketIo_multicast.test": [
+   "2332cb70a8"
   ],
   "module:tests/module/VectorStreamMerger_1.test": [
    "af593ff445"
@@ -31881,6 +31935,9 @@
   "module:tests/module/tcp_cubic_ecn_1.test": [
    "d0e99ea193"
   ],
+  "module:tests/module/tcp_cubic_flight_size_1.test": [
+   "1d9e4a5873"
+  ],
   "module:tests/module/tcp_cubic_hystart_1.test": [
    "d73abeda81"
   ],
@@ -32019,11 +32076,23 @@
   "module:tests/module/tcp_ecn_newreno_1.test": [
    "ce4e42191f"
   ],
+  "module:tests/module/tcp_ecn_nocongestioncontrol_1.test": [
+   "6a8b5c578d"
+  ],
   "module:tests/module/tcp_ecn_reno_1.test": [
    "f104ecb033"
   ],
   "module:tests/module/tcp_ecn_synack_1.test": [
    "0e4ff1f6ec"
+  ],
+  "module:tests/module/tcp_ecn_tahoe_1.test": [
+   "d90ed94d9a"
+  ],
+  "module:tests/module/tcp_ecn_vegas_1.test": [
+   "18a07fa042"
+  ],
+  "module:tests/module/tcp_ecn_westwood_1.test": [
+   "886fa65ad8"
   ],
   "module:tests/module/tcp_ecnmode_1.test": [
    "9c2f997d14"
@@ -32051,6 +32120,9 @@
   ],
   "module:tests/module/tcp_fastopen_blackhole_2.test": [
    "71ac829e64"
+  ],
+  "module:tests/module/tcp_fastopen_blackhole_3.test": [
+   "39da9de68f"
   ],
   "module:tests/module/tcp_fastopen_cache_size_1.test": [
    "55b89b193e"
@@ -32111,6 +32183,9 @@
   ],
   "module:tests/module/tcp_fastopen_zerocopy_1.test": [
    "028d9d07f0"
+  ],
+  "module:tests/module/tcp_fastopen_zerocopy_2.test": [
+   "8129510b39"
   ],
   "module:tests/module/tcp_fastrexmit_1.test": [
    "50da55ab7d"
@@ -32328,6 +32403,9 @@
   "module:tests/module/tcp_newreno_first_segment_1.test": [
    "21e97c51e4"
   ],
+  "module:tests/module/tcp_newreno_full_ack_1.test": [
+   "ecb3fee55d"
+  ],
   "module:tests/module/tcp_newreno_partial_1.test": [
    "92071272da"
   ],
@@ -32352,11 +32430,17 @@
   "module:tests/module/tcp_notsent_lowat_4.test": [
    "20e16ab5e6"
   ],
+  "module:tests/module/tcp_notsent_lowat_5.test": [
+   "ab1f30d62a"
+  ],
   "module:tests/module/tcp_options_align_1.test": [
    "40a46d5a06"
   ],
   "module:tests/module/tcp_options_align_2.test": [
    "20f791f9b4"
+  ],
+  "module:tests/module/tcp_options_align_3.test": [
+   "6e524a5916"
   ],
   "module:tests/module/tcp_options_pad_1.test": [
    "d3ea0a3e39"
@@ -32418,6 +32502,12 @@
   "module:tests/module/tcp_prr_1.test": [
    "942607de37"
   ],
+  "module:tests/module/tcp_prr_2.test": [
+   "9af95c8df2"
+  ],
+  "module:tests/module/tcp_prr_3.test": [
+   "a3a0afc4fc"
+  ],
   "module:tests/module/tcp_push_last_1.test": [
    "0d717a2ea5"
   ],
@@ -32438,6 +32528,9 @@
   ],
   "module:tests/module/tcp_rack_3.test": [
    "bce767fc93"
+  ],
+  "module:tests/module/tcp_rack_4.test": [
+   "05cd682b5c"
   ],
   "module:tests/module/tcp_rcv_rtt_1.test": [
    "9c151d06c1"
@@ -32505,6 +32598,9 @@
   "module:tests/module/tcp_rcvbuf_shrink_3.test": [
    "ca9d6e3b8f"
   ],
+  "module:tests/module/tcp_rcvbuf_shrink_4.test": [
+   "294adda08e"
+  ],
   "module:tests/module/tcp_rcvbuf_truesize_1.test": [
    "d5a7c08486"
   ],
@@ -32522,6 +32618,9 @@
   ],
   "module:tests/module/tcp_reordering_4.test": [
    "40c3ddbc6e"
+  ],
+  "module:tests/module/tcp_reordering_5.test": [
+   "2527fe704c"
   ],
   "module:tests/module/tcp_rexmit_1.test": [
    "175ddd6b39"
@@ -32586,6 +32685,9 @@
   "module:tests/module/tcp_sack_8.test": [
    "faa272de7a"
   ],
+  "module:tests/module/tcp_sack_9.test": [
+   "c0d0581339"
+  ],
   "module:tests/module/tcp_sack_inflight_1.test": [
    "22c1a8b2d3"
   ],
@@ -32597,6 +32699,9 @@
   ],
   "module:tests/module/tcp_sack_rto_2.test": [
    "039bc08697"
+  ],
+  "module:tests/module/tcp_sack_rto_3.test": [
+   "ba1d134c9a"
   ],
   "module:tests/module/tcp_sack_rto_recovery_1.test": [
    "ad51360407"
@@ -32633,6 +32738,12 @@
   ],
   "module:tests/module/tcp_sndbuf_limited_1.test": [
    "91a6026d5a"
+  ],
+  "module:tests/module/tcp_sndbuf_limited_2.test": [
+   "48828fe987"
+  ],
+  "module:tests/module/tcp_sndbuf_limited_3.test": [
+   "5a3bd27d5d"
   ],
   "module:tests/module/tcp_socket_rcvbuf_1.test": [
    "5dd6000e46"
@@ -32781,6 +32892,9 @@
   "module:tests/module/tcp_tlp_1.test": [
    "872e02539a"
   ],
+  "module:tests/module/tcp_tlp_10.test": [
+   "27051cadfe"
+  ],
   "module:tests/module/tcp_tlp_2.test": [
    "a0c14a111b"
   ],
@@ -32795,6 +32909,15 @@
   ],
   "module:tests/module/tcp_tlp_6.test": [
    "7917e24325"
+  ],
+  "module:tests/module/tcp_tlp_7.test": [
+   "d48eb42f37"
+  ],
+  "module:tests/module/tcp_tlp_8.test": [
+   "2bff378775"
+  ],
+  "module:tests/module/tcp_tlp_9.test": [
+   "8dd4e324ab"
   ],
   "module:tests/module/tcp_ts_recent_1.test": [
    "20058f6d64"
@@ -35053,6 +35176,9 @@
   "protocol:tests/protocol/tcp/parameter/ack/TcpAdaptiveDelayedAcksLinuxQuickack.test": [
    "869d3846e4"
   ],
+  "protocol:tests/protocol/tcp/parameter/ack/TcpAdaptiveDelayedAcksLinuxRead.test": [
+   "001a634bb5"
+  ],
   "protocol:tests/protocol/tcp/parameter/ack/TcpAdaptiveDelayedAcksRfc.test": [
    "46435feb27"
   ],
@@ -35098,6 +35224,12 @@
   "protocol:tests/protocol/tcp/parameter/close/TcpAbortRstWithAckRfc.test": [
    "25cc4249db"
   ],
+  "protocol:tests/protocol/tcp/parameter/close/TcpDsackForRepeatedSynLinux.test": [
+   "cb11e782ae"
+  ],
+  "protocol:tests/protocol/tcp/parameter/close/TcpDsackForRepeatedSynRfc.test": [
+   "f84e236d56"
+  ],
   "protocol:tests/protocol/tcp/parameter/close/TcpIcmpSequenceCheckOff.test": [
    "efe9b49e89"
   ],
@@ -35109,6 +35241,12 @@
   ],
   "protocol:tests/protocol/tcp/parameter/close/TcpMslRfc.test": [
    "e05781121c"
+  ],
+  "protocol:tests/protocol/tcp/parameter/close/TcpMssOptionFollowsPathMtuLinux.test": [
+   "d864da715c"
+  ],
+  "protocol:tests/protocol/tcp/parameter/close/TcpMssOptionFollowsPathMtuRfc.test": [
+   "4067a4ec97"
   ],
   "protocol:tests/protocol/tcp/parameter/close/TcpRfc5961AckCheckOff.test": [
    "28f22dabac"
@@ -35124,6 +35262,12 @@
   ],
   "protocol:tests/protocol/tcp/parameter/close/TcpSoftIcmpErrorsAbortSetupRfc.test": [
    "01d7dbee51"
+  ],
+  "protocol:tests/protocol/tcp/parameter/close/TcpSynAckTsecrCheckLinux.test": [
+   "4e1093c57c"
+  ],
+  "protocol:tests/protocol/tcp/parameter/close/TcpSynAckTsecrCheckRfc.test": [
+   "919097eb53"
   ],
   "protocol:tests/protocol/tcp/parameter/close/TcpTsRecentAfterAckCheckLinux.test": [
    "22903b6da5"
@@ -35194,6 +35338,9 @@
   "protocol:tests/protocol/tcp/parameter/congestion/TcpAlgorithmClassVegasDupack.test": [
    "3587cd146b"
   ],
+  "protocol:tests/protocol/tcp/parameter/congestion/TcpAlgorithmClassVegasLinearMode.test": [
+   "52722bef62"
+  ],
   "protocol:tests/protocol/tcp/parameter/congestion/TcpAlgorithmClassWestwood.test": [
    "3ee1ae13e6"
   ],
@@ -35211,6 +35358,12 @@
   ],
   "protocol:tests/protocol/tcp/parameter/congestion/TcpBytesInFlightRuleRfcSack.test": [
    "f1d11ef593"
+  ],
+  "protocol:tests/protocol/tcp/parameter/congestion/TcpCubicAlphaRuleLinux.test": [
+   "301ddf6475"
+  ],
+  "protocol:tests/protocol/tcp/parameter/congestion/TcpCubicAlphaRuleRfc.test": [
+   "e3bb9e98a1"
   ],
   "protocol:tests/protocol/tcp/parameter/congestion/TcpCubicBetaInvalid.test": [
    "ec21917dda"
@@ -35235,6 +35388,9 @@
   ],
   "protocol:tests/protocol/tcp/parameter/congestion/TcpCubicCntClampLinux.test": [
    "8e7768bc5a"
+  ],
+  "protocol:tests/protocol/tcp/parameter/congestion/TcpCubicCntClampRfc9438.test": [
+   "7230ba1235"
   ],
   "protocol:tests/protocol/tcp/parameter/congestion/TcpCubicCntClampTight.test": [
    "e0d7e5c59d"
@@ -35310,6 +35466,12 @@
   ],
   "protocol:tests/protocol/tcp/parameter/congestion/TcpCubicHystartLowWindowOther.test": [
    "8b1469ff29"
+  ],
+  "protocol:tests/protocol/tcp/parameter/congestion/TcpCubicSsthreshRuleLinux.test": [
+   "336cda54d1"
+  ],
+  "protocol:tests/protocol/tcp/parameter/congestion/TcpCubicSsthreshRuleRfc.test": [
+   "90f71ef8af"
   ],
   "protocol:tests/protocol/tcp/parameter/congestion/TcpCubicTcpFriendlinessOff.test": [
    "b25fc267fd"
@@ -35421,6 +35583,12 @@
   ],
   "protocol:tests/protocol/tcp/parameter/ecn/TcpAccEcnBareTimeWaitAckBare.test": [
    "d24b4a7a69"
+  ],
+  "protocol:tests/protocol/tcp/parameter/ecn/TcpAccEcnChangeTriggeredAckLinux.test": [
+   "6250e6d34c"
+  ],
+  "protocol:tests/protocol/tcp/parameter/ecn/TcpAccEcnChangeTriggeredAckRfc.test": [
+   "c029aef7a2"
   ],
   "protocol:tests/protocol/tcp/parameter/ecn/TcpAccEcnOptionEnabledChanged.test": [
    "a6d5a5c13a"
@@ -35836,6 +36004,12 @@
   "protocol:tests/protocol/tcp/parameter/recovery/TcpRackReoTimerGranularityTicks.test": [
    "f207f2a2b5"
   ],
+  "protocol:tests/protocol/tcp/parameter/recovery/TcpRackRttOrderLinux.test": [
+   "f42a5a7648"
+  ],
+  "protocol:tests/protocol/tcp/parameter/recovery/TcpRackRttOrderRfc.test": [
+   "1717a2808c"
+  ],
   "protocol:tests/protocol/tcp/parameter/recovery/TcpRetainSackAfterRtoClear.test": [
    "a821384804"
   ],
@@ -35850,6 +36024,12 @@
   ],
   "protocol:tests/protocol/tcp/parameter/recovery/TcpTlpEnabledOnLossResponse.test": [
    "8c037922fa"
+  ],
+  "protocol:tests/protocol/tcp/parameter/recovery/TcpTlpRuleLinux.test": [
+   "05cea477a5"
+  ],
+  "protocol:tests/protocol/tcp/parameter/recovery/TcpTlpRuleRfc.test": [
+   "36ae43ea7e"
   ],
   "protocol:tests/protocol/tcp/parameter/rto/TcpInitialRtoRfc1122.test": [
    "30b040f62b"
@@ -35889,6 +36069,12 @@
   ],
   "protocol:tests/protocol/tcp/parameter/rto/TcpSeedRttFromHandshakeOn.test": [
    "73dba53a9a"
+  ],
+  "protocol:tests/protocol/tcp/parameter/send/TcpFirstProbeFromDataWaitLinux.test": [
+   "8bc203873e"
+  ],
+  "protocol:tests/protocol/tcp/parameter/send/TcpFirstProbeFromDataWaitRfc.test": [
+   "aecd88f038"
   ],
   "protocol:tests/protocol/tcp/parameter/send/TcpMaxPersistTimeoutCapsFirst.test": [
    "8f1d4128f3"
@@ -36133,6 +36319,9 @@
   "protocol:tests/protocol/tcp/rfc/Rfc5681DelayedAckExplicitRead.test": [
    "b8fb8b24d1"
   ],
+  "protocol:tests/protocol/tcp/rfc/Rfc5681FastRecoveryDeflationVegas.test": [
+   "db97d35074"
+  ],
   "protocol:tests/protocol/tcp/rfc/Rfc5681FastRetransmit.test": [
    "f2e7e67b9f"
   ],
@@ -36217,6 +36406,9 @@
   "protocol:tests/protocol/tcp/rfc/Rfc5681TimeoutThresholdSmss.test": [
    "3a7724aee6"
   ],
+  "protocol:tests/protocol/tcp/rfc/Rfc5681TimeoutWindowVegas.test": [
+   "7ceeb0fe8c"
+  ],
   "protocol:tests/protocol/tcp/rfc/Rfc5681WindowAfterLostSyn.test": [
    "3508651311"
   ],
@@ -36237,6 +36429,12 @@
   ],
   "protocol:tests/protocol/tcp/rfc/Rfc6298KarnsRuleFastRetransmit.test": [
    "5185d6b7a1"
+  ],
+  "protocol:tests/protocol/tcp/rfc/Rfc6298KarnsRuleGoBack.test": [
+   "d6e8e0b63d"
+  ],
+  "protocol:tests/protocol/tcp/rfc/Rfc6298KarnsRuleGoBackNoSack.test": [
+   "b5e526f448"
   ],
   "protocol:tests/protocol/tcp/rfc/Rfc6298KarnsRuleTailLossProbe.test": [
    "26f14b59f0"
@@ -36271,6 +36469,9 @@
   "protocol:tests/protocol/tcp/rfc/Rfc6675LimitedTransmitAckMovesSndUna.test": [
    "7e0b81bc24"
   ],
+  "protocol:tests/protocol/tcp/rfc/Rfc6675LimitedTransmitFlightSize.test": [
+   "b740d2aec4"
+  ],
   "protocol:tests/protocol/tcp/rfc/Rfc6675LostRetransmissionAfterTimeout.test": [
    "451ecaa234"
   ],
@@ -36292,6 +36493,9 @@
   "protocol:tests/protocol/tcp/rfc/Rfc6937PrrQuotaInSegments.test": [
    "62351d9ece"
   ],
+  "protocol:tests/protocol/tcp/rfc/Rfc8257AlphaStartsAtOne.test": [
+   "101a41098b"
+  ],
   "protocol:tests/protocol/tcp/rfc/Rfc8985RackCumulativeAck.test": [
    "e43107990c"
   ],
@@ -36303,6 +36507,9 @@
   ],
   "protocol:tests/protocol/tcp/rfc/Rfc8985RackReorderingWindowSrtt.test": [
    "0aeceaca6a"
+  ],
+  "protocol:tests/protocol/tcp/rfc/Rfc8985RackRttMostRecentlySent.test": [
+   "a94aadcad3"
   ],
   "protocol:tests/protocol/tcp/rfc/Rfc8985ReorderingTimerInRecovery.test": [
    "ba53ddd363"
@@ -36327,6 +36534,9 @@
   ],
   "protocol:tests/protocol/tcp/rfc/Rfc9293ChecksumDiscard.test": [
    "4a3a9bdc5e"
+  ],
+  "protocol:tests/protocol/tcp/rfc/Rfc9293CloseWithQueuedData.test": [
+   "d9e98fb84e"
   ],
   "protocol:tests/protocol/tcp/rfc/Rfc9293ConnectionEstablishment.test": [
    "56c822f5dc"
@@ -36411,6 +36621,12 @@
   ],
   "protocol:tests/protocol/tcp/rfc/Rfc9438CongestionAvoidanceIdlePeriod.test": [
    "c60a57f7a2"
+  ],
+  "protocol:tests/protocol/tcp/rfc/Rfc9438GrowthWithoutWmax.test": [
+   "6a64fd1717"
+  ],
+  "protocol:tests/protocol/tcp/rfc/Rfc9438RenoFriendlyAlphaOne.test": [
+   "571fc625f1"
   ],
   "protocol:tests/protocol/tcp/rfc/Rfc9937PrrBudgetWithSackOption.test": [
    "0279190b40"
@@ -36595,8 +36811,14 @@
   "protocol:tests/protocol/wifi/11n/N_Greenfield.test": [
    "e7954519be"
   ],
+  "protocol:tests/protocol/wifi/11n/N_Ht20InHt40Bss.test": [
+   "9fee11f4a9"
+  ],
   "protocol:tests/protocol/wifi/11n/N_HtCapabilitiesIe.test": [
    "7b5c52c292"
+  ],
+  "protocol:tests/protocol/wifi/11n/N_HtOperatingWidth.test": [
+   "6273967b87"
   ],
   "protocol:tests/protocol/wifi/11n/N_HtOperationIe.test": [
    "db2d28ef0b"
@@ -36744,6 +36966,9 @@
   ],
   "protocol:tests/protocol/wifi/common/WifiBlockAckWireType.test": [
    "2f8c41259c"
+  ],
+  "protocol:tests/protocol/wifi/common/WifiBondedChannelReception.test": [
+   "6732100a60"
   ],
   "protocol:tests/protocol/wifi/common/WifiCorruptAck.test": [
    "af196bb84c"
@@ -37114,6 +37339,9 @@
   ],
   "sanitizer:examples/adhoc/ieee80211/omnetpp.ini:Ping2:#0:1000s": [
    "9b83a2bcbb"
+  ],
+  "sanitizer:examples/adhoc/qos/omnetpp.ini:AdhocMsduAggregation:#0:5s": [
+   "64a4b1ceff"
   ],
   "sanitizer:examples/adhoc/qos/omnetpp.ini:Fragmentation:#0:4.010488001384s": [
    "f10edca22c"
@@ -39943,6 +40171,9 @@
   "smoke:examples/adhoc/ieee80211/omnetpp.ini:Ping2:#0:1000s": [
    "9b83a2bcbb"
   ],
+  "smoke:examples/adhoc/qos/omnetpp.ini:AdhocMsduAggregation:#0:5s": [
+   "64a4b1ceff"
+  ],
   "smoke:examples/adhoc/qos/omnetpp.ini:Fragmentation:#0:4.010488001384s": [
    "f10edca22c"
   ],
@@ -42770,6 +43001,9 @@
   ],
   "statistical:examples/adhoc/ieee80211/omnetpp.ini:Ping2:#0:1000s": [
    "7037948596"
+  ],
+  "statistical:examples/adhoc/qos/omnetpp.ini:AdhocMsduAggregation:#0:5s": [
+   "61928a1f05"
   ],
   "statistical:examples/adhoc/qos/omnetpp.ini:Fragmentation:#0:5s": [
    "5b2d5cf047"
@@ -45761,6 +45995,9 @@
   "unit:tests/unit/Ieee80211BlockAckActionWire_1.test": [
    "f74c8eaedf"
   ],
+  "unit:tests/unit/Ieee80211BlockAckDuration_1.test": [
+   "2505d2ad5b"
+  ],
   "unit:tests/unit/Ieee80211BlockAckRecord_1.test": [
    "626d41875f"
   ],
@@ -45770,11 +46007,20 @@
   "unit:tests/unit/Ieee80211BlockAckWire_1.test": [
    "dcdf4155e8"
   ],
+  "unit:tests/unit/Ieee80211BondedChannelGeometry_1.test": [
+   "c28d0727a9"
+  ],
   "unit:tests/unit/Ieee80211CompressedBlockAckRate_1.test": [
    "966a4e1d18"
   ],
   "unit:tests/unit/Ieee80211CompressedBlockAckRecord_1.test": [
    "da3e013a9d"
+  ],
+  "unit:tests/unit/Ieee80211DurationRounding_1.test": [
+   "3e59faf24d"
+  ],
+  "unit:tests/unit/Ieee80211FhssPlcp_1.test": [
+   "f0d07ca2d6"
   ],
   "unit:tests/unit/Ieee80211FragmentContinuation_1.test": [
    "b4ddf5eba0"
@@ -45848,6 +46094,9 @@
   "unit:tests/unit/Ieee80211MsduAggregation_1.test": [
    "e4816ad054"
   ],
+  "unit:tests/unit/Ieee80211MsduDeaggregationBounds_1.test": [
+   "e272a008f8"
+  ],
   "unit:tests/unit/Ieee80211MultipleProtection_1.test": [
    "fafd4c6052"
   ],
@@ -45874,6 +46123,9 @@
   ],
   "unit:tests/unit/Ieee80211RadiotapPcapRecorderHelper_1.test": [
    "bb610353ec"
+  ],
+  "unit:tests/unit/Ieee80211ResponseDuration_1.test": [
+   "8091a7ddff"
   ],
   "unit:tests/unit/Ieee80211ResponseModeSelection_1.test": [
    "ed3ffc042a"
@@ -45904,6 +46156,9 @@
   ],
   "unit:tests/unit/MACAddress_1.test": [
    "306b875279"
+  ],
+  "unit:tests/unit/MacForwardingTable_multicastEntries.test": [
+   "86e70f5d1e"
   ],
   "unit:tests/unit/MacForwardingTable_staticEntries.test": [
    "f8024d4298"
@@ -46024,6 +46279,9 @@
   ],
   "unit:tests/unit/TcpSackRexmitQueue_2.test": [
    "20960caf9a"
+  ],
+  "unit:tests/unit/TcpSackRexmitQueue_3.test": [
+   "c2c85ab239"
   ],
   "unit:tests/unit/Units.test": [
    "0571940bbd"

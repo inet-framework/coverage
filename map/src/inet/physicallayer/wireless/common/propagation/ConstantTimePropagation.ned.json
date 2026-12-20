@@ -1,5 +1,5 @@
 {
 "types": {
-"inet.physicallayer.wireless.common.propagation.ConstantTimePropagation": ["1eab077feb", "3781c4809b", "4203d84e79", "43d3f1bc75", "4461a0b18f", "4a5a9480ad", "61c4333fbc", "63d67eaa66", "72be2ae397", "73b7aa8f5c", "7c94111741", "8d12857d56", "8dee87f615", "906029e7d7", "99064aa01d", "9ae8fe76a4", "9b52583e6c", "b1c11ea383", "b29eedc68b", "c03bdf4224", "d06d76dd5e", "d638d07a11", "fae4318503"]
+"inet.physicallayer.wireless.common.propagation.ConstantTimePropagation": ["143af64c32", "1eab077feb", "1ed8044076", "2c2f40abd9", "3781c4809b", "4203d84e79", "43d3f1bc75", "4461a0b18f", "4a5a9480ad", "61c4333fbc", "63d67eaa66", "72be2ae397", "73b7aa8f5c", "7c94111741", "8d12857d56", "8dee87f615", "906029e7d7", "99064aa01d", "9ae8fe76a4", "9b52583e6c", "b1c11ea383", "b29eedc68b", "c03bdf4224", "c3d4e2616c", "d06d76dd5e", "d638d07a11", "fae4318503"]
 }
 }

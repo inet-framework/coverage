@@ -5,7 +5,7 @@
 {"lines": [37, 37], "name": "inet::TcpServerListener::socketPeerClosed(inet::TcpSocket*)", "tus": ["src/inet/applications/tcpapp/TcpServerListener.cc"]},
 {"lines": [39, 39], "name": "inet::TcpServerListener::socketFailure(inet::TcpSocket*, int)", "tus": ["src/inet/applications/tcpapp/TcpServerListener.cc"]},
 {"lines": [40, 40], "name": "inet::TcpServerListener::socketStatusArrived(inet::TcpSocket*, inet::TcpStatusInfo*)", "tus": ["src/inet/applications/tcpapp/TcpServerListener.cc"]},
-{"lines": [41, 41], "name": "inet::TcpServerListener::socketDeleted(inet::TcpSocket*)", "runs": ["20191ef92f", "2e53f12889", "3b26b4e3d0", "523f5d0913", "6f9d949b8e", "9a8cb2f80e"], "tus": ["src/inet/applications/tcpapp/TcpServerListener.cc"]}
+{"lines": [41, 41], "name": "inet::TcpServerListener::socketDeleted(inet::TcpSocket*)", "runs": ["20191ef92f", "2df930c1e0", "2e53f12889", "3b26b4e3d0", "523f5d0913", "6f9d949b8e", "9a8cb2f80e"], "tus": ["src/inet/applications/tcpapp/TcpServerListener.cc"]}
 ],
 "included_by": ["src/inet/applications/tcpapp/TcpServerListener.cc"]
 }

@@ -1,5 +1,5 @@
 {
 "types": {
-"inet.linklayer.ieee80211.mac.ratecontrol.AarfRateControl": ["00ba4736f1", "0d4ffc9969", "1841902974", "5975df86ef", "75460ca249", "7fa9df3de7", "89a2d0c124", "97273631d3", "b0335f7060", "d3309ad18c", "e30e70fcba", "fa687ec4e7", "fa73e30ffa"]
+"inet.linklayer.ieee80211.mac.ratecontrol.AarfRateControl": ["00ba4736f1", "0d4ffc9969", "1841902974", "5975df86ef", "75460ca249", "7fa9df3de7", "97273631d3", "b0335f7060", "d3309ad18c", "e30e70fcba", "fa687ec4e7", "fa73e30ffa"]
 }
 }

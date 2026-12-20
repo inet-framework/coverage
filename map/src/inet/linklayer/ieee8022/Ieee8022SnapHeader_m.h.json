@@ -7,8 +7,8 @@
 {"lines": [157, 157], "name": "inet::doParsimPacking(omnetpp::cCommBuffer*, inet::Ieee8022LlcSnapHeader const&)"},
 {"lines": [158, 158], "name": "inet::doParsimUnpacking(omnetpp::cCommBuffer*, inet::Ieee8022LlcSnapHeader&)"},
 {"lines": [166, 166], "name": "inet::Ieee8022SnapHeader* omnetpp::fromAnyPtr<inet::Ieee8022SnapHeader>(omnetpp::any_ptr)", "tus": ["src/inet/linklayer/ieee8022/Ieee8022SnapHeader_m.cc"]},
-{"lines": [167, 167], "name": "inet::Ieee8022LlcSnapHeader* omnetpp::fromAnyPtr<inet::Ieee8022LlcSnapHeader>(omnetpp::any_ptr)", "runs": ["143af64c32", "2c2f40abd9", "352579c9a3", "3f5d624080", "494898f796", "4a402d8f2d", "5565e61e93", "5f746ef6b7", "5fdad787c9", "69f78c0ba7", "6bec54effc", "733b2d6585", "78c74293a6", "95060baed0", "a1dc9b128a", "a987be8a46", "c1f8dd5a98", "c3d4e2616c", "ca4628bf24", "d596cd6f44", "d7196a7393", "df9f3e4020"], "tus": ["src/inet/linklayer/ieee8022/Ieee8022SnapHeader_m.cc"]}
+{"lines": [167, 167], "name": "inet::Ieee8022LlcSnapHeader* omnetpp::fromAnyPtr<inet::Ieee8022LlcSnapHeader>(omnetpp::any_ptr)", "runs": ["143af64c32", "2c2f40abd9", "352579c9a3", "494898f796", "4a402d8f2d", "5565e61e93", "5f746ef6b7", "5fdad787c9", "69f78c0ba7", "6bec54effc", "733b2d6585", "78c74293a6", "8a4c4f0138", "95060baed0", "a1dc9b128a", "a987be8a46", "c1f8dd5a98", "c3d4e2616c", "ca4628bf24", "d596cd6f44", "d7196a7393", "df9f3e4020"], "tus": ["src/inet/linklayer/ieee8022/Ieee8022SnapHeader_m.cc"]}
 ],
 "included_by": ["src/inet/linklayer/ieee80211/llc/Ieee80211LlcLpd.cc", "src/inet/linklayer/ieee80211/portal/Ieee80211Portal.cc", "src/inet/linklayer/ieee8022/Ieee8022Llc.cc", "src/inet/linklayer/ieee8022/Ieee8022LlcHeaderSerializer.cc", "src/inet/linklayer/ieee8022/Ieee8022LlcProtocolDissector.cc", "src/inet/linklayer/ieee8022/Ieee8022LlcProtocolPrinter.cc", "src/inet/linklayer/ieee8022/Ieee8022SnapChecker.cc", "src/inet/linklayer/ieee8022/Ieee8022SnapHeader_m.cc", "src/inet/linklayer/ieee8022/Ieee8022SnapInserter.cc"],
-"test_runs": ["1c0559b77e", "c85b1f395d", "d704b49a95"]
+"test_runs": ["1c0559b77e", "6273967b87", "d704b49a95"]
 }

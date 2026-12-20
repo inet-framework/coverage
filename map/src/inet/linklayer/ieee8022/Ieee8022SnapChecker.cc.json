@@ -1,6 +1,6 @@
 {
 "functions": [
-{"lines": [20, 26], "name": "inet::Ieee8022SnapChecker::initialize(int)"},
+{"lines": [20, 26], "name": "inet::Ieee8022SnapChecker::initialize(int)", "runs": ["9c87060587"]},
 {"lines": [29, 33], "name": "inet::Ieee8022SnapChecker::matchesPacket(inet::Packet const*) const"},
 {"lines": [36, 39], "name": "inet::Ieee8022SnapChecker::dropPacket(inet::Packet*)"},
 {"lines": [42, 47], "name": "inet::Ieee8022SnapChecker::processPacket(inet::Packet*)"},
