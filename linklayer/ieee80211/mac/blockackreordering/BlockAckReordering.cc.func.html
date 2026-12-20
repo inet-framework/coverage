@@ -1,0 +1,237 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>LCOV - inet - linklayer/ieee80211/mac/blockackreordering/BlockAckReordering.cc - functions</title>
+  <link rel="stylesheet" type="text/css" href="../../../../gcov.css">
+</head>
+
+<body>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="title">LCOV - code coverage report</td></tr>
+            <tr><td class="ruler"><img src="../../../../glass.png" width=3 height=3 alt=""></td></tr>
+
+            <tr>
+              <td width="100%">
+                <table cellpadding=1 border=0 width="100%">
+          <tr>
+            <td width="10%" class="headerItem">Current view:</td>
+            <td width="10%" class="headerValue"><a href="../../../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory linklayer/ieee80211/mac/blockackreordering">linklayer/ieee80211/mac/blockackreordering</a> - BlockAckReordering.cc<span style="font-size: 80%;"> (<a href="BlockAckReordering.cc.gcov.html" title="Click to go to source detail">source</a> / functions)</span></td>
+            <td width="5%"></td>
+            <td width="5%"></td>
+            <td width="5%" class="headerCovTableHead">Coverage</td>
+            <td width="5%" class="headerCovTableHead" title="Covered + Uncovered code">Total</td>
+            <td width="5%" class="headerCovTableHead" title="Exercised code only">Hit</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test:</td>
+            <td class="headerValue">inet</td>
+            <td></td>
+            <td class="headerItem">Lines:</td>
+            <td class="headerCovTableEntryMed">80.2&nbsp;%</td>
+            <td class="headerCovTableEntry">257</td>
+            <td class="headerCovTableEntry">206</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test Date:</td>
+            <td class="headerValue">2026-12-20 20:24:09</td>
+            <td></td>
+            <td class="headerItem">Functions:</td>
+            <td class="headerCovTableEntryMed">84.2&nbsp;%</td>
+            <td class="headerCovTableEntry">19</td>
+            <td class="headerCovTableEntry">16</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td class="headerItem">Branches:</td>
+            <td class="headerCovTableEntryMed">75.6&nbsp;%</td>
+            <td class="headerCovTableEntry">156</td>
+            <td class="headerCovTableEntry">118</td>
+          </tr>
+                  <tr><td><img src="../../../../glass.png" width=3 height=3 alt=""></td></tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr><td class="ruler"><img src="../../../../glass.png" width=3 height=3 alt=""></td></tr>
+          </table>
+
+          <center>
+          <table cellpadding=1 cellspacing=1 border=0>
+            <tr><td><br></td></tr>
+            <tr>
+              <td class="tableHead">Function Name <span  title="Click to sort table by function name" class="tableHeadSort"><img src="../../../../glass.png" width=10 height=14 alt="Sort by function name" title="Click to sort table by function name" border=0></span></td>
+              
+              <td class="tableHead">Hit count <span  title="Click to sort table by function hit count" class="tableHeadSort"><a href="BlockAckReordering.cc.func-c.html"><img src="../../../../updown.png" width=10 height=14 alt="Sort by function hit count" title="Click to sort table by function hit count" border=0></a></span></td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L21">BlockAckReordering.cc:auto inet::ieee80211::orderedSequences(inet::ieee80211::ReceiveBuffer*)::$_0::operator()&lt;inet::ieee80211::SequenceNumberCyclic, inet::ieee80211::SequenceNumberCyclic&gt;(inet::ieee80211::SequenceNumberCyclic const&amp;, inet::ieee80211::SequenceNumberCyclic const&amp;) const</a></td>
+              
+              <td class="coverFnHi">723</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L136">BlockAckReordering.cc:inet::ieee80211::BlockAckReordering::processReceivedQoSFrame(inet::ieee80211::RecipientBlockAckAgreement*, inet::Packet*, inet::IntrusivePtr&lt;inet::ieee80211::Ieee80211DataHeader const&gt; const&amp;, bool, bool, std::function&lt;void (inet::Packet*)&gt; const&amp;)::$_0::operator()(inet::Packet*) const</a></td>
+              
+              <td class="coverFnHi">20683</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L16">BlockAckReordering.cc:inet::ieee80211::orderedSequences(inet::ieee80211::ReceiveBuffer*)</a></td>
+              
+              <td class="coverFnHi">9648</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L215">inet::ieee80211::BlockAckReordering::addMsduIfComplete(inet::ieee80211::ReceiveBuffer*, std::vector&lt;std::pair&lt;short, std::vector&lt;inet::Packet*, std::allocator&lt;inet::Packet*&gt; &gt; &gt;, std::allocator&lt;std::pair&lt;short, std::vector&lt;inet::Packet*, std::allocator&lt;inet::Packet*&gt; &gt; &gt; &gt; &gt;&amp;, inet::ieee80211::SequenceNumberCyclic)</a></td>
+              
+              <td class="coverFnHi">819837</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L180">inet::ieee80211::BlockAckReordering::advanceReceiveBuffer(inet::ieee80211::RecipientBlockAckAgreement*, inet::ieee80211::ReceiveBuffer*, inet::ieee80211::SequenceNumberCyclic)</a></td>
+              
+              <td class="coverFnHi">214</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L52">inet::ieee80211::BlockAckReordering::clearPeer(inet::MacAddress)</a></td>
+              
+              <td class="coverFnHi">30</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L193">inet::ieee80211::BlockAckReordering::collectCompletePrecedingMpdus(inet::ieee80211::ReceiveBuffer*, inet::ieee80211::SequenceNumberCyclic)</a></td>
+              
+              <td class="coverFnHi">214</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L205">inet::ieee80211::BlockAckReordering::collectConsecutiveCompleteFollowingMpdus(inet::ieee80211::ReceiveBuffer*, inet::ieee80211::SequenceNumberCyclic)</a></td>
+              
+              <td class="coverFnHi">660324</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L250">inet::ieee80211::BlockAckReordering::createReceiveBufferIfNecessary(inet::ieee80211::RecipientBlockAckAgreement*)</a></td>
+              
+              <td class="coverFnHi">867661</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L29">inet::ieee80211::BlockAckReordering::detachAgreement(inet::MacAddress, signed char, bool, std::vector&lt;inet::Packet*, std::allocator&lt;inet::Packet*&gt; &gt;&amp;)</a></td>
+              
+              <td class="coverFnHi">9489</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L293">inet::ieee80211::BlockAckReordering::getEarliestCompleteMsduOrAMsduIfExists(inet::ieee80211::ReceiveBuffer*)</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L237">inet::ieee80211::BlockAckReordering::isComplete(std::vector&lt;inet::Packet*, std::allocator&lt;inet::Packet*&gt; &gt; const&amp;)</a></td>
+              
+              <td class="coverFnHi">684065</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L281">inet::ieee80211::BlockAckReordering::passedUp(inet::ieee80211::RecipientBlockAckAgreement*, inet::ieee80211::ReceiveBuffer*, inet::ieee80211::SequenceNumberCyclic)</a></td>
+              
+              <td class="coverFnHi">159298</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L147">inet::ieee80211::BlockAckReordering::processReceivedBlockAckReq(inet::ieee80211::RecipientBlockAckAgreement*, inet::IntrusivePtr&lt;inet::ieee80211::Ieee80211BlockAckReq const&gt; const&amp;)</a></td>
+              
+              <td class="coverFnHi">201381</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L267">inet::ieee80211::BlockAckReordering::processReceivedDelba(inet::IntrusivePtr&lt;inet::ieee80211::Ieee80211Delba const&gt; const&amp;)</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L64">inet::ieee80211::BlockAckReordering::processReceivedQoSFrame(inet::ieee80211::RecipientBlockAckAgreement*, inet::Packet*, inet::IntrusivePtr&lt;inet::ieee80211::Ieee80211DataHeader const&gt; const&amp;, bool)</a></td>
+              
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L69">inet::ieee80211::BlockAckReordering::processReceivedQoSFrame(inet::ieee80211::RecipientBlockAckAgreement*, inet::Packet*, inet::IntrusivePtr&lt;inet::ieee80211::Ieee80211DataHeader const&gt; const&amp;, bool, bool, std::function&lt;void (inet::Packet*)&gt; const&amp;)</a></td>
+              
+              <td class="coverFnHi">666281</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L229">inet::ieee80211::BlockAckReordering::releaseReceiveBuffer(inet::ieee80211::RecipientBlockAckAgreement*, inet::ieee80211::ReceiveBuffer*, std::vector&lt;std::pair&lt;short, std::vector&lt;inet::Packet*, std::allocator&lt;inet::Packet*&gt; &gt; &gt;, std::allocator&lt;std::pair&lt;short, std::vector&lt;inet::Packet*, std::allocator&lt;inet::Packet*&gt; &gt; &gt; &gt; &gt; const&amp;)</a></td>
+              
+              <td class="coverFnHi">660535</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="BlockAckReordering.cc.gcov.html#L319">inet::ieee80211::BlockAckReordering::~BlockAckReordering()</a></td>
+              
+              <td class="coverFnHi">2128</td>
+              
+              
+              
+            </tr>
+          </table>
+          <br>
+          </center>
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="ruler"><img src="../../../../glass.png" width=3 height=3 alt=""></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com//linux-test-project/lcov" target="_parent">LCOV version 2.0-1</a></td></tr>
+          </table>
+          <br>
+
+</body>
+</html>
