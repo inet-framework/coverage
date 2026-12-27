@@ -10,7 +10,7 @@
     "hit": 626
    },
    "lines": {
-    "found": 10874,
+    "found": 10876,
     "hit": 7364
    }
   },
@@ -31,7 +31,7 @@
   "src/inet/common": {
    "branches": {
     "found": 8288,
-    "hit": 4457
+    "hit": 4456
    },
    "functions": {
     "found": 21307,
@@ -39,7 +39,7 @@
    },
    "lines": {
     "found": 22643,
-    "hit": 13736
+    "hit": 13737
    }
   },
   "src/inet/emulation": {
@@ -240,12 +240,12 @@
   }
  },
  "change": {
-  "branches": 0.3031,
-  "functions": 0.2661,
-  "lines": 0.1885
+  "branches": -0.0011,
+  "functions": 0.0,
+  "lines": -0.0002
  },
- "commit": "c523385a565507197b3ca12638645c65869af480",
- "date": "2026-12-20T11:47:45Z",
+ "commit": "c2d59cfea23e99c76079d46963f67b2ab1847095",
+ "date": "2026-12-23T12:43:11Z",
  "files": {
   "src/inet/applications/base/ApplicationBase.cc": {
    "branches": {
@@ -1181,7 +1181,7 @@
     "hit": 6
    },
    "lines": {
-    "found": 154,
+    "found": 155,
     "hit": 116
    }
   },
@@ -1209,7 +1209,7 @@
     "hit": 0
    },
    "lines": {
-    "found": 37,
+    "found": 38,
     "hit": 0
    }
   },
@@ -2378,7 +2378,7 @@
   "src/inet/common/ExternalProcess.cc": {
    "branches": {
     "found": 64,
-    "hit": 27
+    "hit": 28
    },
    "functions": {
     "found": 9,
@@ -2386,7 +2386,7 @@
    },
    "lines": {
     "found": 175,
-    "hit": 118
+    "hit": 119
    }
   },
   "src/inet/common/FSMA.cc": {
@@ -2574,7 +2574,7 @@
   "src/inet/common/INETUtils.cc": {
    "branches": {
     "found": 56,
-    "hit": 35
+    "hit": 33
    },
    "functions": {
     "found": 22,
@@ -36323,7 +36323,7 @@
     "hit": 11634
    },
    "lines": {
-    "found": 215473,
+    "found": 215475,
     "hit": 45696
    }
   },
@@ -36337,22 +36337,22 @@
     "hit": 24261
    },
    "lines": {
-    "found": 215473,
+    "found": 215475,
     "hit": 128221
    }
   },
   "module": {
    "branches": {
     "found": 89804,
-    "hit": 38936
+    "hit": 38937
    },
    "functions": {
     "found": 40019,
     "hit": 19342
    },
    "lines": {
-    "found": 215458,
-    "hit": 103470
+    "found": 215460,
+    "hit": 103471
    }
   },
   "packet": {
@@ -36365,7 +36365,7 @@
     "hit": 1433
    },
    "lines": {
-    "found": 215454,
+    "found": 215456,
     "hit": 2841
    }
   },
@@ -36379,7 +36379,7 @@
     "hit": 14747
    },
    "lines": {
-    "found": 215461,
+    "found": 215463,
     "hit": 64349
    }
   },
@@ -36393,21 +36393,21 @@
     "hit": 1799
    },
    "lines": {
-    "found": 215473,
+    "found": 215475,
     "hit": 5192
    }
   },
   "smoke": {
    "branches": {
     "found": 89804,
-    "hit": 44200
+    "hit": 44198
    },
    "functions": {
     "found": 40034,
     "hit": 23976
    },
    "lines": {
-    "found": 215473,
+    "found": 215475,
     "hit": 126211
    }
   },
@@ -36421,7 +36421,7 @@
     "hit": 24064
    },
    "lines": {
-    "found": 215473,
+    "found": 215475,
     "hit": 127514
    }
   },
@@ -36435,7 +36435,7 @@
     "hit": 6470
    },
    "lines": {
-    "found": 215449,
+    "found": 215451,
     "hit": 17995
    }
   },
@@ -36449,7 +36449,7 @@
     "hit": 4662
    },
    "lines": {
-    "found": 215473,
+    "found": 215475,
     "hit": 15068
    }
   }
@@ -36457,15 +36457,15 @@
  "totals": {
   "branches": {
    "found": 89804,
-   "hit": 56371
+   "hit": 56370
   },
   "functions": {
    "found": 40034,
    "hit": 27950
   },
   "lines": {
-   "found": 215473,
-   "hit": 151191
+   "found": 215475,
+   "hit": 151192
   }
  }
 }

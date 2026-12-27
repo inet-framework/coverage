@@ -28,12 +28,12 @@
 {"lines": [443, 456], "name": "inet::DirectionTagDescriptor::setFieldArraySize(omnetpp::any_ptr, int, int) const"},
 {"lines": [459, 470], "name": "inet::DirectionTagDescriptor::getFieldDynamicTypeString(omnetpp::any_ptr, int, int) const"},
 {"lines": [473, 485], "name": "inet::DirectionTagDescriptor::getFieldValueAsString[abi:cxx11](omnetpp::any_ptr, int, int) const"},
-{"lines": [488, 501], "name": "inet::DirectionTagDescriptor::setFieldValueAsString(omnetpp::any_ptr, int, int, char const*) const"},
-{"lines": [504, 516], "name": "inet::DirectionTagDescriptor::getFieldValue(omnetpp::any_ptr, int, int) const"},
-{"lines": [519, 532], "name": "inet::DirectionTagDescriptor::setFieldValue(omnetpp::any_ptr, int, int, omnetpp::cValue const&) const"},
-{"lines": [535, 545], "name": "inet::DirectionTagDescriptor::getFieldStructName(int) const"},
-{"lines": [548, 559], "name": "inet::DirectionTagDescriptor::getFieldStructValuePointer(omnetpp::any_ptr, int, int) const"},
-{"lines": [562, 575], "name": "inet::DirectionTagDescriptor::setFieldStructValuePointer(omnetpp::any_ptr, int, int, omnetpp::any_ptr) const"}
+{"lines": [488, 502], "name": "inet::DirectionTagDescriptor::setFieldValueAsString(omnetpp::any_ptr, int, int, char const*) const"},
+{"lines": [505, 517], "name": "inet::DirectionTagDescriptor::getFieldValue(omnetpp::any_ptr, int, int) const"},
+{"lines": [520, 534], "name": "inet::DirectionTagDescriptor::setFieldValue(omnetpp::any_ptr, int, int, omnetpp::cValue const&) const"},
+{"lines": [537, 547], "name": "inet::DirectionTagDescriptor::getFieldStructName(int) const"},
+{"lines": [550, 561], "name": "inet::DirectionTagDescriptor::getFieldStructValuePointer(omnetpp::any_ptr, int, int) const"},
+{"lines": [564, 577], "name": "inet::DirectionTagDescriptor::setFieldStructValuePointer(omnetpp::any_ptr, int, int, omnetpp::any_ptr) const"}
 ],
 "tu_runs": {
 "except": ["5b23996efd", "77e90760a5", "cc0442dbbc"]

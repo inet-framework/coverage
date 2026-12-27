@@ -1,8 +1,8 @@
 {
  "changed_files": false,
- "commit": "c523385a565507197b3ca12638645c65869af480",
+ "commit": "c2d59cfea23e99c76079d46963f67b2ab1847095",
  "compiler": "Ubuntu clang version 21.1.8 (6ubuntu1)",
- "date": "2026-12-20T20:21:52Z",
+ "date": "2026-12-27T21:10:08Z",
  "enabled_features": [
   "AckingMac",
   "Aodv",
@@ -130,9 +130,9 @@
   "XMac",
   "Z3GateSchedulingConfigurator"
  ],
- "full_commit": "c523385a565507197b3ca12638645c65869af480",
+ "full_commit": "c2d59cfea23e99c76079d46963f67b2ab1847095",
  "ned_errors": [],
- "omnetpp_commit": "552a3c0ab9c68d32d6817ee4b743ab62aefe0ec6",
+ "omnetpp_commit": "fd04ad94320c90055b399ea2abae4ae719b16e26",
  "opp_repl_changed_files": false,
  "opp_repl_commit": "6da59a87f",
  "opp_repl_version": "0.6.dev191+g6da59a87f",
